@@ -1,0 +1,24 @@
+{
+  "brand": "Mandarin Bloom",
+  "version": "1.0.0",
+  "status": "reference-foundation",
+  "notes": "This starter manifest describes the master reference board and planned asset families. Do not treat planned entries as available production files.",
+  "assets": [
+    {
+      "assetId": "brand.master-reference-board",
+      "category": "brand",
+      "path": "mandarin-bloom-master-reference-board.png",
+      "format": "png",
+      "status": "available",
+      "usage": ["brand-reference", "art-direction"]
+    },
+    {"assetId":"character.main.master","category":"character","path":null,"format":"png-or-webp","status":"planned","usage":["character-guide","lesson-feedback"]},
+    {"assetId":"character.mascot.master","category":"character","path":null,"format":"png-or-webp","status":"planned","usage":["mascot-guide","lesson-feedback","gamification"]},
+    {"assetId":"icons.functional.core","category":"icons","path":null,"format":"svg","status":"planned","usage":["navigation","controls"]},
+    {"assetId":"illustrations.learning.core","category":"illustration","path":null,"format":"webp","status":"planned","usage":["lesson-content","vocabulary"]},
+    {"assetId":"backgrounds.learning-worlds","category":"background","path":null,"format":"webp","status":"planned","usage":["dashboard","lesson-scenes"]},
+    {"assetId":"animations.character.core","category":"animation","path":null,"format":"lottie-or-sprite","status":"planned","usage":["feedback","celebration","loading"]},
+    {"assetId":"effects.decorative.core","category":"effects","path":null,"format":"svg-or-css","status":"planned","usage":["celebration","decoration"]},
+    {"assetId":"badges.milestones.core","category":"gamification","path":null,"format":"svg-or-webp","status":"planned","usage":["achievements","milestones"]}
+  ]
+}

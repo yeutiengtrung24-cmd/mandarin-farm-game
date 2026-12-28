@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Leaf swirl">
+<title>Leaf swirl</title>
+<defs>
+  <path id="leaf" d="M0 -11 C10 -9 14 2 8 11 C2 16 -8 12 -10 4 C-12 -3 -7 -10 0 -11Z"/>
+  <path id="leafSmall" d="M0 -8 C7 -6 10 2 6 8 C2 12 -6 9 -7 3 C-8 -2 -5 -8 0 -8Z"/>
+</defs>
+<circle cx="120" cy="120" r="46" fill="#D6E3B8" opacity="0.22"><animate attributeName="r" values="38;52;38" dur="4.2s" repeatCount="indefinite"/></circle>
+<g transform="translate(120 120)">
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="11s" repeatCount="indefinite"/>
+    <g transform="translate(0 -74) rotate(24)"><use href="#leaf" fill="#8EAD72"/><animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/></g>
+    <g transform="translate(64 -38) rotate(86)"><use href="#leafSmall" fill="#A9C68E"/><animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" begin="0.4s" repeatCount="indefinite"/></g>
+    <g transform="translate(74 28) rotate(140)"><use href="#leaf" fill="#5C8C68" transform="scale(0.85)"/><animate attributeName="opacity" values="0.6;1;0.6" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></g>
+    <g transform="translate(24 72) rotate(210)"><use href="#leafSmall" fill="#D6E3B8"/><animate attributeName="opacity" values="0.5;1;0.5" dur="3s" begin="1.2s" repeatCount="indefinite"/></g>
+    <g transform="translate(-46 60) rotate(278)"><use href="#leaf" fill="#8EAD72" transform="scale(0.78)"/><animate attributeName="opacity" values="0.6;1;0.6" dur="2.7s" begin="1.6s" repeatCount="indefinite"/></g>
+    <g transform="translate(-70 -20) rotate(330)"><use href="#leafSmall" fill="#A9C68E" transform="scale(0.9)"/><animate attributeName="opacity" values="0.5;1;0.5" dur="2.9s" begin="0.2s" repeatCount="indefinite"/></g>
+  </g>
+</g>
+</svg>

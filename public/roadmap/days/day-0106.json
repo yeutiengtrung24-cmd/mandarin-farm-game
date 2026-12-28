@@ -1,0 +1,1275 @@
+{
+ "meta": {
+  "day_id": 106,
+  "day_code": "0106",
+  "theme": "So sánh — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 6 từ mới, 1 bộ thủ; nắm: 比 / 没有 / 一样 / 更 / 最",
+  "week_topic": "So sánh",
+  "week_global": 15,
+  "level": "HSK 3.0 · Band 4",
+  "day_type": "new",
+  "phase": 2,
+  "month": 4,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "不断",
+   "pinyin": "bù duàn",
+   "hanViet": "bất đoạn",
+   "vietBoi": "bú thuan",
+   "vietnamese": "không ngừng",
+   "strokes": 15,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动、副",
+   "band": 4,
+   "example": {
+    "hanzi": "不断",
+    "pinyin": "bù duàn",
+    "vietnamese": "không ngừng"
+   }
+  },
+  {
+   "hanzi": "不够",
+   "pinyin": "bù gòu",
+   "hanViet": "bất cú",
+   "vietBoi": "bú cẩu",
+   "vietnamese": "không đủ",
+   "strokes": 15,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动、副",
+   "band": 4,
+   "example": {
+    "hanzi": "因为时间不够，我们只看了两个房间。",
+    "pinyin": "Yīnwèi shíjiān bú gòu, wǒmen zhǐ kàn le liǎng ge fángjiān.",
+    "vietnamese": "Vì không đủ thời gian nên chúng tôi chỉ xem hai phòng."
+   }
+  },
+  {
+   "hanzi": "不管",
+   "pinyin": "bù guǎn",
+   "hanViet": "bất quản",
+   "vietBoi": "bú quan",
+   "vietnamese": "không quan tâm",
+   "strokes": 18,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "连",
+   "band": 4,
+   "example": {
+    "hanzi": "不管",
+    "pinyin": "bù guǎn",
+    "vietnamese": "không quan tâm"
+   }
+  },
+  {
+   "hanzi": "不光",
+   "pinyin": "bù guāng",
+   "hanViet": "bất quang",
+   "vietBoi": "bú cuanc",
+   "vietnamese": "không phải duy nhất",
+   "strokes": 10,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "副、连",
+   "band": 4,
+   "example": {
+    "hanzi": "不光",
+    "pinyin": "bù guāng",
+    "vietnamese": "không phải duy nhất"
+   }
+  },
+  {
+   "hanzi": "不过",
+   "pinyin": "bù guò",
+   "hanViet": "bất quá",
+   "vietBoi": "bú quỏ",
+   "vietnamese": "chỉ",
+   "strokes": 10,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "连、（副）",
+   "band": 4,
+   "example": {
+    "hanzi": "也不过是分手",
+    "pinyin": "Yě búguò shì fēnshǒu",
+    "vietnamese": "Cũng chỉ là chia tay thôi"
+   }
+  },
+  {
+   "hanzi": "不仅",
+   "pinyin": "bù jǐn",
+   "hanViet": "bất cận",
+   "vietBoi": "bú chin",
+   "vietnamese": "không chỉ",
+   "strokes": 8,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "连",
+   "band": 4,
+   "example": {
+    "hanzi": "不仅",
+    "pinyin": "bù jǐn",
+    "vietnamese": "không chỉ"
+   }
+  },
+  {
+   "hanzi": "不论",
+   "pinyin": "bù lùn",
+   "hanViet": "bất luận",
+   "vietBoi": "bú lun",
+   "vietnamese": "bất kể",
+   "strokes": 10,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "连",
+   "band": 4,
+   "example": {
+    "hanzi": "不论",
+    "pinyin": "bù lùn",
+    "vietnamese": "bất kể"
+   }
+  },
+  {
+   "hanzi": "不满",
+   "pinyin": "bù mǎn",
+   "hanViet": "bất mãn",
+   "vietBoi": "bú mản",
+   "vietnamese": "bực bội",
+   "strokes": 17,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "形",
+   "band": 4,
+   "example": {
+    "hanzi": "不满",
+    "pinyin": "bù mǎn",
+    "vietnamese": "bực bội"
+   }
+  },
+  {
+   "hanzi": "不如",
+   "pinyin": "bù rú",
+   "hanViet": "bất như",
+   "vietBoi": "bú ru",
+   "vietnamese": "không bằng",
+   "strokes": 10,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "你不如先休息一下。",
+    "pinyin": "Nǐ bùrú xiān xiūxi yíxià.",
+    "vietnamese": "Bạn nên nghỉ một chút trước."
+   }
+  },
+  {
+   "hanzi": "步",
+   "pinyin": "Bù",
+   "hanViet": "bộ",
+   "vietBoi": "bú",
+   "vietnamese": "một bước",
+   "strokes": 7,
+   "tone": 4,
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "步",
+    "pinyin": "Bù",
+    "vietnamese": "một bước"
+   }
+  },
+  {
+   "hanzi": "部",
+   "pinyin": "bù",
+   "hanViet": "bộ",
+   "vietBoi": "bú",
+   "vietnamese": "bộ",
+   "strokes": 10,
+   "tone": 4,
+   "pos": "名、量",
+   "band": 4,
+   "example": {
+    "hanzi": "部",
+    "pinyin": "bù",
+    "vietnamese": "bộ"
+   }
+  },
+  {
+   "hanzi": "部分",
+   "pinyin": "bù fen",
+   "hanViet": "bộ phân",
+   "vietBoi": "bú fen",
+   "vietnamese": "phần",
+   "strokes": 14,
+   "tone": [
+    4,
+    5
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "部分",
+    "pinyin": "bù fen",
+    "vietnamese": "phần"
+   }
+  },
+  {
+   "hanzi": "部门",
+   "pinyin": "bù mén",
+   "hanViet": "bộ môn",
+   "vietBoi": "bú men",
+   "vietnamese": "phòng",
+   "strokes": 13,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "部门",
+    "pinyin": "bù mén",
+    "vietnamese": "phòng"
+   }
+  },
+  {
+   "hanzi": "擦",
+   "pinyin": "cā",
+   "hanViet": "sát",
+   "vietBoi": "xa",
+   "vietnamese": "chà",
+   "strokes": 17,
+   "tone": 1,
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "我想擦鞋。",
+    "pinyin": "Wǒ xiǎng cā xié",
+    "vietnamese": "Tôi muốn đánh giày."
+   }
+  },
+  {
+   "hanzi": "猜",
+   "pinyin": "cāi",
+   "hanViet": "sai",
+   "vietBoi": "xai",
+   "vietnamese": "đoán",
+   "strokes": 11,
+   "tone": 1,
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "猜",
+    "pinyin": "cāi",
+    "vietnamese": "đoán"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0106_1",
+   "title": "助词 — 的话",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 3 (助词): 的话.",
+   "example": {
+    "hanzi": "你喜欢的话，就送给你吧。",
+    "pinyin": "ni xi huan de hua jiu song ji ni ba",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "比 / 没有 / 一样 / 更 / 最"
+ ],
+ "exercises": [
+  {
+   "id": "e_0106_1",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “部门”",
+     "hanzi": "部门",
+     "pinyin": "bù mén",
+     "speech": "部门",
+     "options": [
+      "phòng",
+      "tốt nghiệp",
+      "ở giữa",
+      "sinh viên tốt nghiệp"
+     ],
+     "answer": "phòng",
+     "hint": "部门 — bù mén — phòng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不满”",
+     "hanzi": "不满",
+     "pinyin": "bù mǎn",
+     "speech": "不满",
+     "options": [
+      "bực bội",
+      "tốt nghiệp",
+      "ở giữa",
+      "sinh viên tốt nghiệp"
+     ],
+     "answer": "bực bội",
+     "hint": "不满 — bù mǎn — bực bội"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不仅”",
+     "hanzi": "不仅",
+     "pinyin": "bù jǐn",
+     "speech": "不仅",
+     "options": [
+      "không chỉ",
+      "tốt nghiệp",
+      "ở giữa",
+      "sinh viên tốt nghiệp"
+     ],
+     "answer": "không chỉ",
+     "hint": "不仅 — bù jǐn — không chỉ"
+    }
+   ]
+  },
+  {
+   "id": "e_0106_2",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "不光",
+     "pinyin": "bù guāng",
+     "speech": "不光",
+     "options": [
+      "không phải duy nhất",
+      "Chủ yếu",
+      "tốt nhất",
+      "khóa học đại học"
+     ],
+     "answer": "không phải duy nhất",
+     "hint": "不光 — bù guāng — không phải duy nhất"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "不管",
+     "pinyin": "bù guǎn",
+     "speech": "不管",
+     "options": [
+      "không quan tâm",
+      "Chủ yếu",
+      "tốt nhất",
+      "khóa học đại học"
+     ],
+     "answer": "không quan tâm",
+     "hint": "不管 — bù guǎn — không quan tâm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "步",
+     "pinyin": "Bù",
+     "speech": "步",
+     "options": [
+      "một bước",
+      "Chủ yếu",
+      "tốt nhất",
+      "khóa học đại học"
+     ],
+     "answer": "một bước",
+     "hint": "步 — Bù — một bước"
+    }
+   ]
+  },
+  {
+   "id": "e_0106_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不论”",
+     "hanzi": "不论",
+     "pinyin": "bù lùn",
+     "speech": "不论",
+     "options": [
+      "bất kể",
+      "xử lý",
+      "phòng",
+      "chỉ"
+     ],
+     "answer": "bất kể",
+     "hint": "不论 — bù lùn — bất kể"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “部门”",
+     "hanzi": "部门",
+     "pinyin": "bù mén",
+     "speech": "部门",
+     "options": [
+      "phòng",
+      "xử lý",
+      "phần",
+      "chỉ"
+     ],
+     "answer": "phòng",
+     "hint": "部门 — bù mén — phòng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不如”",
+     "hanzi": "不如",
+     "pinyin": "bù rú",
+     "speech": "不如",
+     "options": [
+      "không bằng",
+      "xử lý",
+      "phòng",
+      "chỉ"
+     ],
+     "answer": "không bằng",
+     "hint": "不如 — bù rú — không bằng"
+    }
+   ]
+  },
+  {
+   "id": "e_0106_4",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Không quan tâm người khác nghĩ gì”",
+     "hanzi": "____别人怎么看",
+     "pinyin": "Bùguǎn biérén zěnme kàn",
+     "speech": "不管别人怎么看",
+     "options": [
+      "不管",
+      "总",
+      "表",
+      "按照"
+     ],
+     "answer": "不管",
+     "hint": "Đáp án: 不管 = không quan tâm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ngay cả hàng xóm cũng đoán được cảm xúc của tôi lúc này”",
+     "hanzi": "连隔壁邻居都____到我现在的感受",
+     "pinyin": "Lián gébì línjū dōu cāi dào wǒ xiànzài de gǎnshòu",
+     "speech": "连隔壁邻居都猜到我现在的感受",
+     "options": [
+      "猜",
+      "总",
+      "表",
+      "按照"
+     ],
+     "answer": "猜",
+     "hint": "Đáp án: 猜 = đoán"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn đánh giày.”",
+     "hanzi": "我想____鞋。",
+     "pinyin": "Wǒ xiǎng cā xié",
+     "speech": "我想擦鞋。",
+     "options": [
+      "擦",
+      "总",
+      "表",
+      "按照"
+     ],
+     "answer": "擦",
+     "hint": "Đáp án: 擦 = chà"
+    }
+   ]
+  },
+  {
+   "id": "e_0106_5",
+   "type": "shadowing",
+   "feature_id": 25,
+   "prompt": "Nhại theo audio, bắt chước ngữ điệu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不够”",
+     "hanzi": "不够",
+     "pinyin": "bù gòu",
+     "speech": "不够",
+     "options": [
+      "không đủ",
+      "không có lựa chọn nào khác ngoài",
+      "xử lý",
+      "con trai"
+     ],
+     "answer": "không đủ",
+     "hint": "不够 — bù gòu — không đủ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不光”",
+     "hanzi": "不光",
+     "pinyin": "bù guāng",
+     "speech": "不光",
+     "options": [
+      "không phải duy nhất",
+      "không có lựa chọn nào khác ngoài",
+      "xử lý",
+      "con trai"
+     ],
+     "answer": "không phải duy nhất",
+     "hint": "不光 — bù guāng — không phải duy nhất"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “猜”",
+     "hanzi": "猜",
+     "pinyin": "cāi",
+     "speech": "猜",
+     "options": [
+      "đoán",
+      "không có lựa chọn nào khác ngoài",
+      "xử lý",
+      "con trai"
+     ],
+     "answer": "đoán",
+     "hint": "猜 — cāi — đoán"
+    }
+   ]
+  },
+  {
+   "id": "e_0106_6",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "不够",
+     "pinyin": "bù gòu",
+     "speech": "不够",
+     "options": [
+      "không đủ",
+      "tổng thể",
+      "miệng",
+      "Lo lắng"
+     ],
+     "answer": "không đủ",
+     "hint": "不够 — bù gòu — không đủ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "步",
+     "pinyin": "Bù",
+     "speech": "步",
+     "options": [
+      "một bước",
+      "tổng thể",
+      "miệng",
+      "Lo lắng"
+     ],
+     "answer": "một bước",
+     "hint": "步 — Bù — một bước"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "不仅",
+     "pinyin": "bù jǐn",
+     "speech": "不仅",
+     "options": [
+      "không chỉ",
+      "tổng thể",
+      "miệng",
+      "Lo lắng"
+     ],
+     "answer": "không chỉ",
+     "hint": "不仅 — bù jǐn — không chỉ"
+    }
+   ]
+  },
+  {
+   "id": "e_0106_7",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Không quan tâm người khác nghĩ gì”",
+     "hanzi": "____别人怎么看",
+     "pinyin": "Bùguǎn biérén zěnme kàn",
+     "speech": "不管别人怎么看",
+     "options": [
+      "不管",
+      "并且",
+      "表",
+      "办事"
+     ],
+     "answer": "不管",
+     "hint": "Đáp án: 不管 = không quan tâm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn đánh giày.”",
+     "hanzi": "我想____鞋。",
+     "pinyin": "Wǒ xiǎng cā xié",
+     "speech": "我想擦鞋。",
+     "options": [
+      "擦",
+      "并且",
+      "表",
+      "办事"
+     ],
+     "answer": "擦",
+     "hint": "Đáp án: 擦 = chà"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Cũng chỉ là chia tay thôi”",
+     "hanzi": "也____是分手",
+     "pinyin": "Yě búguò shì fēnshǒu",
+     "speech": "也不过是分手",
+     "options": [
+      "不过",
+      "并且",
+      "表",
+      "办事"
+     ],
+     "answer": "不过",
+     "hint": "Đáp án: 不过 = chỉ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "meaning_choice",
+  "listen_choice",
+  "sentence_builder",
+  "fill_blank",
+  "shadowing",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: So sánh. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 以下(yǐ xià)、音乐(yīn yuè)、银行(yín háng)、银行卡(yín háng kǎ)、应该(yīng gāi)、影响(yǐng xiǎng)、用(yòng)、邮件(yóu jiàn)、邮箱(yóu xiāng)、游客(yóu kè)、游戏(yóu xì)、有关(yǒu guān)、有名(yǒu míng)、有用(yǒu yòng)、又(yòu)、羽毛球(yǔ máo qiú)、雨衣(yǔ yī)、语言(yǔ yán)、遇到(yù dào)、遇见(yù jiàn)、园(Yuán)、员(yuán)、愿意(yuàn yì)、月亮(yuè liang)、越(Yuè)、运动会(yùn dòng huì)、运动员(yùn dòng yuán)、咱们(zán men)、脏(zàng)、怎样(zěn yàng)、张(Zhāng)、着急(zháo jí)、照(zhào)、照顾(zhào gu)、照片(zhào piàn)、照相(zhào xiàng)、直到(zhí dào)、只能(zhǐ néng)、只是(zhǐ shì)、只要(zhǐ yào)、只有(zhǐ yǒu)、纸(zhǐ)、中间(zhōng jiān)、终于(zhōng yú)、种(zhǒng)、重要(zhòng yào)、周末(zhōu mò)、主要(zhǔ yào)、住院(zhù yuàn)、注意(zhù yì)、子(zǐ)、自行车(zì xíng chē)、字典(zì diǎn)、总(zǒng)、总是(zǒng shì)、嘴(zuǐ)、最好(zuì hǎo)、最后(zuì hòu)、最近(zuì jìn)、作业(zuò yè)、做客(zuò kè)、爱情(ài qíng)、爱心(ài xīn)、安检(ān jiǎn)、安排(ān pái)、按(àn)、按时(àn shí)、按照(àn zhào)、白酒(bái jiǔ)、办公(bàn gōng)、办理(bàn lǐ)、办事(bàn shì)、棒(bàng)、保护(bǎo hù)、保证(bǎo zhèng)、报考(bào kǎo)、报名(bào míng)、抱(bào)、抱歉(bào qiàn)、背(bēi)、背包(bēi bāo)、北部(běi bù)、倍(bèi)、本科(běn kē)、本来(běn lái)、笨(bèn)、鼻子(bí zi)、笔试(bǐ shì)、毕业(bì yè)、毕业生(bì yè shēng)、便于(biàn yú)、标准(biāo zhǔn)、表(biǎo)、表格(biǎo gé)、表示(biǎo shì)、表现(biǎo xiàn)、表扬(biǎo yáng)、饼干(bǐng gān)、并(bìng)、并且(bìng qiě)、播放(bō fàng)、博士(bó shì)、不必(bù bì)、不便(bù biàn)、不得不(bù dé bù)、不断(bù duàn)、不够(bù gòu)、不管(bù guǎn)、不光(bù guāng)、不过(bù guò)、不仅(bù jǐn)、不论(bù lùn)、不满(bù mǎn)、不如(bù rú)、步(Bù)、部(bù)、部分(bù fen)、部门(bù mén)、擦(cā)、猜(cāi). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "不断",
+   "pinyin": "bù duàn"
+  },
+  {
+   "hanzi": "不够",
+   "pinyin": "bù gòu"
+  },
+  {
+   "hanzi": "不管",
+   "pinyin": "bù guǎn"
+  },
+  {
+   "hanzi": "不光",
+   "pinyin": "bù guāng"
+  },
+  {
+   "hanzi": "不过",
+   "pinyin": "bù guò"
+  },
+  {
+   "hanzi": "不仅",
+   "pinyin": "bù jǐn"
+  },
+  {
+   "hanzi": "不论",
+   "pinyin": "bù lùn"
+  },
+  {
+   "hanzi": "不满",
+   "pinyin": "bù mǎn"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: So sánh. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: So sánh. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 1 bộ thủ; nắm: 比 / 没有 / 一样 / 更 / 最 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 助词 — 的话",
+   "body": "\"助词 — 的话\" thuộc nhóm trợ từ (助词). Trợ từ là hư từ không thể dịch riêng — chúng đánh dấu quan hệ ngữ pháp chứ không mang nghĩa từ vựng. Nhóm quan trọng: 的 (sở hữu/mệnh đề định ngữ), 了 (hoàn thành/thay đổi), 着 (trạng thái tiếp diễn), 得 (bổ ngữ mức độ), 地 (bổ ngữ trạng thái), 吗/呢/吧/啊 (ngữ khí cuối câu). Mẫu câu: Từ được bổ nghĩa + Trợ từ → trợ từ đứng SAU từ nó đánh dấu. Giải thích: Điểm ngữ pháp HSK 3.0 Band 3 (助词): 的话. Ví dụ: 你喜欢的话，就送给你吧。 — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (助词 — 其他助词): 的话 Câu mẫu chuẩn: 你喜欢的话，就送给你吧。 / 如果明天下雨的话，我们就不去爬山了。 ⚠️ Lỗi kinh điển: quên trợ từ 或 dùng sai — 的/地/得 ba chữ gần âm nhưng chức năng khác nhau hoàn toàn. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "你喜欢的话，就送给你吧。",
+     "pinyin": "ni xi huan de hua jiu song ji ni ba",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "不断",
+     "pinyin": "bù duàn",
+     "vietnamese": "không ngừng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bất đoạn · bộ 一 · 15 nét · thanh 4,4 · tần suất #1245"
+    },
+    {
+     "hanzi": "不够",
+     "pinyin": "bù gòu",
+     "vietnamese": "không đủ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bất cú · bộ 一 · 15 nét · thanh 4,4 · tần suất #1419",
+     "example": {
+      "hanzi": "因为时间不够，我们只看了两个房间。",
+      "pinyin": "Yīnwèi shíjiān bú gòu, wǒmen zhǐ kàn le liǎng ge fángjiān.",
+      "vietnamese": "Vì không đủ thời gian nên chúng tôi chỉ xem hai phòng."
+     }
+    },
+    {
+     "hanzi": "不管",
+     "pinyin": "bù guǎn",
+     "vietnamese": "không quan tâm",
+     "pos": "liên từ",
+     "note": "liên từ — Nối hai thành phần — luôn đứng giữa hai vế. · Hán-Việt: bất quản · bộ 一 · 18 nét · thanh 4,3 · tần suất #854"
+    },
+    {
+     "hanzi": "不光",
+     "pinyin": "bù guāng",
+     "vietnamese": "không phải duy nhất",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: bất quang · bộ 一 · 10 nét · thanh 4,1 · tần suất #7316"
+    },
+    {
+     "hanzi": "不过",
+     "pinyin": "bù guò",
+     "vietnamese": "chỉ",
+     "pos": "liên từ",
+     "note": "liên từ — Nối hai thành phần — luôn đứng giữa hai vế. · Hán-Việt: bất quá · bộ 一 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 10 nét · thanh 4,4 · tần suất #216",
+     "example": {
+      "hanzi": "也不过是分手",
+      "pinyin": "Yě búguò shì fēnshǒu",
+      "vietnamese": "Cũng chỉ là chia tay thôi"
+     }
+    },
+    {
+     "hanzi": "不仅",
+     "pinyin": "bù jǐn",
+     "vietnamese": "không chỉ",
+     "pos": "liên từ",
+     "note": "liên từ — Nối hai thành phần — luôn đứng giữa hai vế. · Hán-Việt: bất cận · bộ 一 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 8 nét · thanh 4,3 · tần suất #1467"
+    },
+    {
+     "hanzi": "不论",
+     "pinyin": "bù lùn",
+     "vietnamese": "bất kể",
+     "pos": "liên từ",
+     "note": "liên từ — Nối hai thành phần — luôn đứng giữa hai vế. · Hán-Việt: bất luận · bộ 一 · 10 nét · thanh 4,4 · tần suất #3411"
+    },
+    {
+     "hanzi": "不满",
+     "pinyin": "bù mǎn",
+     "vietnamese": "bực bội",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: bất mãn · bộ 一 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 17 nét · thanh 4,3 · tần suất #5004"
+    },
+    {
+     "hanzi": "不如",
+     "pinyin": "bù rú",
+     "vietnamese": "không bằng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bất như · bộ 一 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 10 nét · thanh 4,2 · tần suất #2684",
+     "example": {
+      "hanzi": "你不如先休息一下。",
+      "pinyin": "Nǐ bùrú xiān xiūxi yíxià.",
+      "vietnamese": "Bạn nên nghỉ một chút trước."
+     }
+    },
+    {
+     "hanzi": "步",
+     "pinyin": "Bù",
+     "vietnamese": "một bước",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bộ · bộ 止 · 7 nét · thanh 4 · tần suất #972"
+    },
+    {
+     "hanzi": "部",
+     "pinyin": "bù",
+     "vietnamese": "bộ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bộ · bộ 阝 · bộ 阝 \"Đồi núi (trái) / Vùng đất (phải)\" — Đứng bên trái chỉ đồi núi/bậc thang (院, 阳, 阴); đứng bên phải chỉ địa danh/thành thị (都, 邮, 那). · 10 nét · thanh 4 · tần suất #426"
+    },
+    {
+     "hanzi": "部分",
+     "pinyin": "bù fen",
+     "vietnamese": "phần",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bộ phân · bộ 阝 · bộ 阝 \"Đồi núi (trái) / Vùng đất (phải)\" — Đứng bên trái chỉ đồi núi/bậc thang (院, 阳, 阴); đứng bên phải chỉ địa danh/thành thị (都, 邮, 那). · 14 nét · thanh 4,5 · tần suất #513"
+    },
+    {
+     "hanzi": "部门",
+     "pinyin": "bù mén",
+     "vietnamese": "phòng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bộ môn · bộ 阝 · bộ 阝 \"Đồi núi (trái) / Vùng đất (phải)\" — Đứng bên trái chỉ đồi núi/bậc thang (院, 阳, 阴); đứng bên phải chỉ địa danh/thành thị (都, 邮, 那). · 13 nét · thanh 4,2 · tần suất #992"
+    },
+    {
+     "hanzi": "擦",
+     "pinyin": "cā",
+     "vietnamese": "chà",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: sát · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 17 nét · thanh 1 · tần suất #1952",
+     "example": {
+      "hanzi": "我想擦鞋。",
+      "pinyin": "Wǒ xiǎng cā xié",
+      "vietnamese": "Tôi muốn đánh giày."
+     }
+    },
+    {
+     "hanzi": "猜",
+     "pinyin": "cāi",
+     "vietnamese": "đoán",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: sai · bộ 犭 · 11 nét · thanh 1 · tần suất #2168"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “不管” theo âm Hán-Việt “bất” rồi gắn nghĩa “không quan tâm” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 不管 (bù guǎn) = không quan tâm [Hán-Việt: bất]\n• 不满 (bù mǎn) = bực bội [Hán-Việt: bất]\n• 不断 (bù duàn) = không ngừng [Hán-Việt: bất]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 辶 — Bước đi / Di chuyển trên đường Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. Mẹo nhớ: 辶 người sải bước chân dạo bước trên con đường dài. 2. Bộ 亻 — Con người (biến thể bên trái) Chỉ người, hành động của con người, đại từ nhân xưng. Mẹo nhớ: 亻 người đứng thẳng lưng bên trái chữ. 3. Bộ 氵 — Nước / Chất lỏng (bên trái) Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. Mẹo nhớ: 氵 ba giọt nước bắn lên. 4. Bộ 女 — Nữ giới Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. Mẹo nhớ: 女 người phụ nữ ngồi khoanh tay. 5. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) Đứng bên trái chỉ đồi núi/bậc thang (院, 阳, 阴); đứng bên phải chỉ địa danh/thành thị (都, 邮, 那). Mẹo nhớ: 阝 hình lá cờ hoặc dãy bậc thang uốn lượn. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 不 (bất)",
+   "seed": {
+    "hanzi": "不",
+    "pinyin": "bù",
+    "meaning": "Không (phủ định); không; không phải; (hình thức kết hợp) không",
+    "hanviet": "bất",
+    "defEn": "no, not; un-; negative prefix",
+    "radical": "一",
+    "strokes": 4,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "不过",
+     "pinyin": "búguò",
+     "vietnamese": "chỉ"
+    },
+    {
+     "hanzi": "不管",
+     "pinyin": "bùguǎn",
+     "vietnamese": "không quan tâm"
+    },
+    {
+     "hanzi": "不断",
+     "pinyin": "búduàn",
+     "vietnamese": "không ngừng"
+    },
+    {
+     "hanzi": "不够",
+     "pinyin": "búgòu",
+     "vietnamese": "không đủ"
+    },
+    {
+     "hanzi": "不仅",
+     "pinyin": "bùjǐn",
+     "vietnamese": "không chỉ"
+    },
+    {
+     "hanzi": "不如",
+     "pinyin": "bùrú",
+     "vietnamese": "không bằng"
+    },
+    {
+     "hanzi": "不论",
+     "pinyin": "búlùn",
+     "vietnamese": "bất kể"
+    },
+    {
+     "hanzi": "不满",
+     "pinyin": "bùmǎn",
+     "vietnamese": "bực bội"
+    },
+    {
+     "hanzi": "不光",
+     "pinyin": "bùguāng",
+     "vietnamese": "không phải duy nhất"
+    },
+    {
+     "hanzi": "不要",
+     "pinyin": "búyào",
+     "vietnamese": "đừng!"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 不断 (bù duàn) — không ngừng 不 = bất \"Không (phủ định)\" + 断 = đoạn \"làm gãy\" Âm Hán-Việt ghép: bất đoạn — gợi nhớ rất gần nghĩa thật. 2. 不够 (bù gòu) — không đủ 不 = bất \"Không (phủ định)\" + 够 = cú \"đủ (đầy đủ)\" Âm Hán-Việt ghép: bất cú — gợi nhớ rất gần nghĩa thật. 3. 不管 (bù guǎn) — không quan tâm 不 = bất \"Không (phủ định)\" + 管 = quản \"chăm sóc\" Âm Hán-Việt ghép: bất quản — gợi nhớ rất gần nghĩa thật. 4. 不光 (bù guāng) — không phải duy nhất 不 = bất \"Không (phủ định)\" + 光 = quang \"ánh sáng\" Âm Hán-Việt ghép: bất quang — gợi nhớ rất gần nghĩa thật. 5. 不过 (bù guò) — chỉ 不 = bất \"Không (phủ định)\" + 过 = quá \"băng qua\" Âm Hán-Việt ghép: bất quá — gợi nhớ rất gần nghĩa thật. 6. 不仅 (bù jǐn) — không chỉ 不 = bất \"Không (phủ định)\" + 仅 = cận \"hầu như\" Âm Hán-Việt ghép: bất cận — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Lỗi người Việt hay mắc — tự sửa trước khi sai thành thói quen",
+   "body": "1. 得/的/地 trong câu phức: \"他跑得很快\" (得+bổ ngữ mức độ) — lỗi kinh điển của người Việt vì không có cấu trúc này. 2. 还是/或者: câu hỏi chọn 1 dùng 还是 (你喝茶还是咖啡?), câu trần thuật dùng 或者 (茶或者咖啡都行). 3. 比较/比: 比较 = tương đối (比较好), 比 = so sánh hơn (A比B大). \"我比较他高\" SAI — phải \"我比他高\" hoặc \"我比较高\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Truyện: Truyện Band 3 — chủ đề Cảm xúc cơ bản (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "她一直感到难过。",
+     "pinyin": "Tā yìzhí gǎndào nánguò",
+     "vietnamese": "Chị ấy luôn cảm thấy buồn."
+    },
+    {
+     "hanzi": "他们也感到难过。",
+     "pinyin": "Tāmen yě gǎndào nánguò",
+     "vietnamese": "Họ cũng cảm thấy buồn."
+    },
+    {
+     "hanzi": "我们以前感到开心。",
+     "pinyin": "Wǒmen yǐqián gǎndào kāixīn",
+     "vietnamese": "Chúng tôi trước đây cảm thấy vui."
+    },
+    {
+     "hanzi": "你以前感到难过。",
+     "pinyin": "Nǐ yǐqián gǎndào nánguò",
+     "vietnamese": "Bạn trước đây cảm thấy buồn."
+    },
+    {
+     "hanzi": "他们不喜欢生气。",
+     "pinyin": "Tāmen bù xǐhuan shēngqì",
+     "vietnamese": "Họ không thích tức giận."
+    },
+    {
+     "hanzi": "咱们感到开心吗？",
+     "pinyin": "Zánmen gǎndào kāixīn ma",
+     "vietnamese": "Chúng mình cảm thấy vui không?"
+    },
+    {
+     "hanzi": "我们感到难过吗？",
+     "pinyin": "Wǒmen gǎndào nánguò ma",
+     "vietnamese": "Chúng tôi cảm thấy buồn không?"
+    },
+    {
+     "hanzi": "他今天感到开心。",
+     "pinyin": "Tā jīntiān gǎndào kāixīn",
+     "vietnamese": "Anh ấy hôm nay cảm thấy vui."
+    },
+    {
+     "hanzi": "咱们今天感到难过。",
+     "pinyin": "Zánmen jīntiān gǎndào nánguò",
+     "vietnamese": "Chúng mình hôm nay cảm thấy buồn."
+    },
+    {
+     "hanzi": "咱们正在生气。",
+     "pinyin": "Zánmen zhèngzài shēngqì",
+     "vietnamese": "Chúng mình đang tức giận."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "打包带走",
+     "pinyin": "dǎbāo dàizǒu",
+     "vietnamese": "đóng gói mang đi"
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "不要筷子",
+     "pinyin": "bú yào kuàizi",
+     "vietnamese": "không cần đũa"
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "要安静房间",
+     "pinyin": "yào ānjìng fángjiān",
+     "vietnamese": "phòng yên tĩnh"
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "便宜一点",
+     "pinyin": "piányi yìdiǎn",
+     "vietnamese": "rẻ hơn một chút"
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "买一送一",
+     "pinyin": "mǎi yī sòng yī",
+     "vietnamese": "mua một tặng một"
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "花钱太多",
+     "pinyin": "huā qián tài duō",
+     "vietnamese": "chi tiêu quá nhiều"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"擦\" (cā)",
+     "options": [
+      "chỉ",
+      "chà",
+      "bực bội",
+      "không phải duy nhất"
+     ],
+     "answer": 1,
+     "explain": "\"擦\" = chà. Ví dụ: Tôi muốn đánh giày."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"不管\" (bù guǎn)",
+     "options": [
+      "bộ",
+      "một bước",
+      "phòng",
+      "không quan tâm"
+     ],
+     "answer": 3,
+     "explain": "\"不管\" = không quan tâm. Ví dụ: không quan tâm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"不仅\" (bù jǐn)",
+     "options": [
+      "phòng",
+      "chỉ",
+      "không chỉ",
+      "bất kể"
+     ],
+     "answer": 2,
+     "explain": "\"不仅\" = không chỉ. Ví dụ: không chỉ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"不过\"",
+     "options": [
+      "bù mǎn",
+      "bù rú",
+      "bù guò",
+      "bù gòu"
+     ],
+     "answer": 2,
+     "explain": "\"不过\" đọc là bù guò = chỉ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"不满\"",
+     "options": [
+      "Bù",
+      "bù mǎn",
+      "bù guāng",
+      "bù jǐn"
+     ],
+     "answer": 1,
+     "explain": "\"不满\" đọc là bù mǎn = bực bội."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"咱们感到开心吗？\" nghĩa là gì?",
+     "options": [
+      "Chúng mình cảm thấy vui không?",
+      "Chúng tôi cảm thấy buồn không?",
+      "Bạn trước đây cảm thấy buồn",
+      "Chúng mình hôm nay cảm thấy buồn"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Chúng mình cảm thấy vui không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们不喜欢生气。\" nghĩa là gì?",
+     "options": [
+      "Bạn trước đây cảm thấy buồn",
+      "Họ không thích tức giận",
+      "Chúng mình cảm thấy vui không?",
+      "Chúng mình đang tức giận"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Họ không thích tức giận."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “因为时间＿＿，我们只看了两个房间。” (Vì không đủ thời gian nên chúng tôi chỉ xem hai phòng.)",
+     "answer": "不够",
+     "explain": "Câu đúng: 因为时间不够，我们只看了两个房间。 (Yīnwèi shíjiān bú gòu, wǒmen zhǐ kàn le liǎng ge fángjiān.) — “不够” = không đủ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “也＿＿是分手” (Cũng chỉ là chia tay thôi)",
+     "answer": "不过",
+     "explain": "Câu đúng: 也不过是分手 (Yě búguò shì fēnshǒu) — “不过” = chỉ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你＿＿先休息一下。” (Bạn nên nghỉ một chút trước.)",
+     "answer": "不如",
+     "explain": "Câu đúng: 你不如先休息一下。 (Nǐ bùrú xiān xiūxi yíxià.) — “不如” = không bằng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “部分” (phần): “部分” đọc là “＿＿”",
+     "answer": "bù fen",
+     "explain": "部分 đọc là bù fen = phần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"助词 — 的话\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 3 (助词): 的话.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"这\" (zhè) và \"者\" (zhě) chỉ khác thanh điệu. \"者\" nghĩa là gì?",
+     "options": [
+      "(sau động từ hoặc tính từ) người mà...",
+      "không quan tâm",
+      "không đủ",
+      "không ngừng"
+     ],
+     "answer": 0,
+     "explain": "\"这\" = Đây · \"者\" = (sau động từ hoặc tính từ) người mà... — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"喝\" (hē) và \"河\" (hé) chỉ khác thanh điệu. \"河\" nghĩa là gì?",
+     "options": [
+      "bực bội",
+      "sông",
+      "không chỉ",
+      "phòng"
+     ],
+     "answer": 1,
+     "explain": "\"喝\" = Uống · \"河\" = sông — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 有一＿＿人不同意。",
+     "options": [
+      "不够",
+      "部门",
+      "不满",
+      "部分"
+     ],
+     "answer": 3,
+     "explain": "Câu đúng: 有一部分人不同意。 (yǒu yī bù fèn rén bù tóng yì 。) — Có một số người không đồng ý. · \"部分\" = phần."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 游客 / 文化 / 喜爱",
+     "answer": "文化旅游受到游客喜爱。",
+     "explain": "Câu đúng: 文化旅游受到游客喜爱。 (Wénhuà lǚyóu shòudào yóukè xǐ'ài.) — Du lịch văn hóa được du khách yêu thích."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"一\" (Nhất), tổng 4 nét, âm Hán-Việt \"bất\", pinyin bắt đầu \"b\" — là chữ gì?",
+     "answer": "不 (bù) — Không (phủ định)",
+     "explain": "Bộ 一 (Nhất) gợi nghĩa, 4 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (助词 — 的话). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: So sánh — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 助词 — 的话.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 1 bộ thủ; nắm: 比 / 没有 / 一样 / 更 / 最"
+ ],
+ "summary": "Ngày 106: So sánh — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (不断 不够 不管 不光 不过) — ngày mai: So sánh — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   4
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

@@ -1,0 +1,793 @@
+{
+ "meta": {
+  "day_id": 561,
+  "day_code": "0561",
+  "theme": "Xả hơi: văn hóa & game nhẹ — Viết email trang trọng 150–200 chữ",
+  "target_goals": "Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm",
+  "week_topic": "Viết email trang trọng 150–200 chữ",
+  "week_global": 75,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "relax",
+  "phase": 5,
+  "month": 19,
+  "week": 3,
+  "total_minutes": 25,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 5,
+  "items_count": 8,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Đọc/nghe văn hóa, truyện cười, podcast ngắn (không kiểm tra)",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0561_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “缤纷”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "nhiều và đa dạng",
+      "không hợp lý",
+      "không đồng đều",
+      "dấu hiệu"
+     ],
+     "answer": "nhiều và đa dạng",
+     "hint": "“缤纷” = nhiều và đa dạng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “辩”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "tranh luận",
+      "không biết",
+      "nhận ra",
+      "biến chứng (tác dụng không mong muốn của thủ thuật y tế)"
+     ],
+     "answer": "tranh luận",
+     "hint": "“辩” = tranh luận"
+    }
+   ]
+  },
+  {
+   "id": "e_0561_2",
+   "type": "chengyu_fill",
+   "feature_id": 25,
+   "prompt": "Điền thành ngữ vào câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不力”",
+     "hanzi": "不力",
+     "pinyin": "bú lì",
+     "speech": "不力",
+     "options": [
+      "không làm hết sức",
+      "không hiểu",
+      "không mệt mỏi",
+      "không tiếc"
+     ],
+     "answer": "không làm hết sức",
+     "hint": "不力 — bú lì — không làm hết sức"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “伯父”",
+     "hanzi": "伯父",
+     "pinyin": "bó fù",
+     "speech": "伯父",
+     "options": [
+      "anh của cha",
+      "vợ của anh trai của cha",
+      "không hợp lý",
+      "cạnh nhau"
+     ],
+     "answer": "anh của cha",
+     "hint": "伯父 — bó fù — anh của cha"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “并发症”",
+     "hanzi": "并发症",
+     "pinyin": "bìng fā zhèng",
+     "speech": "并发症",
+     "options": [
+      "biến chứng (tác dụng không mong muốn của thủ thuật y tế)",
+      "không chú ý",
+      "không mệt mỏi",
+      "không tiếc"
+     ],
+     "answer": "biến chứng (tác dụng không mong muốn của thủ thuật y tế)",
+     "hint": "并发症 — bìng fā zhèng — biến chứng (tác dụng không mong muốn của thủ thuật y tế)"
+    }
+   ]
+  },
+  {
+   "id": "e_0561_3",
+   "type": "word_analysis",
+   "feature_id": 25,
+   "prompt": "Phân tích cấu tạo từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不定”",
+     "hanzi": "不定",
+     "pinyin": "bù dìng",
+     "speech": "不定",
+     "options": [
+      "không xác định",
+      "các trò chơi (như cờ, xúc xắc, v.v.)",
+      "biến dị",
+      "không tính"
+     ],
+     "answer": "không xác định",
+     "hint": "不定 — bù dìng — không xác định"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “伯父”",
+     "hanzi": "伯父",
+     "pinyin": "bó fù",
+     "speech": "伯父",
+     "options": [
+      "anh của cha",
+      "vụng về",
+      "Peugeot",
+      "tuyên dương"
+     ],
+     "answer": "anh của cha",
+     "hint": "伯父 — bó fù — anh của cha"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “变形”",
+     "hanzi": "变形",
+     "pinyin": "biàn xíng",
+     "speech": "变形",
+     "options": [
+      "bị biến dạng",
+      "vật lộn",
+      "bữa ăn thường",
+      "không tính"
+     ],
+     "answer": "bị biến dạng",
+     "hint": "变形 — biàn xíng — bị biến dạng"
+    }
+   ]
+  },
+  {
+   "id": "e_0561_4",
+   "type": "error_correction",
+   "feature_id": 25,
+   "prompt": "Tìm và sửa lỗi sai trong câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “辩论”",
+     "hanzi": "辩论",
+     "pinyin": "biàn lùn",
+     "speech": "辩论",
+     "options": [
+      "tranh luận",
+      "vợ của anh trai của cha",
+      "chứ đừng nói đến",
+      "không hợp lý"
+     ],
+     "answer": "tranh luận",
+     "hint": "辩论 — biàn lùn — tranh luận"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “标语”",
+     "hanzi": "标语",
+     "pinyin": "biāo yǔ",
+     "speech": "标语",
+     "options": [
+      "khẩu hiệu viết",
+      "bên bờ của",
+      "giãi bày",
+      "hành động trái với ý muốn"
+     ],
+     "answer": "khẩu hiệu viết",
+     "hint": "标语 — biāo yǔ — khẩu hiệu viết"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “补救”",
+     "hanzi": "补救",
+     "pinyin": "bǔ jiù",
+     "speech": "补救",
+     "options": [
+      "khắc phục",
+      "nhiều và đa dạng",
+      "tăng nhanh",
+      "hành động trái với ý muốn"
+     ],
+     "answer": "khắc phục",
+     "hint": "补救 — bǔ jiù — khắc phục"
+    }
+   ]
+  },
+  {
+   "id": "e_0561_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不假思索”",
+     "hanzi": "不假思索",
+     "pinyin": "bù jiǎ sī suǒ",
+     "speech": "不假思索",
+     "options": [
+      "phản ứng ngay lập tức",
+      "biệt thự",
+      "nhãn",
+      "không kém hơn"
+     ],
+     "answer": "phản ứng ngay lập tức",
+     "hint": "不假思索 — bù jiǎ sī suǒ — phản ứng ngay lập tức"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “别说”",
+     "hanzi": "别说",
+     "pinyin": "bié shuō",
+     "speech": "别说",
+     "options": [
+      "chứ đừng nói đến",
+      "biệt thự",
+      "nhãn",
+      "không kém hơn"
+     ],
+     "answer": "chứ đừng nói đến",
+     "hint": "别说 — bié shuō — chứ đừng nói đến"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不屑”",
+     "hanzi": "不屑",
+     "pinyin": "bù xiè",
+     "speech": "不屑",
+     "options": [
+      "coi thường làm gì",
+      "biệt thự",
+      "nhãn",
+      "không kém hơn"
+     ],
+     "answer": "coi thường làm gì",
+     "hint": "不屑 — bù xiè — coi thường làm gì"
+    }
+   ]
+  },
+  {
+   "id": "e_0561_6",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "冰棍儿",
+     "pinyin": "bīng gùn r",
+     "speech": "冰棍儿",
+     "options": [
+      "kem que",
+      "bóc lột",
+      "chỉ ra",
+      "bệnh"
+     ],
+     "answer": "kem que",
+     "hint": "冰棍儿 — bīng gùn r — kem que"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "波及",
+     "pinyin": "bō jí",
+     "speech": "波及",
+     "options": [
+      "lan đến",
+      "bóc lột",
+      "chỉ ra",
+      "hồ sơ bệnh án"
+     ],
+     "answer": "lan đến",
+     "hint": "波及 — bō jí — lan đến"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "标语",
+     "pinyin": "biāo yǔ",
+     "speech": "标语",
+     "options": [
+      "khẩu hiệu viết",
+      "bóc lột",
+      "chỉ ra",
+      "bệnh"
+     ],
+     "answer": "khẩu hiệu viết",
+     "hint": "标语 — biāo yǔ — khẩu hiệu viết"
+    }
+   ]
+  },
+  {
+   "id": "e_0561_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "不慎",
+     "pinyin": "bù shèn",
+     "speech": "不慎",
+     "options": [
+      "bất cẩn",
+      "không nhất thiết",
+      "săn mồi",
+      "không thể tránh khỏi"
+     ],
+     "answer": "bất cẩn",
+     "hint": "不慎 — bù shèn — bất cẩn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "哺乳",
+     "pinyin": "bǔ rǔ",
+     "speech": "哺乳",
+     "options": [
+      "cho con bú",
+      "không hiểu",
+      "săn mồi",
+      "(một diễn biến tình huống) không mấy khả quan"
+     ],
+     "answer": "cho con bú",
+     "hint": "哺乳 — bǔ rǔ — cho con bú"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "不像话",
+     "pinyin": "bù xiàng huà",
+     "speech": "不像话",
+     "options": [
+      "không hợp lý",
+      "không nhất thiết",
+      "săn mồi",
+      "không thể tránh khỏi"
+     ],
+     "answer": "không hợp lý",
+     "hint": "不像话 — bù xiàng huà — không hợp lý"
+    }
+   ]
+  },
+  {
+   "id": "e_0561_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Dĩ nhiên, muốn làm thông dịch giỏi không hề dễ.”",
+     "hanzi": "当然，想做好翻译并____易。",
+     "pinyin": "Dāngrán, xiǎng zuò hǎo fānyì bìng bù róngyì.",
+     "speech": "当然，想做好翻译并不容易。",
+     "options": [
+      "不容",
+      "不慎",
+      "波折",
+      "标榜"
+     ],
+     "answer": "不容",
+     "hint": "Đáp án: 不容 = không được"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ đặt mục tiêu.”",
+     "hanzi": "我会设定目____。",
+     "pinyin": "Wǒ huì shèdìng mùbiāo",
+     "speech": "我会设定目标。",
+     "options": [
+      "标",
+      "不慎",
+      "剥夺",
+      "标本"
+     ],
+     "answer": "标",
+     "hint": "Đáp án: 标 = đánh dấu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Họ ai cũng không phục ai, tranh cãi đến đỏ mặt tía tai, suýt xô nhau đánh nhau.”",
+     "hanzi": "他们谁也____谁，争得面红耳赤，差点打了起来。",
+     "pinyin": "Tāmen shéi yě bù fú shéi, zhēng de miànhóng'ěrchì, chàdiǎn dǎ le qǐlái.",
+     "speech": "他们谁也不服谁，争得面红耳赤，差点打了起来。",
+     "options": [
+      "不服",
+      "不慎",
+      "波折",
+      "标榜"
+     ],
+     "answer": "不服",
+     "hint": "Đáp án: 不服 = không chấp nhận điều gì"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "chengyu_fill",
+  "word_analysis",
+  "error_correction",
+  "meaning_choice",
+  "listen_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Trò chuyện thoải mái, không sửa lỗi, kết thúc bằng lời hẹn ngày mai. CHỈ dùng các từ trong danh sách được phép: 变通(biàn tōng)、变形(biàn xíng)、变异(biàn yì)、便饭(biàn fàn)、便携式(biàn xié shì)、遍布(biàn bù)、辨别(biàn bié)、辨认(biàn rèn)、辩(biàn)、辩护(biàn hù)、辩解(biàn jiě)、辩论(biàn lùn)、辩证(biàn zhèng)、辫子(biàn zi)、标(biāo)、标榜(biāo bǎng)、标本(biāo běn)、标点(biāo diǎn)、标记(biāo jì)、标签(biāo qiān)、标识(biāo shí)、标示(biāo shì)、标语(biāo yǔ)、标致(Biāo zhì)、飙升(biāo shēng)、表白(biǎo bái)、表决(biǎo jué)、表述(biǎo shù)、表率(biǎo shuài)、表态(biǎo tài)、表彰(biǎo zhāng)、别具匠心(bié jù jiàng xīn)、别看(bié kàn)、别墅(bié shù)、别说(bié shuō)、别致(bié zhì)、别扭(biè niu)、彬彬有礼(bīn bīn yǒu lǐ)、缤纷(bīn fēn)、濒临(bīn lín)、濒危(bīn wēi)、冰雹(bīng báo)、冰棍儿(bīng gùn r)、丙(bǐng)、秉承(bǐng chéng)、秉持(bǐng chí)、并发症(bìng fā zhèng)、并非(bìng fēi)、并购(bìng gòu)、并肩(bìng jiān)、并列(bìng liè)、并行(bìng xíng)、病历(bìng lì)、病症(bìng zhèng)、拨(bō)、拨款(bō kuǎn)、波动(bō dòng)、波及(bō jí)、波澜(bō lán)、波浪(bō làng)、波涛(bō tāo)、波折(bō zhé)、剥夺(bō duó)、剥削(bō xuē)、伯伯(bó bo)、伯父(bó fù)、伯母(bó mǔ)、驳回(bó huí)、博大精深(bó dà jīng shēn)、博学(bó xué)、博弈(bó yì)、搏斗(bó dòu)、补给(bǔ jǐ)、补救(bǔ jiù)、补助(bǔ zhù)、捕获(bǔ huò)、捕食(bǔ shí)、捕捉(bǔ zhuō)、哺乳(bǔ rǔ)、哺育(bǔ yù)、不耻下问(bù chǐ xià wèn)、不辞而别(bù cí ér bié)、不当(bú dàng)、不得而知(bù dé ér zhī)、不得已(bù dé yǐ)、不定(bù dìng)、不动产(bú dòng chǎn)、不乏(bù fá)、不法(bù fǎ)、不妨(bù fáng)、不服(bù fú)、不敢当(bù gǎn dāng)、不及(bù jí)、不假思索(bù jiǎ sī suǒ)、不见得(bù jiàn de)、不解(bù jiě)、不经意(bù jīng yì)、不景气(bù jǐng qì)、不堪(bù kān)、不可思议(bù kě sī yì)、不愧(bù kuì)、不力(bú lì)、不了了之(bù liǎo liǎo zhī)、不免(bù miǎn)、不妙(bú miào)、不平(bù píng)、不容(bù róng)、不慎(bù shèn)、不算(bù suàn)、不惜(bù xī)、不下(bú xià)、不相上下(bù xiāng shàng xià)、不像话(bù xiàng huà)、不肖(bú xiào)、不屑(bù xiè)、不懈(bù xiè)、不亚于(bù yà yú)、不言而喻(bù yán ér yù)、不以为然(bù yǐ wéi rán)、不亦乐乎(bù yì lè hū). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "变通",
+   "pinyin": "biàn tōng"
+  },
+  {
+   "hanzi": "变形",
+   "pinyin": "biàn xíng"
+  },
+  {
+   "hanzi": "变异",
+   "pinyin": "biàn yì"
+  },
+  {
+   "hanzi": "便饭",
+   "pinyin": "biàn fàn"
+  },
+  {
+   "hanzi": "便携式",
+   "pinyin": "biàn xié shì"
+  },
+  {
+   "hanzi": "遍布",
+   "pinyin": "biàn bù"
+  },
+  {
+   "hanzi": "辨别",
+   "pinyin": "biàn bié"
+  },
+  {
+   "hanzi": "辨认",
+   "pinyin": "biàn rèn"
+  }
+ ],
+ "prompt_brief": "Trò chuyện thoải mái, không sửa lỗi, kết thúc bằng lời hẹn ngày mai.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày thư giãn — hấp thụ không áp lực",
+   "body": "Hôm nay là ngày relax (25 phút): không từ mới bắt buộc, không bài kiểm tra nặng. Mục tiêu: giữ thói quen học đều, nghe lại âm đã học, và làm quen văn hóa Trung Quốc. Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm"
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ghi chú văn hóa",
+   "body": "Văn hoá công sở: quan hệ và thể diện Quan hệ (关系 guānxì) là tài sản nghề nghiệp — quen đúng người đôi khi quan trọng hơn giỏi giang. Người Trung giữ 面子 (thể diện): không nói \"không\" thẳng, góp ý phải vòng. Tiệc nhậu sau giờ làm là nghi thức gắn kết — đừng từ chối hết. 面子 (miànzi) thể diện · 关系 (guānxì) quan hệ"
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc nhẹ nhàng",
+   "sentences": [
+    {
+     "hanzi": "他可以修图吗？",
+     "pinyin": "Tā kěyǐ xiū tú ma",
+     "vietnamese": "Anh ấy có thể chỉnh ảnh không?",
+     "lvl": 4,
+     "src": "conv",
+     "chars": [
+      "他",
+      "可",
+      "以",
+      "修",
+      "图",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "咱们可以看杂志吗？",
+     "pinyin": "Zánmen kěyǐ kàn zázhì ma",
+     "vietnamese": "Chúng mình có thể đọc tạp chí không?",
+     "lvl": 4,
+     "src": "conv",
+     "chars": [
+      "咱",
+      "们",
+      "可",
+      "以",
+      "看",
+      "杂",
+      "志",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "你男朋友真帅！",
+     "pinyin": "nǐ nán péng yǒu zhēn shuài ！",
+     "vietnamese": "Bạn trai của bạn đẹp trai quá!",
+     "lvl": 4,
+     "src": "tatoeba",
+     "chars": [
+      "你",
+      "男",
+      "朋",
+      "友",
+      "真",
+      "帅"
+     ]
+    },
+    {
+     "hanzi": "咱们可以取外号吗？",
+     "pinyin": "Zánmen kěyǐ qǔ wàihào ma",
+     "vietnamese": "Chúng mình có thể đặt biệt danh không?",
+     "lvl": 4,
+     "src": "conv",
+     "chars": [
+      "咱",
+      "们",
+      "可",
+      "以",
+      "取",
+      "外",
+      "号",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "你有工作经验吗?",
+     "pinyin": "nǐ yǒu gōng zuò jīng yàn ma ?",
+     "vietnamese": "Anh có kinh nghiệm chuyên môn không?",
+     "lvl": 4,
+     "src": "tatoeba",
+     "chars": [
+      "你",
+      "有",
+      "工",
+      "作",
+      "经",
+      "验",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "她可以开导航吗？",
+     "pinyin": "Tā kěyǐ kāi dǎoháng ma",
+     "vietnamese": "Chị ấy có thể bật dẫn đường không?",
+     "lvl": 4,
+     "src": "conv",
+     "chars": [
+      "她",
+      "可",
+      "以",
+      "开",
+      "导",
+      "航",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "他说：鸡叫是在催我们早点起来练武啊！",
+     "pinyin": "Tā shuō: Jījiào shì zài cuī wǒmen zǎodiǎn qǐlái liàn wǔ a!",
+     "vietnamese": "Chàng nói: Tiếng gà gáy là giục chúng ta dậy sớm luyện võ đó!",
+     "lvl": 4,
+     "src": "fable",
+     "chars": [
+      "他",
+      "说",
+      "鸡",
+      "叫",
+      "是",
+      "在",
+      "催",
+      "我",
+      "们",
+      "早",
+      "点",
+      "起",
+      "来",
+      "练",
+      "武",
+      "啊"
+     ]
+    },
+    {
+     "hanzi": "他可以切蛋糕吗？",
+     "pinyin": "Tā kěyǐ qiē dàngāo ma",
+     "vietnamese": "Anh ấy có thể cắt bánh không?",
+     "lvl": 4,
+     "src": "conv",
+     "chars": [
+      "他",
+      "可",
+      "以",
+      "切",
+      "蛋",
+      "糕",
+      "吗"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "title": "Lời bài hát: Mái Nhà — 周杰伦 & 温岚 (Jay Chou & Ôn Lam) (nghe & đọc theo)",
+   "sentences": [
+    {
+     "hanzi": "在屋顶唱着你的歌",
+     "pinyin": "Zài wūdǐng chàng zhe nǐ de gē",
+     "vietnamese": "Trên mái nhà đang hát bài hát của em"
+    },
+    {
+     "hanzi": "在屋顶和爱的人",
+     "pinyin": "Zài wūdǐng hé ài de rén",
+     "vietnamese": "Trên mái nhà cùng người mình yêu"
+    },
+    {
+     "hanzi": "让星星见证",
+     "pinyin": "Ràng xīngxīng jiànzhèng",
+     "vietnamese": "Để vì sao làm chứng"
+    },
+    {
+     "hanzi": "我们的爱情",
+     "pinyin": "Wǒmen de àiqíng",
+     "vietnamese": "Tình yêu của chúng ta"
+    },
+    {
+     "hanzi": "想拥抱你的温柔",
+     "pinyin": "Xiǎng yōngbào nǐ de wēnróu",
+     "vietnamese": "Muốn ôm lấy sự dịu dàng của em"
+    },
+    {
+     "hanzi": "这一刻我只想对你",
+     "pinyin": "Zhè yí kè wǒ zhǐ xiǎng duì nǐ",
+     "vietnamese": "Khoảnh khắc này tôi chỉ muốn đối với em"
+    },
+    {
+     "hanzi": "说声我爱你",
+     "pinyin": "Shuō shēng wǒ ài nǐ",
+     "vietnamese": "Nói lời tôi yêu em"
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại nghe nhẹ: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "咱们能找新工作。",
+     "pinyin": "Zánmen néng zhǎo xīn gōngzuò",
+     "vietnamese": "Chúng mình có thể tìm việc mới."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "我们能比较offer。",
+     "pinyin": "Wǒmen néng bǐjiào offer",
+     "vietnamese": "Chúng tôi có thể so sánh lời mời."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "你能谈入职时间。",
+     "pinyin": "Nǐ néng tán rùzhí shíjiān",
+     "vietnamese": "Bạn có thể thảo luận ngày nhận việc."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "她能开始新工作。",
+     "pinyin": "Tā néng kāishǐ xīn gōngzuò",
+     "vietnamese": "Chị ấy có thể bắt đầu việc mới."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "她可以辞职吗？",
+     "pinyin": "Tā kěyǐ cízhí ma",
+     "vietnamese": "Chị ấy có thể nghỉ việc không?"
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "我可以交接工作吗？",
+     "pinyin": "Wǒ kěyǐ jiāojiē gōngzuò ma",
+     "vietnamese": "Tôi có thể bàn giao công việc không?"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Thành ngữ hay gặp — học chơi mà nhớ lâu",
+   "body": "一呼百诺 (yī hū bǎi nuò) — một lệnh truyền đạt nhận trăm câu trả lời (thành ngữ); có hàng trăm người hầu hạ... 一语中的 (yī yǔ zhòng dì) — (thành ngữ) nói trúng phóc; nói điều gì đó rất chính xác 不慌不忙 (bù huāng bù máng) — bình tĩnh và không vội vàng (thành ngữ); điềm tĩnh 1. 开夜车 (kāi yèchē) — Thức khuya cày việc / ôn thi xuyên đêm Nghĩa đen: Lái xe ban đêm Ví dụ: 明天要交论文，我今晚得开夜车了。 — Mai phải nộp tiểu luận rồi, tối nay tôi phải thức đêm cày thôi. 2. 走后门 (zǒu hòumén) — Chạy chọt, dùng quan hệ riêng để đạt mục đích Nghĩa đen: Đi cửa sau Ví dụ: 他凭真本事考上的，绝对没有走后门。 — Anh ấy thi đỗ bằng thực lực, tuyệt đối không đi cửa sau. 3. 碰钉子 (pèng dīngzi) — Bị từ chối phũ phàng hoặc gặp trở ngại bất ngờ Nghĩa đen: Đụng phải cái đinh Ví dụ: 没有提前预约就去拜访，结果碰了个钉子。 — Không hẹn trước mà tới thăm, kết quả bị từ chối thẳng thừng. 4. 泥菩萨过江——自身难保 (Ní púsà guò jiāng — zìshēn nán bǎo) — Thân mình còn lo chưa xong, không giúp được người khác Nghĩa đen: Bồ tát bằng đất qua sông — tự thân khó bảo toàn Ví dụ: 我现在也欠了一堆任务，真是泥菩萨过江——自身难保啊。 — Giờ tôi cũng ngập đầu công việc, đúng là ốc chẳng mang nổi mình ốc."
+  },
+  {
+   "kind": "theory",
+   "title": "Lỗi người Việt hay mắc — tự sửa trước khi sai thành thói quen",
+   "body": "1. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 2. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. 3. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Hoạt động nhẹ",
+   "items": [
+    {
+     "kind": "self",
+     "prompt": "Đọc to ghi chú văn hóa 2 lần, ghi lại 1 điều thú vị bạn học được về Trung Quốc.",
+     "answer": "Không có đáp án đúng — tự ghi nhận.",
+     "explain": "Văn hóa giúp ghi nhớ từ vựng lâu hơn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn nhẹ: \"不法\" nghĩa là gì?",
+     "options": [
+      "bóc lột",
+      "nghĩa đen: chẳng phải vui sao? (trích Khổng Tử)",
+      "vô pháp",
+      "tiến hành song song"
+     ],
+     "answer": 2,
+     "explain": "Ôn lại từ ngày trước: 不法 = vô pháp."
+    },
+    {
+     "kind": "self",
+     "prompt": "Nghe lại 3 từ đã học hôm trước, đánh dấu từ nào sắp quên để ôn lại ngày mai.",
+     "answer": "Tự đánh giá.",
+     "explain": "Ôn đều đặn quan trọng hơn học nhiều."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ngày relax hoàn thành — nghỉ ngơi và sạc lại năng lượng. Mai quay lại bài học chính."
+  }
+ ],
+ "objectives": [
+  "Nghỉ ngơi, giữ streak học tập.",
+  "Làm quen văn hóa và từ thưởng.",
+  "Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm"
+ ],
+ "summary": "Ngày relax 561: văn hóa + 0 từ thưởng. Nghỉ ngơi hợp lý cũng là một phần của việc học.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

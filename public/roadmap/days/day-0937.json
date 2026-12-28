@@ -1,0 +1,773 @@
+{
+ "meta": {
+  "day_id": 937,
+  "day_code": "0937",
+  "theme": "Xả hơi: văn hóa & game nhẹ — Đường thi nhập môn (5–8 bài đơn giản)",
+  "target_goals": "Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm",
+  "week_topic": "Đường thi nhập môn (5–8 bài đơn giản)",
+  "week_global": 125,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "relax",
+  "phase": 6,
+  "month": 32,
+  "week": 1,
+  "total_minutes": 25,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 5,
+  "items_count": 8,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Đọc/nghe văn hóa, truyện cười, podcast ngắn (không kiểm tra)",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0937_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “通红”: Chúng tôi ít khi đi tàu điện ngầm. Chúng tôi bây giờ muốn đi tàu điện ngầm. Chúng tôi có t",
+     "hanzi": "我们很少坐地铁。我们现在想坐地铁。我们可以坐地铁吗？我们不喜欢坐地铁。",
+     "speech": "我们很少坐地铁。我们现在想坐地铁。我们可以坐地铁吗？我们不喜欢坐地铁。",
+     "options": [
+      "rất đỏ",
+      "thích hợp",
+      "hàng hóa mà động vật thồ chở",
+      "lạm phát"
+     ],
+     "answer": "rất đỏ",
+     "hint": "“通红” = rất đỏ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “投降”: Chúng tôi ít khi đi tàu điện ngầm. Chúng tôi bây giờ muốn đi tàu điện ngầm. Chúng tôi có t",
+     "hanzi": "我们很少坐地铁。我们现在想坐地铁。我们可以坐地铁吗？我们不喜欢坐地铁。",
+     "speech": "我们很少坐地铁。我们现在想坐地铁。我们可以坐地铁吗？我们不喜欢坐地铁。",
+     "options": [
+      "đầu hàng",
+      "thích hợp",
+      "hàng hóa mà động vật thồ chở",
+      "rất đỏ"
+     ],
+     "answer": "đầu hàng",
+     "hint": "“投降” = đầu hàng"
+    }
+   ]
+  },
+  {
+   "id": "e_0937_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我们现在想坐地铁。",
+     "options": [
+      "Chúng tôi bây giờ muốn đi tàu điện ngầm.",
+      "cao và thẳng",
+      "tránh (đặc biệt là trách nhiệm)",
+      "mở rộng"
+     ],
+     "answer": "Chúng tôi bây giờ muốn đi tàu điện ngầm.",
+     "hint": "我们现在想坐地铁。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我们很少坐地铁。",
+     "options": [
+      "Chúng tôi ít khi đi tàu điện ngầm.",
+      "cao và thẳng",
+      "tránh (đặc biệt là trách nhiệm)",
+      "mở rộng"
+     ],
+     "answer": "Chúng tôi ít khi đi tàu điện ngầm.",
+     "hint": "我们很少坐地铁。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我们可以坐地铁吗？",
+     "options": [
+      "Chúng tôi có thể đi tàu điện ngầm không?",
+      "cao và thẳng",
+      "tránh (đặc biệt là trách nhiệm)",
+      "mở rộng"
+     ],
+     "answer": "Chúng tôi có thể đi tàu điện ngầm không?",
+     "hint": "我们可以坐地铁吗？"
+    }
+   ]
+  },
+  {
+   "id": "e_0937_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Chúng tôi bây giờ muốn đi tàu điện ngầm.”",
+     "options": [
+      "我们现在想坐地铁。",
+      "我们很少坐地铁。",
+      "我们可以坐地铁吗？",
+      "我们不喜欢坐地铁。"
+     ],
+     "answer": "我们现在想坐地铁。",
+     "hint": "我们现在想坐地铁。 — Wǒmen xiànzài xiǎng zuò dìtiě"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Chúng tôi không thích đi tàu điện ngầm.”",
+     "options": [
+      "我们不喜欢坐地铁。",
+      "我们很少坐地铁。",
+      "我们现在想坐地铁。",
+      "我们可以坐地铁吗？"
+     ],
+     "answer": "我们不喜欢坐地铁。",
+     "hint": "我们不喜欢坐地铁。 — Wǒmen bù xǐhuan zuò dìtiě"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Chúng tôi ít khi đi tàu điện ngầm.”",
+     "options": [
+      "我们很少坐地铁。",
+      "我们现在想坐地铁。",
+      "我们可以坐地铁吗？",
+      "我们不喜欢坐地铁。"
+     ],
+     "answer": "我们很少坐地铁。",
+     "hint": "我们很少坐地铁。 — Wǒmen hěn shǎo zuò dìtiě"
+    }
+   ]
+  },
+  {
+   "id": "e_0937_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Cảm ơn! Ly latte này thơm quá đi.”",
+     "hanzi": "谢谢！这杯拿____真香啊。",
+     "pinyin": "Xièxie! Zhè bēi nátiě zhēn xiāng a.",
+     "speech": "谢谢！这杯拿铁真香啊。",
+     "options": [
+      "铁",
+      "徒步",
+      "偷懒",
+      "拖欠"
+     ],
+     "answer": "铁",
+     "hint": "Đáp án: 铁 = sắt (kim loại)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Dù mưa gió lớn thế nào, chúng ta cùng vượt qua”",
+     "hanzi": "不管风雨多大，我们____",
+     "pinyin": "Bùguǎn fēngyǔ duō dà, wǒmen tóngzhōu gòngjì",
+     "speech": "不管风雨多大，我们同舟共济",
+     "options": [
+      "同舟共济",
+      "徒步",
+      "偷懒",
+      "拖欠"
+     ],
+     "answer": "同舟共济",
+     "hint": "Đáp án: 同舟共济 = cùng chèo thuyền qua sông (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn gửi hành lý.”",
+     "hanzi": "你想____运行李。",
+     "pinyin": "Nǐ xiǎng tuōyùn xíngli",
+     "speech": "你想托运行李。",
+     "options": [
+      "托",
+      "图纸",
+      "偷窥",
+      "拖欠"
+     ],
+     "answer": "托",
+     "hint": "Đáp án: 托 = nâng bằng tay"
+    }
+   ]
+  },
+  {
+   "id": "e_0937_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “脱颖而出”",
+     "hanzi": "脱颖而出",
+     "pinyin": "tuō yǐng ér chū",
+     "speech": "脱颖而出",
+     "options": [
+      "bộc lộ tài năng (thành ngữ)",
+      "đồng bộ",
+      "cao ngất hoặc cao chót vót",
+      "rời ra"
+     ],
+     "answer": "bộc lộ tài năng (thành ngữ)",
+     "hint": "脱颖而出 — tuō yǐng ér chū — bộc lộ tài năng (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “臀”",
+     "hanzi": "臀",
+     "pinyin": "tún",
+     "speech": "臀",
+     "options": [
+      "mông",
+      "đồng bộ",
+      "cao ngất hoặc cao chót vót",
+      "lỡ lời (một nhận xét không thận trọng)"
+     ],
+     "answer": "mông",
+     "hint": "臀 — tún — mông"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “驮”",
+     "hanzi": "驮",
+     "pinyin": "tuó",
+     "speech": "驮",
+     "options": [
+      "hàng hóa mà động vật thồ chở",
+      "đồng bộ",
+      "cao ngất hoặc cao chót vót",
+      "rời ra"
+     ],
+     "answer": "hàng hóa mà động vật thồ chở",
+     "hint": "驮 — tuó — hàng hóa mà động vật thồ chở"
+    }
+   ]
+  },
+  {
+   "id": "e_0937_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “亭子”",
+     "hanzi": "亭子",
+     "pinyin": "tíng zi",
+     "speech": "亭子",
+     "options": [
+      "đình, tạ",
+      "nhô ra",
+      "hình ảnh",
+      "thích hợp"
+     ],
+     "answer": "đình, tạ",
+     "hint": "亭子 — tíng zi — đình, tạ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “妥协”",
+     "hanzi": "妥协",
+     "pinyin": "tuǒ xié",
+     "speech": "妥协",
+     "options": [
+      "thỏa hiệp",
+      "rút thấu chi",
+      "cao ngất hoặc cao chót vót",
+      "hàng hóa mà động vật thồ chở"
+     ],
+     "answer": "thỏa hiệp",
+     "hint": "妥协 — tuǒ xié — thỏa hiệp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “推选”",
+     "hanzi": "推选",
+     "pinyin": "tuī xuǎn",
+     "speech": "推选",
+     "options": [
+      "bầu chọn",
+      "rút thấu chi",
+      "cao ngất hoặc cao chót vót",
+      "thích hợp"
+     ],
+     "answer": "bầu chọn",
+     "hint": "推选 — tuī xuǎn — bầu chọn"
+    }
+   ]
+  },
+  {
+   "id": "e_0937_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "退化",
+     "pinyin": "tuì huà",
+     "speech": "退化",
+     "options": [
+      "thoái hóa",
+      "hoàn toàn",
+      "nhảy",
+      "thỏa hiệp"
+     ],
+     "answer": "thoái hóa",
+     "hint": "退化 — tuì huà — thoái hóa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "痛心",
+     "pinyin": "tòng xīn",
+     "speech": "痛心",
+     "options": [
+      "đau buồn",
+      "hoàn toàn",
+      "nhảy",
+      "thỏa hiệp"
+     ],
+     "answer": "đau buồn",
+     "hint": "痛心 — tòng xīn — đau buồn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "同胞",
+     "pinyin": "tóng bāo",
+     "speech": "同胞",
+     "options": [
+      "cùng cha mẹ",
+      "cai trị (một quốc gia)",
+      "nhảy",
+      "thỏa hiệp"
+     ],
+     "answer": "cùng cha mẹ",
+     "hint": "同胞 — tóng bāo — cùng cha mẹ"
+    }
+   ]
+  },
+  {
+   "id": "e_0937_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "贴切",
+     "pinyin": "tiē qiè",
+     "speech": "贴切",
+     "options": [
+      "sát nghĩa",
+      "khai thông giao thông (ví dụ: cầu mới, đường sắt mới, v.v.)",
+      "ngừng kinh doanh (tạm thời hoặc vĩnh viễn)",
+      "lỗ hổng"
+     ],
+     "answer": "sát nghĩa",
+     "hint": "贴切 — tiē qiè — sát nghĩa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "推选",
+     "pinyin": "tuī xuǎn",
+     "speech": "推选",
+     "options": [
+      "bầu chọn",
+      "thông suốt",
+      "đỗ (xe, v.v.)",
+      "tấn công đột ngột và dữ dội"
+     ],
+     "answer": "bầu chọn",
+     "hint": "推选 — tuī xuǎn — bầu chọn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "瓦",
+     "pinyin": "wǎ",
+     "speech": "瓦",
+     "options": [
+      "ngói lợp",
+      "thông suốt",
+      "đỗ (xe, v.v.)",
+      "tấn công đột ngột và dữ dội"
+     ],
+     "answer": "ngói lợp",
+     "hint": "瓦 — wǎ — ngói lợp"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Trò chuyện thoải mái, không sửa lỗi, kết thúc bằng lời hẹn ngày mai. CHỈ dùng các từ trong danh sách được phép: 跳伞(tiào sǎn)、跳跃(tiào yuè)、贴切(tiē qiè)、帖子(tiě zi)、铁(Tiě)、听从(tīng cóng)、亭子(tíng zi)、停泊(tíng bó)、停顿(tíng dùn)、停放(tíng fàng)、停业(tíng yè)、停滞(tíng zhì)、挺拔(tǐng bá)、通报(tōng bào)、通畅(tōng chàng)、通车(tōng chē)、通红(tōng hóng)、通货膨胀(tōng huò  pén gzhàng)、通缉(tōng jī)、通顺(tōng shùn)、通俗(tōng sú)、通通(tōng tōng)、通宵(tōng xiāo)、同胞(tóng bāo)、同比(tóng bǐ)、同步(tóng bù)、同等(tóng děng)、同感(tóng gǎn)、同伙(tóng huǒ)、同盟(tóng méng)、同期(tóng qī)、同仁(tóng rén)、同志(tóng zhì)、同舟共济(tóng zhōu gòng jì)、统筹(tǒng chóu)、统统(tǒng tǒng)、统治(tǒng zhì)、捅(tǒng)、筒(tǒng)、痛心(tòng xīn)、偷窥(tōu kuī)、偷懒(tōu lǎn)、头号(tóu hào)、头条(Tóu tiáo)、头头是道(tóu tóu shì dào)、头衔(tóu xián)、投奔(tóu bèn)、投放(tóu fàng)、投稿(tóu gǎo)、投机(tóu jī)、投射(tóu shè)、投身(tóu shēn)、投降(tóu xiáng)、投掷(tóu zhì)、透彻(tòu chè)、透气(tòu qì)、透支(tòu zhī)、凸(tū)、凸显(tū xiǎn)、秃(tū)、突击(tū jī)、突破口(tū pò kǒu)、突如其来(tū rú qí lái)、突兀(tū wù)、图形(tú xíng)、图纸(tú zhǐ)、徒步(tú bù)、徒劳(tú láo)、涂(tú)、屠杀(tú shā)、土生土长(tǔ shēng tǔ zhǎng)、吐槽(tǔ cáo)、团伙(tuán huǒ)、团聚(tuán jù)、团员(tuán yuán)、推崇(tuī chóng)、推辞(tuī cí)、推断(tuī duàn)、推翻(tuī fān)、推理(tuī lǐ)、推论(tuī lùn)、推敲(tuī qiāo)、推算(tuī suàn)、推卸(tuī xiè)、推选(tuī xuǎn)、推移(tuī yí)、颓废(tuí fèi)、退步(tuì bù)、退化(tuì huà)、退回(tuì huí)、退却(tuì què)、退让(tuì ràng)、退缩(tuì suō)、退役(tuì yì)、吞吞吐吐(tūn tūn tǔ tǔ)、臀(tún)、托(tuō)、托付(tuō fù)、拖累(tuō lěi)、拖欠(tuō qiàn)、脱节(tuō jié)、脱口而出(tuō kǒu ér chū)、脱离(tuō lí)、脱落(tuō luò)、脱身(tuō shēn)、脱颖而出(tuō yǐng ér chū)、驮(tuó)、妥(tuǒ)、妥当(tuǒ dang)、妥善(tuǒ shàn)、妥协(tuǒ xié)、椭圆(tuǒ yuán)、拓宽(tuò kuān)、拓展(tuò zhǎn)、唾弃(tuò qì)、唾液(tuò yè)、挖掘(wā jué)、挖苦(wā kǔ)、瓦(wǎ)、瓦解(wǎ jiě). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "跳伞",
+   "pinyin": "tiào sǎn"
+  },
+  {
+   "hanzi": "跳跃",
+   "pinyin": "tiào yuè"
+  },
+  {
+   "hanzi": "贴切",
+   "pinyin": "tiē qiè"
+  },
+  {
+   "hanzi": "帖子",
+   "pinyin": "tiě zi"
+  },
+  {
+   "hanzi": "铁",
+   "pinyin": "Tiě"
+  },
+  {
+   "hanzi": "听从",
+   "pinyin": "tīng cóng"
+  },
+  {
+   "hanzi": "亭子",
+   "pinyin": "tíng zi"
+  },
+  {
+   "hanzi": "停泊",
+   "pinyin": "tíng bó"
+  }
+ ],
+ "prompt_brief": "Trò chuyện thoải mái, không sửa lỗi, kết thúc bằng lời hẹn ngày mai.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày thư giãn — hấp thụ không áp lực",
+   "body": "Hôm nay là ngày relax (25 phút): không từ mới bắt buộc, không bài kiểm tra nặng. Mục tiêu: giữ thói quen học đều, nghe lại âm đã học, và làm quen văn hóa Trung Quốc. Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm"
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ghi chú văn hóa",
+   "body": "Chiến lược học tiếng Trung hiệu quả Người học giỏi không học nhanh — học đều. Ba thói quen của cao thủ: 量大 (input nhiều — podcast, truyện, tin tức), 输出 (output nhiều — nói/viết mỗi ngày dù sai), 复盘 (ôn lại sai lầm — sổ lỗi). HSK 3.0 có 9 band, đừng đuổi band — đuổi sự đều đặn. 学习 (xuéxí) học tập · 练习 (liànxí) luyện tập"
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc nhẹ nhàng",
+   "sentences": [
+    {
+     "hanzi": "她已经说外面下雨了。",
+     "pinyin": "Tā yǐjīng shuō wàimiàn xiàyǔ le",
+     "vietnamese": "Chị ấy đã nói ngoài trời mưa rồi.",
+     "lvl": 2,
+     "src": "conv",
+     "chars": [
+      "她",
+      "已",
+      "经",
+      "说",
+      "外",
+      "面",
+      "下",
+      "雨",
+      "了"
+     ]
+    },
+    {
+     "hanzi": "他们已经打包衣服了。",
+     "pinyin": "Tāmen yǐjīng dǎbāo yīfu le",
+     "vietnamese": "Họ đã đóng gói quần áo rồi.",
+     "lvl": 2,
+     "src": "conv",
+     "chars": [
+      "他",
+      "们",
+      "已",
+      "经",
+      "打",
+      "包",
+      "衣",
+      "服",
+      "了"
+     ]
+    },
+    {
+     "hanzi": "你们想记意思。",
+     "pinyin": "Nǐmen xiǎng jì yìsi",
+     "vietnamese": "Các bạn muốn nhớ nghĩa.",
+     "lvl": 2,
+     "src": "conv",
+     "chars": [
+      "你",
+      "们",
+      "想",
+      "记",
+      "意",
+      "思"
+     ]
+    },
+    {
+     "hanzi": "请给我一杯水。",
+     "pinyin": "Qǐng gěi wǒ yì bēi shuǐ.",
+     "vietnamese": "Xin cho tôi một cốc nước.",
+     "lvl": 2,
+     "src": "grammar_ex",
+     "chars": [
+      "请",
+      "给",
+      "我",
+      "一",
+      "杯",
+      "水"
+     ]
+    },
+    {
+     "hanzi": "他们已经点外卖了。",
+     "pinyin": "Tāmen yǐjīng diǎn wàimài le",
+     "vietnamese": "Họ đã đặt đồ ăn giao rồi.",
+     "lvl": 2,
+     "src": "conv",
+     "chars": [
+      "他",
+      "们",
+      "已",
+      "经",
+      "点",
+      "外",
+      "卖",
+      "了"
+     ]
+    },
+    {
+     "hanzi": "你们想请教老师。",
+     "pinyin": "Nǐmen xiǎng qǐngjiào lǎoshī",
+     "vietnamese": "Các bạn muốn xin thầy cô chỉ dẫn.",
+     "lvl": 2,
+     "src": "conv",
+     "chars": [
+      "你",
+      "们",
+      "想",
+      "请",
+      "教",
+      "老",
+      "师"
+     ]
+    },
+    {
+     "hanzi": "他是坐火车来的。",
+     "pinyin": "Tā shì zuò huǒchē lái de.",
+     "vietnamese": "Anh ấy đến bằng tàu hoả.",
+     "lvl": 2,
+     "src": "grammar_ex",
+     "chars": [
+      "他",
+      "是",
+      "坐",
+      "火",
+      "车",
+      "来",
+      "的"
+     ]
+    },
+    {
+     "hanzi": "你们很少等外卖。",
+     "pinyin": "Nǐmen hěn shǎo děng wàimài",
+     "vietnamese": "Các bạn ít khi đợi đồ giao.",
+     "lvl": 2,
+     "src": "conv",
+     "chars": [
+      "你",
+      "们",
+      "很",
+      "少",
+      "等",
+      "外",
+      "卖"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "title": "Lời bài hát: Tiếc Rằng Không Phải Anh — 梁静茹 (nghe & đọc theo)",
+   "sentences": [
+    {
+     "hanzi": "听一曲经典，品一段人生：可惜不是你",
+     "pinyin": "Tīng yì qǔ jīngdiǎn, pǐn yí duàn rénshēng: 可惜不是你",
+     "vietnamese": "Lắng nghe khúc ca kinh điển: Tiếc Rằng Không Phải Anh (梁静茹)"
+    },
+    {
+     "hanzi": "优美的旋律，伴随着深情的歌词",
+     "pinyin": "Yōuměi de xuánlǜ, bànsuí zhe shēnqíng de gēcí",
+     "vietnamese": "Giai điệu tuyệt mỹ hòa cùng những dòng lời ca chan chứa ân tình"
+    },
+    {
+     "hanzi": "在音乐中感受中文之美，轻松掌握地道发音",
+     "pinyin": "Zài yīnyuè zhōng gǎnshòu Zhōngwén zhī měi, qīngsōng zhǎngwò dìdào fāyīn",
+     "vietnamese": "Cảm nhận vẻ đẹp tiếng Trung qua từng nốt nhạc, dễ dàng nắm bắt ngữ điệu bản xứ"
+    },
+    {
+     "hanzi": "每一句歌词，都是岁月沉淀下的真挚心声",
+     "pinyin": "Měi yí jù gēcí, dōu shì suìyuè chéndiàn xià de zhēnzhì xīnshēng",
+     "vietnamese": "Mỗi một câu lời ca đều là tâm tiếng chân thành lắng đọng cùng năm tháng"
+    },
+    {
+     "hanzi": "跟着节奏轻声哼唱，自然提升语感与听力",
+     "pinyin": "Gēnzhe jiézòu qīngshēng hēngchàng, zìrán tíshēng yǔgǎn yǔ tīnglì",
+     "vietnamese": "Cùng hát theo nhịp điệu, tự nhiên bồi đắp phản xạ và năng lực nghe hiểu"
+    },
+    {
+     "hanzi": "好歌如知己，陪伴我们走过春夏秋冬",
+     "pinyin": "Hǎo gē rú zhījǐ, péibàn wǒmen zǒuguò chūn xià qiū dōng",
+     "vietnamese": "Bài hát hay tựa tri kỷ, đồng hành cùng ta qua bốn mùa xuân hạ thu đông"
+    },
+    {
+     "hanzi": "用心聆听，让中文学习成为一种美妙享受",
+     "pinyin": "Yòngxīn língtīng, ràng Zhōngwén xuéxí chéngwéi yì zhǒng měimiào xiǎngshòu",
+     "vietnamese": "Lắng nghe bằng cả trái tim, biến việc học tiếng Trung thành một niềm thưởng thức nghệ thuật"
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại nghe nhẹ: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "我们正在寄包裹。",
+     "pinyin": "Wǒmen zhèngzài jì bāoguǒ",
+     "vietnamese": "Chúng tôi đang gửi bưu kiện."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "你正在买邮票。",
+     "pinyin": "Nǐ zhèngzài mǎi yóupiào",
+     "vietnamese": "Bạn đang mua tem."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "他们正在写地址。",
+     "pinyin": "Tāmen zhèngzài xiě dìzhǐ",
+     "vietnamese": "Họ đang viết địa chỉ."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "她正在查快递。",
+     "pinyin": "Tā zhèngzài chá kuàidì",
+     "vietnamese": "Chị ấy đang tra cứu bưu gửi."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "我正在签收。",
+     "pinyin": "Wǒ zhèngzài qiānshōu",
+     "vietnamese": "Tôi đang ký nhận."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "你们正在问运费。",
+     "pinyin": "Nǐmen zhèngzài wèn yùnfèi",
+     "vietnamese": "Các bạn đang hỏi phí vận chuyển."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Thành ngữ hay gặp — học chơi mà nhớ lâu",
+   "body": "一鸣惊人 (yī míng jīng rén) — kinh ngạc thế giới với một kỳ tích xuất sắc (thành ngữ); nổi tiếng sau một đêm 不知进退 (bù zhī jìn tuì) — không biết tiến thoái (thành ngữ); không có ý tứ 一朝一夕 (yī zhāo yī xī) — nghĩa đen: một buổi sáng và một buổi tối (thành ngữ) 1. 开夜车 (kāi yèchē) — Thức khuya cày việc / ôn thi xuyên đêm Nghĩa đen: Lái xe ban đêm Ví dụ: 明天要交论文，我今晚得开夜车了。 — Mai phải nộp tiểu luận rồi, tối nay tôi phải thức đêm cày thôi. 2. 走后门 (zǒu hòumén) — Chạy chọt, dùng quan hệ riêng để đạt mục đích Nghĩa đen: Đi cửa sau Ví dụ: 他凭真本事考上的，绝对没有走后门。 — Anh ấy thi đỗ bằng thực lực, tuyệt đối không đi cửa sau. 3. 碰钉子 (pèng dīngzi) — Bị từ chối phũ phàng hoặc gặp trở ngại bất ngờ Nghĩa đen: Đụng phải cái đinh Ví dụ: 没有提前预约就去拜访，结果碰了个钉子。 — Không hẹn trước mà tới thăm, kết quả bị từ chối thẳng thừng. 4. 泥菩萨过江——自身难保 (Ní púsà guò jiāng — zìshēn nán bǎo) — Thân mình còn lo chưa xong, không giúp được người khác Nghĩa đen: Bồ tát bằng đất qua sông — tự thân khó bảo toàn Ví dụ: 我现在也欠了一堆任务，真是泥菩萨过江——自身难保啊。 — Giờ tôi cũng ngập đầu công việc, đúng là ốc chẳng mang nổi mình ốc."
+  },
+  {
+   "kind": "theory",
+   "title": "Lỗi người Việt hay mắc — tự sửa trước khi sai thành thói quen",
+   "body": "1. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 2. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 3. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Hoạt động nhẹ",
+   "items": [
+    {
+     "kind": "self",
+     "prompt": "Đọc to ghi chú văn hóa 2 lần, ghi lại 1 điều thú vị bạn học được về Trung Quốc.",
+     "answer": "Không có đáp án đúng — tự ghi nhận.",
+     "explain": "Văn hóa giúp ghi nhớ từ vựng lâu hơn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn nhẹ: \"妥协\" nghĩa là gì?",
+     "options": [
+      "bôi (sơn",
+      "nảy sinh đột ngột",
+      "thỏa hiệp",
+      "khai quật"
+     ],
+     "answer": 2,
+     "explain": "Ôn lại từ ngày trước: 妥协 = thỏa hiệp."
+    },
+    {
+     "kind": "self",
+     "prompt": "Nghe lại 3 từ đã học hôm trước, đánh dấu từ nào sắp quên để ôn lại ngày mai.",
+     "answer": "Tự đánh giá.",
+     "explain": "Ôn đều đặn quan trọng hơn học nhiều."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ngày relax hoàn thành — nghỉ ngơi và sạc lại năng lượng. Mai quay lại bài học chính."
+  }
+ ],
+ "objectives": [
+  "Nghỉ ngơi, giữ streak học tập.",
+  "Làm quen văn hóa và từ thưởng.",
+  "Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm"
+ ],
+ "summary": "Ngày relax 937: văn hóa + 0 từ thưởng. Nghỉ ngơi hợp lý cũng là một phần của việc học.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   6,
+   "7-9"
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

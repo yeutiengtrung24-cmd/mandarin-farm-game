@@ -1,0 +1,487 @@
+/* Mandarin Bloom Web VFX Kit — pure CSS, no external assets */
+:root {
+  --mb-ink: #49352d;
+  --mb-coral: #f17863;
+  --mb-orange: #ff7a1a;
+  --mb-peach: #f6b58e;
+  --mb-gold: #f2c35d;
+  --mb-cream: #fff4e4;
+  --mb-leaf: #8ead72;
+  --mb-sky: #a9d4ef;
+  --mb-rose: #f2a6b6;
+  --mb-violet: #7c6cf0;
+  --mb-ease: cubic-bezier(0.2, 0.75, 0.25, 1);
+  --mb-ease-pop: cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.mb-vfx-host {
+  position: relative;
+}
+
+.mb-burst-layer,
+.mb-ambient-layer,
+.mb-text-layer {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.mb-ambient-layer {
+  overflow: hidden;
+  z-index: 0;
+}
+
+.mb-burst-layer {
+  z-index: 40;
+}
+
+/* ---------- reusable keyframe utilities ---------- */
+.mb-float {
+  animation: mb-float 3.6s ease-in-out infinite;
+}
+.mb-bob {
+  animation: mb-bob 2.1s ease-in-out infinite;
+}
+.mb-sway {
+  animation: mb-sway 3.2s ease-in-out infinite;
+  transform-origin: 50% 8%;
+}
+.mb-sparkle {
+  animation: mb-sparkle 1.5s ease-in-out infinite;
+}
+.mb-twinkle {
+  animation: mb-twinkle 2.2s ease-in-out infinite;
+}
+.mb-pop {
+  animation: mb-pop 0.34s var(--mb-ease-pop) both;
+}
+.mb-pulse {
+  animation: mb-pulse 2.2s ease-in-out infinite;
+}
+.mb-heartbeat {
+  animation: mb-heartbeat 1.3s ease-in-out infinite;
+}
+.mb-breathe {
+  animation: mb-breathe 4s ease-in-out infinite;
+}
+.mb-spin-slow {
+  animation: mb-spin-slow 12s linear infinite;
+}
+.mb-shake {
+  animation: mb-shake 0.38s ease-in-out both;
+}
+.mb-correct-pop {
+  animation: mb-correct-pop 0.45s var(--mb-ease-pop) both;
+}
+.mb-level-up {
+  animation: mb-level-up 0.9s var(--mb-ease-pop) both;
+}
+.mb-rise {
+  animation: mb-rise 0.42s var(--mb-ease) both;
+}
+
+/* ---------- particle burst (spawned by bloom-vfx.js) ---------- */
+.mb-particle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--mb-size, 12px);
+  height: var(--mb-size, 12px);
+  margin-left: calc(var(--mb-size, 12px) / -2);
+  margin-top: calc(var(--mb-size, 12px) / -2);
+  pointer-events: none;
+  opacity: 0;
+  animation: mb-particle-burst var(--mb-dur, 900ms) var(--mb-ease)
+    var(--mb-delay, 0ms) forwards;
+  will-change: transform, opacity;
+}
+
+.mb-particle--sparkle {
+  background: var(--mb-color, var(--mb-gold));
+  clip-path: polygon(
+    50% 0%,
+    61% 36%,
+    100% 50%,
+    61% 64%,
+    50% 100%,
+    39% 64%,
+    0% 50%,
+    39% 36%
+  );
+}
+.mb-particle--star {
+  background: var(--mb-color, var(--mb-gold));
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+}
+.mb-particle--petal {
+  border-radius: 70% 30% 70% 30%;
+  background: var(--mb-color, var(--mb-rose));
+  box-shadow: inset -1px -1px 0 rgba(255, 255, 255, 0.35);
+}
+.mb-particle--heart {
+  background: var(--mb-color, var(--mb-coral));
+  clip-path: path(
+    'M12 21s-8-4.7-8-11a4.6 4.6 0 0 1 8-3.1A4.6 4.6 0 0 1 20 10c0 6.3-8 11-8 11Z'
+  );
+  width: calc(var(--mb-size, 12px) * 1.25);
+  height: calc(var(--mb-size, 12px) * 1.25);
+}
+.mb-particle--leaf {
+  border-radius: 100% 0 100% 0;
+  background: var(--mb-color, var(--mb-leaf));
+}
+.mb-particle--confetti {
+  border-radius: 2px;
+  background: var(--mb-color, var(--mb-violet));
+}
+.mb-particle--coin {
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 35% 30%,
+    #fff5c2 0,
+    var(--mb-color, var(--mb-gold)) 48%,
+    #b98517 100%
+  );
+  border: 1px solid rgba(73, 53, 45, 0.28);
+}
+
+/* ---------- ambient particles (spawned by bloom-vfx.js) ---------- */
+.mb-ambient {
+  position: absolute;
+  top: -8%;
+  left: var(--mb-left, 50%);
+  width: var(--mb-size, 12px);
+  height: var(--mb-size, 12px);
+  pointer-events: none;
+  opacity: 0;
+  animation: mb-ambient-fall var(--mb-dur, 8s) linear var(--mb-delay, 0ms)
+    forwards;
+  will-change: transform, opacity;
+}
+
+.mb-ambient--petal {
+  border-radius: 70% 30% 70% 30%;
+  background: var(--mb-color, var(--mb-rose));
+}
+.mb-ambient--snow {
+  border-radius: 50%;
+  background: var(--mb-color, #ffffff);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.7);
+}
+.mb-ambient--leaf {
+  border-radius: 100% 0 100% 0;
+  background: var(--mb-color, var(--mb-leaf));
+}
+.mb-ambient--star {
+  background: var(--mb-color, var(--mb-gold));
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+}
+.mb-ambient--firefly {
+  border-radius: 50%;
+  background: var(--mb-color, #ffe28a);
+  box-shadow: 0 0 10px 3px rgba(255, 214, 120, 0.65);
+}
+.mb-ambient--heart {
+  background: var(--mb-color, var(--mb-coral));
+  clip-path: path(
+    'M12 21s-8-4.7-8-11a4.6 4.6 0 0 1 8-3.1A4.6 4.6 0 0 1 20 10c0 6.3-8 11-8 11Z'
+  );
+}
+
+/* ---------- text pop (XP / feedback) ---------- */
+.mb-xp-pop {
+  position: absolute;
+  left: 50%;
+  top: 42%;
+  transform: translate(-50%, -50%);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 2px solid var(--mb-ink);
+  background: var(--mb-gold);
+  color: var(--mb-ink);
+  font-family: 'Baloo 2', 'Nunito', system-ui, sans-serif;
+  font-weight: 800;
+  font-size: var(--mb-font-size, 14px);
+  line-height: 1;
+  white-space: nowrap;
+  box-shadow: 0 3px 0 rgba(73, 53, 45, 0.2);
+  animation: mb-xp-pop var(--mb-dur, 950ms) var(--mb-ease) both;
+  pointer-events: none;
+}
+
+/* ---------- feedback helpers ---------- */
+.mb-feedback-correct {
+  animation: mb-correct-ring 0.65s var(--mb-ease) both;
+}
+.mb-feedback-wrong {
+  animation: mb-shake 0.42s ease-in-out both;
+}
+
+/* ---------- keyframes ---------- */
+@keyframes mb-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes mb-bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(2deg);
+  }
+}
+@keyframes mb-sway {
+  0%,
+  100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+@keyframes mb-sparkle {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.78) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.14) rotate(10deg);
+  }
+}
+@keyframes mb-twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes mb-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.82);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes mb-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+@keyframes mb-heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  15% {
+    transform: scale(1.12);
+  }
+  30% {
+    transform: scale(0.98);
+  }
+  45% {
+    transform: scale(1.08);
+  }
+}
+@keyframes mb-breathe {
+  0%,
+  100% {
+    transform: scale(1) rotate(-1deg);
+  }
+  50% {
+    transform: scale(1.025) rotate(1deg);
+  }
+}
+@keyframes mb-spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes mb-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+@keyframes mb-correct-pop {
+  0% {
+    transform: scale(0.9);
+  }
+  55% {
+    transform: scale(1.07);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes mb-correct-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(63, 125, 78, 0.55);
+  }
+  100% {
+    box-shadow: 0 0 0 16px rgba(63, 125, 78, 0);
+  }
+}
+@keyframes mb-level-up {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.86);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(-6px) scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes mb-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes mb-particle-burst {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.35) rotate(0deg);
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--mb-x, 40px), var(--mb-y, -50px))
+      scale(var(--mb-scale, 1)) rotate(var(--mb-r, 120deg));
+  }
+}
+@keyframes mb-ambient-fall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  12% {
+    opacity: var(--mb-opacity, 0.9);
+  }
+  85% {
+    opacity: var(--mb-opacity, 0.9);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--mb-drift, 40px), 112vh, 0)
+      rotate(var(--mb-r, 240deg));
+  }
+}
+@keyframes mb-xp-pop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -20%) scale(0.72);
+  }
+  22% {
+    opacity: 1;
+    transform: translate(-50%, -70%) scale(1.08);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -150%) scale(1);
+  }
+}
+
+/* ---------- accessibility ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .mb-float,
+  .mb-bob,
+  .mb-sway,
+  .mb-sparkle,
+  .mb-twinkle,
+  .mb-pop,
+  .mb-pulse,
+  .mb-heartbeat,
+  .mb-breathe,
+  .mb-spin-slow,
+  .mb-shake,
+  .mb-correct-pop,
+  .mb-level-up,
+  .mb-rise,
+  .mb-particle,
+  .mb-ambient,
+  .mb-xp-pop,
+  .mb-feedback-correct,
+  .mb-feedback-wrong {
+    animation: none !important;
+  }
+}
+
+[data-mb-reduced-motion='true'] .mb-float,
+[data-mb-reduced-motion='true'] .mb-bob,
+[data-mb-reduced-motion='true'] .mb-sway,
+[data-mb-reduced-motion='true'] .mb-sparkle,
+[data-mb-reduced-motion='true'] .mb-twinkle,
+[data-mb-reduced-motion='true'] .mb-pop,
+[data-mb-reduced-motion='true'] .mb-pulse,
+[data-mb-reduced-motion='true'] .mb-heartbeat,
+[data-mb-reduced-motion='true'] .mb-breathe,
+[data-mb-reduced-motion='true'] .mb-spin-slow,
+[data-mb-reduced-motion='true'] .mb-particle,
+[data-mb-reduced-motion='true'] .mb-ambient,
+[data-mb-reduced-motion='true'] .mb-xp-pop {
+  animation: none !important;
+}

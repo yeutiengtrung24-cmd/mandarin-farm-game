@@ -1,0 +1,883 @@
+{
+ "meta": {
+  "day_id": 936,
+  "day_code": "0936",
+  "theme": "Tổng ôn tuần 125: Đường thi nhập môn (5–8 bài đơn giản)",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Đường thi nhập môn (5–8 bài đơn giản)",
+  "week_global": 125,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 6,
+  "month": 32,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0936_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “停泊”: Chúng tôi ít khi đi tàu điện ngầm. Chúng tôi bây giờ muốn đi tàu điện ngầm. Chúng tôi có t",
+     "hanzi": "我们很少坐地铁。我们现在想坐地铁。我们可以坐地铁吗？我们不喜欢坐地铁。",
+     "speech": "我们很少坐地铁。我们现在想坐地铁。我们可以坐地铁吗？我们不喜欢坐地铁。",
+     "options": [
+      "thả neo",
+      "huyện Tongren trong Châu tự trị dân tộc Tạng Hoàng Nam 黃南藏族自治州|黄南藏族自治州, Thanh Hải",
+      "tìm nơi trú ẩn",
+      "kế hoạch tổng thể"
+     ],
+     "answer": "thả neo",
+     "hint": "“停泊” = thả neo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “统治”: Chúng tôi ít khi đi tàu điện ngầm. Chúng tôi bây giờ muốn đi tàu điện ngầm. Chúng tôi có t",
+     "hanzi": "我们很少坐地铁。我们现在想坐地铁。我们可以坐地铁吗？我们不喜欢坐地铁。",
+     "speech": "我们很少坐地铁。我们现在想坐地铁。我们可以坐地铁吗？我们不喜欢坐地铁。",
+     "options": [
+      "cai trị (một quốc gia)",
+      "cùng kỳ (trong năm khác, v.v.)",
+      "tìm nơi trú ẩn",
+      "cùng chèo thuyền qua sông (thành ngữ)"
+     ],
+     "answer": "cai trị (một quốc gia)",
+     "hint": "“统治” = cai trị (một quốc gia)"
+    }
+   ]
+  },
+  {
+   "id": "e_0936_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我们很少坐地铁。",
+     "options": [
+      "Chúng tôi ít khi đi tàu điện ngầm.",
+      "tìm nơi trú ẩn",
+      "rời ra",
+      "rút lui"
+     ],
+     "answer": "Chúng tôi ít khi đi tàu điện ngầm.",
+     "hint": "我们很少坐地铁。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我们现在想坐地铁。",
+     "options": [
+      "Chúng tôi bây giờ muốn đi tàu điện ngầm.",
+      "tìm nơi trú ẩn",
+      "rời ra",
+      "rút lui"
+     ],
+     "answer": "Chúng tôi bây giờ muốn đi tàu điện ngầm.",
+     "hint": "我们现在想坐地铁。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我们不喜欢坐地铁。",
+     "options": [
+      "Chúng tôi không thích đi tàu điện ngầm.",
+      "tìm nơi trú ẩn",
+      "rời ra",
+      "rút lui"
+     ],
+     "answer": "Chúng tôi không thích đi tàu điện ngầm.",
+     "hint": "我们不喜欢坐地铁。"
+    }
+   ]
+  },
+  {
+   "id": "e_0936_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Chúng tôi bây giờ muốn đi tàu điện ngầm.”",
+     "options": [
+      "我们现在想坐地铁。",
+      "我们不喜欢坐地铁。",
+      "我们很少坐地铁。",
+      "我们可以坐地铁吗？"
+     ],
+     "answer": "我们现在想坐地铁。",
+     "hint": "我们现在想坐地铁。 — Wǒmen xiànzài xiǎng zuò dìtiě"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Chúng tôi có thể đi tàu điện ngầm không?”",
+     "options": [
+      "我们可以坐地铁吗？",
+      "我们不喜欢坐地铁。",
+      "我们很少坐地铁。",
+      "我们现在想坐地铁。"
+     ],
+     "answer": "我们可以坐地铁吗？",
+     "hint": "我们可以坐地铁吗？ — Wǒmen kěyǐ zuò dìtiě ma"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Chúng tôi ít khi đi tàu điện ngầm.”",
+     "options": [
+      "我们很少坐地铁。",
+      "我们不喜欢坐地铁。",
+      "我们现在想坐地铁。",
+      "我们可以坐地铁吗？"
+     ],
+     "answer": "我们很少坐地铁。",
+     "hint": "我们很少坐地铁。 — Wǒmen hěn shǎo zuò dìtiě"
+    }
+   ]
+  },
+  {
+   "id": "e_0936_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chỉ khi kiên trì bền bỉ nỗ lực, bạn mới có thể nổi bật trong môi trường làm việc cạnh tranh khốc liệt.”",
+     "hanzi": "只有坚持不懈地努力，才能在激烈的职场竞争中____。",
+     "pinyin": "Zhǐyǒu jiānchí bú xiè de nǔlì, cáinéng zài jīliè de zhíchǎng jìngzhēng zhōng tuōyǐng'érchū.",
+     "speech": "只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。",
+     "options": [
+      "脱颖而出",
+      "退步",
+      "帖子",
+      "同仁"
+     ],
+     "answer": "脱颖而出",
+     "hint": "Đáp án: 脱颖而出 = bộc lộ tài năng (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng tôi muốn thoa kem chống nắng.”",
+     "hanzi": "我们想____防晒。",
+     "pinyin": "Wǒmen xiǎng tú fángshài",
+     "speech": "我们想涂防晒。",
+     "options": [
+      "涂",
+      "退化",
+      "帖子",
+      "同仁"
+     ],
+     "answer": "涂",
+     "hint": "Đáp án: 涂 = bôi (sơn,...)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn gửi hành lý.”",
+     "hanzi": "你想____运行李。",
+     "pinyin": "Nǐ xiǎng tuōyùn xíngli",
+     "speech": "你想托运行李。",
+     "options": [
+      "托",
+      "退步",
+      "帖子",
+      "同仁"
+     ],
+     "answer": "托",
+     "hint": "Đáp án: 托 = nâng bằng tay"
+    }
+   ]
+  },
+  {
+   "id": "e_0936_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “挖掘”",
+     "hanzi": "挖掘",
+     "pinyin": "wā jué",
+     "speech": "挖掘",
+     "options": [
+      "khai quật",
+      "(thống kê) so sánh với cùng kỳ năm trước; năm trên năm; năm so với năm",
+      "lập luận",
+      "bôi (sơn,...)"
+     ],
+     "answer": "khai quật",
+     "hint": "挖掘 — wā jué — khai quật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “吞吞吐吐”",
+     "hanzi": "吞吞吐吐",
+     "pinyin": "tūn tūn tǔ tǔ",
+     "speech": "吞吞吐吐",
+     "options": [
+      "ấp úng (thành ngữ); nói lắp bắp như đang giấu gì đó",
+      "(thống kê) so sánh với cùng kỳ năm trước; năm trên năm; năm so với năm",
+      "lập luận",
+      "bôi (sơn,...)"
+     ],
+     "answer": "ấp úng (thành ngữ); nói lắp bắp như đang giấu gì đó",
+     "hint": "吞吞吐吐 — tūn tūn tǔ tǔ — ấp úng (thành ngữ); nói lắp bắp như đang giấu gì đó"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “偷窥”",
+     "hanzi": "偷窥",
+     "pinyin": "tōu kuī",
+     "speech": "偷窥",
+     "options": [
+      "nhìn trộm",
+      "(thống kê) so sánh với cùng kỳ năm trước; năm trên năm; năm so với năm",
+      "suy luận",
+      "tàn sát"
+     ],
+     "answer": "nhìn trộm",
+     "hint": "偷窥 — tōu kuī — nhìn trộm"
+    }
+   ]
+  },
+  {
+   "id": "e_0936_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “退让”",
+     "hanzi": "退让",
+     "pinyin": "tuì ràng",
+     "speech": "退让",
+     "options": [
+      "tránh sang một bên",
+      "nhô ra",
+      "thông báo",
+      "suy nghĩ kỹ"
+     ],
+     "answer": "tránh sang một bên",
+     "hint": "退让 — tuì ràng — tránh sang một bên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “捅”",
+     "hanzi": "捅",
+     "pinyin": "tǒng",
+     "speech": "捅",
+     "options": [
+      "chọc",
+      "thể hiện rõ",
+      "thông báo",
+      "tính toán"
+     ],
+     "answer": "chọc",
+     "hint": "捅 — tǒng — chọc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “通畅”",
+     "hanzi": "通畅",
+     "pinyin": "tōng chàng",
+     "speech": "通畅",
+     "options": [
+      "thông suốt",
+      "thể hiện rõ",
+      "thông báo",
+      "tính toán"
+     ],
+     "answer": "thông suốt",
+     "hint": "通畅 — tōng chàng — thông suốt"
+    }
+   ]
+  },
+  {
+   "id": "e_0936_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "听从",
+     "pinyin": "tīng cóng",
+     "speech": "听从",
+     "options": [
+      "nghe theo",
+      "lỗ hổng",
+      "ngừng kinh doanh (tạm thời hoặc vĩnh viễn)",
+      "tấn công đột ngột và dữ dội"
+     ],
+     "answer": "nghe theo",
+     "hint": "听从 — tīng cóng — nghe theo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "推移",
+     "pinyin": "tuī yí",
+     "speech": "推移",
+     "options": [
+      "(thời gian) trôi qua hoặc đi qua",
+      "tấn công đột ngột và dữ dội",
+      "đỗ (xe, v.v.)",
+      "hói (thiếu tóc hoặc lông)"
+     ],
+     "answer": "(thời gian) trôi qua hoặc đi qua",
+     "hint": "推移 — tuī yí — (thời gian) trôi qua hoặc đi qua"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "通畅",
+     "pinyin": "tōng chàng",
+     "speech": "通畅",
+     "options": [
+      "thông suốt",
+      "lỗ hổng",
+      "đỗ (xe, v.v.)",
+      "tấn công đột ngột và dữ dội"
+     ],
+     "answer": "thông suốt",
+     "hint": "通畅 — tōng chàng — thông suốt"
+    }
+   ]
+  },
+  {
+   "id": "e_0936_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "推翻",
+     "pinyin": "tuī fān",
+     "speech": "推翻",
+     "options": [
+      "lật đổ",
+      "mở rộng",
+      "đình, tạ",
+      "tránh sang một bên"
+     ],
+     "answer": "lật đổ",
+     "hint": "推翻 — tuī fān — lật đổ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "停泊",
+     "pinyin": "tíng bó",
+     "speech": "停泊",
+     "options": [
+      "thả neo",
+      "mở rộng",
+      "đình, tạ",
+      "tránh sang một bên"
+     ],
+     "answer": "thả neo",
+     "hint": "停泊 — tíng bó — thả neo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "同等",
+     "pinyin": "tóng děng",
+     "speech": "同等",
+     "options": [
+      "bằng với",
+      "mở rộng",
+      "đình, tạ",
+      "tránh sang một bên"
+     ],
+     "answer": "bằng với",
+     "hint": "同等 — tóng děng — bằng với"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Đường thi nhập môn (5–8 bài đơn giản). CHỈ dùng các từ trong danh sách được phép: 跳伞(tiào sǎn)、跳跃(tiào yuè)、贴切(tiē qiè)、帖子(tiě zi)、铁(Tiě)、听从(tīng cóng)、亭子(tíng zi)、停泊(tíng bó)、停顿(tíng dùn)、停放(tíng fàng)、停业(tíng yè)、停滞(tíng zhì)、挺拔(tǐng bá)、通报(tōng bào)、通畅(tōng chàng)、通车(tōng chē)、通红(tōng hóng)、通货膨胀(tōng huò  pén gzhàng)、通缉(tōng jī)、通顺(tōng shùn)、通俗(tōng sú)、通通(tōng tōng)、通宵(tōng xiāo)、同胞(tóng bāo)、同比(tóng bǐ)、同步(tóng bù)、同等(tóng děng)、同感(tóng gǎn)、同伙(tóng huǒ)、同盟(tóng méng)、同期(tóng qī)、同仁(tóng rén)、同志(tóng zhì)、同舟共济(tóng zhōu gòng jì)、统筹(tǒng chóu)、统统(tǒng tǒng)、统治(tǒng zhì)、捅(tǒng)、筒(tǒng)、痛心(tòng xīn)、偷窥(tōu kuī)、偷懒(tōu lǎn)、头号(tóu hào)、头条(Tóu tiáo)、头头是道(tóu tóu shì dào)、头衔(tóu xián)、投奔(tóu bèn)、投放(tóu fàng)、投稿(tóu gǎo)、投机(tóu jī)、投射(tóu shè)、投身(tóu shēn)、投降(tóu xiáng)、投掷(tóu zhì)、透彻(tòu chè)、透气(tòu qì)、透支(tòu zhī)、凸(tū)、凸显(tū xiǎn)、秃(tū)、突击(tū jī)、突破口(tū pò kǒu)、突如其来(tū rú qí lái)、突兀(tū wù)、图形(tú xíng)、图纸(tú zhǐ)、徒步(tú bù)、徒劳(tú láo)、涂(tú)、屠杀(tú shā)、土生土长(tǔ shēng tǔ zhǎng)、吐槽(tǔ cáo)、团伙(tuán huǒ)、团聚(tuán jù)、团员(tuán yuán)、推崇(tuī chóng)、推辞(tuī cí)、推断(tuī duàn)、推翻(tuī fān)、推理(tuī lǐ)、推论(tuī lùn)、推敲(tuī qiāo)、推算(tuī suàn)、推卸(tuī xiè)、推选(tuī xuǎn)、推移(tuī yí)、颓废(tuí fèi)、退步(tuì bù)、退化(tuì huà)、退回(tuì huí)、退却(tuì què)、退让(tuì ràng)、退缩(tuì suō)、退役(tuì yì)、吞吞吐吐(tūn tūn tǔ tǔ)、臀(tún)、托(tuō)、托付(tuō fù)、拖累(tuō lěi)、拖欠(tuō qiàn)、脱节(tuō jié)、脱口而出(tuō kǒu ér chū)、脱离(tuō lí)、脱落(tuō luò)、脱身(tuō shēn)、脱颖而出(tuō yǐng ér chū)、驮(tuó)、妥(tuǒ)、妥当(tuǒ dang)、妥善(tuǒ shàn)、妥协(tuǒ xié)、椭圆(tuǒ yuán)、拓宽(tuò kuān)、拓展(tuò zhǎn)、唾弃(tuò qì)、唾液(tuò yè)、挖掘(wā jué)、挖苦(wā kǔ)、瓦(wǎ)、瓦解(wǎ jiě). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "跳伞",
+   "pinyin": "tiào sǎn"
+  },
+  {
+   "hanzi": "跳跃",
+   "pinyin": "tiào yuè"
+  },
+  {
+   "hanzi": "贴切",
+   "pinyin": "tiē qiè"
+  },
+  {
+   "hanzi": "帖子",
+   "pinyin": "tiě zi"
+  },
+  {
+   "hanzi": "铁",
+   "pinyin": "Tiě"
+  },
+  {
+   "hanzi": "听从",
+   "pinyin": "tīng cóng"
+  },
+  {
+   "hanzi": "亭子",
+   "pinyin": "tíng zi"
+  },
+  {
+   "hanzi": "停泊",
+   "pinyin": "tíng bó"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Đường thi nhập môn (5–8 bài đơn giản).",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 73 từ của 5 ngày trước (ngày 931, 932, 933, 934, 935). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "突破口",
+     "pinyin": "tū pò kǒu",
+     "vietnamese": "lỗ hổng",
+     "note": "Hán-Việt: đột phá khẩu"
+    },
+    {
+     "hanzi": "投稿",
+     "pinyin": "tóu gǎo",
+     "vietnamese": "gửi bài viết để xuất bản",
+     "note": "Hán-Việt: đầu cảo"
+    },
+    {
+     "hanzi": "瓦解",
+     "pinyin": "wǎ jiě",
+     "vietnamese": "sụp đổ",
+     "note": "Hán-Việt: ngõa giải"
+    },
+    {
+     "hanzi": "突如其来",
+     "pinyin": "tū rú qí lái",
+     "vietnamese": "nảy sinh đột ngột",
+     "note": "Hán-Việt: đột như kỳ lai"
+    },
+    {
+     "hanzi": "拖欠",
+     "pinyin": "tuō qiàn",
+     "vietnamese": "bị nợ",
+     "note": "Hán-Việt: tha khiếm"
+    },
+    {
+     "hanzi": "屠杀",
+     "pinyin": "tú shā",
+     "vietnamese": "tàn sát",
+     "note": "Hán-Việt: đồ sát"
+    },
+    {
+     "hanzi": "推理",
+     "pinyin": "tuī lǐ",
+     "vietnamese": "lập luận",
+     "note": "Hán-Việt: thôi lý"
+    },
+    {
+     "hanzi": "退化",
+     "pinyin": "tuì huà",
+     "vietnamese": "thoái hóa",
+     "note": "Hán-Việt: thối hóa"
+    },
+    {
+     "hanzi": "退步",
+     "pinyin": "tuì bù",
+     "vietnamese": "làm kém hơn trước",
+     "note": "Hán-Việt: thối bộ"
+    },
+    {
+     "hanzi": "脱离",
+     "pinyin": "tuō lí",
+     "vietnamese": "tách rời khỏi",
+     "note": "Hán-Việt: thoát ly"
+    },
+    {
+     "hanzi": "颓废",
+     "pinyin": "tuí fèi",
+     "vietnamese": "suy đồi",
+     "note": "Hán-Việt: đồi phế"
+    },
+    {
+     "hanzi": "脱颖而出",
+     "pinyin": "tuō yǐng ér chū",
+     "vietnamese": "bộc lộ tài năng (thành ngữ)",
+     "note": "Hán-Việt: thoát dĩnh nhi xuất",
+     "example": {
+      "hanzi": "只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。",
+      "pinyin": "Zhǐyǒu jiānchí bú xiè de nǔlì, cáinéng zài jīliè de zhíchǎng jìngzhēng zhōng tuōyǐng'érchū.",
+      "vietnamese": "Chỉ khi kiên trì bền bỉ nỗ lực, bạn mới có thể nổi bật trong môi trường làm việc cạnh tranh khốc liệt."
+     }
+    },
+    {
+     "hanzi": "推敲",
+     "pinyin": "tuī qiāo",
+     "vietnamese": "suy nghĩ kỹ",
+     "note": "Hán-Việt: thôi xao"
+    },
+    {
+     "hanzi": "投放",
+     "pinyin": "tóu fàng",
+     "vietnamese": "đưa vào",
+     "note": "Hán-Việt: đầu phóng"
+    },
+    {
+     "hanzi": "妥善",
+     "pinyin": "tuǒ shàn",
+     "vietnamese": "thích hợp",
+     "note": "Hán-Việt: thỏa thiện"
+    },
+    {
+     "hanzi": "推选",
+     "pinyin": "tuī xuǎn",
+     "vietnamese": "bầu chọn",
+     "note": "Hán-Việt: thôi tuyển"
+    },
+    {
+     "hanzi": "徒步",
+     "pinyin": "tú bù",
+     "vietnamese": "đi bộ",
+     "note": "Hán-Việt: đồ bộ"
+    },
+    {
+     "hanzi": "投身",
+     "pinyin": "tóu shēn",
+     "vietnamese": "dấn thân vào việc gì đó",
+     "note": "Hán-Việt: đầu thân"
+    },
+    {
+     "hanzi": "徒劳",
+     "pinyin": "tú láo",
+     "vietnamese": "vô ích",
+     "note": "Hán-Việt: đồ lao"
+    },
+    {
+     "hanzi": "拓展",
+     "pinyin": "tuò zhǎn",
+     "vietnamese": "mở rộng (nguồn khách hàng",
+     "note": "Hán-Việt: thác triển"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “脱颖而出” theo âm Hán-Việt “thoát” rồi gắn nghĩa “bộc lộ tài năng (thành ngữ)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 脱颖而出 (tuō yǐng ér chū) = bộc lộ tài năng (thành ngữ) [Hán-Việt: thoát]\n• 突如其来 (tū rú qí lái) = nảy sinh đột ngột [Hán-Việt: đột]\n• 突破口 (tū pò kǒu) = lỗ hổng [Hán-Việt: đột]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 时间表示法 — 钟点表示法 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Số điện thoại & liên lạc",
+   "sentences": [
+    {
+     "hanzi": "你们已经发短信了。",
+     "pinyin": "Nǐmen yǐjīng fā duǎnxìn le",
+     "vietnamese": "Các bạn đã gửi tin nhắn rồi."
+    },
+    {
+     "hanzi": "他已经留号码了。",
+     "pinyin": "Tā yǐjīng liú hàomǎ le",
+     "vietnamese": "Anh ấy đã để lại số rồi."
+    },
+    {
+     "hanzi": "咱们已经回电话了。",
+     "pinyin": "Zánmen yǐjīng huí diànhuà le",
+     "vietnamese": "Chúng mình đã gọi lại rồi."
+    },
+    {
+     "hanzi": "我们这次打错电话了。",
+     "pinyin": "Wǒmen zhècì dǎ cuò diànhuà le",
+     "vietnamese": "Chúng tôi lần này đã gọi nhầm số."
+    },
+    {
+     "hanzi": "你已经发语音了。",
+     "pinyin": "Nǐ yǐjīng fā yǔyīn le",
+     "vietnamese": "Bạn đã gửi tin nhắn thoại rồi."
+    },
+    {
+     "hanzi": "他们以后保持联系。",
+     "pinyin": "Tāmen yǐhòu bǎochí liánxì",
+     "vietnamese": "Họ về sau giữ liên lạc."
+    },
+    {
+     "hanzi": "他们昨天打电话了。",
+     "pinyin": "Tāmen zuótiān dǎ diànhuà le",
+     "vietnamese": "Họ hôm qua đã gọi điện thoại."
+    },
+    {
+     "hanzi": "她昨天接电话了。",
+     "pinyin": "Tā zuótiān jiē diànhuà le",
+     "vietnamese": "Chị ấy hôm qua đã nghe điện thoại."
+    },
+    {
+     "hanzi": "我昨天发短信了。",
+     "pinyin": "Wǒ zuótiān fā duǎnxìn le",
+     "vietnamese": "Tôi hôm qua đã gửi tin nhắn."
+    },
+    {
+     "hanzi": "你们昨天留号码了。",
+     "pinyin": "Nǐmen zuótiān liú hàomǎ le",
+     "vietnamese": "Các bạn hôm qua đã để lại số."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "越南八月革命是一次民族解放革命。",
+     "pinyin": "yuè nán bā yuè gé mìng shì yī cì mín zú jiě fàng gé mìng 。",
+     "vietnamese": "Cách mạng tháng tám Việt Nam là một cuộc cách mạng giải phóng dân tộc."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "我们努力向你们学习。",
+     "pinyin": "wǒ men nǔ lì xiàng nǐ men xué xí 。",
+     "vietnamese": "Chúng tôi cố gắng học tập các đồng chí."
+    },
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "我军似潮水般大踏步前进。",
+     "pinyin": "wǒ jūn shì cháo shuǐ bān dà tà bù qián jìn 。",
+     "vietnamese": "Quân ta tiến mạnh như vữ bão."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "我们再进一步说明一下，便于同志们了解。",
+     "pinyin": "wǒ men zài jìn yí bù shuō míng yī xià ， biàn yú tóng zhì men liǎo jiě 。",
+     "vietnamese": "Chúng tôi xin trình bày thêm để các đồng chí rõ."
+    },
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "他说完就站起来走了。",
+     "pinyin": "tā shuō wán jiù zhàn qǐ lái zǒu le 。",
+     "vietnamese": "Nói xong,anh đứng dậy ra về."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "我们应该互相帮助。",
+     "pinyin": "wǒ men yīng gāi hù xiāng bāng zhù 。",
+     "vietnamese": "Ta nên giúp đỡ nhau."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 投放 (tóu fàng) — đưa vào 投 = đầu \"bỏ phiếu\" + 放 = phóng \"đặt\" Âm Hán-Việt ghép: đầu phóng — gợi nhớ rất gần nghĩa thật. 2. 投稿 (tóu gǎo) — gửi bài viết để xuất bản 投 = đầu \"bỏ phiếu\" + 稿 = cảo \"bản thảo\" Âm Hán-Việt ghép: đầu cảo — gợi nhớ rất gần nghĩa thật. 3. 投机 (tóu jī) — hợp ý 投 = đầu \"bỏ phiếu\" + 机 = ky \"nắm bắt cơ hội\" Âm Hán-Việt ghép: đầu ky — gợi nhớ rất gần nghĩa thật. 4. 投射 (tóu shè) — ném (vật thể) 投 = đầu \"bỏ phiếu\" + 射 = xạ \"bắn\" Âm Hán-Việt ghép: đầu xạ — gợi nhớ rất gần nghĩa thật. 5. 投身 (tóu shēn) — dấn thân vào việc gì đó 投 = đầu \"bỏ phiếu\" + 身 = thân \"bản thân\" Âm Hán-Việt ghép: đầu thân — gợi nhớ rất gần nghĩa thật. 6. 投降 (tóu xiáng) — đầu hàng 投 = đầu \"bỏ phiếu\" + 降 = hàng \"rơi\" Âm Hán-Việt ghép: đầu hàng — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 扌 — Bàn tay (bên trái) 投 (bỏ phiếu) · 掷 (phóng) · 劳 (lao động) · 推 (đẩy) 2. Bộ 木 — Cây cối / Gỗ 身 (bản thân) · 来 (Đến) · 杀 (giết) · 槽 (máng) 3. Bộ 辶 — Bước đi / Di chuyển trên đường 透 (thâm nhập) · 选 (chọn) · 退 (rút lui) · 役 () Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 2. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 3. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"投身\"?",
+     "options": [
+      "mở rộng (nguồn khách hàng",
+      "(thời gian) trôi qua hoặc đi qua",
+      "sụp đổ",
+      "dấn thân vào việc gì đó"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: dấn thân vào việc gì đó."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"脱离\"?",
+     "options": [
+      "lỡ lời (một nhận xét không thận trọng)",
+      "rơi ra",
+      "tách rời khỏi",
+      "bị nợ"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: tách rời khỏi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"退步\"?",
+     "options": [
+      "khinh miệt",
+      "làm kém hơn trước",
+      "lật đổ",
+      "tách rời khỏi"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: làm kém hơn trước."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"突如其来\"?",
+     "options": [
+      "(thời gian) trôi qua hoặc đi qua",
+      "sâu sắc",
+      "rơi ra",
+      "nảy sinh đột ngột"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: nảy sinh đột ngột."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"瓦解\"?",
+     "options": [
+      "wǎ jiě",
+      "tuì huà",
+      "tuō lěi",
+      "tuí fèi"
+     ],
+     "answer": 0,
+     "explain": "瓦解 = wǎ jiě."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"推敲\"?",
+     "options": [
+      "tǔ cáo",
+      "tuì huí",
+      "tuī qiāo",
+      "tú"
+     ],
+     "answer": 2,
+     "explain": "推敲 = tuī qiāo."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"脱颖而出\"?",
+     "options": [
+      "tóu jī",
+      "tuì bù",
+      "tuì suō",
+      "tuō yǐng ér chū"
+     ],
+     "answer": 3,
+     "explain": "脱颖而出 = tuō yǐng ér chū."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 只有坚持不懈地努力，才能在激烈的职场竞争中＿＿。",
+     "options": [
+      "脱颖而出",
+      "脱口而出",
+      "土生土长",
+      "突如其来"
+     ],
+     "answer": 0,
+     "explain": "Câu đúng: 只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。 (Zhǐyǒu jiānchí bú xiè de nǔlì, cáinéng zài jīliè de zhíchǎng jìngzhēng zhōng tuōyǐng'érchū.) — Chỉ khi kiên trì bền bỉ nỗ lực, bạn mới có thể nổi bật trong môi trường làm việc cạnh tranh khốc liệt. · \"脱颖而出\" = bộc lộ tài năng (thành ngữ)."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"女\" (Nữ giới), tổng 7 nét, âm Hán-Việt \"thỏa\", pinyin bắt đầu \"t\" — là chữ gì?",
+     "answer": "妥 (tuǒ) — thích hợp",
+     "explain": "Bộ 女 (Nữ giới) gợi nghĩa, 7 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: mở rộng (nguồn khách hàng",
+     "answer": "拓展",
+     "explain": "Đáp án: 拓展 (tuò zhǎn) = mở rộng (nguồn khách hàng."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 只有坚持不懈地努力，才能在激烈的职场竞争中 / 脱颖而出 / 。",
+     "answer": "只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。",
+     "explain": "Câu đúng: 只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。 (Zhǐyǒu jiānchí bú xiè de nǔlì, cáinéng zài jīliè de zhíchǎng jìngzhēng zhōng tuōyǐng'érchū.) — Chỉ khi kiên trì bền bỉ nỗ lực, bạn mới có thể nổi bật trong môi trường làm việc cạnh tranh khốc liệt."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 931, 932, 933, 934, 935. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 931, 932, 933, 934, 935.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 936: ôn 5 ngày trước, 20 từ mẫu. 1 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   6,
+   "7-9"
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

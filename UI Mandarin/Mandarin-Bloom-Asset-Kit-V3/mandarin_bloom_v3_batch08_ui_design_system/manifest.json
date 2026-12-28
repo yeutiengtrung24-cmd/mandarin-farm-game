@@ -1,0 +1,94 @@
+{
+  "kit": "Mandarin Bloom Asset Kit V3",
+  "batch": "08_ui_design_system",
+  "status": "structured_frontend_starter",
+  "deliverables": {
+    "screen_starters": 12,
+    "component_groups": [
+      "buttons",
+      "navigation",
+      "cards",
+      "feedback",
+      "progress",
+      "learning",
+      "gamification"
+    ],
+    "user_flow_files": 1,
+    "design_token_files": 1
+  },
+  "screens": [
+    {
+      "id": "01-dashboard",
+      "name": "Dashboard",
+      "file": "screens/01-dashboard.html"
+    },
+    {
+      "id": "02-learning",
+      "name": "Learning lesson",
+      "file": "screens/02-learning.html"
+    },
+    {
+      "id": "03-roadmap",
+      "name": "Roadmap",
+      "file": "screens/03-roadmap.html"
+    },
+    {
+      "id": "04-course-library",
+      "name": "Course library",
+      "file": "screens/04-course-library.html"
+    },
+    {
+      "id": "05-quiz",
+      "name": "Quiz",
+      "file": "screens/05-quiz.html"
+    },
+    {
+      "id": "06-dictionary",
+      "name": "Dictionary",
+      "file": "screens/06-dictionary.html"
+    },
+    {
+      "id": "07-flashcards",
+      "name": "Flashcards",
+      "file": "screens/07-flashcards.html"
+    },
+    {
+      "id": "08-writing",
+      "name": "Writing practice",
+      "file": "screens/08-writing.html"
+    },
+    {
+      "id": "09-listening",
+      "name": "Listening practice",
+      "file": "screens/09-listening.html"
+    },
+    {
+      "id": "10-speaking",
+      "name": "Speaking practice",
+      "file": "screens/10-speaking.html"
+    },
+    {
+      "id": "11-achievements",
+      "name": "Achievements",
+      "file": "screens/11-achievements.html"
+    },
+    {
+      "id": "12-vip",
+      "name": "VIP membership",
+      "file": "screens/12-vip.html"
+    }
+  ],
+  "formats": [
+    "HTML",
+    "CSS",
+    "JSON"
+  ],
+  "responsive": true,
+  "production_ready": false,
+  "limitations": [
+    "Screen starters are not final visual mockups.",
+    "Backend, audio, microphone, stroke-order, billing and authentication integrations are not included.",
+    "Replace emoji placeholders with approved brand assets.",
+    "Female lead character library is still outstanding."
+  ]
+}

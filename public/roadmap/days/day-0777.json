@@ -1,0 +1,883 @@
+{
+ "meta": {
+  "day_id": 777,
+  "day_code": "0777",
+  "theme": "Tổng ôn tuần 104: Nghe thoại phim (audio) + transcript",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Nghe thoại phim (audio) + transcript",
+  "week_global": 104,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 6,
+  "month": 26,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0777_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “累计”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "tính tổng tích lũy",
+      "không cảm thấy muốn (làm gì đó)",
+      "dư thừa",
+      "ghi nhớ"
+     ],
+     "answer": "tính tổng tích lũy",
+     "hint": "“累计” = tính tổng tích lũy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “历来”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "luôn luôn",
+      "không cảm thấy muốn (làm gì đó)",
+      "dư thừa",
+      "ghi nhớ"
+     ],
+     "answer": "luôn luôn",
+     "hint": "“历来” = luôn luôn"
+    }
+   ]
+  },
+  {
+   "id": "e_0777_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我早上八点去上班。",
+     "options": [
+      "Buổi sáng tôi đi làm lúc 8 giờ.",
+      "hai tay của một người",
+      "dịch vụ (công việc làm để kiếm tiền)",
+      "cửa hàng, công ty, hoặc thương hiệu có danh tiếng lâu đời"
+     ],
+     "answer": "Buổi sáng tôi đi làm lúc 8 giờ.",
+     "hint": "我早上八点去上班。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他是我的好朋友，也是我的同学。",
+     "options": [
+      "Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.",
+      "hai tay của một người",
+      "dịch vụ (công việc làm để kiếm tiền)",
+      "cửa hàng, công ty, hoặc thương hiệu có danh tiếng lâu đời"
+     ],
+     "answer": "Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.",
+     "hint": "他是我的好朋友，也是我的同学。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你的汉语老师非常漂亮。",
+     "options": [
+      "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.",
+      "hai tay của một người",
+      "dịch vụ (công việc làm để kiếm tiền)",
+      "cửa hàng, công ty, hoặc thương hiệu có danh tiếng lâu đời"
+     ],
+     "answer": "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.",
+     "hint": "你的汉语老师非常漂亮。"
+    }
+   ]
+  },
+  {
+   "id": "e_0777_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Làm ơn cho tôi một ly nước ấm, cảm ơn!”",
+     "options": [
+      "请给我一杯热水，谢谢！",
+      "你的汉语老师非常漂亮。",
+      "他是我的好朋友，也是我的同学。",
+      "我早上八点去上班。"
+     ],
+     "answer": "请给我一杯热水，谢谢！",
+     "hint": "请给我一杯热水，谢谢！ — Qǐng gěi wǒ yì bēi rèshuǐ, xièxie!"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Buổi sáng tôi đi làm lúc 8 giờ.”",
+     "options": [
+      "我早上八点去上班。",
+      "你的汉语老师非常漂亮。",
+      "请给我一杯热水，谢谢！",
+      "他是我的好朋友，也是我的同学。"
+     ],
+     "answer": "我早上八点去上班。",
+     "hint": "我早上八点去上班。 — Wǒ zǎoshang bā diǎn qù shàngbān."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.”",
+     "options": [
+      "他是我的好朋友，也是我的同学。",
+      "你的汉语老师非常漂亮。",
+      "请给我一杯热水，谢谢！",
+      "我早上八点去上班。"
+     ],
+     "answer": "他是我的好朋友，也是我的同学。",
+     "hint": "他是我的好朋友，也是我的同学。 — Tā shì wǒ de hǎo péngyou, yě shì wǒ de tóngxué."
+    }
+   ]
+  },
+  {
+   "id": "e_0777_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Nét bút ấy vẽ nên xưa và nay”",
+     "hanzi": "那一笔勾____出古今",
+     "pinyin": "Nà yī bǐ gōulè chū gǔjīn",
+     "speech": "那一笔勾勒出古今",
+     "options": [
+      "勒",
+      "凉爽",
+      "立交桥",
+      "鲤鱼"
+     ],
+     "answer": "勒",
+     "hint": "Đáp án: 勒 = thắng ngựa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tận tâm thật sự, một mảnh tình chân thành”",
+     "hanzi": "用心____苦，一片真情",
+     "pinyin": "Yòngxīn liángkǔ, yí piàn zhēnqíng",
+     "speech": "用心良苦，一片真情",
+     "options": [
+      "良",
+      "凉爽",
+      "立功",
+      "理智"
+     ],
+     "answer": "良",
+     "hint": "Đáp án: 良 = tốt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Động tác Thái Cực rất chậm nhưng có thể rèn luyện cơ thể.”",
+     "hanzi": "太极拳动作很慢，但能锻____身体。",
+     "pinyin": "Tàijíquán dòngzuò hěn màn, dàn néng duànliàn shēntǐ.",
+     "speech": "太极拳动作很慢，但能锻炼身体。",
+     "options": [
+      "炼",
+      "凉爽",
+      "立功",
+      "理智"
+     ],
+     "answer": "炼",
+     "hint": "Đáp án: 炼 = luyện"
+    }
+   ]
+  },
+  {
+   "id": "e_0777_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “帘子”",
+     "hanzi": "帘子",
+     "pinyin": "lián zi",
+     "speech": "帘子",
+     "options": [
+      "rèm",
+      "nghĩa đen: nắm tay nhau",
+      "trang phục lễ nghi",
+      "quá trình"
+     ],
+     "answer": "rèm",
+     "hint": "帘子 — lián zi — rèm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “廉价”",
+     "hanzi": "廉价",
+     "pinyin": "lián jià",
+     "speech": "廉价",
+     "options": [
+      "giá rẻ",
+      "giải đấu liên đoàn",
+      "trang phục lễ nghi",
+      "quá trình"
+     ],
+     "answer": "giá rẻ",
+     "hint": "廉价 — lián jià — giá rẻ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “礼仪”",
+     "hanzi": "礼仪",
+     "pinyin": "lǐ yí",
+     "speech": "礼仪",
+     "options": [
+      "phép tắc",
+      "nghĩa đen: nắm tay nhau",
+      "trang phục lễ nghi",
+      "nhiều thế hệ liên tiếp"
+     ],
+     "answer": "phép tắc",
+     "hint": "礼仪 — lǐ yí — phép tắc"
+    }
+   ]
+  },
+  {
+   "id": "e_0777_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “蓝图”",
+     "hanzi": "蓝图",
+     "pinyin": "lán tú",
+     "speech": "蓝图",
+     "options": [
+      "bản thiết kế",
+      "ngay trong đêm",
+      "cách gọi lịch sự cho ông hoặc bà lớn tuổi",
+      "phép tắc"
+     ],
+     "answer": "bản thiết kế",
+     "hint": "蓝图 — lán tú — bản thiết kế"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “联盟”",
+     "hanzi": "联盟",
+     "pinyin": "lián méng",
+     "speech": "联盟",
+     "options": [
+      "liên minh",
+      "cùng với",
+      "(về người, dân số hoặc vật liệu) lão hóa",
+      "hội trường"
+     ],
+     "answer": "liên minh",
+     "hint": "联盟 — lián méng — liên minh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “连连”",
+     "hanzi": "连连",
+     "pinyin": "lián lián",
+     "speech": "连连",
+     "options": [
+      "liên tục",
+      "thành viên hội đồng",
+      "lưỡng cư",
+      "(về người, dân số hoặc vật liệu) lão hóa"
+     ],
+     "answer": "liên tục",
+     "hint": "连连 — lián lián — liên tục"
+    }
+   ]
+  },
+  {
+   "id": "e_0777_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "狼狈",
+     "pinyin": "láng bèi",
+     "speech": "狼狈",
+     "options": [
+      "trong tình huống khó khăn",
+      "chắc chắn",
+      "khả năng kém hơn mong muốn (thành ngữ)",
+      "hội trường"
+     ],
+     "answer": "trong tình huống khó khăn",
+     "hint": "狼狈 — láng bèi — trong tình huống khó khăn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "牢固",
+     "pinyin": "láo gù",
+     "speech": "牢固",
+     "options": [
+      "chắc chắn",
+      "dịch vụ (công việc làm để kiếm tiền)",
+      "khả năng kém hơn mong muốn (thành ngữ)",
+      "hội trường"
+     ],
+     "answer": "chắc chắn",
+     "hint": "牢固 — láo gù — chắc chắn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "老伴儿",
+     "pinyin": "lǎo bàn r",
+     "speech": "老伴儿",
+     "options": [
+      "biến thể er hoá của 老伴",
+      "dịch vụ (công việc làm để kiếm tiền)",
+      "khả năng kém hơn mong muốn (thành ngữ)",
+      "hội trường"
+     ],
+     "answer": "biến thể er hoá của 老伴",
+     "hint": "老伴儿 — lǎo bàn r — biến thể er hoá của 老伴"
+    }
+   ]
+  },
+  {
+   "id": "e_0777_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "离奇",
+     "pinyin": "lí qí",
+     "speech": "离奇",
+     "options": [
+      "kỳ lạ",
+      "liêm khiết",
+      "quà tặng",
+      "điểm nổi bật"
+     ],
+     "answer": "kỳ lạ",
+     "hint": "离奇 — lí qí — kỳ lạ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "两口子",
+     "pinyin": "liǎng kǒu zi",
+     "speech": "两口子",
+     "options": [
+      "vợ chồng",
+      "giá rẻ",
+      "nghi thức",
+      "điểm nổi bật"
+     ],
+     "answer": "vợ chồng",
+     "hint": "两口子 — liǎng kǒu zi — vợ chồng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "唠叨",
+     "pinyin": "láo dao",
+     "speech": "唠叨",
+     "options": [
+      "lải nhải",
+      "liêm khiết",
+      "quà tặng",
+      "điểm nổi bật"
+     ],
+     "answer": "lải nhải",
+     "hint": "唠叨 — láo dao — lải nhải"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Nghe thoại phim (audio) + transcript. CHỈ dùng các từ trong danh sách được phép: 来回(lái huí)、来历(lái lì)、来龙去脉(lái lóng qù mài)、来年(lái nián)、栏杆(lán gān)、栏目(lán mù)、蓝图(lán tú)、揽(lǎn)、缆车(lǎn chē)、懒得(lǎn dé)、懒惰(lǎn duò)、滥用(làn yòng)、狼狈(láng bèi)、朗诵(lǎng sòng)、捞(lāo)、劳驾(láo jià)、劳累(láo lèi)、劳务(láo wù)、牢固(láo gù)、牢记(láo jì)、牢牢(láo láo)、牢骚(láo sāo)、唠叨(láo dao)、老伴儿(lǎo bàn r)、老大(lǎo dà)、老化(lǎo huà)、老人家(lǎo rén jiā)、老乡(lǎo xiāng)、老字号(lǎo zì hào)、涝(lào)、乐意(lè yì)、乐园(lè yuán)、勒(lè)、累赘(léi zhui)、雷达(léi dá)、雷同(léi tóng)、累积(lěi jī)、累计(lěi jì)、棱角(léng jiǎo)、冷淡(lěng dàn)、冷冻(lěng dòng)、冷酷(lěng kù)、冷落(lěng luò)、冷门(lěng mén)、冷漠(lěng mò)、冷气(lěng qì)、冷却(lěng què)、冷战(Lěng zhàn)、离谱儿(lí pǔr)、离奇(lí qí)、黎明(lí míng)、礼服(lǐ fú)、礼节(lǐ jié)、礼品(lǐ pǐn)、礼尚往来(lǐ shàng wǎng lái)、礼堂(lǐ táng)、礼仪(lǐ yí)、里程碑(lǐ chéng bēi)、理睬(lǐ cǎi)、理会(lǐ huì)、理事(lǐ shì)、理所当然(lǐ suǒ dāng rán)、理直气壮(lǐ zhí qì zhuàng)、理智(lǐ zhì)、鲤鱼(lǐyú)、力不从心(lì bù cóng xīn)、力求(lì qiú)、力所能及(lì suǒ néng jí)、力争(lì zhēng)、历程(lì chéng)、历代(lì dài)、历届(lì jiè)、历来(lì lái)、历时(lì shí)、立法(lì fǎ)、立方(lì fāng)、立方米(lì fāng mǐ)、立功(lì gōng)、立交桥(lì jiāo qiáo)、立体(lì tǐ)、立足(lì zú)、励志(lì zhì)、利弊(lì bì)、利害(lì hài)、利率(lì lǜ)、利索(lì suo)、莅临(lì lín)、连贯(liáng u àn)、连连(lián lián)、连绵(lián mián)、连年(lián nián)、连任(lián rèn)、连锁(lián suǒ)、连同(lián tóng)、连夜(lián yè)、怜惜(lián xī)、帘子(lián zi)、莲子(lián zǐ)、联欢(lián huān)、联络(lián luò)、联盟(lián méng)、联赛(lián sài)、联手(lián shǒu)、廉价(lián jià)、廉洁(lián jié)、廉正(lián zhèng)、脸颊(liǎn jiá)、炼(liàn)、恋恋不舍(liàn liàn bù shě)、良(liáng)、良心(liáng xīn)、良性(liáng xìng)、凉爽(liáng shuǎng)、两口子(liǎng kǒu zi)、两栖(liǎng qī)、两手(liǎng shǒu)、两下子(liǎng xià zi)、亮点(liàng diǎn)、亮丽(liàng lì)、亮相(liàng xiàng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "来回",
+   "pinyin": "lái huí"
+  },
+  {
+   "hanzi": "来历",
+   "pinyin": "lái lì"
+  },
+  {
+   "hanzi": "来龙去脉",
+   "pinyin": "lái lóng qù mài"
+  },
+  {
+   "hanzi": "来年",
+   "pinyin": "lái nián"
+  },
+  {
+   "hanzi": "栏杆",
+   "pinyin": "lán gān"
+  },
+  {
+   "hanzi": "栏目",
+   "pinyin": "lán mù"
+  },
+  {
+   "hanzi": "蓝图",
+   "pinyin": "lán tú"
+  },
+  {
+   "hanzi": "揽",
+   "pinyin": "lǎn"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Nghe thoại phim (audio) + transcript.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 72 từ của 5 ngày trước (ngày 772, 773, 774, 775, 776). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "帘子",
+     "pinyin": "lián zi",
+     "vietnamese": "rèm",
+     "note": "Hán-Việt: liêm tử"
+    },
+    {
+     "hanzi": "立法",
+     "pinyin": "lì fǎ",
+     "vietnamese": "ban hành luật",
+     "note": "Hán-Việt: lập pháp"
+    },
+    {
+     "hanzi": "莅临",
+     "pinyin": "lì lín",
+     "vietnamese": "đến (đặc biệt là người quan trọng)",
+     "note": "Hán-Việt: lị lâm"
+    },
+    {
+     "hanzi": "力求",
+     "pinyin": "lì qiú",
+     "vietnamese": "nỗ lực hết mình",
+     "note": "Hán-Việt: lực cầu"
+    },
+    {
+     "hanzi": "鲤鱼",
+     "pinyin": "lǐyú",
+     "vietnamese": "cá chép",
+     "note": "Hán-Việt: lý ngư"
+    },
+    {
+     "hanzi": "里程碑",
+     "pinyin": "lǐ chéng bēi",
+     "vietnamese": "cột mốc",
+     "note": "Hán-Việt: lý trình bi"
+    },
+    {
+     "hanzi": "立功",
+     "pinyin": "lì gōng",
+     "vietnamese": "đóng góp xứng đáng",
+     "note": "Hán-Việt: lập công"
+    },
+    {
+     "hanzi": "连绵",
+     "pinyin": "lián mián",
+     "vietnamese": "liên tục",
+     "note": "Hán-Việt: liên miên"
+    },
+    {
+     "hanzi": "联手",
+     "pinyin": "lián shǒu",
+     "vietnamese": "nghĩa đen: nắm tay nhau",
+     "note": "Hán-Việt: liên thủ"
+    },
+    {
+     "hanzi": "连夜",
+     "pinyin": "lián yè",
+     "vietnamese": "ngay trong đêm",
+     "note": "Hán-Việt: liên dạ"
+    },
+    {
+     "hanzi": "力不从心",
+     "pinyin": "lì bù cóng xīn",
+     "vietnamese": "khả năng kém hơn mong muốn (thành ngữ)",
+     "note": "Hán-Việt: lực bất tòng tâm"
+    },
+    {
+     "hanzi": "利害",
+     "pinyin": "lì hài",
+     "vietnamese": "ưu và nhược điểm",
+     "note": "Hán-Việt: lợi hại"
+    },
+    {
+     "hanzi": "连年",
+     "pinyin": "lián nián",
+     "vietnamese": "nhiều năm liên tiếp",
+     "note": "Hán-Việt: liên niên"
+    },
+    {
+     "hanzi": "连贯",
+     "pinyin": "liáng u àn",
+     "vietnamese": "kết nối (các yếu tố khác biệt)",
+     "note": "Hán-Việt: liên quán"
+    },
+    {
+     "hanzi": "良",
+     "pinyin": "liáng",
+     "vietnamese": "tốt",
+     "note": "Hán-Việt: lương",
+     "example": {
+      "hanzi": "用心良苦，一片真情",
+      "pinyin": "Yòngxīn liángkǔ, yí piàn zhēnqíng",
+      "vietnamese": "Tận tâm thật sự, một mảnh tình chân thành"
+     }
+    },
+    {
+     "hanzi": "礼服",
+     "pinyin": "lǐ fú",
+     "vietnamese": "trang phục lễ nghi",
+     "note": "Hán-Việt: lễ phục"
+    },
+    {
+     "hanzi": "离谱儿",
+     "pinyin": "lí pǔr",
+     "vietnamese": "không phù hợp",
+     "note": "Hán-Việt: ly phổ nhân"
+    },
+    {
+     "hanzi": "怜惜",
+     "pinyin": "lián xī",
+     "vietnamese": "thương xót",
+     "note": "Hán-Việt: liên tích"
+    },
+    {
+     "hanzi": "凉爽",
+     "pinyin": "liáng shuǎng",
+     "vietnamese": "mát mẻ và sảng khoái",
+     "note": "Hán-Việt: lương sảng"
+    },
+    {
+     "hanzi": "亮点",
+     "pinyin": "liàng diǎn",
+     "vietnamese": "điểm nổi bật",
+     "note": "Hán-Việt: lượng điểm"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “里程碑” theo âm Hán-Việt “lý” rồi gắn nghĩa “cột mốc” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 里程碑 (lǐ chéng bēi) = cột mốc [Hán-Việt: lý]\n• 离谱儿 (lí pǔr) = không phù hợp [Hán-Việt: ly]\n• 鲤鱼 (lǐyú) = cá chép [Hán-Việt: lý]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 介词 — 因为1\n2. 连词 — 跟2\n3. 连词 — 但、但是、那、虽然、还是2、因为2、所以\n4. 助词 — 得、地\n5. 助词 — 过 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Giấc ngủ & mệt mỏi",
+   "sentences": [
+    {
+     "hanzi": "我不喜欢睡觉。",
+     "pinyin": "Wǒ bù xǐhuan shuìjiào",
+     "vietnamese": "Tôi không thích ngủ."
+    },
+    {
+     "hanzi": "你们不喜欢失眠。",
+     "pinyin": "Nǐmen bù xǐhuan shīmián",
+     "vietnamese": "Các bạn không thích mất ngủ."
+    },
+    {
+     "hanzi": "他不喜欢早睡早起。",
+     "pinyin": "Tā bù xǐhuan zǎo shuì zǎo qǐ",
+     "vietnamese": "Anh ấy không thích ngủ sớm dậy sớm."
+    },
+    {
+     "hanzi": "咱们不喜欢午休。",
+     "pinyin": "Zánmen bù xǐhuan wǔxiū",
+     "vietnamese": "Chúng mình không thích ngủ trưa."
+    },
+    {
+     "hanzi": "我们不喜欢做梦。",
+     "pinyin": "Wǒmen bù xǐhuan zuò mèng",
+     "vietnamese": "Chúng tôi không thích mơ."
+    },
+    {
+     "hanzi": "你不喜欢熬夜。",
+     "pinyin": "Nǐ bù xǐhuan áoyè",
+     "vietnamese": "Bạn không thích thức khuya."
+    },
+    {
+     "hanzi": "她不喜欢放松休息。",
+     "pinyin": "Tā bù xǐhuan fàngsōng xiūxi",
+     "vietnamese": "Chị ấy không thích thư giãn nghỉ ngơi."
+    },
+    {
+     "hanzi": "她经常睡觉。",
+     "pinyin": "Tā jīngcháng shuìjiào",
+     "vietnamese": "Chị ấy thường ngủ."
+    },
+    {
+     "hanzi": "我经常失眠。",
+     "pinyin": "Wǒ jīngcháng shīmián",
+     "vietnamese": "Tôi thường mất ngủ."
+    },
+    {
+     "hanzi": "你们经常早睡早起。",
+     "pinyin": "Nǐmen jīngcháng zǎo shuì zǎo qǐ",
+     "vietnamese": "Các bạn thường ngủ sớm dậy sớm."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "我会在这里等你",
+     "pinyin": "Wǒ huì zài zhèlǐ děng nǐ",
+     "vietnamese": "Tôi sẽ ở đây đợi em"
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "直到你回来",
+     "pinyin": "Zhídào nǐ huílái",
+     "vietnamese": "Cho đến khi em trở về"
+    },
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "最美的不是下雨天",
+     "pinyin": "Zuì měi de bú shì xiàyǔ tiān",
+     "vietnamese": "Điều đẹp nhất không phải là ngày mưa"
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "回想起那画面",
+     "pinyin": "Huíxiǎng qǐ nà huàmiàn",
+     "vietnamese": "Nhớ lại cảnh tượng ấy"
+    },
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "你微笑的脸",
+     "pinyin": "Nǐ wēixiào de liǎn",
+     "vietnamese": "Gương mặt mỉm cười của em"
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "不能说的秘密",
+     "pinyin": "Bù néng shuō de mìmì",
+     "vietnamese": "Bí mật không thể nói ra"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 离奇 (lí qí) — kỳ lạ 离 = ly \"rời khỏi\" + 奇 = kì \"số lẻ\" Âm Hán-Việt ghép: ly kì — gợi nhớ rất gần nghĩa thật. 2. 黎明 (lí míng) — bình minh 黎 = lê \"bình minh\" + 明 = minh \"làm rõ\" Âm Hán-Việt ghép: lê minh — gợi nhớ rất gần nghĩa thật. 3. 礼服 (lǐ fú) — trang phục lễ nghi 礼 = lễ \"quà\" + 服 = phục \"quần áo\" Âm Hán-Việt ghép: lễ phục — gợi nhớ rất gần nghĩa thật. 4. 礼节 (lǐ jié) — nghi thức 礼 = lễ \"quà\" + 节 = tiết \"khớp\" Âm Hán-Việt ghép: lễ tiết — gợi nhớ rất gần nghĩa thật. 5. 礼品 (lǐ pǐn) — quà tặng 礼 = lễ \"quà\" + 品 = phẩm \"hàng hóa\" Âm Hán-Việt ghép: lễ phẩm — gợi nhớ rất gần nghĩa thật. 6. 礼堂 (lǐ táng) — hội trường 礼 = lễ \"quà\" + 堂 = đường \"sảnh\" Âm Hán-Việt ghép: lễ đường — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) 奇 (số lẻ) · 代 (thay thế) · 任 (bổ nhiệm) · 价 (giá trị) 2. Bộ 口 — Miệng / Khẩu 品 (hàng hóa) · 同 (giống) · 怜 (thương hại) · 口 (miệng) 3. Bộ 木 — Cây cối / Gỗ 来 (Đến) · 智 (nhanh trí) · 桥 (cầu) · 志 (khát vọng) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 2. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. 3. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"良\"?",
+     "options": [
+      "ưu và nhược điểm",
+      "trong phạm vi có thể của mình (thành ngữ)",
+      "nhiều năm liên tiếp",
+      "tốt"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: tốt."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"连贯\"?",
+     "options": [
+      "kết nối (các yếu tố khác biệt)",
+      "ban hành luật",
+      "giá rẻ",
+      "cột mốc"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: kết nối (các yếu tố khác biệt)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"连绵\"?",
+     "options": [
+      "luyện",
+      "liên tục",
+      "hội trường",
+      "cột mốc"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: liên tục."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"连年\"?",
+     "options": [
+      "sáng và đẹp",
+      "tiếp tục giữ chức (chính trị)",
+      "nhiều năm liên tiếp",
+      "để ý"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: nhiều năm liên tiếp."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"力不从心\"?",
+     "options": [
+      "liáng",
+      "lí pǔr",
+      "lì bù cóng xīn",
+      "liàn"
+     ],
+     "answer": 2,
+     "explain": "力不从心 = lì bù cóng xīn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"怜惜\"?",
+     "options": [
+      "lì suo",
+      "lì fǎ",
+      "lián zhèng",
+      "lián xī"
+     ],
+     "answer": 3,
+     "explain": "怜惜 = lián xī."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"连夜\"?",
+     "options": [
+      "lì suo",
+      "lián yè",
+      "liǎng kǒu zi",
+      "liàng xiàng"
+     ],
+     "answer": 1,
+     "explain": "连夜 = lián yè."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 北京的秋天一般地说气候比较＿＿。",
+     "options": [
+      "理睬",
+      "凉爽",
+      "礼堂",
+      "礼仪"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 北京的秋天一般地说气候比较凉爽。 (běi jīng de qiū tiān yì bān dì shuō qì hòu bǐ jiào liáng shuǎng 。) — Mùa thu của Bắc Kinh nói chung khí hậu tương đối mát mẻ dễ chịu. · \"凉爽\" = mát mẻ và sảng khoái."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"穴\" (Huyệt), tổng 8 nét, âm Hán-Việt \"liêm\", pinyin bắt đầu \"l\" — là chữ gì?",
+     "answer": "帘 (lián) —",
+     "explain": "Bộ 穴 (Huyệt) gợi nghĩa, 8 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: đóng góp xứng đáng",
+     "answer": "立功",
+     "explain": "Đáp án: 立功 (lì gōng) = đóng góp xứng đáng."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 两下子 / ，我佩服他！ / 小张一会儿就把电视机修理好了，他有",
+     "answer": "小张一会儿就把电视机修理好了，他有两下子，我佩服他！",
+     "explain": "Câu đúng: 小张一会儿就把电视机修理好了，他有两下子，我佩服他！ (xiǎo zhāng yī huì er jiù bǎ diàn shì jī xiū lǐ hǎo le ， tā yǒu liǎng xià zi ， wǒ pèi fú tā ！) — Tiểu Trương một lúc đã sửa xong cái tivi, anh ấy có thực lực, tôi khâm phục anh ấy!"
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 772, 773, 774, 775, 776. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 772, 773, 774, 775, 776.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 777: ôn 5 ngày trước, 20 từ mẫu. 5 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   6,
+   "7-9"
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

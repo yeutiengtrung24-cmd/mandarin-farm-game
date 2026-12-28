@@ -1,0 +1,1310 @@
+{
+ "meta": {
+  "day_id": 999,
+  "day_code": "0999",
+  "theme": "Phỏng vấn dài & hội thoại nhiều người — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 12 từ mới; nắm: 打断 / 接话",
+  "week_topic": "Phỏng vấn dài & hội thoại nhiều người",
+  "week_global": 134,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 34,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "摇晃",
+   "pinyin": "yáo huàng",
+   "hanViet": "diêu quáng",
+   "vietBoi": "yao huanc",
+   "vietnamese": "đung đưa",
+   "strokes": 23,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "摇晃",
+    "pinyin": "yáo huàng",
+    "vietnamese": "đung đưa"
+   }
+  },
+  {
+   "hanzi": "摇篮",
+   "pinyin": "yáo lán",
+   "hanViet": "diêu lam",
+   "vietBoi": "yao lan",
+   "vietnamese": "cái nôi",
+   "strokes": 29,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "摇篮",
+    "pinyin": "yáo lán",
+    "vietnamese": "cái nôi"
+   }
+  },
+  {
+   "hanzi": "摇摇欲坠",
+   "pinyin": "yáo yáo yù zhuì",
+   "hanViet": "diêu diêu dục trụy",
+   "vietBoi": "yao yao yu thrui",
+   "vietnamese": "lung lay",
+   "strokes": 44,
+   "tone": [
+    2,
+    2,
+    4,
+    4
+   ],
+   "pos": "Động từ",
+   "band": 7,
+   "example": {
+    "hanzi": "摇摇欲坠",
+    "pinyin": "yáo yáo yù zhuì",
+    "vietnamese": "lung lay"
+   }
+  },
+  {
+   "hanzi": "遥控",
+   "pinyin": "yáo kòng",
+   "hanViet": "diêu khống",
+   "vietBoi": "yao khonc",
+   "vietnamese": "quản lý hoạt động từ xa",
+   "strokes": 24,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "遥控",
+    "pinyin": "yáo kòng",
+    "vietnamese": "quản lý hoạt động từ xa"
+   }
+  },
+  {
+   "hanzi": "药材",
+   "pinyin": "yào cái",
+   "hanViet": "dược tài",
+   "vietBoi": "yao xai",
+   "vietnamese": "dược liệu",
+   "strokes": 16,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "药材",
+    "pinyin": "yào cái",
+    "vietnamese": "dược liệu"
+   }
+  },
+  {
+   "hanzi": "药方",
+   "pinyin": "yào fāng",
+   "hanViet": "dược phương",
+   "vietBoi": "yao fanc",
+   "vietnamese": "đơn thuốc",
+   "strokes": 13,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "药方",
+    "pinyin": "yào fāng",
+    "vietnamese": "đơn thuốc"
+   }
+  },
+  {
+   "hanzi": "要害",
+   "pinyin": "yào hài",
+   "hanViet": "yếu hại",
+   "vietBoi": "yao hải",
+   "vietnamese": "bộ phận quan trọng",
+   "strokes": 19,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "要害",
+    "pinyin": "yào hài",
+    "vietnamese": "bộ phận quan trọng"
+   }
+  },
+  {
+   "hanzi": "要好",
+   "pinyin": "yào hǎo",
+   "hanViet": "yếu hảo",
+   "vietBoi": "yao hảo",
+   "vietnamese": "có quan hệ tốt",
+   "strokes": 15,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "要好",
+    "pinyin": "yào hǎo",
+    "vietnamese": "có quan hệ tốt"
+   }
+  },
+  {
+   "hanzi": "要紧",
+   "pinyin": "yào jǐn",
+   "hanViet": "yếu khẩn",
+   "vietBoi": "yao chin",
+   "vietnamese": "quan trọng",
+   "strokes": 19,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "要紧",
+    "pinyin": "yào jǐn",
+    "vietnamese": "quan trọng"
+   }
+  },
+  {
+   "hanzi": "要领",
+   "pinyin": "yào lǐng",
+   "hanViet": "yếu lĩnh",
+   "vietBoi": "yao linc",
+   "vietnamese": "khía cạnh chính",
+   "strokes": 20,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "要领",
+    "pinyin": "yào lǐng",
+    "vietnamese": "khía cạnh chính"
+   }
+  },
+  {
+   "hanzi": "要命",
+   "pinyin": "yào mìng",
+   "hanViet": "yếu mệnh",
+   "vietBoi": "yao mính",
+   "vietnamese": "gây chết người",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "要命",
+    "pinyin": "yào mìng",
+    "vietnamese": "gây chết người"
+   }
+  },
+  {
+   "hanzi": "要强",
+   "pinyin": "yào qiáng",
+   "hanViet": "yếu cường",
+   "vietBoi": "yao xhianc",
+   "vietnamese": "háo thắng",
+   "strokes": 21,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "要强",
+    "pinyin": "yào qiáng",
+    "vietnamese": "háo thắng"
+   }
+  },
+  {
+   "hanzi": "耀眼",
+   "pinyin": "yào yǎn",
+   "hanViet": "diệu nhãn",
+   "vietBoi": "yao yan",
+   "vietnamese": "chói mắt",
+   "strokes": 31,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "耀眼",
+    "pinyin": "yào yǎn",
+    "vietnamese": "chói mắt"
+   }
+  },
+  {
+   "hanzi": "椰子",
+   "pinyin": "yē zi",
+   "hanViet": "gia tử",
+   "vietBoi": "ye chừ",
+   "vietnamese": "cây dừa",
+   "strokes": 15,
+   "tone": [
+    1,
+    5
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "椰子",
+    "pinyin": "yē zi",
+    "vietnamese": "cây dừa"
+   }
+  },
+  {
+   "hanzi": "野餐",
+   "pinyin": "yě cān",
+   "hanViet": "dã xan",
+   "vietBoi": "ye xan",
+   "vietnamese": "dã ngoại",
+   "strokes": 27,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "动、名",
+   "band": 7,
+   "example": {
+    "hanzi": "野餐",
+    "pinyin": "yě cān",
+    "vietnamese": "dã ngoại"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0999_1",
+   "title": "时间表示法 — 钟点表示法",
+   "rule": "Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+   "example": {
+    "hanzi": "我学了三年中文。",
+    "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+    "vietnamese": "Tôi học tiếng Trung ba năm."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "打断 / 接话"
+ ],
+ "exercises": [
+  {
+   "id": "e_0999_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “要好”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "options": [
+      "có quan hệ tốt",
+      "che giấu",
+      "mẫu",
+      "trình diễn"
+     ],
+     "answer": "có quan hệ tốt",
+     "hint": "“要好” = có quan hệ tốt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “野餐”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "options": [
+      "dã ngoại",
+      "che giấu",
+      "mẫu",
+      "trình diễn"
+     ],
+     "answer": "dã ngoại",
+     "hint": "“野餐” = dã ngoại"
+    }
+   ]
+  },
+  {
+   "id": "e_0999_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。",
+     "options": [
+      "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+      "nhanh và mạnh",
+      "nghĩa đen: quạ và chim sẻ đều không kêu",
+      "nghiêm ngặt"
+     ],
+     "answer": "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "今天下雪了，外面的世界白茫茫的一片。",
+     "options": [
+      "Hôm nay tuyết rơi rồi, khung cảnh bên ngoài một màu trắng xóa ngút ngàn.",
+      "nhanh và mạnh",
+      "nghĩa đen: quạ và chim sẻ đều không kêu",
+      "nghiêm ngặt"
+     ],
+     "answer": "Hôm nay tuyết rơi rồi, khung cảnh bên ngoài một màu trắng xóa ngút ngàn.",
+     "hint": "今天下雪了，外面的世界白茫茫的一片。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+      "nhanh và mạnh",
+      "nghĩa đen: quạ và chim sẻ đều không kêu",
+      "nghiêm ngặt"
+     ],
+     "answer": "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+     "hint": "服务员，买单！请问可以微信或者支付宝支付吗？"
+    }
+   ]
+  },
+  {
+   "id": "e_0999_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.”",
+     "options": [
+      "明天晚上我要去电影院看新上映的电影。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "今天下雪了，外面的世界白茫茫的一片。"
+     ],
+     "answer": "明天晚上我要去电影院看新上映的电影。",
+     "hint": "明天晚上我要去电影院看新上映的电影。 — Míngtiān wǎnshang wǒ yào qù diànyǐngyuàn kàn xīn shàngyìng de diànyǐng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?”",
+     "options": [
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "明天晚上我要去电影院看新上映的电影。",
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "今天下雪了，外面的世界白茫茫的一片。"
+     ],
+     "answer": "服务员，买单！请问可以微信或者支付宝支付吗？",
+     "hint": "服务员，买单！请问可以微信或者支付宝支付吗？ — Fúwùyuán, mǎidān! Qǐngwèn kěyǐ Wēixìn huòzhě Zhīfùbǎo zhīfù ma?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Hôm nay tuyết rơi rồi, khung cảnh bên ngoài một màu trắng xóa ngút ngàn.”",
+     "options": [
+      "今天下雪了，外面的世界白茫茫的一片。",
+      "明天晚上我要去电影院看新上映的电影。",
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？"
+     ],
+     "answer": "今天下雪了，外面的世界白茫茫的一片。",
+     "hint": "今天下雪了，外面的世界白茫茫的一片。 — Jīntiān xià xuě le, wàimiàn de shìjiè bái mángmáng de yí piàn."
+    }
+   ]
+  },
+  {
+   "id": "e_0999_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “遥控”",
+     "hanzi": "遥控",
+     "pinyin": "yáo kòng",
+     "speech": "遥控",
+     "options": [
+      "quản lý hoạt động từ xa",
+      "bộ phận quan trọng",
+      "duy trì sức khỏe",
+      "cây dương"
+     ],
+     "answer": "quản lý hoạt động từ xa",
+     "hint": "遥控 — yáo kòng — quản lý hoạt động từ xa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “药方”",
+     "hanzi": "药方",
+     "pinyin": "yào fāng",
+     "speech": "药方",
+     "options": [
+      "đơn thuốc",
+      "bộ phận quan trọng",
+      "duy trì sức khỏe",
+      "cây dương"
+     ],
+     "answer": "đơn thuốc",
+     "hint": "药方 — yào fāng — đơn thuốc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “摇晃”",
+     "hanzi": "摇晃",
+     "pinyin": "yáo huàng",
+     "speech": "摇晃",
+     "options": [
+      "đung đưa",
+      "bộ phận quan trọng",
+      "duy trì sức khỏe",
+      "cây dương"
+     ],
+     "answer": "đung đưa",
+     "hint": "摇晃 — yáo huàng — đung đưa"
+    }
+   ]
+  },
+  {
+   "id": "e_0999_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “摇晃”",
+     "hanzi": "摇晃",
+     "pinyin": "yáo huàng",
+     "speech": "摇晃",
+     "options": [
+      "đung đưa",
+      "đi vòng quanh",
+      "che giấu",
+      "quái vật"
+     ],
+     "answer": "đung đưa",
+     "hint": "摇晃 — yáo huàng — đung đưa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “要命”",
+     "hanzi": "要命",
+     "pinyin": "yào mìng",
+     "speech": "要命",
+     "options": [
+      "gây chết người",
+      "đi vòng quanh",
+      "che giấu",
+      "quái vật"
+     ],
+     "answer": "gây chết người",
+     "hint": "要命 — yào mìng — gây chết người"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “药材”",
+     "hanzi": "药材",
+     "pinyin": "yào cái",
+     "speech": "药材",
+     "options": [
+      "dược liệu",
+      "đi vòng quanh",
+      "che giấu",
+      "quái vật"
+     ],
+     "answer": "dược liệu",
+     "hint": "药材 — yào cái — dược liệu"
+    }
+   ]
+  },
+  {
+   "id": "e_0999_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “药材”",
+     "hanzi": "药材",
+     "pinyin": "yào cái",
+     "speech": "药材",
+     "options": [
+      "dược liệu",
+      "kiểm tra và chấp nhận",
+      "tùy chọn",
+      "phát sinh"
+     ],
+     "answer": "dược liệu",
+     "hint": "药材 — yào cái — dược liệu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “遥控”",
+     "hanzi": "遥控",
+     "pinyin": "yáo kòng",
+     "speech": "遥控",
+     "options": [
+      "quản lý hoạt động từ xa",
+      "kiểm tra và chấp nhận",
+      "tùy chọn",
+      "phát sinh"
+     ],
+     "answer": "quản lý hoạt động từ xa",
+     "hint": "遥控 — yáo kòng — quản lý hoạt động từ xa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “要命”",
+     "hanzi": "要命",
+     "pinyin": "yào mìng",
+     "speech": "要命",
+     "options": [
+      "gây chết người",
+      "kiểm tra và chấp nhận",
+      "tùy chọn",
+      "phát sinh"
+     ],
+     "answer": "gây chết người",
+     "hint": "要命 — yào mìng — gây chết người"
+    }
+   ]
+  },
+  {
+   "id": "e_0999_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "耀眼",
+     "pinyin": "yào yǎn",
+     "speech": "耀眼",
+     "options": [
+      "chói mắt",
+      "tầm nhìn",
+      "quái vật",
+      "nuôi trồng"
+     ],
+     "answer": "chói mắt",
+     "hint": "耀眼 — yào yǎn — chói mắt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "要紧",
+     "pinyin": "yào jǐn",
+     "speech": "要紧",
+     "options": [
+      "quan trọng",
+      "tầm nhìn",
+      "quái vật",
+      "nuôi trồng"
+     ],
+     "answer": "quan trọng",
+     "hint": "要紧 — yào jǐn — quan trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "摇晃",
+     "pinyin": "yáo huàng",
+     "speech": "摇晃",
+     "options": [
+      "đung đưa",
+      "tầm nhìn",
+      "quái vật",
+      "nuôi trồng"
+     ],
+     "answer": "đung đưa",
+     "hint": "摇晃 — yáo huàng — đung đưa"
+    }
+   ]
+  },
+  {
+   "id": "e_0999_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "要紧",
+     "pinyin": "yào jǐn",
+     "speech": "要紧",
+     "options": [
+      "quan trọng",
+      "trình diễn",
+      "mạch máu",
+      "hun khói"
+     ],
+     "answer": "quan trọng",
+     "hint": "要紧 — yào jǐn — quan trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "耀眼",
+     "pinyin": "yào yǎn",
+     "speech": "耀眼",
+     "options": [
+      "chói mắt",
+      "trình diễn",
+      "mạch máu",
+      "hun khói"
+     ],
+     "answer": "chói mắt",
+     "hint": "耀眼 — yào yǎn — chói mắt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "要命",
+     "pinyin": "yào mìng",
+     "speech": "要命",
+     "options": [
+      "gây chết người",
+      "trình diễn",
+      "mạch máu",
+      "hun khói"
+     ],
+     "answer": "gây chết người",
+     "hint": "要命 — yào mìng — gây chết người"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Phỏng vấn dài & hội thoại nhiều người. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 旋律(xuán lǜ)、旋涡(xuán wō)、选举(xuǎn jǔ)、选民(xuǎn mín)、选项(xuǎn xiàng)、选用(xuǎn yòng)、炫耀(xuàn yào)、削减(xuē jiǎn)、削弱(xuē ruò)、靴子(xuē zi)、穴位(xué wèi)、学识(xué shí)、学士(xué shì)、学说(xué shuō)、学业(xué yè)、学子(xué zǐ)、雪山(xuě shān)、雪上加霜(xuě shàng jiā shuāng)、血脉(xuè mài)、血缘(xuè yuán)、勋章(xūn zhāng)、熏(xūn)、熏陶(xūn táo)、旬(xún)、寻(xún)、寻常(xún cháng)、寻觅(xún mì)、巡回(xún huí)、巡逻(xún luó)、巡视(xún shì)、循序渐进(xún xù jiàn jìn)、训(xùn)、迅猛(xùn měng)、驯(xùn)、逊色(xùn sè)、丫头(yā tou)、压倒(yā dǎo)、压迫(yā pò)、压抑(yā yì)、压榨(yā zhà)、压制(yā zhì)、押(yā)、鸦雀无声(yā què wú shēng)、芽(yá)、哑(yā)、咽喉(yān hóu)、烟囱(yān cōng)、烟花(yān huā)、烟火(yān huǒ)、延(Yán)、延缓(yán huǎn)、延误(yán wu)、严谨(yán jǐn)、严峻(yán jùn)、严密(yán mì)、言辞(yán cí)、言论(yán lùn)、言行(yán xíng)、岩石(yán shí)、沿岸(yán àn)、沿途(yán tú)、沿线(yán xiàn)、沿用(yán yòng)、衍生(yǎn shēng)、掩盖(yǎn gài)、掩护(yǎn hù)、掩饰(yǎn shì)、眼红(yǎn hóng)、眼界(yǎn jiè)、眼色(yǎn sè)、眼神(yǎn shén)、眼下(yǎn xià)、演变(yǎn biàn)、演化(yǎn huà)、演技(yǎn jì)、演练(yǎn liàn)、演示(yǎn shì)、演说(yǎn shuō)、演习(yǎn xí)、演绎(yǎn yì)、厌烦(yàn fán)、厌倦(yàn juàn)、厌恶(yàn wù)、咽(yān)、艳丽(yàn lì)、验(yàn)、验收(yàn shōu)、燕子(yàn zi)、秧歌(yāng ge)、扬(Yáng)、阳历(yáng lì)、阳性(yáng xìng)、杨树(yáng shù)、洋溢(yáng yì)、仰望(yǎng wàng)、养活(yǎng huo)、养生(yǎng shēng)、养育(yǎng yù)、养殖(yǎng zhí)、样本(yàng běn)、样品(yàng pǐn)、妖怪(yāo guài)、邀(yāo)、窑(yáo)、摇摆(yáo bǎi)、摇晃(yáo huàng)、摇篮(yáo lán)、摇摇欲坠(yáo yáo yù zhuì)、遥控(yáo kòng)、药材(yào cái)、药方(yào fāng)、要害(yào hài)、要好(yào hǎo)、要紧(yào jǐn)、要领(yào lǐng)、要命(yào mìng)、要强(yào qiáng)、耀眼(yào yǎn)、椰子(yē zi)、野餐(yě cān). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "摇晃",
+   "pinyin": "yáo huàng"
+  },
+  {
+   "hanzi": "摇篮",
+   "pinyin": "yáo lán"
+  },
+  {
+   "hanzi": "摇摇欲坠",
+   "pinyin": "yáo yáo yù zhuì"
+  },
+  {
+   "hanzi": "遥控",
+   "pinyin": "yáo kòng"
+  },
+  {
+   "hanzi": "药材",
+   "pinyin": "yào cái"
+  },
+  {
+   "hanzi": "药方",
+   "pinyin": "yào fāng"
+  },
+  {
+   "hanzi": "要害",
+   "pinyin": "yào hài"
+  },
+  {
+   "hanzi": "要好",
+   "pinyin": "yào hǎo"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Phỏng vấn dài & hội thoại nhiều người. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Phỏng vấn dài & hội thoại nhiều người. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: 打断 / 接话 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 时间表示法 — 钟点表示法",
+   "body": "\"时间表示法 — 钟点表示法\" thuộc nhóm cách diễn đạt thời gian (时间表示法). Tiếng Trung diễn đạt thời gian rất trực quan: 点 chỉ giờ, 分 chỉ phút, 半 chỉ nửa, 刻 chỉ 15 phút. Thứ tự thời gian luôn là LỚN → NHỎ: 年→月→日→点→分, giống \"2025年3月5日下午3点\" — đọc từ năm xuống phút. Ngày trong tuần: 星期一 đến 星期日; lễ: 春节, 中秋节. Mẫu câu: Thời gian lớn → nhỏ: 年 → 月 → 日 → 点 → 分. Giải thích: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu. Ví dụ: 我学了三年中文。 (Wǒ xué le sān nián Zhōngwén.) — Tôi học tiếng Trung ba năm. ⚠️ Lỗi kinh điển: đọc thời gian sai thứ tự — phải lớn → nhỏ (3月5日 chứ không 5日3月). Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我学了三年中文。",
+     "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+     "vietnamese": "Tôi học tiếng Trung ba năm.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 水调歌头 (Trích đoạn Tống Từ — Chúc đoàn viên) (《水调歌头·明月几时有》 — Tô Thức (苏轼)):\n人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。\nRén yǒu bēi huān lí hé, yuè yǒu yīn qíng yuán quē, cǐ shì gǔ nán quán. Dàn yuàn rén chángjiǔ, qiānlǐ gòng chánjuān.\nNgười có lúc buồn vui ly hợp, trăng có khi mờ tỏ tròn khuyết, chuyện ấy xưa nay khó vẹn toàn. Chỉ mong người mãi bình an trường cửu, cách ngàn dặm vẫn chung ánh trăng ngà. Thành ngữ hôm nay — 三缄其口 (sān jiān qí kǒu): (thành ngữ) không muốn nói về nó Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "摇晃",
+     "pinyin": "yáo huàng",
+     "vietnamese": "đung đưa",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: diêu quáng · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 23 nét · thanh 2,4 · tần suất #13559"
+    },
+    {
+     "hanzi": "摇篮",
+     "pinyin": "yáo lán",
+     "vietnamese": "cái nôi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: diêu lam · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 29 nét · thanh 2,2 · tần suất #14968"
+    },
+    {
+     "hanzi": "摇摇欲坠",
+     "pinyin": "yáo yáo yù zhuì",
+     "vietnamese": "lung lay",
+     "note": "Hán-Việt: diêu diêu dục trụy · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 44 nét · thanh 2,2,4,4 · tần suất #26421"
+    },
+    {
+     "hanzi": "遥控",
+     "pinyin": "yáo kòng",
+     "vietnamese": "quản lý hoạt động từ xa",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: diêu khống · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 24 nét · thanh 2,4 · tần suất #11466"
+    },
+    {
+     "hanzi": "药材",
+     "pinyin": "yào cái",
+     "vietnamese": "dược liệu",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: dược tài · bộ 艹 · bộ 艹 \"Cỏ cây / Thảo mộc\" — Chỉ các loài hoa, lá trà, rau củ quả, dược liệu thảo mộc. · 16 nét · thanh 4,2 · tần suất #29493"
+    },
+    {
+     "hanzi": "药方",
+     "pinyin": "yào fāng",
+     "vietnamese": "đơn thuốc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: dược phương · bộ 艹 · bộ 艹 \"Cỏ cây / Thảo mộc\" — Chỉ các loài hoa, lá trà, rau củ quả, dược liệu thảo mộc. · 13 nét · thanh 4,1 · tần suất #18652"
+    },
+    {
+     "hanzi": "要害",
+     "pinyin": "yào hài",
+     "vietnamese": "bộ phận quan trọng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: yếu hại · bộ 覀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 19 nét · thanh 4,4 · tần suất #12297"
+    },
+    {
+     "hanzi": "要好",
+     "pinyin": "yào hǎo",
+     "vietnamese": "có quan hệ tốt",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: yếu hảo · bộ 覀 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 15 nét · thanh 4,3 · tần suất #11824"
+    },
+    {
+     "hanzi": "要紧",
+     "pinyin": "yào jǐn",
+     "vietnamese": "quan trọng",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: yếu khẩn · bộ 覀 · 19 nét · thanh 4,3 · tần suất #10172"
+    },
+    {
+     "hanzi": "要领",
+     "pinyin": "yào lǐng",
+     "vietnamese": "khía cạnh chính",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: yếu lĩnh · bộ 覀 · bộ 页 \"Đầu người / Trang giấy\" — Chỉ phần đầu, khuôn mặt, cổ, suy nghĩ hoặc trang sách. · 20 nét · thanh 4,3 · tần suất #26676"
+    },
+    {
+     "hanzi": "要命",
+     "pinyin": "yào mìng",
+     "vietnamese": "gây chết người",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: yếu mệnh · bộ 覀 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 17 nét · thanh 4,4 · tần suất #7960"
+    },
+    {
+     "hanzi": "要强",
+     "pinyin": "yào qiáng",
+     "vietnamese": "háo thắng",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: yếu cường · bộ 覀 · 21 nét · thanh 4,2 · tần suất #25212"
+    },
+    {
+     "hanzi": "耀眼",
+     "pinyin": "yào yǎn",
+     "vietnamese": "chói mắt",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: diệu nhãn · bộ 羽 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 31 nét · thanh 4,3 · tần suất #9264"
+    },
+    {
+     "hanzi": "椰子",
+     "pinyin": "yē zi",
+     "vietnamese": "cây dừa",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: gia tử · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 15 nét · thanh 1,5 · tần suất #16865"
+    },
+    {
+     "hanzi": "野餐",
+     "pinyin": "yě cān",
+     "vietnamese": "dã ngoại",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: dã xan · bộ 里 · bộ 食 \"Thức ăn / Ăn uống\" — Chỉ đồ ăn, bữa cơm, no đói, mời ăn. · 27 nét · thanh 3,1 · tần suất #25267"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “摇摇欲坠” theo âm Hán-Việt “diêu” rồi gắn nghĩa “lung lay” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 摇摇欲坠 (yáo yáo yù zhuì) = lung lay [Hán-Việt: diêu]\n• 耀眼 (yào yǎn) = chói mắt [Hán-Việt: diệu]\n• 摇篮 (yáo lán) = cái nôi [Hán-Việt: diêu]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 要 (yếu)",
+   "seed": {
+    "hanzi": "要",
+    "pinyin": "yào",
+    "meaning": "(hình thức kết hợp) yêu cầu; ép buộc; muốn; cần",
+    "hanviet": "yếu",
+    "defEn": "necessary, essential; necessity",
+    "radical": "覀",
+    "strokes": 9,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "要命",
+     "pinyin": "yàomìng",
+     "vietnamese": "gây chết người"
+    },
+    {
+     "hanzi": "要紧",
+     "pinyin": "yàojǐn",
+     "vietnamese": "quan trọng"
+    },
+    {
+     "hanzi": "要好",
+     "pinyin": "yàohǎo",
+     "vietnamese": "có quan hệ tốt"
+    },
+    {
+     "hanzi": "要害",
+     "pinyin": "yàohài",
+     "vietnamese": "bộ phận quan trọng"
+    },
+    {
+     "hanzi": "要强",
+     "pinyin": "yàoqiáng",
+     "vietnamese": "háo thắng"
+    },
+    {
+     "hanzi": "要领",
+     "pinyin": "yàolǐng",
+     "vietnamese": "khía cạnh chính"
+    },
+    {
+     "hanzi": "不要",
+     "pinyin": "búyào",
+     "vietnamese": "đừng!"
+    },
+    {
+     "hanzi": "就要",
+     "pinyin": "jiù yào",
+     "vietnamese": "sẽ"
+    },
+    {
+     "hanzi": "快要",
+     "pinyin": "kuàiyào",
+     "vietnamese": "gần như sắp (làm gì đó)"
+    },
+    {
+     "hanzi": "还要",
+     "pinyin": "hái yào",
+     "vietnamese": "Còn muốn"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 摇篮 (yáo lán) — cái nôi 摇 = diêu \"lắc\" + 篮 = lam \"Chơi bóng rổ\" Âm Hán-Việt ghép: diêu lam — gợi nhớ rất gần nghĩa thật. 2. 遥控 (yáo kòng) — quản lý hoạt động từ xa 遥 = diêu \"điều khiển từ xa\" + 控 = khống \"kiểm soát\" Âm Hán-Việt ghép: diêu khống — gợi nhớ rất gần nghĩa thật. 3. 药材 (yào cái) — dược liệu 药 = dược \"Thuốc\" + 材 = tài \"liệu\" Âm Hán-Việt ghép: dược tài — gợi nhớ rất gần nghĩa thật. 4. 药方 (yào fāng) — đơn thuốc 药 = dược \"Thuốc\" + 方 = phương \"vuông\" Âm Hán-Việt ghép: dược phương — gợi nhớ rất gần nghĩa thật. 5. 要害 (yào hài) — bộ phận quan trọng 要 = yếu \"yêu cầu\" + 害 = hại \"gây hại cho\" Âm Hán-Việt ghép: yếu hại — gợi nhớ rất gần nghĩa thật. 6. 要好 (yào hǎo) — có quan hệ tốt 要 = yếu \"yêu cầu\" + 好 = hảo \"Tốt\" Âm Hán-Việt ghép: yếu hảo — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 扌 — Bàn tay (bên trái) 摇 (lắc) · 篮 (Chơi bóng rổ) · 控 (kiểm soát) 2. Bộ 食 — Thức ăn / Ăn uống 欲 (khao khát) · 餐 (bữa ăn) 3. Bộ 木 — Cây cối / Gỗ 材 (liệu) · 椰 (cây dừa) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 2. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. 3. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Giấc ngủ & mệt mỏi (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "我们经常熬夜。",
+     "pinyin": "Wǒmen jīngcháng áoyè",
+     "vietnamese": "Chúng tôi thường thức khuya."
+    },
+    {
+     "hanzi": "你感到疲倦吗？",
+     "pinyin": "Nǐ gǎndào píjuàn ma",
+     "vietnamese": "Bạn cảm thấy mệt không?"
+    },
+    {
+     "hanzi": "他们经常放松休息。",
+     "pinyin": "Tāmen jīngcháng fàngsōng xiūxi",
+     "vietnamese": "Họ thường thư giãn nghỉ ngơi."
+    },
+    {
+     "hanzi": "他们很少睡觉。",
+     "pinyin": "Tāmen hěn shǎo shuìjiào",
+     "vietnamese": "Họ ít khi ngủ."
+    },
+    {
+     "hanzi": "她很少失眠。",
+     "pinyin": "Tā hěn shǎo shīmián",
+     "vietnamese": "Chị ấy ít khi mất ngủ."
+    },
+    {
+     "hanzi": "我很少早睡早起。",
+     "pinyin": "Wǒ hěn shǎo zǎo shuì zǎo qǐ",
+     "vietnamese": "Tôi ít khi ngủ sớm dậy sớm."
+    },
+    {
+     "hanzi": "你们很少午休。",
+     "pinyin": "Nǐmen hěn shǎo wǔxiū",
+     "vietnamese": "Các bạn ít khi ngủ trưa."
+    },
+    {
+     "hanzi": "他很少做梦。",
+     "pinyin": "Tā hěn shǎo zuò mèng",
+     "vietnamese": "Anh ấy ít khi mơ."
+    },
+    {
+     "hanzi": "咱们很少熬夜。",
+     "pinyin": "Zánmen hěn shǎo áoyè",
+     "vietnamese": "Chúng mình ít khi thức khuya."
+    },
+    {
+     "hanzi": "我们今天感到疲倦。",
+     "pinyin": "Wǒmen jīntiān gǎndào píjuàn",
+     "vietnamese": "Chúng tôi hôm nay cảm thấy mệt."
+    },
+    {
+     "hanzi": "你很少放松休息。",
+     "pinyin": "Nǐ hěn shǎo fàngsōng xiūxi",
+     "vietnamese": "Bạn ít khi thư giãn nghỉ ngơi."
+    },
+    {
+     "hanzi": "你正在睡觉。",
+     "pinyin": "Nǐ zhèngzài shuìjiào",
+     "vietnamese": "Bạn đang ngủ."
+    },
+    {
+     "hanzi": "他们正在失眠。",
+     "pinyin": "Tāmen zhèngzài shīmián",
+     "vietnamese": "Họ đang mất ngủ."
+    },
+    {
+     "hanzi": "她正在早睡早起。",
+     "pinyin": "Tā zhèngzài zǎo shuì zǎo qǐ",
+     "vietnamese": "Chị ấy đang ngủ sớm dậy sớm."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "有一天他不小心从马上摔了下来，把腿摔断了。",
+     "pinyin": "Yǒu yì tiān tā bù xiǎoxīn cóng mǎ shàng shuāi le xiàlái, bǎ tuǐ shuāi duàn le.",
+     "vietnamese": "Một hôm cậu ta bất cẩn ngã ngựa, gãy chân."
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "邻居们又来安慰，塞翁还是那句话：说不定是好事。",
+     "pinyin": "Línjūmen yòu lái ānwèi, Sàiwēng háishi nà jù huà: Shuōbudìng shì hǎoshì.",
+     "vietnamese": "Hàng xóm lại đến an ủi, Tại Ông vẫn câu ấy: Biết đâu lại là chuyện tốt."
+    },
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "一年后边塞打仗，村里的年轻人都被抓去当兵了。",
+     "pinyin": "Yì nián hòu biānsài dǎzhàng, cūnlǐ de niánqīng rén dōu bèi zhuā qù dāngbīng le.",
+     "vietnamese": "Một năm sau vùng biên giáp trận, thanh niên trong làng đều bị bắt đi lính."
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "打仗的人十个有九个战死了，村子到处都是哭声。",
+     "pinyin": "Dǎzhàng de rén shí gè yǒu jiǔ gè zhàn sǐ le, cūnzǐ dàochù dōu shì kūshēng.",
+     "vietnamese": "Người đi đánh trận mười người thì chín người tử trận, khắp làng đều là tiếng khóc."
+    },
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。",
+     "pinyin": "Sàiwēng de érzi yīnwèi tuǐ qué, bú yòng dāngbīng, fùzǐ liǎ bǎozhù le xìngmìng.",
+     "vietnamese": "Con trai Tại Ông vì chân bị khập khiễng không phải đi lính, cha con đều giữ được tính mạng."
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "从前有一个国王，他想知道臣子们聪不聪明。",
+     "pinyin": "Cóngqián yǒu yí gè guówáng, tā xiǎng zhīdào chénzimen cōng bu cōngming.",
+     "vietnamese": "Ngày xưa có một vị vua, ngài muốn biết các thần tử thông minh hay không."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"要紧\" (yào jǐn)",
+     "options": [
+      "quan trọng",
+      "háo thắng",
+      "cây dừa",
+      "cái nôi"
+     ],
+     "answer": 0,
+     "explain": "\"要紧\" = quan trọng. Ví dụ: quan trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"摇晃\" (yáo huàng)",
+     "options": [
+      "gây chết người",
+      "lung lay",
+      "chói mắt",
+      "đung đưa"
+     ],
+     "answer": 3,
+     "explain": "\"摇晃\" = đung đưa. Ví dụ: đung đưa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"药方\" (yào fāng)",
+     "options": [
+      "đơn thuốc",
+      "gây chết người",
+      "cây dừa",
+      "chói mắt"
+     ],
+     "answer": 0,
+     "explain": "\"药方\" = đơn thuốc. Ví dụ: đơn thuốc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"要强\"",
+     "options": [
+      "yáo huàng",
+      "yào jǐn",
+      "yào cái",
+      "yào qiáng"
+     ],
+     "answer": 3,
+     "explain": "\"要强\" đọc là yào qiáng = háo thắng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"要紧\"",
+     "options": [
+      "yáo huàng",
+      "yào jǐn",
+      "yào fāng",
+      "yào lǐng"
+     ],
+     "answer": 1,
+     "explain": "\"要紧\" đọc là yào jǐn = quan trọng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他很少做梦。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy ít khi mơ",
+      "Chúng mình ít khi thức khuya",
+      "Các bạn ít khi ngủ trưa",
+      "Họ thường thư giãn nghỉ ngơi"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Anh ấy ít khi mơ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"咱们很少熬夜。\" nghĩa là gì?",
+     "options": [
+      "Bạn cảm thấy mệt không?",
+      "Các bạn ít khi ngủ trưa",
+      "Chúng mình ít khi thức khuya",
+      "Chị ấy ít khi mất ngủ"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Chúng mình ít khi thức khuya."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我学了三年中文。\" (ví dụ 时间表示法 — 钟点表示法) nghĩa là gì?",
+     "options": [
+      "Tôi học tiếng Trung ba năm",
+      "Họ thường thư giãn nghỉ ngơi",
+      "Chúng tôi thường thức khuya",
+      "Bạn cảm thấy mệt không?"
+     ],
+     "answer": 0,
+     "explain": "Đây là ví dụ của 时间表示法 — 钟点表示法: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: bộ phận quan trọng",
+     "answer": "要害",
+     "explain": "Đáp án: 要害 (yào hài) = bộ phận quan trọng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: quản lý hoạt động từ xa",
+     "answer": "遥控",
+     "explain": "Đáp án: 遥控 (yáo kòng) = quản lý hoạt động từ xa."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: gây chết người",
+     "answer": "要命",
+     "explain": "Đáp án: 要命 (yào mìng) = gây chết người."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “要害” (bộ phận quan trọng): “要害” đọc là “＿＿”",
+     "answer": "yào hài",
+     "explain": "要害 đọc là yào hài = bộ phận quan trọng."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"时间表示法 — 钟点表示法\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"猫\" (māo) và \"毛\" (máo) chỉ khác thanh điệu. \"毛\" nghĩa là gì?",
+     "options": [
+      "háo thắng",
+      "quan trọng",
+      "họ [Mao2]",
+      "khía cạnh chính"
+     ],
+     "answer": 2,
+     "explain": "\"猫\" = Con mèo · \"毛\" = họ [Mao2] — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"回\" (huí) và \"汇\" (huì) chỉ khác thanh điệu. \"汇\" nghĩa là gì?",
+     "options": [
+      "lung lay",
+      "háo thắng",
+      "dã ngoại",
+      "chuyển tiền"
+     ],
+     "answer": 3,
+     "explain": "\"回\" = Về · \"汇\" = chuyển tiền — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 休想 / 填平我！ / 大海嘲笑她：你就是干一百万年，也",
+     "answer": "大海嘲笑她：你就是干一百万年，也休想填平我！",
+     "explain": "Câu đúng: 大海嘲笑她：你就是干一百万年，也休想填平我！ (Dàhǎi cháoxiào tā: Nǐ jiùshì gàn yìbǎiwàn nián, yě xiūxiǎng tián píng wǒ!) — Biển lớn chế nhạo nàng: Mày làm cả một triệu năm, cũng đừng mơ lấp bằng được ta!"
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"女\" (Nữ giới), tổng 6 nét, âm Hán-Việt \"hảo\", pinyin bắt đầu \"h\" — là chữ gì?",
+     "answer": "好 (hǎo) — Tốt",
+     "explain": "Bộ 女 (Nữ giới) gợi nghĩa, 6 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (时间表示法 — 钟点表示法). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Phỏng vấn dài & hội thoại nhiều người — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 时间表示法 — 钟点表示法.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: 打断 / 接话"
+ ],
+ "summary": "Ngày 999: Phỏng vấn dài & hội thoại nhiều người — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (摇晃 摇篮 摇摇欲坠 遥控 药材) — ngày mai: Phỏng vấn dài & hội thoại nhiều người — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

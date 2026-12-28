@@ -1,0 +1,885 @@
+{
+ "meta": {
+  "day_id": 606,
+  "day_code": "0606",
+  "theme": "Tổng ôn tuần 81: Triều đại & mốc lịch sử",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Triều đại & mốc lịch sử",
+  "week_global": 81,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 5,
+  "month": 21,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0606_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “打岔”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "gián đoạn",
+      "làm ầm ĩ chuyện không đáng (thành ngữ)",
+      "trục vớt",
+      "đảm nhận"
+     ],
+     "answer": "gián đoạn",
+     "hint": "“打岔” = gián đoạn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “凑巧”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "một cách tình cờ",
+      "làm ầm ĩ chuyện không đáng (thành ngữ)",
+      "trục vớt",
+      "đảm nhận"
+     ],
+     "answer": "một cách tình cờ",
+     "hint": "“凑巧” = một cách tình cờ"
+    }
+   ]
+  },
+  {
+   "id": "e_0606_2",
+   "type": "chengyu_fill",
+   "feature_id": 25,
+   "prompt": "Điền thành ngữ vào câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “当晚”",
+     "hanzi": "当晚",
+     "pinyin": "dāng wǎn",
+     "speech": "当晚",
+     "options": [
+      "vào buổi tối hôm đó",
+      "kẻ ác",
+      "dũng cảm",
+      "chữ viết sai hoặc phát âm sai"
+     ],
+     "answer": "vào buổi tối hôm đó",
+     "hint": "当晚 — dāng wǎn — vào buổi tối hôm đó"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “大体”",
+     "hanzi": "大体",
+     "pinyin": "dà tǐ",
+     "speech": "大体",
+     "options": [
+      "nói chung",
+      "bắt giữ",
+      "sợ sệt",
+      "chữ viết sai hoặc phát âm sai"
+     ],
+     "answer": "nói chung",
+     "hint": "大体 — dà tǐ — nói chung"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “到位”",
+     "hanzi": "到位",
+     "pinyin": "dào wèi",
+     "speech": "到位",
+     "options": [
+      "đến đúng vị trí",
+      "kẻ ác",
+      "dũng cảm",
+      "chữ viết sai hoặc phát âm sai"
+     ],
+     "answer": "đến đúng vị trí",
+     "hint": "到位 — dào wèi — đến đúng vị trí"
+    }
+   ]
+  },
+  {
+   "id": "e_0606_3",
+   "type": "word_analysis",
+   "feature_id": 25,
+   "prompt": "Phân tích cấu tạo từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “担子”",
+     "hanzi": "担子",
+     "pinyin": "dàn zi",
+     "speech": "担子",
+     "options": [
+      "đòn gánh và vật nặng trên đó",
+      "coi là thật",
+      "làm ầm ĩ chuyện không đáng (thành ngữ)",
+      "sợ sệt"
+     ],
+     "answer": "đòn gánh và vật nặng trên đó",
+     "hint": "担子 — dàn zi — đòn gánh và vật nặng trên đó"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “倒塌”",
+     "hanzi": "倒塌",
+     "pinyin": "dǎo tā",
+     "speech": "倒塌",
+     "options": [
+      "sụp đổ (công trình)",
+      "vào buổi tối hôm đó",
+      "làm ầm ĩ chuyện không đáng (thành ngữ)",
+      "sợ sệt"
+     ],
+     "answer": "sụp đổ (công trình)",
+     "hint": "倒塌 — dǎo tā — sụp đổ (công trình)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “凑巧”",
+     "hanzi": "凑巧",
+     "pinyin": "còu qiǎo",
+     "speech": "凑巧",
+     "options": [
+      "một cách tình cờ",
+      "coi là thật",
+      "tình hình tổng thể",
+      "kẻ nhát gan"
+     ],
+     "answer": "một cách tình cờ",
+     "hint": "凑巧 — còu qiǎo — một cách tình cờ"
+    }
+   ]
+  },
+  {
+   "id": "e_0606_4",
+   "type": "error_correction",
+   "feature_id": 25,
+   "prompt": "Tìm và sửa lỗi sai trong câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “耽搁”",
+     "hanzi": "耽搁",
+     "pinyin": "dān ge",
+     "speech": "耽搁",
+     "options": [
+      "chậm trễ",
+      "vây quanh",
+      "hợp tác",
+      "dũng cảm"
+     ],
+     "answer": "chậm trễ",
+     "hint": "耽搁 — dān ge — chậm trễ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “单方面”",
+     "hanzi": "单方面",
+     "pinyin": "dān fāng miàn",
+     "speech": "单方面",
+     "options": [
+      "đơn phương",
+      "tạo điều kiện",
+      "sợ sệt",
+      "bắt giữ"
+     ],
+     "answer": "đơn phương",
+     "hint": "单方面 — dān fāng miàn — đơn phương"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “大陆”",
+     "hanzi": "大陆",
+     "pinyin": "Dà lù",
+     "speech": "大陆",
+     "options": [
+      "Trung Quốc đại lục (nhắc đến CHND Trung Hoa)",
+      "vây quanh",
+      "hợp tác",
+      "dũng cảm"
+     ],
+     "answer": "Trung Quốc đại lục (nhắc đến CHND Trung Hoa)",
+     "hint": "大陆 — Dà lù — Trung Quốc đại lục (nhắc đến CHND Trung Hoa)"
+    }
+   ]
+  },
+  {
+   "id": "e_0606_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “逮捕”",
+     "hanzi": "逮捕",
+     "pinyin": "dài bǔ",
+     "speech": "逮捕",
+     "options": [
+      "bắt giữ",
+      "(nghĩa đen và bóng) điều hướng",
+      "nhầm lẫn",
+      "đi với tư cách hành khách"
+     ],
+     "answer": "bắt giữ",
+     "hint": "逮捕 — dài bǔ — bắt giữ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “错别字”",
+     "hanzi": "错别字",
+     "pinyin": "cuò bié zì",
+     "speech": "错别字",
+     "options": [
+      "chữ viết sai hoặc phát âm sai",
+      "xây dựng (đặc biệt với vật liệu đơn giản)",
+      "cẩn thận",
+      "rắc rối và phức tạp (thành ngữ)"
+     ],
+     "answer": "chữ viết sai hoặc phát âm sai",
+     "hint": "错别字 — cuò bié zì — chữ viết sai hoặc phát âm sai"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “单薄”",
+     "hanzi": "单薄",
+     "pinyin": "dān bó",
+     "speech": "单薄",
+     "options": [
+      "yếu ớt",
+      "hợp tác",
+      "cẩn thận",
+      "bị đặt sai vị trí"
+     ],
+     "answer": "yếu ớt",
+     "hint": "单薄 — dān bó — yếu ớt"
+    }
+   ]
+  },
+  {
+   "id": "e_0606_6",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "催促",
+     "pinyin": "cuī cù",
+     "speech": "催促",
+     "options": [
+      "thúc giục",
+      "hạng",
+      "trả lời (một cáo buộc)",
+      "bị đặt sai vị trí"
+     ],
+     "answer": "thúc giục",
+     "hint": "催促 — cuī cù — thúc giục"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "粗暴",
+     "pinyin": "cū bào",
+     "speech": "粗暴",
+     "options": [
+      "thô lỗ",
+      "làm loãng",
+      "đảo",
+      "được định hướng tới"
+     ],
+     "answer": "thô lỗ",
+     "hint": "粗暴 — cū bào — thô lỗ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "大片",
+     "pinyin": "dà piàn",
+     "speech": "大片",
+     "options": [
+      "khu vực rộng lớn",
+      "hạng",
+      "đạt tiêu chuẩn đặt ra",
+      "nhầm lẫn"
+     ],
+     "answer": "khu vực rộng lớn",
+     "hint": "大片 — dà piàn — khu vực rộng lớn"
+    }
+   ]
+  },
+  {
+   "id": "e_0606_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "倒退",
+     "pinyin": "dào tuì",
+     "speech": "倒退",
+     "options": [
+      "rút lui",
+      "danh tiếng lẫy lừng",
+      "gặp xui",
+      "yếu ớt"
+     ],
+     "answer": "rút lui",
+     "hint": "倒退 — dào tuì — rút lui"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "打磨",
+     "pinyin": "dǎ mó",
+     "speech": "打磨",
+     "options": [
+      "đánh bóng",
+      "khu vực rộng lớn",
+      "sụp đổ (công trình)",
+      "đơn phương"
+     ],
+     "answer": "đánh bóng",
+     "hint": "打磨 — dǎ mó — đánh bóng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "单边",
+     "pinyin": "dān biān",
+     "speech": "单边",
+     "options": [
+      "đơn phương",
+      "ngủ gật",
+      "lười biếng trong công việc",
+      "Trung Quốc đại lục (nhắc đến CHND Trung Hoa)"
+     ],
+     "answer": "đơn phương",
+     "hint": "单边 — dān biān — đơn phương"
+    }
+   ]
+  },
+  {
+   "id": "e_0606_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ánh trăng vớt lên từ đáy nước, loang lổ mở ra một kết cục phân ly”",
+     "hanzi": "月色被____起，晕开了结局",
+     "pinyin": "Yuèsè bèi dǎlāo qǐ, yùnkāi le jiéjú",
+     "speech": "月色被打捞起，晕开了结局",
+     "options": [
+      "打捞",
+      "凑巧",
+      "大局",
+      "搓"
+     ],
+     "answer": "打捞",
+     "hint": "Đáp án: 打捞 = trục vớt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Mong người cỏ trường lâu”",
+     "hanzi": "____人长久",
+     "pinyin": "Dànyuàn rén chángjiǔ",
+     "speech": "但愿人长久",
+     "options": [
+      "但愿",
+      "凑巧",
+      "大惊小怪",
+      "搓"
+     ],
+     "answer": "但愿",
+     "hint": "Đáp án: 但愿 = giá mà (điều gì đó có thể xảy ra)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Một người nông dân nước Tống, mùa xuân trồng xuống cả một vùng cây lúa non.”",
+     "hanzi": "宋国有个农夫，春天在地里种下了一____的禾苗。",
+     "pinyin": "Sòngguó yǒu gè nóngfū, chūntiān zài dì lǐ zhòng xià le yí dàpiàn de hémiáo.",
+     "speech": "宋国有个农夫，春天在地里种下了一大片的禾苗。",
+     "options": [
+      "大片",
+      "凑巧",
+      "大惊小怪",
+      "搓"
+     ],
+     "answer": "大片",
+     "hint": "Đáp án: 大片 = khu vực rộng lớn"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "chengyu_fill",
+  "word_analysis",
+  "error_correction",
+  "meaning_choice",
+  "listen_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Triều đại & mốc lịch sử. CHỈ dùng các từ trong danh sách được phép: 凑巧(còu qiǎo)、粗暴(cū bào)、粗糙(cū cāo)、粗鲁(cū lǔ)、粗略(cū lüè)、粗心大意(cū xīn dà yì)、促成(cù chéng)、簇拥(cù yōng)、窜(cuàn)、催促(cuī cù)、催眠(cuī mián)、摧残(cuī cán)、摧毁(cuī huǐ)、璀璨(cuǐ càn)、翠绿(cuì lǜ)、存活(cún huó)、存货(cún huò)、存心(cún xīn)、存折(cún zhé)、搓(cuō)、磋商(cuō shāng)、挫败(cuò bài)、措手不及(cuò shǒu bù jí)、错别字(cuò bié zì)、错觉(cuò jué)、错位(cuò wèi)、错综复杂(cuò zōng fù zá)、搭乘(dā chéng)、搭档(dā dàng)、搭建(dā jiàn)、达标(dá biāo)、答辩(dá biàn)、打岔(dǎ chà)、打倒(dǎ dǎo)、打赌(dǎ dǔ)、打盹儿(dǎ dǔn r)、打发(dǎ fa)、打搅(dǎ jiǎo)、打捞(dǎ lāo)、打量(dǎ liang)、打猎(dǎ liè)、打磨(dǎ mó)、打喷嚏(dǎ pēn tì)、打下手(dǎ  xi àshǒu)、打消(dǎ xiāo)、大不了(dà bù liǎo)、大大咧咧(dà dà liē liē)、大纲(dà gāng)、大公无私(dà gōng wú sī)、大街小巷(dà jiē xiǎo xiàng)、大惊小怪(dà jīng xiǎo guài)、大局(dà jú)、大陆(Dà lù)、大名鼎鼎(dà míng dǐng dǐng)、大片(dà piàn)、大气(dà qì)、大数据(dà shù jù)、大肆(dà sì)、大体(dà tǐ)、大同小异(dà tóng xiǎo yì)、大为(dà wéi)、大雁(dà yàn)、大意(dà yì)、大有可为(dà yǒu kě wéi)、大宗(dà zōng)、歹徒(dǎi tú)、逮(dǎi)、代号(dài hào)、代理人(dài lǐ rén)、代言(dài yán)、带队(dài duì)、带路(dài lù)、带头(dài tóu)、怠工(dài gōng)、怠慢(dài màn)、逮捕(dài bǔ)、担(dān)、担保(dān bǎo)、担当(dān dāng)、担负(dān fù)、单边(dān biān)、单薄(dān bó)、单方面(dān fāng miàn)、单价(dān jià)、单身(dān shēn)、耽搁(dān ge)、胆量(dǎn liàng)、胆怯(dǎn qiè)、胆小鬼(dǎn xiǎo guǐ)、但愿(dàn yuàn)、担子(dàn zi)、诞辰(dàn chén)、淡化(dàn huà)、淡季(dàn jì)、淡水(Dàn shuǐ)、当即(dāng jí)、当日(dāng rì)、当事人(dāng shì rén)、当务之急(dāng wù zhī jí)、当心(dāng xīn)、当之无愧(dāng zhī wú kuì)、当众(dāng zhòng)、党(Dǎng)、当晚(dāng wǎn)、当真(dàng zhēn)、荡漾(dàng yàng)、档次(dàng cì)、导弹(dǎo dàn)、导航(dǎo háng)、导火索(dǎo huǒ suǒ)、导向(dǎo xiàng)、岛屿(dǎo yǔ)、捣乱(dǎo luàn)、倒霉(dǎo méi)、倒塌(dǎo tā)、到头来(dào tóu lái)、到位(dào wèi)、倒计时(dào jì shí)、倒数(dào shǔ)、倒退(dào tuì). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "凑巧",
+   "pinyin": "còu qiǎo"
+  },
+  {
+   "hanzi": "粗暴",
+   "pinyin": "cū bào"
+  },
+  {
+   "hanzi": "粗糙",
+   "pinyin": "cū cāo"
+  },
+  {
+   "hanzi": "粗鲁",
+   "pinyin": "cū lǔ"
+  },
+  {
+   "hanzi": "粗略",
+   "pinyin": "cū lüè"
+  },
+  {
+   "hanzi": "粗心大意",
+   "pinyin": "cū xīn dà yì"
+  },
+  {
+   "hanzi": "促成",
+   "pinyin": "cù chéng"
+  },
+  {
+   "hanzi": "簇拥",
+   "pinyin": "cù yōng"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Triều đại & mốc lịch sử.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 601, 602, 603, 604, 605). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "大陆",
+     "pinyin": "Dà lù",
+     "vietnamese": "Trung Quốc đại lục (nhắc đến CHND Trung Hoa)",
+     "note": "Hán-Việt: đại lục"
+    },
+    {
+     "hanzi": "大片",
+     "pinyin": "dà piàn",
+     "vietnamese": "khu vực rộng lớn",
+     "note": "Hán-Việt: đại phiến"
+    },
+    {
+     "hanzi": "单价",
+     "pinyin": "dān jià",
+     "vietnamese": "đơn giá",
+     "note": "Hán-Việt: đan giới"
+    },
+    {
+     "hanzi": "导火索",
+     "pinyin": "dǎo huǒ suǒ",
+     "vietnamese": "ngòi nổ (cho chất nổ)",
+     "note": "Hán-Việt: đạo hỏa tác"
+    },
+    {
+     "hanzi": "大意",
+     "pinyin": "dà yì",
+     "vietnamese": "ý chính",
+     "note": "Hán-Việt: đại ý"
+    },
+    {
+     "hanzi": "胆量",
+     "pinyin": "dǎn liàng",
+     "vietnamese": "dũng cảm",
+     "note": "Hán-Việt: đảm lượng"
+    },
+    {
+     "hanzi": "倒退",
+     "pinyin": "dào tuì",
+     "vietnamese": "rút lui",
+     "note": "Hán-Việt: đảo thối"
+    },
+    {
+     "hanzi": "荡漾",
+     "pinyin": "dàng yàng",
+     "vietnamese": "gợn sóng",
+     "note": "Hán-Việt: đãng dạng"
+    },
+    {
+     "hanzi": "单边",
+     "pinyin": "dān biān",
+     "vietnamese": "đơn phương",
+     "note": "Hán-Việt: đan biên"
+    },
+    {
+     "hanzi": "倒塌",
+     "pinyin": "dǎo tā",
+     "vietnamese": "sụp đổ (công trình)",
+     "note": "Hán-Việt: đảo tháp"
+    },
+    {
+     "hanzi": "当真",
+     "pinyin": "dàng zhēn",
+     "vietnamese": "coi là thật",
+     "note": "Hán-Việt: đương chân"
+    },
+    {
+     "hanzi": "大街小巷",
+     "pinyin": "dà jiē xiǎo xiàng",
+     "vietnamese": "phố lớn ngõ nhỏ (thành ngữ)",
+     "note": "Hán-Việt: đại nhai tiểu hạng"
+    },
+    {
+     "hanzi": "胆怯",
+     "pinyin": "dǎn qiè",
+     "vietnamese": "sợ sệt",
+     "note": "Hán-Việt: đảm khiếp"
+    },
+    {
+     "hanzi": "胆小鬼",
+     "pinyin": "dǎn xiǎo guǐ",
+     "vietnamese": "kẻ nhát gan",
+     "note": "Hán-Việt: đảm tiểu quỷ"
+    },
+    {
+     "hanzi": "捣乱",
+     "pinyin": "dǎo luàn",
+     "vietnamese": "quấy rối",
+     "note": "Hán-Việt: đảo loạn"
+    },
+    {
+     "hanzi": "但愿",
+     "pinyin": "dàn yuàn",
+     "vietnamese": "giá mà (điều gì đó có thể xảy ra)",
+     "note": "Hán-Việt: đãn nguyện",
+     "example": {
+      "hanzi": "但愿人长久",
+      "pinyin": "Dànyuàn rén chángjiǔ",
+      "vietnamese": "Mong người cỏ trường lâu"
+     }
+    },
+    {
+     "hanzi": "大肆",
+     "pinyin": "dà sì",
+     "vietnamese": "một cách tùy tiện",
+     "note": "Hán-Việt: đại tứ"
+    },
+    {
+     "hanzi": "岛屿",
+     "pinyin": "dǎo yǔ",
+     "vietnamese": "đảo",
+     "note": "Hán-Việt: đảo tự"
+    },
+    {
+     "hanzi": "大为",
+     "pinyin": "dà wéi",
+     "vietnamese": "rất",
+     "note": "Hán-Việt: đại vi"
+    },
+    {
+     "hanzi": "歹徒",
+     "pinyin": "dǎi tú",
+     "vietnamese": "kẻ ác",
+     "note": "Hán-Việt: ngạt đồ"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “大街小巷” theo âm Hán-Việt “đại” rồi gắn nghĩa “phố lớn ngõ nhỏ (thành ngữ)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 大街小巷 (dà jiē xiǎo xiàng) = phố lớn ngõ nhỏ (thành ngữ) [Hán-Việt: đại]\n• 胆小鬼 (dǎn xiǎo guǐ) = kẻ nhát gan [Hán-Việt: đảm]\n• 导火索 (dǎo huǒ suǒ) = ngòi nổ (cho chất nổ) [Hán-Việt: đạo]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 简单复句 — ……，更不用说……了\n2. 简单复句 — 为（了）……起见，……\n3. 简单复句 — ……，以……\n4. 简单复句 — 任……也…… Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Giao thông & kẹt xe",
+   "sentences": [
+    {
+     "hanzi": "咱们想变道。",
+     "pinyin": "Zánmen xiǎng biàn dào",
+     "vietnamese": "Chúng mình muốn chuyển làn."
+    },
+    {
+     "hanzi": "我们想开导航。",
+     "pinyin": "Wǒmen xiǎng kāi dǎoháng",
+     "vietnamese": "Chúng tôi muốn bật dẫn đường."
+    },
+    {
+     "hanzi": "你想注意安全。",
+     "pinyin": "Nǐ xiǎng zhùyì ānquán",
+     "vietnamese": "Bạn muốn chú ý an toàn."
+    },
+    {
+     "hanzi": "你刚才堵车了了。",
+     "pinyin": "Nǐ gāngcái dǔ chē le le",
+     "vietnamese": "Bạn vừa mới kẹt xe rồi."
+    },
+    {
+     "hanzi": "他们现在想赶时间。",
+     "pinyin": "Tāmen xiànzài xiǎng gǎn shíjiān",
+     "vietnamese": "Họ bây giờ muốn vội thời gian."
+    },
+    {
+     "hanzi": "她现在想绕路走。",
+     "pinyin": "Tā xiànzài xiǎng rào lù zǒu",
+     "vietnamese": "Chị ấy bây giờ muốn đi đường vòng."
+    },
+    {
+     "hanzi": "我现在想等红灯。",
+     "pinyin": "Wǒ xiànzài xiǎng děng hóngdēng",
+     "vietnamese": "Tôi bây giờ muốn đợi đèn đỏ."
+    },
+    {
+     "hanzi": "你们现在想交通事故。",
+     "pinyin": "Nǐmen xiànzài xiǎng jiāotōng shìgù",
+     "vietnamese": "Các bạn bây giờ muốn tai nạn giao thông."
+    },
+    {
+     "hanzi": "他现在想变道。",
+     "pinyin": "Tā xiànzài xiǎng biàn dào",
+     "vietnamese": "Anh ấy bây giờ muốn chuyển làn."
+    },
+    {
+     "hanzi": "咱们现在想开导航。",
+     "pinyin": "Zánmen xiànzài xiǎng kāi dǎoháng",
+     "vietnamese": "Chúng mình bây giờ muốn bật dẫn đường."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại chủ đề: Giao thông & kẹt xe",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我可以注意安全吗？",
+     "pinyin": "Wǒ kěyǐ zhùyì ānquán ma",
+     "vietnamese": "Tôi có thể chú ý an toàn không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "我们喜欢交通事故。",
+     "pinyin": "Wǒmen xǐhuan jiāotōng shìgù",
+     "vietnamese": "Chúng tôi thích tai nạn giao thông."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你喜欢变道。",
+     "pinyin": "Nǐ xǐhuan biàn dào",
+     "vietnamese": "Bạn thích chuyển làn."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "她喜欢注意安全。",
+     "pinyin": "Tā xǐhuan zhùyì ānquán",
+     "vietnamese": "Chị ấy thích chú ý an toàn."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "她没想到会堵车了。",
+     "pinyin": "Tā méi xiǎngdào huì dǔ chē le",
+     "vietnamese": "Chị ấy không ngờ sẽ kẹt xe rồi."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我不喜欢赶时间。",
+     "pinyin": "Wǒ bù xǐhuan gǎn shíjiān",
+     "vietnamese": "Tôi không thích vội thời gian."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 大纲 (dà gāng) — tóm tắt 大 = đại \"To\" + 纲 = cương \"tóm tắt\" Âm Hán-Việt ghép: đại cương — gợi nhớ rất gần nghĩa thật. 2. 大局 (dà jú) — tình hình tổng thể 大 = đại \"To\" + 局 = cục \"hẹp\" Âm Hán-Việt ghép: đại cục — gợi nhớ rất gần nghĩa thật. 3. 大陆 (Dà lù) — Trung Quốc đại lục (nhắc đến CHND Trung Hoa) 大 = đại \"To\" + 陆 = lục \"lục địa\" Âm Hán-Việt ghép: đại lục — gợi nhớ rất gần nghĩa thật. 4. 大片 (dà piàn) — khu vực rộng lớn 大 = đại \"To\" + 片 = phiến \"đĩa\" Âm Hán-Việt ghép: đại phiến — gợi nhớ rất gần nghĩa thật. 5. 大气 (dà qì) — khí quyển (bao quanh trái đất) 大 = đại \"To\" + 气 = khí \"khí\" Âm Hán-Việt ghép: đại khí — gợi nhớ rất gần nghĩa thật. 6. 大肆 (dà sì) — một cách tùy tiện 大 = đại \"To\" + 肆 = tứ \"không kiểm soát\" Âm Hán-Việt ghép: đại tứ — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 大 — To lớn / Vĩ đại 大 · 咧 () · 纲 (tóm tắt) · 私 (vị tha) 2. Bộ 一 — Nhất 不 (Không (phủ định)) · 言 (điều đó tự nhiên) · 愧 () · 索 () 3. Bộ 口 — Miệng / Khẩu 名 (tên) · 同 (giống) · 可 (có thể) · 号 (gầm) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 2. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 3. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"胆量\"?",
+     "options": [
+      "giá mà (điều gì đó có thể xảy ra)",
+      "dũng cảm",
+      "hầu như giống nhau",
+      "sợ sệt"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: dũng cảm."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"导火索\"?",
+     "options": [
+      "ngòi nổ (cho chất nổ)",
+      "sụp đổ (công trình)",
+      "bắt giữ",
+      "tên lửa (có điều khiển)"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: ngòi nổ (cho chất nổ)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"大意\"?",
+     "options": [
+      "chưa kết hôn",
+      "coi nhẹ",
+      "ý chính",
+      "đảm nhận"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: ý chính."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"大片\"?",
+     "options": [
+      "đếm ngược (từ 10 đến 0)",
+      "khu vực rộng lớn",
+      "chưa kết hôn",
+      "Trung Quốc đại lục (nhắc đến CHND Trung Hoa)"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: khu vực rộng lớn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"大肆\"?",
+     "options": [
+      "dài lǐ rén",
+      "dāng zhòng",
+      "dān dāng",
+      "dà sì"
+     ],
+     "answer": 3,
+     "explain": "大肆 = dà sì."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"大街小巷\"?",
+     "options": [
+      "dào shǔ",
+      "dà sì",
+      "dàn yuàn",
+      "dà jiē xiǎo xiàng"
+     ],
+     "answer": 3,
+     "explain": "大街小巷 = dà jiē xiǎo xiàng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"荡漾\"?",
+     "options": [
+      "dān biān",
+      "dàng zhēn",
+      "dà tóng xiǎo yì",
+      "dàng yàng"
+     ],
+     "answer": 3,
+     "explain": "荡漾 = dàng yàng."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"大\" (To lớn / Vĩ đại), tổng 3 nét, âm Hán-Việt \"đại\", pinyin bắt đầu \"d\" — là chữ gì?",
+     "answer": "大 (dà) — To",
+     "explain": "Bộ 大 (To lớn / Vĩ đại) gợi nghĩa, 3 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: phố lớn ngõ nhỏ (thành ngữ)",
+     "answer": "大街小巷",
+     "explain": "Đáp án: 大街小巷 (dà jiē xiǎo xiàng) = phố lớn ngõ nhỏ (thành ngữ)."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 大片 / 他说：前面有一 / 梅林，梅子又多又大，酸甜可口！",
+     "answer": "他说：前面有一大片梅林，梅子又多又大，酸甜可口！",
+     "explain": "Câu đúng: 他说：前面有一大片梅林，梅子又多又大，酸甜可口！ (Tā shuō: Qiánmiàn yǒu yí dà piàn méilín, méizi yòu duō yòu dà, suāntián kěkǒu!) — Ông nói: Phía trước có cả một rừng mận, quả mận vừa nhiều vừa to, chua ngọt mát lành!"
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 601, 602, 603, 604, 605. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 601, 602, 603, 604, 605.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 606: ôn 5 ngày trước, 20 từ mẫu. 4 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

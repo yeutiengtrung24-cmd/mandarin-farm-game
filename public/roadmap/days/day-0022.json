@@ -1,0 +1,1363 @@
+{
+ "meta": {
+  "day_id": 22,
+  "day_code": "0022",
+  "theme": "Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch — Âm mới & phát âm",
+  "target_goals": "Thuộc 6 từ mới, 2 bộ thủ; nắm: 25 bộ thủ đầu",
+  "week_topic": "Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch",
+  "week_global": 4,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "new",
+  "phase": 1,
+  "month": 1,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "请问",
+   "pinyin": "qǐng wèn",
+   "hanViet": "thỉnh vấn",
+   "vietBoi": "chỉnh quơn",
+   "vietnamese": "xin lỗi, cho tôi hỏi...?",
+   "strokes": 16,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "请问",
+    "pinyin": "qǐng wèn",
+    "vietnamese": "xin lỗi, cho tôi hỏi...?"
+   }
+  },
+  {
+   "hanzi": "去年",
+   "pinyin": "qù nián",
+   "hanViet": "khứ niên",
+   "vietBoi": "xhu nian",
+   "vietnamese": "năm ngoái",
+   "strokes": 11,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "我们是去年认识的。",
+    "pinyin": "Wǒmen shì qùnián rènshi de.",
+    "vietnamese": "Chúng tôi quen nhau từ năm ngoái."
+   }
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè",
+   "hanViet": "nhiệt",
+   "vietBoi": "rơ",
+   "vietnamese": "Nóng",
+   "strokes": 10,
+   "tone": 4,
+   "pos": "形",
+   "band": 1,
+   "example": {
+    "hanzi": "今天很热。",
+    "pinyin": "Jīntiān hěn rè.",
+    "vietnamese": "Hôm nay rất nóng."
+   }
+  },
+  {
+   "hanzi": "认识",
+   "pinyin": "rèn shi",
+   "hanViet": "nhận thức",
+   "vietBoi": "rân sư",
+   "vietnamese": "Quen biết",
+   "strokes": 11,
+   "tone": [
+    4,
+    5
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "我们是去年认识的。",
+    "pinyin": "Wǒmen shì qùnián rènshi de.",
+    "vietnamese": "Chúng tôi quen nhau từ năm ngoái."
+   }
+  },
+  {
+   "hanzi": "三",
+   "pinyin": "Sān",
+   "hanViet": "tam",
+   "vietBoi": "san",
+   "vietnamese": "Ba (3)",
+   "strokes": 3,
+   "tone": 1,
+   "pos": "数",
+   "band": 1,
+   "example": {
+    "hanzi": "他有三本书。",
+    "pinyin": "Tā yǒu sān běn shū.",
+    "vietnamese": "Anh ấy có ba cuốn sách."
+   }
+  },
+  {
+   "hanzi": "商店",
+   "pinyin": "shāng diàn",
+   "hanViet": "thương điếm",
+   "vietBoi": "sang ten",
+   "vietnamese": "Cửa hàng",
+   "strokes": 19,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "商店",
+    "pinyin": "shāng diàn",
+    "vietnamese": "Cửa hàng"
+   }
+  },
+  {
+   "hanzi": "上",
+   "pinyin": "shǎng",
+   "hanViet": "thượng",
+   "vietBoi": "sượng",
+   "vietnamese": "Trên",
+   "strokes": 3,
+   "tone": 3,
+   "pos": "名、动",
+   "band": 1,
+   "example": {
+    "hanzi": "上",
+    "pinyin": "shǎng",
+    "vietnamese": "Trên"
+   }
+  },
+  {
+   "hanzi": "上班",
+   "pinyin": "shàng bān",
+   "hanViet": "thượng ban",
+   "vietBoi": "sượng phan",
+   "vietnamese": "đi làm",
+   "strokes": 13,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "上班",
+    "pinyin": "shàng bān",
+    "vietnamese": "đi làm"
+   }
+  },
+  {
+   "hanzi": "上课",
+   "pinyin": "shàng kè",
+   "hanViet": "thượng khóa",
+   "vietBoi": "sượng khựa",
+   "vietnamese": "đi học",
+   "strokes": 13,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "上课",
+    "pinyin": "shàng kè",
+    "vietnamese": "đi học"
+   }
+  },
+  {
+   "hanzi": "上午",
+   "pinyin": "shàng wǔ",
+   "hanViet": "thượng ngọ",
+   "vietBoi": "sượng ủ",
+   "vietnamese": "Buổi sáng",
+   "strokes": 7,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "上午",
+    "pinyin": "shàng wǔ",
+    "vietnamese": "Buổi sáng"
+   }
+  },
+  {
+   "hanzi": "上学",
+   "pinyin": "shàng xué",
+   "hanViet": "thượng học",
+   "vietBoi": "sượng xuế",
+   "vietnamese": "đi học",
+   "strokes": 11,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "上学",
+    "pinyin": "shàng xué",
+    "vietnamese": "đi học"
+   }
+  },
+  {
+   "hanzi": "少",
+   "pinyin": "shǎo",
+   "hanViet": "thiểu",
+   "vietBoi": "sảo",
+   "vietnamese": "Ít",
+   "strokes": 4,
+   "tone": 3,
+   "pos": "形、动",
+   "band": 1,
+   "example": {
+    "hanzi": "少",
+    "pinyin": "shǎo",
+    "vietnamese": "Ít"
+   }
+  },
+  {
+   "hanzi": "谁",
+   "pinyin": "shéi",
+   "hanViet": "thùy",
+   "vietBoi": "suấy",
+   "vietnamese": "Ai",
+   "strokes": 10,
+   "tone": 2,
+   "pos": "代",
+   "band": 1,
+   "example": {
+    "hanzi": "他是谁？",
+    "pinyin": "Tā shì shéi?",
+    "vietnamese": "Anh ấy là ai?"
+   }
+  },
+  {
+   "hanzi": "生病",
+   "pinyin": "shēng bìng",
+   "hanViet": "sanh bệnh",
+   "vietBoi": "sơng ping",
+   "vietnamese": "Bị ốm",
+   "strokes": 15,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "生病",
+    "pinyin": "shēng bìng",
+    "vietnamese": "Bị ốm"
+   }
+  },
+  {
+   "hanzi": "时候",
+   "pinyin": "shí hou",
+   "hanViet": "thì hậu",
+   "vietBoi": "sứ hâu",
+   "vietnamese": "Lúc",
+   "strokes": 17,
+   "tone": [
+    2,
+    5
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "时候",
+    "pinyin": "shí hou",
+    "vietnamese": "Lúc"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0022_1",
+   "title": "代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 1 (代词): 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家.",
+   "example": {
+    "hanzi": "我是学生。",
+    "pinyin": "Wǒ shì xuéshēng.",
+    "vietnamese": "Tôi là học sinh."
+   }
+  }
+ ],
+ "focus": "Âm mới + nét viết + bộ thủ + từ vựng",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 2,
+ "grammar_points": [
+  "25 bộ thủ đầu"
+ ],
+ "exercises": [
+  {
+   "id": "e_0022_1",
+   "type": "tone_listen",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn thanh điệu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “商店”",
+     "hanzi": "商店",
+     "pinyin": "shāng diàn",
+     "speech": "商店",
+     "options": [
+      "Cửa hàng",
+      "đi học",
+      "Cơm trắng",
+      "Sữa bò"
+     ],
+     "answer": "Cửa hàng",
+     "hint": "商店 — shāng diàn — Cửa hàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “上午”",
+     "hanzi": "上午",
+     "pinyin": "shàng wǔ",
+     "speech": "上午",
+     "options": [
+      "Buổi sáng",
+      "đi làm",
+      "Cơm trắng",
+      "Sữa bò"
+     ],
+     "answer": "Buổi sáng",
+     "hint": "上午 — shàng wǔ — Buổi sáng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “谁”",
+     "hanzi": "谁",
+     "pinyin": "shéi",
+     "speech": "谁",
+     "options": [
+      "Ai",
+      "đi làm",
+      "Cơm trắng",
+      "Sữa bò"
+     ],
+     "answer": "Ai",
+     "hint": "谁 — shéi — Ai"
+    }
+   ]
+  },
+  {
+   "id": "e_0022_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn âm tiết bạn vừa nghe.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “上午”",
+     "hanzi": "上午",
+     "pinyin": "shàng wǔ",
+     "speech": "上午",
+     "options": [
+      "Buổi sáng",
+      "phòng",
+      "nghe hay",
+      "vẫn"
+     ],
+     "answer": "Buổi sáng",
+     "hint": "上午 — shàng wǔ — Buổi sáng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “上课”",
+     "hanzi": "上课",
+     "pinyin": "shàng kè",
+     "speech": "上课",
+     "options": [
+      "đi học",
+      "ưa nhìn",
+      "Công ty",
+      "những cái nào?"
+     ],
+     "answer": "đi học",
+     "hint": "上课 — shàng kè — đi học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “认识”",
+     "hanzi": "认识",
+     "pinyin": "rèn shi",
+     "speech": "认识",
+     "options": [
+      "Quen biết",
+      "phòng",
+      "nghe hay",
+      "vẫn"
+     ],
+     "answer": "Quen biết",
+     "hint": "认识 — rèn shi — Quen biết"
+    }
+   ]
+  },
+  {
+   "id": "e_0022_3",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu + thanh điệu thành âm tiết đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “上学”",
+     "hanzi": "上学",
+     "pinyin": "shàng xué",
+     "speech": "上学",
+     "options": [
+      "đi học",
+      "Lạnh",
+      "Biết (kỹ năng)",
+      "Và"
+     ],
+     "answer": "đi học",
+     "hint": "上学 — shàng xué — đi học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “认识”",
+     "hanzi": "认识",
+     "pinyin": "rèn shi",
+     "speech": "认识",
+     "options": [
+      "Quen biết",
+      "bài hát",
+      "môn học",
+      "chữ Hán"
+     ],
+     "answer": "Quen biết",
+     "hint": "认识 — rèn shi — Quen biết"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “上班”",
+     "hanzi": "上班",
+     "pinyin": "shàng bān",
+     "speech": "上班",
+     "options": [
+      "đi làm",
+      "bài hát",
+      "môn học",
+      "chữ Hán"
+     ],
+     "answer": "đi làm",
+     "hint": "上班 — shàng bān — đi làm"
+    }
+   ]
+  },
+  {
+   "id": "e_0022_4",
+   "type": "stroke_trace",
+   "feature_id": 32,
+   "prompt": "Viết theo đúng thứ tự nét.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “上学”",
+     "hanzi": "上学",
+     "pinyin": "shàng xué",
+     "speech": "上学",
+     "options": [
+      "đi học",
+      "Lúc",
+      "Bánh mì",
+      "Thế còn... (trợ từ)"
+     ],
+     "answer": "đi học",
+     "hint": "上学 — shàng xué — đi học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “时候”",
+     "hanzi": "时候",
+     "pinyin": "shí hou",
+     "speech": "时候",
+     "options": [
+      "Lúc",
+      "Bánh mì",
+      "năm nay",
+      "Cái"
+     ],
+     "answer": "Lúc",
+     "hint": "时候 — shí hou — Lúc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “上午”",
+     "hanzi": "上午",
+     "pinyin": "shàng wǔ",
+     "speech": "上午",
+     "options": [
+      "Buổi sáng",
+      "Bánh mì",
+      "năm nay",
+      "Cái"
+     ],
+     "answer": "Buổi sáng",
+     "hint": "上午 — shàng wǔ — Buổi sáng"
+    }
+   ]
+  },
+  {
+   "id": "e_0022_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “请问”",
+     "hanzi": "请问",
+     "pinyin": "qǐng wèn",
+     "speech": "请问",
+     "options": [
+      "xin lỗi, cho tôi hỏi...?",
+      "chia",
+      "Vui vẻ",
+      "Thầy cô giáo"
+     ],
+     "answer": "xin lỗi, cho tôi hỏi...?",
+     "hint": "请问 — qǐng wèn — xin lỗi, cho tôi hỏi...?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “上班”",
+     "hanzi": "上班",
+     "pinyin": "shàng bān",
+     "speech": "上班",
+     "options": [
+      "đi làm",
+      "chia",
+      "Vui vẻ",
+      "Thầy cô giáo"
+     ],
+     "answer": "đi làm",
+     "hint": "上班 — shàng bān — đi làm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “时候”",
+     "hanzi": "时候",
+     "pinyin": "shí hou",
+     "speech": "时候",
+     "options": [
+      "Lúc",
+      "chia",
+      "Vui vẻ",
+      "Thầy cô giáo"
+     ],
+     "answer": "Lúc",
+     "hint": "时候 — shí hou — Lúc"
+    }
+   ]
+  },
+  {
+   "id": "e_0022_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “上课”",
+     "hanzi": "上课",
+     "pinyin": "shàng kè",
+     "speech": "上课",
+     "options": [
+      "đi học",
+      "Không sao",
+      "Sữa bò",
+      "nghĩ rằng ..."
+     ],
+     "answer": "đi học",
+     "hint": "上课 — shàng kè — đi học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “上”",
+     "hanzi": "上",
+     "pinyin": "shǎng",
+     "speech": "上",
+     "options": [
+      "Trên",
+      "Buổi sáng",
+      "năm nay",
+      "nghe hay"
+     ],
+     "answer": "Trên",
+     "hint": "上 — shǎng — Trên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “去年”",
+     "hanzi": "去年",
+     "pinyin": "qù nián",
+     "speech": "去年",
+     "options": [
+      "năm ngoái",
+      "Buổi sáng",
+      "năm nay",
+      "nghe hay"
+     ],
+     "answer": "năm ngoái",
+     "hint": "去年 — qù nián — năm ngoái"
+    }
+   ]
+  },
+  {
+   "id": "e_0022_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Ghép chữ với bộ thủ tương ứng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “少”",
+     "hanzi": "少",
+     "pinyin": "shǎo",
+     "speech": "少",
+     "options": [
+      "Ít",
+      "năm nay",
+      "xin lỗi, cho tôi hỏi...?",
+      "anh trai"
+     ],
+     "answer": "Ít",
+     "hint": "少 — shǎo — Ít"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “上学”",
+     "hanzi": "上学",
+     "pinyin": "shàng xué",
+     "speech": "上学",
+     "options": [
+      "đi học",
+      "thành viên gia đình",
+      "miệng",
+      "món"
+     ],
+     "answer": "đi học",
+     "hint": "上学 — shàng xué — đi học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “热”",
+     "hanzi": "热",
+     "pinyin": "rè",
+     "speech": "热",
+     "options": [
+      "Nóng",
+      "năm nay",
+      "xin lỗi, cho tôi hỏi...?",
+      "anh trai"
+     ],
+     "answer": "Nóng",
+     "hint": "热 — rè — Nóng"
+    }
+   ]
+  },
+  {
+   "id": "e_0022_8",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "上班",
+     "pinyin": "shàng bān",
+     "speech": "上班",
+     "options": [
+      "đi làm",
+      "Trong",
+      "Quả táo",
+      "Mì sợi"
+     ],
+     "answer": "đi làm",
+     "hint": "上班 — shàng bān — đi làm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "生病",
+     "pinyin": "shēng bìng",
+     "speech": "生病",
+     "options": [
+      "Bị ốm",
+      "Trong",
+      "Quả táo",
+      "Mì sợi"
+     ],
+     "answer": "Bị ốm",
+     "hint": "生病 — shēng bìng — Bị ốm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "热",
+     "pinyin": "rè",
+     "speech": "热",
+     "options": [
+      "Nóng",
+      "Trong",
+      "Quả táo",
+      "Mì sợi"
+     ],
+     "answer": "Nóng",
+     "hint": "热 — rè — Nóng"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_listen",
+  "minimal_pair",
+  "pinyin_builder",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch. Vai trò ngày: Âm mới & phát âm. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 饭店(fàn diàn)、房间(fáng jiān)、飞机(fēi jī)、非常(fēi cháng)、分(fēn)、分钟(fēn zhōng)、高兴(gāo xìng)、哥哥(gē ge)、歌(gē)、个(gě)、给(gěi)、工作(gōng zuò)、公司(gōng sī)、狗(gǒu)、贵(guì)、国(Guó)、还(Huán)、孩子(hái zi)、汉语(Hàn yǔ)、汉字(hàn zì)、好吃(hǎo chī)、好看(hǎo kàn)、好听(hǎo tīng)、好玩儿(hǎo wán r)、号(háo)、和(hé)、后(Hòu)、回(huí)、会(huì)、火车(huǒ chē)、鸡蛋(jī dàn)、几(jī)、家人(jiā rén)、见(jiàn)、件(jiàn)、叫(jiào)、姐姐(jiě jie)、今年(jīn nián)、今天(jīn tiān)、觉得(jué de)、开(kāi)、开车(kāi chē)、看病(kàn bìng)、看见(kàn jiàn)、可以(kě yǐ)、课(kè)、口(kǒu)、块(kuài)、老师(lǎo shī)、了(le)、冷(Lěng)、里(lǐ)、两(liǎng)、零(líng)、六(liù)、妈妈(mā ma)、吗(má)、买(mǎi)、卖(mài)、忙(máng)、猫(māo)、没关系(méi guān xi)、没事(méi shì)、没有(méi yǒu)、妹妹(mèi mei)、们(men)、米饭(mǐ fàn)、面包(miàn bāo)、面条儿(miàn tiáo r)、名字(míng zi)、明年(míng nián)、明天(míng tiān)、哪(nǎ)、哪个(nǎ ge)、哪里(nǎ lǐ)、哪儿(nǎ r)、哪些(nǎ xiē)、那(Nā)、那边(nà bian)、那个(nà ge)、那里(nà li)、那儿(nà r)、那些(nà xiē)、男(nán)、男朋友(nán péng you)、呢(ne)、能(Néng)、你好(nǐ hǎo)、你们(nǐ men)、年(Nián)、您(nín)、牛奶(niú nǎi)、女(nǚ)、女儿(nǚ ér)、女朋友(nǚ péng you)、女士(nǚ shì)、朋友(péng you)、便宜(biàn yí)、漂亮(piào liang)、苹果(píng guǒ)、起床(qǐ chuáng)、千(qiān)、前(qián)、钱(Qián)、请(qǐng)、请问(qǐng wèn)、去年(qù nián)、热(rè)、认识(rèn shi)、三(Sān)、商店(shāng diàn)、上(shǎng)、上班(shàng bān)、上课(shàng kè)、上午(shàng wǔ)、上学(shàng xué)、少(shǎo)、谁(shéi)、生病(shēng bìng)、时候(shí hou). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "请问",
+   "pinyin": "qǐng wèn"
+  },
+  {
+   "hanzi": "去年",
+   "pinyin": "qù nián"
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè"
+  },
+  {
+   "hanzi": "认识",
+   "pinyin": "rèn shi"
+  },
+  {
+   "hanzi": "三",
+   "pinyin": "Sān"
+  },
+  {
+   "hanzi": "商店",
+   "pinyin": "shāng diàn"
+  },
+  {
+   "hanzi": "上",
+   "pinyin": "shǎng"
+  },
+  {
+   "hanzi": "上班",
+   "pinyin": "shàng bān"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch. Vai trò ngày: Âm mới & phát âm. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 2 bộ thủ; nắm: 25 bộ thủ đầu Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家",
+   "body": "\"代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家\" thuộc nhóm đại từ (代词). Đại từ thay thế danh từ chỉ người/vật. Tiếng Trung phân biệt ngôi và số rất chặt: 我 (tôi), 你 (bạn), 您 (bạn — lịch sự), 他/她/它 (anh ấy/cô ấy/nó), 咱们 (chúng ta — gồm cả người nghe). Đại từ nghi vấn (谁/什么/哪/怎么) đặt đúng vị trí của từ mà nó thay thế — không đảo như tiếng Việt. Mẫu câu: Đại từ đứng đúng vị trí danh từ nó thay thế. Giải thích: Điểm ngữ pháp HSK 3.0 Band 1 (代词): 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家. Ví dụ: 我是学生。 (Wǒ shì xuéshēng.) — Tôi là học sinh. Theo giáo trình HSK 3.0 (代词 — 人称代词): 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家 Câu mẫu chuẩn: 我是学生。 / 你是哪国人？ / 老师，您好！ ⚠️ Lỗi kinh điển: 您 là \"bạn\" lịch sự — dùng sai với người thân/bạn bè sẽ nghe xa cách. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我是学生。",
+     "pinyin": "Wǒ shì xuéshēng.",
+     "vietnamese": "Tôi là học sinh.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "请问",
+     "pinyin": "qǐng wèn",
+     "vietnamese": "xin lỗi, cho tôi hỏi...?",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thỉnh vấn · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 16 nét · thanh 3,4 · tần suất #3689"
+    },
+    {
+     "hanzi": "去年",
+     "pinyin": "qù nián",
+     "vietnamese": "năm ngoái",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khứ niên · bộ 厶 · 11 nét · thanh 4,2 · tần suất #933",
+     "example": {
+      "hanzi": "我们是去年认识的。",
+      "pinyin": "Wǒmen shì qùnián rènshi de.",
+      "vietnamese": "Chúng tôi quen nhau từ năm ngoái."
+     }
+    },
+    {
+     "hanzi": "热",
+     "pinyin": "rè",
+     "vietnamese": "Nóng",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: nhiệt · bộ 灬 · 10 nét · thanh 4 · tần suất #938",
+     "example": {
+      "hanzi": "今天很热。",
+      "pinyin": "Jīntiān hěn rè.",
+      "vietnamese": "Hôm nay rất nóng."
+     }
+    },
+    {
+     "hanzi": "认识",
+     "pinyin": "rèn shi",
+     "vietnamese": "Quen biết",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: nhận thức · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 11 nét · thanh 4,5 · tần suất #463",
+     "example": {
+      "hanzi": "我们是去年认识的。",
+      "pinyin": "Wǒmen shì qùnián rènshi de.",
+      "vietnamese": "Chúng tôi quen nhau từ năm ngoái."
+     }
+    },
+    {
+     "hanzi": "三",
+     "pinyin": "Sān",
+     "vietnamese": "Ba (3)",
+     "pos": "số từ",
+     "note": "số từ — Số đếm — hai dùng 两 khi đếm vật; số thứ tự có 第. · Hán-Việt: tam · bộ 一 · 3 nét · thanh 1 · tần suất #233",
+     "example": {
+      "hanzi": "他有三本书。",
+      "pinyin": "Tā yǒu sān běn shū.",
+      "vietnamese": "Anh ấy có ba cuốn sách."
+     }
+    },
+    {
+     "hanzi": "商店",
+     "pinyin": "shāng diàn",
+     "vietnamese": "Cửa hàng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thương điếm · bộ 口 · bộ 厂 \"Vách đá / Nhà xưởng\" — Chỉ vách núi, nhà máy, công xưởng rộng lớn. · 19 nét · thanh 1,4 · tần suất #3479"
+    },
+    {
+     "hanzi": "上",
+     "pinyin": "shǎng",
+     "vietnamese": "Trên",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thượng · bộ 一 · 3 nét · thanh 3 · tần suất #29"
+    },
+    {
+     "hanzi": "上班",
+     "pinyin": "shàng bān",
+     "vietnamese": "đi làm",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thượng ban · bộ 一 · bộ 王 \"Vua chúa / Đá ngọc quý\" — Chỉ ngọc quý, trang sức, sự hoàn mỹ (gốc từ chữ 玉 bỏ chấm). · 13 nét · thanh 4,1 · tần suất #1495"
+    },
+    {
+     "hanzi": "上课",
+     "pinyin": "shàng kè",
+     "vietnamese": "đi học",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thượng khóa · bộ 一 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 13 nét · thanh 4,4 · tần suất #3042"
+    },
+    {
+     "hanzi": "上午",
+     "pinyin": "shàng wǔ",
+     "vietnamese": "Buổi sáng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thượng ngọ · bộ 一 · 7 nét · thanh 4,3 · tần suất #2188"
+    },
+    {
+     "hanzi": "上学",
+     "pinyin": "shàng xué",
+     "vietnamese": "đi học",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thượng học · bộ 一 · bộ 子 \"Con cái / Hạt giống\" — Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. · 11 nét · thanh 4,2 · tần suất #2965"
+    },
+    {
+     "hanzi": "少",
+     "pinyin": "shǎo",
+     "vietnamese": "Ít",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: thiểu · bộ 小 · bộ 小 \"Nhỏ bé / Thiểu\" — Chỉ vật nhỏ bé, chi tiết tinh tế (biến thể ⺌). · 4 nét · thanh 3 · tần suất #538"
+    },
+    {
+     "hanzi": "谁",
+     "pinyin": "shéi",
+     "vietnamese": "Ai",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: thùy · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 10 nét · thanh 2 · tần suất #142",
+     "example": {
+      "hanzi": "他是谁？",
+      "pinyin": "Tā shì shéi?",
+      "vietnamese": "Anh ấy là ai?"
+     }
+    },
+    {
+     "hanzi": "生病",
+     "pinyin": "shēng bìng",
+     "vietnamese": "Bị ốm",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: sanh bệnh · bộ 生 · bộ 疒 \"Bệnh tật / Đau ốm\" — Hễ thấy mái che có hai chấm bên trái này đều liên quan đến bệnh tật, chữa trị. · 15 nét · thanh 1,4 · tần suất #4336"
+    },
+    {
+     "hanzi": "时候",
+     "pinyin": "shí hou",
+     "vietnamese": "Lúc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thì hậu · bộ 日 · bộ 日 \"Mặt trời / Ngày tháng\" — Chỉ thời gian ban ngày, ánh sáng mặt trời, lịch trình. · 17 nét · thanh 2,5 · tần suất #107"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “商店” theo âm Hán-Việt “thương” rồi gắn nghĩa “Cửa hàng” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 商店 (shāng diàn) = Cửa hàng [Hán-Việt: thương]\n• 时候 (shí hou) = Lúc [Hán-Việt: thì]\n• 请问 (qǐng wèn) = xin lỗi [Hán-Việt: thỉnh]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 讠 — Lời nói / Ngôn ngữ Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. Mẹo nhớ: 讠 làn sóng âm thanh phát ra khi mở lời nói chuyện. 2. Bộ 门 — Cánh cửa / Cổng vào Chỉ cửa ra vào, hỏi han, khoảng cách giữa hai cánh cửa. Mẹo nhớ: 门 hai cánh cửa cổng mở ra đón khách. 3. Bộ 厂 — Vách đá / Nhà xưởng Chỉ vách núi, nhà máy, công xưởng rộng lớn. Mẹo nhớ: 厂 mái đá nhô ra che chắn bên dưới. 4. Bộ 广 — Mái nhà rộng / Tòa nhà Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. Mẹo nhớ: 广 mái hiên rộng che chở bên trên. 5. Bộ 王 — Vua chúa / Đá ngọc quý Chỉ ngọc quý, trang sức, sự hoàn mỹ (gốc từ chữ 玉 bỏ chấm). Mẹo nhớ: 王 ba tầng Trời–Người–Đất nối liền bởi một trục dọc. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 上 (thượng)",
+   "seed": {
+    "hanzi": "上",
+    "pinyin": "shàng",
+    "meaning": "Trên; Lên; dùng trong 上聲|上声[shang3 sheng1]; (hình thức kết hợp) trên",
+    "hanviet": "thượng",
+    "defEn": "top; superior, highest; go up, send up",
+    "radical": "一",
+    "strokes": 3,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "上班",
+     "pinyin": "shàngbān",
+     "vietnamese": "đi làm"
+    },
+    {
+     "hanzi": "上午",
+     "pinyin": "shàngwǔ",
+     "vietnamese": "Buổi sáng"
+    },
+    {
+     "hanzi": "上学",
+     "pinyin": "shàngxué",
+     "vietnamese": "đi học"
+    },
+    {
+     "hanzi": "上课",
+     "pinyin": "shàngkè",
+     "vietnamese": "đi học"
+    },
+    {
+     "hanzi": "车上",
+     "pinyin": "chē shàng",
+     "vietnamese": "trên xe"
+    },
+    {
+     "hanzi": "上车",
+     "pinyin": "shàng chē",
+     "vietnamese": "lên (xe buýt, tàu, ô tô, v.v.)"
+    },
+    {
+     "hanzi": "关上",
+     "pinyin": "guān shàng",
+     "vietnamese": "đóng (cửa)"
+    },
+    {
+     "hanzi": "上边",
+     "pinyin": "shàng bian",
+     "vietnamese": "phía trên"
+    },
+    {
+     "hanzi": "上面",
+     "pinyin": "shàngmiàn",
+     "vietnamese": "bên trên"
+    },
+    {
+     "hanzi": "上去",
+     "pinyin": "shàngqù",
+     "vietnamese": "đi lên"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 请问 (qǐng wèn) — xin lỗi, cho tôi hỏi...? 请 = thỉnh \"Xin mời\" + 问 = vấn \"Hỏi\" Âm Hán-Việt ghép: thỉnh vấn — gợi nhớ rất gần nghĩa thật. 2. 去年 (qù nián) — năm ngoái 去 = khứ \"Đi\" + 年 = niên \"Năm\" Âm Hán-Việt ghép: khứ niên — gợi nhớ rất gần nghĩa thật. 3. 认识 (rèn shi) — Quen biết 认 = nhận \"nhận ra\" + 识 = thức \"biết\" Âm Hán-Việt ghép: nhận thức — gợi nhớ rất gần nghĩa thật. 4. 商店 (shāng diàn) — Cửa hàng 商 = thương \"\" + 店 = điếm \"quán trọ\" Âm Hán-Việt ghép: thương điếm — gợi nhớ rất gần nghĩa thật. 5. 上班 (shàng bān) — đi làm 上 = thượng \"Trên\" + 班 = ban \"nhóm\" Âm Hán-Việt ghép: thượng ban — gợi nhớ rất gần nghĩa thật. 6. 上课 (shàng kè) — đi học 上 = thượng \"Trên\" + 课 = khóa \"môn học\" Âm Hán-Việt ghép: thượng khóa — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 讠 — Lời nói / Ngôn ngữ 请 (Xin mời) · 认 (nhận ra) · 识 (biết) · 课 (môn học) 2. Bộ 一 — Nhất 三 · 上 (Trên) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 2. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). 3. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Trong lớp học (chỉ dùng chữ đã học, đọc to theo pinyin) — kèm câu luyện tập mở rộng",
+   "sentences": [
+    {
+     "hanzi": "不客气。",
+     "pinyin": "Bú kèqi.",
+     "vietnamese": "Không có gì."
+    },
+    {
+     "hanzi": "她会上课。",
+     "pinyin": "Tā huì shàng kè",
+     "vietnamese": "Chị ấy sẽ vào học."
+    },
+    {
+     "hanzi": "他们能上课。",
+     "pinyin": "Tāmen néng shàng kè",
+     "vietnamese": "Họ có thể vào học."
+    },
+    {
+     "hanzi": "你可以上课吗？",
+     "pinyin": "Nǐ kěyǐ shàng kè ma",
+     "vietnamese": "Bạn có thể vào học không?"
+    },
+    {
+     "hanzi": "你们很少上课。",
+     "pinyin": "Nǐmen hěn shǎo shàng kè",
+     "vietnamese": "Các bạn ít khi vào học."
+    },
+    {
+     "hanzi": "你认识他吗?",
+     "pinyin": "nǐ rèn shí tā ma ?",
+     "vietnamese": "Mày có biết nó không?",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "你",
+      "认",
+      "识",
+      "他",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "你好，很高兴认识你。",
+     "pinyin": "Nǐ hǎo, hěn gāoxìng rènshi nǐ.",
+     "vietnamese": "Xin chào, rất vui được gặp bạn.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "你",
+      "好",
+      "很",
+      "高",
+      "兴",
+      "认",
+      "识",
+      "你"
+     ]
+    },
+    {
+     "hanzi": "我不认识那个人。",
+     "pinyin": "wǒ bù rèn shí nà ge rén 。",
+     "vietnamese": "Tôi không quen người ấy.",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "我",
+      "不",
+      "认",
+      "识",
+      "那",
+      "个",
+      "人"
+     ]
+    },
+    {
+     "hanzi": "我们是去年认识的。",
+     "pinyin": "Wǒmen shì qùnián rènshi de.",
+     "vietnamese": "Chúng tôi quen nhau từ năm ngoái.",
+     "lvl": 2,
+     "src": "grammar_ex",
+     "chars": [
+      "我",
+      "们",
+      "是",
+      "去",
+      "年",
+      "认",
+      "识",
+      "的"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại chủ đề: Trong lớp học",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你可以上课吗？",
+     "pinyin": "Nǐ kěyǐ shàng kè ma",
+     "vietnamese": "Bạn có thể vào học không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他们能上课。",
+     "pinyin": "Tāmen néng shàng kè",
+     "vietnamese": "Họ có thể vào học."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你们很少上课。",
+     "pinyin": "Nǐmen hěn shǎo shàng kè",
+     "vietnamese": "Các bạn ít khi vào học."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "她会上课。",
+     "pinyin": "Tā huì shàng kè",
+     "vietnamese": "Chị ấy sẽ vào học."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"时候\" (shí hou)",
+     "options": [
+      "Lúc",
+      "Cửa hàng",
+      "Quen biết",
+      "Buổi sáng"
+     ],
+     "answer": 0,
+     "explain": "\"时候\" = Lúc. Ví dụ: Lúc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"上课\" (shàng kè)",
+     "options": [
+      "đi học",
+      "năm ngoái",
+      "Bị ốm",
+      "Trên"
+     ],
+     "answer": 0,
+     "explain": "\"上课\" = đi học. Ví dụ: đi học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"请问\" (qǐng wèn)",
+     "options": [
+      "năm ngoái",
+      "Bị ốm",
+      "xin lỗi",
+      "Buổi sáng"
+     ],
+     "answer": 2,
+     "explain": "\"请问\" = xin lỗi. Ví dụ: xin lỗi, cho tôi hỏi...?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"三\"",
+     "options": [
+      "shǎng",
+      "shàng wǔ",
+      "shāng diàn",
+      "Sān"
+     ],
+     "answer": 3,
+     "explain": "\"三\" đọc là Sān = Ba (3)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"谁\"",
+     "options": [
+      "Sān",
+      "shí hou",
+      "qù nián",
+      "shéi"
+     ],
+     "answer": 3,
+     "explain": "\"谁\" đọc là shéi = Ai."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们能上课。\" nghĩa là gì?",
+     "options": [
+      "Họ có thể vào học",
+      "Bạn có thể vào học không?",
+      "Chị ấy sẽ vào học",
+      "Tôi không quen người ấy"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Họ có thể vào học."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我不认识那个人。\" nghĩa là gì?",
+     "options": [
+      "Không có gì",
+      "Tôi không quen người ấy",
+      "Xin chào, rất vui được gặp bạn",
+      "Bạn có thể vào học không?"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Tôi không quen người ấy."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我是学生。\" (ví dụ 代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家) nghĩa là gì?",
+     "options": [
+      "Không có gì",
+      "Họ có thể vào học",
+      "Tôi là học sinh",
+      "Chị ấy sẽ vào học"
+     ],
+     "answer": 2,
+     "explain": "Đây là ví dụ của 代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家: Điểm ngữ pháp HSK 3.0 Band 1 (代词): 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “今天很＿＿。” (Hôm nay rất nóng.)",
+     "answer": "热",
+     "explain": "Câu đúng: 今天很热。 (Jīntiān hěn rè.) — “热” = Nóng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我们是去年＿＿的。” (Chúng tôi quen nhau từ năm ngoái.)",
+     "answer": "认识",
+     "explain": "Câu đúng: 我们是去年认识的。 (Wǒmen shì qùnián rènshi de.) — “认识” = Quen biết."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “他是＿＿？” (Anh ấy là ai?)",
+     "answer": "谁",
+     "explain": "Câu đúng: 他是谁？ (Tā shì shéi?) — “谁” = Ai."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “去年” (năm ngoái): “去年” đọc là “＿＿”",
+     "answer": "qù nián",
+     "explain": "去年 đọc là qù nián = năm ngoái."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 1 (代词): 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"哪儿\" (nǎr) và \"那儿\" (nàr) chỉ khác thanh điệu. \"那儿\" nghĩa là gì?",
+     "options": [
+      "Buổi sáng",
+      "ở đó",
+      "Ai",
+      "xin lỗi"
+     ],
+     "answer": 1,
+     "explain": "\"哪儿\" = Ở đâu · \"那儿\" = ở đó — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"八\" (bā) và \"爸\" (bà) chỉ khác thanh điệu. \"爸\" nghĩa là gì?",
+     "options": [
+      "cha",
+      "Trên",
+      "xin lỗi",
+      "Ba (3)"
+     ],
+     "answer": 0,
+     "explain": "\"八\" = Tám (8) · \"爸\" = cha — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 她会＿＿。",
+     "options": [
+      "生病",
+      "请问",
+      "上课",
+      "上学"
+     ],
+     "answer": 2,
+     "explain": "Câu đúng: 她会上课。 (Tā huì shàng kè) — Chị ấy sẽ vào học. · \"上课\" = đi học."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 你们 / 可以 / 电话",
+     "answer": "你们可以回电话吗？",
+     "explain": "Câu đúng: 你们可以回电话吗？ (Nǐmen kěyǐ huí diànhuà ma) — Các bạn có thể gọi lại không?"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch — Âm mới & luyện phân biệt — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 2 bộ thủ; nắm: 25 bộ thủ đầu"
+ ],
+ "summary": "Ngày 22: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch — Âm mới & phát âm. 15 từ mới + 1 ngữ pháp (请问 去年 热 认识 三) — ngày mai: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch — Âm mới & luyện phân biệt; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

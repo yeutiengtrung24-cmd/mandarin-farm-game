@@ -1,0 +1,61 @@
+{
+  "buttons": [
+    {
+      "name": "Primary",
+      "class": "mb-btn"
+    },
+    {
+      "name": "Secondary",
+      "class": "mb-btn secondary"
+    },
+    {
+      "name": "Outline",
+      "class": "mb-btn outline"
+    }
+  ],
+  "navigation": [
+    "Sidebar",
+    "Topbar",
+    "Mobile bottom navigation",
+    "Tabs",
+    "Breadcrumbs"
+  ],
+  "cards": [
+    "Lesson card",
+    "Course card",
+    "Reward card",
+    "Profile card",
+    "Leaderboard row",
+    "VIP plan card"
+  ],
+  "feedback": [
+    "Toast",
+    "Modal",
+    "Tooltip",
+    "Dropdown",
+    "Empty state",
+    "Skeleton loader"
+  ],
+  "progress": [
+    "Linear progress",
+    "Circular progress",
+    "Milestone timeline",
+    "Streak counter",
+    "XP meter"
+  ],
+  "learning": [
+    "Answer option",
+    "Flashcard",
+    "Pinyin line",
+    "Writing canvas shell",
+    "Audio player",
+    "Speaking recorder shell"
+  ],
+  "gamification": [
+    "XP chip",
+    "Coin balance",
+    "Level badge",
+    "Streak flame",
+    "Achievement badge"
+  ]
+}

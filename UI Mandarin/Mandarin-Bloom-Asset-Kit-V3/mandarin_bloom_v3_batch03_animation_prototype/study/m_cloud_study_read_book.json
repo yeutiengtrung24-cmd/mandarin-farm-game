@@ -1,0 +1,36 @@
+{
+  "animation_id": "m_cloud_study_read_book",
+  "action": "study",
+  "frame_count": 16,
+  "fps_approx": 9.1,
+  "frame_duration_ms": 110,
+  "loop": true,
+  "grid": {
+    "columns": 4,
+    "rows": 4,
+    "frame_width": 96,
+    "frame_height": 64
+  },
+  "files": {
+    "sprite_sheet": "m_cloud_study_read_book_sprite_sheet.png",
+    "preview_gif": "m_cloud_study_read_book_16f.gif"
+  },
+  "status": "prototype_sequence_only",
+  "qa": {
+    "animated_gif_export": true,
+    "frame_consistency": "requires_manual_review",
+    "true_transparency": "not_verified_source_contains_rendered_background",
+    "production_ready": false
+  },
+  "remaining_actions": [
+    "idle",
+    "wave",
+    "jump",
+    "think",
+    "correct",
+    "wrong",
+    "level_up",
+    "sleep",
+    "run"
+  ]
+}

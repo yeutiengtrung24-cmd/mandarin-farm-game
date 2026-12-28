@@ -1,0 +1,957 @@
+{
+ "meta": {
+  "day_id": 27,
+  "day_code": "0027",
+  "theme": "Tổng ôn tuần 4: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch",
+  "week_global": 4,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "review",
+  "phase": 1,
+  "month": 1,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0027_1",
+   "type": "tone_listen",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn thanh điệu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “妹妹”",
+     "hanzi": "妹妹",
+     "pinyin": "mèi mei",
+     "speech": "妹妹",
+     "options": [
+      "em gái",
+      "buổi tối",
+      "Buổi chiều",
+      "Ai"
+     ],
+     "answer": "em gái",
+     "hint": "妹妹 — mèi mei — em gái"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “晚饭”",
+     "hanzi": "晚饭",
+     "pinyin": "wǎn fàn",
+     "speech": "晚饭",
+     "options": [
+      "bữa tối",
+      "buổi tối",
+      "Buổi chiều",
+      "Ít"
+     ],
+     "answer": "bữa tối",
+     "hint": "晚饭 — wǎn fàn — bữa tối"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “猫”",
+     "hanzi": "猫",
+     "pinyin": "māo",
+     "speech": "猫",
+     "options": [
+      "Con mèo",
+      "buổi tối",
+      "Buổi chiều",
+      "Ai"
+     ],
+     "answer": "Con mèo",
+     "hint": "猫 — māo — Con mèo"
+    }
+   ]
+  },
+  {
+   "id": "e_0027_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn âm tiết bạn vừa nghe.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “雪”",
+     "hanzi": "雪",
+     "pinyin": "Xuě",
+     "speech": "雪",
+     "options": [
+      "Tuyết",
+      "Buổi sáng",
+      "Không sao",
+      "Ai"
+     ],
+     "answer": "Tuyết",
+     "hint": "雪 — Xuě — Tuyết"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “星期”",
+     "hanzi": "星期",
+     "pinyin": "xīng qī",
+     "speech": "星期",
+     "options": [
+      "Tuần",
+      "Buổi sáng",
+      "Không sao",
+      "Ai"
+     ],
+     "answer": "Tuần",
+     "hint": "星期 — xīng qī — Tuần"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “哪里”",
+     "hanzi": "哪里",
+     "pinyin": "nǎ lǐ",
+     "speech": "哪里",
+     "options": [
+      "ở đâu?",
+      "đi học",
+      "Không sao",
+      "Bị ốm"
+     ],
+     "answer": "ở đâu?",
+     "hint": "哪里 — nǎ lǐ — ở đâu?"
+    }
+   ]
+  },
+  {
+   "id": "e_0027_3",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu + thanh điệu thành âm tiết đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “学生”",
+     "hanzi": "学生",
+     "pinyin": "xué sheng",
+     "speech": "学生",
+     "options": [
+      "Học sinh",
+      "những cái đó",
+      "Nước",
+      "ở đó"
+     ],
+     "answer": "Học sinh",
+     "hint": "学生 — xué sheng — Học sinh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “们”",
+     "hanzi": "们",
+     "pinyin": "men",
+     "speech": "们",
+     "options": [
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "nam",
+      "Hoa quả",
+      "ở đó"
+     ],
+     "answer": "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+     "hint": "们 — men — dùng để chỉ số nhiều cho đại từ và danh từ chỉ người"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “那儿”",
+     "hanzi": "那儿",
+     "pinyin": "nà r",
+     "speech": "那儿",
+     "options": [
+      "ở đó",
+      "Cơm trắng",
+      "buổi tối",
+      "Chúng tôi"
+     ],
+     "answer": "ở đó",
+     "hint": "那儿 — nà r — ở đó"
+    }
+   ]
+  },
+  {
+   "id": "e_0027_4",
+   "type": "stroke_trace",
+   "feature_id": 32,
+   "prompt": "Viết theo đúng thứ tự nét.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “谁”",
+     "hanzi": "谁",
+     "pinyin": "shéi",
+     "speech": "谁",
+     "options": [
+      "Ai",
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "Bạn cùng lớp",
+      "Quá"
+     ],
+     "answer": "Ai",
+     "hint": "谁 — shéi — Ai"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “睡觉”",
+     "hanzi": "睡觉",
+     "pinyin": "shuì jiào",
+     "speech": "睡觉",
+     "options": [
+      "Đi ngủ",
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "Bạn cùng lớp",
+      "Quá"
+     ],
+     "answer": "Đi ngủ",
+     "hint": "睡觉 — shuì jiào — Đi ngủ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “小学”",
+     "hanzi": "小学",
+     "pinyin": "xiǎo xué",
+     "speech": "小学",
+     "options": [
+      "trường tiểu học",
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "nghe thấy",
+      "chúng"
+     ],
+     "answer": "trường tiểu học",
+     "hint": "小学 — xiǎo xué — trường tiểu học"
+    }
+   ]
+  },
+  {
+   "id": "e_0027_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “们”",
+     "hanzi": "们",
+     "pinyin": "men",
+     "speech": "们",
+     "options": [
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "em gái",
+      "Xin chào",
+      "Không sao"
+     ],
+     "answer": "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+     "hint": "们 — men — dùng để chỉ số nhiều cho đại từ và danh từ chỉ người"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “明天”",
+     "hanzi": "明天",
+     "pinyin": "míng tiān",
+     "speech": "明天",
+     "options": [
+      "Ngày mai",
+      "em gái",
+      "Xin chào",
+      "Không sao"
+     ],
+     "answer": "Ngày mai",
+     "hint": "明天 — míng tiān — Ngày mai"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “热”",
+     "hanzi": "热",
+     "pinyin": "rè",
+     "speech": "热",
+     "options": [
+      "Nóng",
+      "em gái",
+      "Có thể (năng lực)",
+      "Không sao"
+     ],
+     "answer": "Nóng",
+     "hint": "热 — rè — Nóng"
+    }
+   ]
+  },
+  {
+   "id": "e_0027_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “下课”",
+     "hanzi": "下课",
+     "pinyin": "xià kè",
+     "speech": "下课",
+     "options": [
+      "tan học",
+      "đằng kia",
+      "nữ",
+      "Nghìn"
+     ],
+     "answer": "tan học",
+     "hint": "下课 — xià kè — tan học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “女士”",
+     "hanzi": "女士",
+     "pinyin": "nǚ shì",
+     "speech": "女士",
+     "options": [
+      "quý bà",
+      "đằng kia",
+      "nữ",
+      "trước"
+     ],
+     "answer": "quý bà",
+     "hint": "女士 — nǚ shì — quý bà"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “问”",
+     "hanzi": "问",
+     "pinyin": "wèn",
+     "speech": "问",
+     "options": [
+      "Hỏi",
+      "đằng kia",
+      "nữ",
+      "Nghìn"
+     ],
+     "answer": "Hỏi",
+     "hint": "问 — wèn — Hỏi"
+    }
+   ]
+  },
+  {
+   "id": "e_0027_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Ghép chữ với bộ thủ tương ứng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “要”",
+     "hanzi": "要",
+     "pinyin": "yāo",
+     "speech": "要",
+     "options": [
+      "ép buộc",
+      "trường tiểu học",
+      "Chơi",
+      "nhà sách"
+     ],
+     "answer": "ép buộc",
+     "hint": "要 — yāo — ép buộc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “哪个”",
+     "hanzi": "哪个",
+     "pinyin": "nǎ ge",
+     "speech": "哪个",
+     "options": [
+      "nào",
+      "học sinh tiểu học",
+      "buổi tối",
+      "Nước"
+     ],
+     "answer": "nào",
+     "hint": "哪个 — nǎ ge — nào"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “星期天”",
+     "hanzi": "星期天",
+     "pinyin": "Xīng qī tiān",
+     "speech": "星期天",
+     "options": [
+      "Chủ Nhật",
+      "trường tiểu học",
+      "Chơi",
+      "nhà sách"
+     ],
+     "answer": "Chủ Nhật",
+     "hint": "星期天 — Xīng qī tiān — Chủ Nhật"
+    }
+   ]
+  },
+  {
+   "id": "e_0027_8",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "小学",
+     "pinyin": "xiǎo xué",
+     "speech": "小学",
+     "options": [
+      "trường tiểu học",
+      "đi làm",
+      "Tuổi",
+      "không có"
+     ],
+     "answer": "trường tiểu học",
+     "hint": "小学 — xiǎo xué — trường tiểu học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "猫",
+     "pinyin": "māo",
+     "speech": "猫",
+     "options": [
+      "Con mèo",
+      "đi học",
+      "Họ",
+      "em gái"
+     ],
+     "answer": "Con mèo",
+     "hint": "猫 — māo — Con mèo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "你好",
+     "pinyin": "nǐ hǎo",
+     "speech": "你好",
+     "options": [
+      "Xin chào",
+      "đi học",
+      "Họ",
+      "không có"
+     ],
+     "answer": "Xin chào",
+     "hint": "你好 — nǐ hǎo — Xin chào"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_listen",
+  "minimal_pair",
+  "pinyin_builder",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch. CHỈ dùng các từ trong danh sách được phép: 猫(māo)、没关系(méi guān xi)、没事(méi shì)、没有(méi yǒu)、妹妹(mèi mei)、们(men)、米饭(mǐ fàn)、面包(miàn bāo)、面条儿(miàn tiáo r)、名字(míng zi)、明年(míng nián)、明天(míng tiān)、哪(nǎ)、哪个(nǎ ge)、哪里(nǎ lǐ)、哪儿(nǎ r)、哪些(nǎ xiē)、那(Nā)、那边(nà bian)、那个(nà ge)、那里(nà li)、那儿(nà r)、那些(nà xiē)、男(nán)、男朋友(nán péng you)、呢(ne)、能(Néng)、你好(nǐ hǎo)、你们(nǐ men)、年(Nián)、您(nín)、牛奶(niú nǎi)、女(nǚ)、女儿(nǚ ér)、女朋友(nǚ péng you)、女士(nǚ shì)、朋友(péng you)、便宜(biàn yí)、漂亮(piào liang)、苹果(píng guǒ)、起床(qǐ chuáng)、千(qiān)、前(qián)、钱(Qián)、请(qǐng)、请问(qǐng wèn)、去年(qù nián)、热(rè)、认识(rèn shi)、三(Sān)、商店(shāng diàn)、上(shǎng)、上班(shàng bān)、上课(shàng kè)、上午(shàng wǔ)、上学(shàng xué)、少(shǎo)、谁(shéi)、生病(shēng bìng)、时候(shí hou)、时间(shí jiān)、事(shì)、手机(shǒu jī)、书(Shū)、书店(shū diàn)、水(Shuǐ)、水果(shuǐ guǒ)、睡(shuì)、睡觉(shuì jiào)、说(shuì)、说话(shuō huà)、岁(suì)、他们(tā men)、它(tā)、它们(tā men)、太(tài)、天(tiān)、天气(tiān qì)、听(yǐn)、听见(tīng jiàn)、同学(tóng xué)、外(wài)、外边(wài bian)、玩(wán)、晚(wǎn)、晚饭(wǎn fàn)、晚上(wǎn shang)、喂(wéi)、问(wèn)、问题(wèn tí)、我们(wǒ men)、五(wǔ)、午饭(wǔ fàn)、喜欢(xǐ huan)、下(xià)、下班(xià bān)、下课(xià kè)、下午(xià wǔ)、下雨(xià yǔ)、先生(xiān sheng)、现在(xiàn zài)、想(xiǎng)、小朋友(xiǎo péng yǒu)、小时(xiǎo shí)、小学(xiǎo xué)、小学生(xiǎo xué shēng)、些(xiē)、写(xiě)、谢谢(xiè xie)、新(Xīn)、星期(xīng qī)、星期日(Xīng qī rì)、星期天(Xīng qī tiān)、休息(xiū xi)、学(xué)、学生(xué sheng)、学习(xué xí)、学校(xué xiào)、雪(Xuě)、要(yāo). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "猫",
+   "pinyin": "māo"
+  },
+  {
+   "hanzi": "没关系",
+   "pinyin": "méi guān xi"
+  },
+  {
+   "hanzi": "没事",
+   "pinyin": "méi shì"
+  },
+  {
+   "hanzi": "没有",
+   "pinyin": "méi yǒu"
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèi mei"
+  },
+  {
+   "hanzi": "们",
+   "pinyin": "men"
+  },
+  {
+   "hanzi": "米饭",
+   "pinyin": "mǐ fàn"
+  },
+  {
+   "hanzi": "面包",
+   "pinyin": "miàn bāo"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 22, 23, 24, 25, 26). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "星期日",
+     "pinyin": "Xīng qī rì",
+     "vietnamese": "chủ nhật",
+     "note": "Hán-Việt: tinh kỳ nhật"
+    },
+    {
+     "hanzi": "喜欢",
+     "pinyin": "xǐ huan",
+     "vietnamese": "Thích thú",
+     "note": "Hán-Việt: hỉ hoan",
+     "example": {
+      "hanzi": "你喜欢点菜。",
+      "pinyin": "Nǐ xǐhuan diǎn cài",
+      "vietnamese": "Bạn thích gọi món."
+     }
+    },
+    {
+     "hanzi": "休息",
+     "pinyin": "xiū xi",
+     "vietnamese": "nghỉ",
+     "note": "Hán-Việt: hưu tức",
+     "example": {
+      "hanzi": "你会休息。",
+      "pinyin": "Nǐ huì xiūxi",
+      "vietnamese": "Bạn sẽ nghỉ ngơi."
+     }
+    },
+    {
+     "hanzi": "小学生",
+     "pinyin": "xiǎo xué shēng",
+     "vietnamese": "học sinh tiểu học",
+     "note": "Hán-Việt: tiểu học sanh"
+    },
+    {
+     "hanzi": "下",
+     "pinyin": "xià",
+     "vietnamese": "Dưới",
+     "note": "Hán-Việt: hạ"
+    },
+    {
+     "hanzi": "雪",
+     "pinyin": "Xuě",
+     "vietnamese": "Tuyết",
+     "note": "Hán-Việt: tuyết"
+    },
+    {
+     "hanzi": "下班",
+     "pinyin": "xià bān",
+     "vietnamese": "tan làm",
+     "note": "Hán-Việt: hạ ban"
+    },
+    {
+     "hanzi": "我们",
+     "pinyin": "wǒ men",
+     "vietnamese": "Chúng tôi",
+     "note": "Hán-Việt: ngã môn",
+     "example": {
+      "hanzi": "我们要热水。",
+      "pinyin": "Wǒmen yào rèshuǐ",
+      "vietnamese": "Chúng tôi xin nước nóng."
+     }
+    },
+    {
+     "hanzi": "问",
+     "pinyin": "wèn",
+     "vietnamese": "Hỏi",
+     "note": "Hán-Việt: vấn"
+    },
+    {
+     "hanzi": "小朋友",
+     "pinyin": "xiǎo péng yǒu",
+     "vietnamese": "trẻ em",
+     "note": "Hán-Việt: tiểu bằng hữu"
+    },
+    {
+     "hanzi": "事",
+     "pinyin": "shì",
+     "vietnamese": "sự việc",
+     "note": "Hán-Việt: sự"
+    },
+    {
+     "hanzi": "水",
+     "pinyin": "Shuǐ",
+     "vietnamese": "Nước",
+     "note": "Hán-Việt: thủy",
+     "example": {
+      "hanzi": "我们要热水。",
+      "pinyin": "Wǒmen yào rèshuǐ",
+      "vietnamese": "Chúng tôi xin nước nóng."
+     }
+    },
+    {
+     "hanzi": "要",
+     "pinyin": "yāo",
+     "vietnamese": "ép buộc",
+     "note": "Hán-Việt: yếu"
+    },
+    {
+     "hanzi": "睡觉",
+     "pinyin": "shuì jiào",
+     "vietnamese": "Đi ngủ",
+     "note": "Hán-Việt: thụy giác"
+    },
+    {
+     "hanzi": "岁",
+     "pinyin": "suì",
+     "vietnamese": "Tuổi",
+     "note": "Hán-Việt: tuế",
+     "example": {
+      "hanzi": "我今年二十岁，我是学生。",
+      "pinyin": "Wǒ jīnnián èrshí suì, wǒ shì xuésheng.",
+      "vietnamese": "Năm nay tôi hai mươi tuổi, tôi là sinh viên."
+     }
+    },
+    {
+     "hanzi": "它们",
+     "pinyin": "tā men",
+     "vietnamese": "chúng",
+     "note": "Hán-Việt: tha môn"
+    },
+    {
+     "hanzi": "外边",
+     "pinyin": "wài bian",
+     "vietnamese": "bên ngoài",
+     "note": "Hán-Việt: ngoại biên"
+    },
+    {
+     "hanzi": "时间",
+     "pinyin": "shí jiān",
+     "vietnamese": "(khái niệm) thời gian",
+     "note": "Hán-Việt: thì gian",
+     "example": {
+      "hanzi": "你有没有时间？",
+      "pinyin": "Nǐ yǒu méi yǒu shíjiān?",
+      "vietnamese": "Bạn có thời gian không?"
+     }
+    },
+    {
+     "hanzi": "手机",
+     "pinyin": "shǒu jī",
+     "vietnamese": "điện thoại di động",
+     "note": "Hán-Việt: thủ ky",
+     "example": {
+      "hanzi": "我们会买手机。",
+      "pinyin": "Wǒmen huì mǎi shǒujī",
+      "vietnamese": "Chúng tôi sẽ mua điện thoại."
+     }
+    },
+    {
+     "hanzi": "三",
+     "pinyin": "Sān",
+     "vietnamese": "Ba (3)",
+     "note": "Hán-Việt: tam",
+     "example": {
+      "hanzi": "他有三本书。",
+      "pinyin": "Tā yǒu sān běn shū.",
+      "vietnamese": "Anh ấy có ba cuốn sách."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “星期日” theo âm Hán-Việt “tinh” rồi gắn nghĩa “chủ nhật” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 星期日 (Xīng qī rì) = chủ nhật [Hán-Việt: tinh]\n• 睡觉 (shuì jiào) = Đi ngủ [Hán-Việt: thụy]\n• 小学生 (xiǎo xué shēng) = học sinh tiểu học [Hán-Việt: tiểu]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家\n2. 量词 — 专用名量词：本、个、家、口、块、件、只、元\n3. 量词 — 借用名量词：杯\n4. 副词 — 非常、很、太、真、有（一）点儿 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Trong lớp học",
+   "sentences": [
+    {
+     "hanzi": "你们现在想上课。",
+     "pinyin": "Nǐmen xiànzài xiǎng shàng kè",
+     "vietnamese": "Các bạn bây giờ muốn vào học."
+    },
+    {
+     "hanzi": "他们现在想听写。",
+     "pinyin": "Tāmen xiànzài xiǎng tīngxiě",
+     "vietnamese": "Họ bây giờ muốn viết chính tả."
+    },
+    {
+     "hanzi": "她现在想下课休息。",
+     "pinyin": "Tā xiànzài xiǎng xià kè xiūxi",
+     "vietnamese": "Chị ấy bây giờ muốn nghỉ giữa giờ."
+    },
+    {
+     "hanzi": "她会上课。",
+     "pinyin": "Tā huì shàng kè",
+     "vietnamese": "Chị ấy sẽ vào học."
+    },
+    {
+     "hanzi": "我们会听写。",
+     "pinyin": "Wǒmen huì tīngxiě",
+     "vietnamese": "Chúng tôi sẽ viết chính tả."
+    },
+    {
+     "hanzi": "你会下课休息。",
+     "pinyin": "Nǐ huì xià kè xiūxi",
+     "vietnamese": "Bạn sẽ nghỉ giữa giờ."
+    },
+    {
+     "hanzi": "他们能上课。",
+     "pinyin": "Tāmen néng shàng kè",
+     "vietnamese": "Họ có thể vào học."
+    },
+    {
+     "hanzi": "我们能下课休息。",
+     "pinyin": "Wǒmen néng xià kè xiūxi",
+     "vietnamese": "Chúng tôi có thể nghỉ giữa giờ."
+    },
+    {
+     "hanzi": "你可以上课吗？",
+     "pinyin": "Nǐ kěyǐ shàng kè ma",
+     "vietnamese": "Bạn có thể vào học không?"
+    },
+    {
+     "hanzi": "他可以听写吗？",
+     "pinyin": "Tā kěyǐ tīngxiě ma",
+     "vietnamese": "Anh ấy có thể viết chính tả không?"
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại chủ đề: Thời tiết & seasons",
+   "lines": [
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "我们可以说今天很热吗？",
+     "pinyin": "Wǒmen kěyǐ shuō jīntiān hěn rè ma",
+     "vietnamese": "Chúng tôi có thể nói hôm nay nóng không?"
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "她会说外面下雨。",
+     "pinyin": "Tā huì shuō wàimiàn xiàyǔ",
+     "vietnamese": "Chị ấy sẽ nói ngoài trời mưa."
+    },
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "你可以说外面下雨吗？",
+     "pinyin": "Nǐ kěyǐ shuō wàimiàn xiàyǔ ma",
+     "vietnamese": "Bạn có thể nói ngoài trời mưa không?"
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "你能说今天很热。",
+     "pinyin": "Nǐ néng shuō jīntiān hěn rè",
+     "vietnamese": "Bạn có thể nói hôm nay nóng."
+    },
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "他们能说外面下雨。",
+     "pinyin": "Tāmen néng shuō wàimiàn xiàyǔ",
+     "vietnamese": "Họ có thể nói ngoài trời mưa."
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "我们喜欢说外面下雨。",
+     "pinyin": "Wǒmen xǐhuan shuō wàimiàn xiàyǔ",
+     "vietnamese": "Chúng tôi thích nói ngoài trời mưa."
+    },
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "他不喜欢说今天很热。",
+     "pinyin": "Tā bù xǐhuan shuō jīntiān hěn rè",
+     "vietnamese": "Anh ấy không thích nói hôm nay nóng."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 请问 (qǐng wèn) — xin lỗi, cho tôi hỏi...? 请 = thỉnh \"Xin mời\" + 问 = vấn \"Hỏi\" Âm Hán-Việt ghép: thỉnh vấn — gợi nhớ rất gần nghĩa thật. 2. 去年 (qù nián) — năm ngoái 去 = khứ \"Đi\" + 年 = niên \"Năm\" Âm Hán-Việt ghép: khứ niên — gợi nhớ rất gần nghĩa thật. 3. 认识 (rèn shi) — Quen biết 认 = nhận \"nhận ra\" + 识 = thức \"biết\" Âm Hán-Việt ghép: nhận thức — gợi nhớ rất gần nghĩa thật. 4. 商店 (shāng diàn) — Cửa hàng 商 = thương \"\" + 店 = điếm \"quán trọ\" Âm Hán-Việt ghép: thương điếm — gợi nhớ rất gần nghĩa thật. 5. 上班 (shàng bān) — đi làm 上 = thượng \"Trên\" + 班 = ban \"nhóm\" Âm Hán-Việt ghép: thượng ban — gợi nhớ rất gần nghĩa thật. 6. 上课 (shàng kè) — đi học 上 = thượng \"Trên\" + 课 = khóa \"môn học\" Âm Hán-Việt ghép: thượng khóa — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 讠 — Lời nói / Ngôn ngữ 请 (Xin mời) · 认 (nhận ra) · 识 (biết) · 课 (môn học) 2. Bộ 一 — Nhất 三 · 上 (Trên) · 下 (Dưới) 3. Bộ 日 — Mặt trời / Ngày tháng 时 (giờ) · 晚 (buổi tối) · 日 (Ngày) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 2. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 3. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"小朋友\"?",
+     "options": [
+      "trẻ em",
+      "giờ",
+      "Mới",
+      "Học tập"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: trẻ em."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"下班\"?",
+     "options": [
+      "Nóng",
+      "Thích thú",
+      "Trên",
+      "tan làm"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: tan làm."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"事\"?",
+     "options": [
+      "Mới",
+      "xin lỗi",
+      "Trên",
+      "sự việc"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: sự việc."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"小学生\"?",
+     "options": [
+      "học sinh tiểu học",
+      "xin lỗi",
+      "Nói chuyện",
+      "Nước"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: học sinh tiểu học."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"问\"?",
+     "options": [
+      "Xuě",
+      "wèn tí",
+      "wèn",
+      "xiān sheng"
+     ],
+     "answer": 2,
+     "explain": "问 = wèn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"岁\"?",
+     "options": [
+      "Xīng qī tiān",
+      "wèn",
+      "suì",
+      "wéi"
+     ],
+     "answer": 2,
+     "explain": "岁 = suì."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"下\"?",
+     "options": [
+      "xià",
+      "wǎn",
+      "tīng jiàn",
+      "xiàn zài"
+     ],
+     "answer": 0,
+     "explain": "下 = xià."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: Muiriel现在20＿＿了。",
+     "options": [
+      "岁",
+      "它",
+      "三",
+      "事"
+     ],
+     "answer": 0,
+     "explain": "Câu đúng: Muiriel现在20岁了。 (Muiriel xiàn zài 20 suì le 。) — Bây giờ Muiriel được 20 tuổi. · \"岁\" = Tuổi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"王\" (Vua chúa / Đá ngọc quý), tổng 10 nét, âm Hán-Việt \"ban\", pinyin bắt đầu \"b\" — là chữ gì?",
+     "answer": "班 (bān) — nhóm",
+     "explain": "Bộ 王 (Vua chúa / Đá ngọc quý) gợi nghĩa, 10 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: chủ nhật",
+     "answer": "星期日",
+     "explain": "Đáp án: 星期日 (Xīng qī rì) = chủ nhật."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 现在 / 他们 / 手机",
+     "answer": "他们现在想买手机。",
+     "explain": "Câu đúng: 他们现在想买手机。 (Tāmen xiànzài xiǎng mǎi shǒujī) — Họ bây giờ muốn mua điện thoại."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 22, 23, 24, 25, 26. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 22, 23, 24, 25, 26.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 27: ôn 5 ngày trước, 20 từ mẫu. 4 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

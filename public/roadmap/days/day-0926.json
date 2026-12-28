@@ -1,0 +1,1255 @@
+{
+ "meta": {
+  "day_id": 926,
+  "day_code": "0926",
+  "theme": "Phân tích biểu đồ & viết báo cáo — Tình huống tổng hợp",
+  "target_goals": "Thuộc 12 từ mới; nắm: mô tả xu hướng",
+  "week_topic": "Phân tích biểu đồ & viết báo cáo",
+  "week_global": 124,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 31,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "同舟共济",
+   "pinyin": "tóng zhōu gòng jì",
+   "hanViet": "đồng chu cộng tể",
+   "vietBoi": "thonc throu cung chi",
+   "vietnamese": "cùng chèo thuyền qua sông (thành ngữ)",
+   "strokes": 27,
+   "tone": [
+    2,
+    1,
+    4,
+    4
+   ],
+   "pos": "Động từ",
+   "band": 7,
+   "example": {
+    "hanzi": "不管风雨多大，我们同舟共济",
+    "pinyin": "Bùguǎn fēngyǔ duō dà, wǒmen tóngzhōu gòngjì",
+    "vietnamese": "Dù mưa gió lớn thế nào, chúng ta cùng vượt qua"
+   }
+  },
+  {
+   "hanzi": "统筹",
+   "pinyin": "tǒng chóu",
+   "hanViet": "thống trù",
+   "vietBoi": "thonc xhou",
+   "vietnamese": "kế hoạch tổng thể",
+   "strokes": 22,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "统筹",
+    "pinyin": "tǒng chóu",
+    "vietnamese": "kế hoạch tổng thể"
+   }
+  },
+  {
+   "hanzi": "统统",
+   "pinyin": "tǒng tǒng",
+   "hanViet": "thống thống",
+   "vietBoi": "thonc thonc",
+   "vietnamese": "hoàn toàn",
+   "strokes": 18,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "副",
+   "band": 7,
+   "example": {
+    "hanzi": "统统",
+    "pinyin": "tǒng tǒng",
+    "vietnamese": "hoàn toàn"
+   }
+  },
+  {
+   "hanzi": "统治",
+   "pinyin": "tǒng zhì",
+   "hanViet": "thống trì",
+   "vietBoi": "thonc thri",
+   "vietnamese": "cai trị (một quốc gia)",
+   "strokes": 17,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "统治",
+    "pinyin": "tǒng zhì",
+    "vietnamese": "cai trị (một quốc gia)"
+   }
+  },
+  {
+   "hanzi": "捅",
+   "pinyin": "tǒng",
+   "hanViet": "thòng",
+   "vietBoi": "thonc",
+   "vietnamese": "chọc",
+   "strokes": 10,
+   "tone": 3,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "捅",
+    "pinyin": "tǒng",
+    "vietnamese": "chọc"
+   }
+  },
+  {
+   "hanzi": "筒",
+   "pinyin": "tǒng",
+   "hanViet": "đồng",
+   "vietBoi": "thonc",
+   "vietnamese": "ống",
+   "strokes": 12,
+   "tone": 3,
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "筒",
+    "pinyin": "tǒng",
+    "vietnamese": "ống"
+   }
+  },
+  {
+   "hanzi": "痛心",
+   "pinyin": "tòng xīn",
+   "hanViet": "thống tâm",
+   "vietBoi": "thonc xin",
+   "vietnamese": "đau buồn",
+   "strokes": 16,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "痛心",
+    "pinyin": "tòng xīn",
+    "vietnamese": "đau buồn"
+   }
+  },
+  {
+   "hanzi": "偷窥",
+   "pinyin": "tōu kuī",
+   "hanViet": "thâu khuy",
+   "vietBoi": "thou khui",
+   "vietnamese": "nhìn trộm",
+   "strokes": 24,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "偷窥",
+    "pinyin": "tōu kuī",
+    "vietnamese": "nhìn trộm"
+   }
+  },
+  {
+   "hanzi": "偷懒",
+   "pinyin": "tōu lǎn",
+   "hanViet": "thâu lại",
+   "vietBoi": "thou lan",
+   "vietnamese": "trốn làm biếng",
+   "strokes": 27,
+   "tone": [
+    1,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "偷懒",
+    "pinyin": "tōu lǎn",
+    "vietnamese": "trốn làm biếng"
+   }
+  },
+  {
+   "hanzi": "头号",
+   "pinyin": "tóu hào",
+   "hanViet": "đầu hiệu",
+   "vietBoi": "thou hảo",
+   "vietnamese": "hàng nhất",
+   "strokes": 10,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "头号",
+    "pinyin": "tóu hào",
+    "vietnamese": "hàng nhất"
+   }
+  },
+  {
+   "hanzi": "头条",
+   "pinyin": "Tóu tiáo",
+   "hanViet": "đầu điêu",
+   "vietBoi": "thou thiao",
+   "vietnamese": "tin nổi bật (trên tin tức)",
+   "strokes": 12,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "头条",
+    "pinyin": "Tóu tiáo",
+    "vietnamese": "tin nổi bật (trên tin tức)"
+   }
+  },
+  {
+   "hanzi": "头头是道",
+   "pinyin": "tóu tóu shì dào",
+   "hanViet": "đầu đầu thị đạo",
+   "vietBoi": "thou thou sư tao",
+   "vietnamese": "rõ ràng và logic",
+   "strokes": 31,
+   "tone": [
+    2,
+    2,
+    4,
+    4
+   ],
+   "pos": "Thành ngữ / Cụm từ cố định",
+   "band": 7,
+   "example": {
+    "hanzi": "头头是道",
+    "pinyin": "tóu tóu shì dào",
+    "vietnamese": "rõ ràng và logic"
+   }
+  },
+  {
+   "hanzi": "头衔",
+   "pinyin": "tóu xián",
+   "hanViet": "đầu hàm",
+   "vietBoi": "thou xian",
+   "vietnamese": "chức danh",
+   "strokes": 16,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "头衔",
+    "pinyin": "tóu xián",
+    "vietnamese": "chức danh"
+   }
+  },
+  {
+   "hanzi": "投奔",
+   "pinyin": "tóu bèn",
+   "hanViet": "đầu bôn",
+   "vietBoi": "thou phen",
+   "vietnamese": "tìm nơi trú ẩn",
+   "strokes": 15,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "投奔",
+    "pinyin": "tóu bèn",
+    "vietnamese": "tìm nơi trú ẩn"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0926_1",
+   "title": "时间表示法 — 钟点表示法",
+   "rule": "Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+   "example": {
+    "hanzi": "我学了三年中文。",
+    "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+    "vietnamese": "Tôi học tiếng Trung ba năm."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 14,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "mô tả xu hướng"
+ ],
+ "exercises": [
+  {
+   "id": "e_0926_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “同舟共济”: Dù mưa gió lớn thế nào, chúng ta cùng vượt qua Cách đây không xa có một nhà hàng Trung Quố",
+     "hanzi": "不管风雨多大，我们同舟共济离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "speech": "不管风雨多大，我们同舟共济离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "cùng chèo thuyền qua sông (thành ngữ)",
+      "chức danh",
+      "tin nổi bật (trên tin tức)",
+      "bản chất"
+     ],
+     "answer": "cùng chèo thuyền qua sông (thành ngữ)",
+     "hint": "“同舟共济” = cùng chèo thuyền qua sông (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “筒”: Dù mưa gió lớn thế nào, chúng ta cùng vượt qua Cách đây không xa có một nhà hàng Trung Quố",
+     "hanzi": "不管风雨多大，我们同舟共济离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "speech": "不管风雨多大，我们同舟共济离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "ống",
+      "chức danh",
+      "tin nổi bật (trên tin tức)",
+      "bản chất"
+     ],
+     "answer": "ống",
+     "hint": "“筒” = ống"
+    }
+   ]
+  },
+  {
+   "id": "e_0926_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。",
+     "options": [
+      "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+      "cả đêm",
+      "(thống kê) so sánh với cùng kỳ năm trước; năm trên năm; năm so với năm",
+      "tin nổi bật (trên tin tức)"
+     ],
+     "answer": "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "不管风雨多大，我们同舟共济",
+     "options": [
+      "Dù mưa gió lớn thế nào, chúng ta cùng vượt qua",
+      "cả đêm",
+      "(thống kê) so sánh với cùng kỳ năm trước; năm trên năm; năm so với năm",
+      "tin nổi bật (trên tin tức)"
+     ],
+     "answer": "Dù mưa gió lớn thế nào, chúng ta cùng vượt qua",
+     "hint": "不管风雨多大，我们同舟共济"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "明天晚上我要去电影院看新上映的电影。",
+     "options": [
+      "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+      "cả đêm",
+      "(thống kê) so sánh với cùng kỳ năm trước; năm trên năm; năm so với năm",
+      "tin nổi bật (trên tin tức)"
+     ],
+     "answer": "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+     "hint": "明天晚上我要去电影院看新上映的电影。"
+    }
+   ]
+  },
+  {
+   "id": "e_0926_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.”",
+     "options": [
+      "明天晚上我要去电影院看新上映的电影。",
+      "不管风雨多大，我们同舟共济",
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？"
+     ],
+     "answer": "明天晚上我要去电影院看新上映的电影。",
+     "hint": "明天晚上我要去电影院看新上映的电影。 — Míngtiān wǎnshang wǒ yào qù diànyǐngyuàn kàn xīn shàngyìng de diànyǐng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Dù mưa gió lớn thế nào, chúng ta cùng vượt qua”",
+     "options": [
+      "不管风雨多大，我们同舟共济",
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "明天晚上我要去电影院看新上映的电影。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？"
+     ],
+     "answer": "不管风雨多大，我们同舟共济",
+     "hint": "不管风雨多大，我们同舟共济 — Bùguǎn fēngyǔ duō dà, wǒmen tóngzhōu gòngjì"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.”",
+     "options": [
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "不管风雨多大，我们同舟共济",
+      "明天晚上我要去电影院看新上映的电影。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？"
+     ],
+     "answer": "离这里不远有一家非常正宗的中国饭馆。",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。 — Lí zhèlǐ bù yuǎn yǒu yì jiā fēicháng zhèngzhōng de Zhōngguó fànguǎn."
+    }
+   ]
+  },
+  {
+   "id": "e_0926_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Dù mưa gió lớn thế nào, chúng ta cùng vượt qua”",
+     "hanzi": "不管风雨多大，我们____",
+     "pinyin": "Bùguǎn fēngyǔ duō dà, wǒmen tóngzhōu gòngjì",
+     "speech": "不管风雨多大，我们同舟共济",
+     "options": [
+      "同舟共济",
+      "跳伞",
+      "提纲",
+      "挑剔"
+     ],
+     "answer": "同舟共济",
+     "hint": "Đáp án: 同舟共济 = cùng chèo thuyền qua sông (thành ngữ)"
+    }
+   ]
+  },
+  {
+   "id": "e_0926_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “捅”",
+     "hanzi": "捅",
+     "pinyin": "tǒng",
+     "speech": "捅",
+     "options": [
+      "chọc",
+      "hoà giải",
+      "rất đỏ",
+      "trời đất"
+     ],
+     "answer": "chọc",
+     "hint": "捅 — tǒng — chọc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “统统”",
+     "hanzi": "统统",
+     "pinyin": "tǒng tǒng",
+     "speech": "统统",
+     "options": [
+      "hoàn toàn",
+      "hoà giải",
+      "rất đỏ",
+      "trời đất"
+     ],
+     "answer": "hoàn toàn",
+     "hint": "统统 — tǒng tǒng — hoàn toàn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “筒”",
+     "hanzi": "筒",
+     "pinyin": "tǒng",
+     "speech": "筒",
+     "options": [
+      "ống",
+      "hoà giải",
+      "rất đỏ",
+      "trời đất"
+     ],
+     "answer": "ống",
+     "hint": "筒 — tǒng — ống"
+    }
+   ]
+  },
+  {
+   "id": "e_0926_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “统治”",
+     "hanzi": "统治",
+     "pinyin": "tǒng zhì",
+     "speech": "统治",
+     "options": [
+      "cai trị (một quốc gia)",
+      "thiên đường",
+      "ấn tượng tương tự",
+      "hiệp ước"
+     ],
+     "answer": "cai trị (một quốc gia)",
+     "hint": "统治 — tǒng zhì — cai trị (một quốc gia)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “痛心”",
+     "hanzi": "痛心",
+     "pinyin": "tòng xīn",
+     "speech": "痛心",
+     "options": [
+      "đau buồn",
+      "thiên đường",
+      "ấn tượng tương tự",
+      "hiệp ước"
+     ],
+     "answer": "đau buồn",
+     "hint": "痛心 — tòng xīn — đau buồn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “偷窥”",
+     "hanzi": "偷窥",
+     "pinyin": "tōu kuī",
+     "speech": "偷窥",
+     "options": [
+      "nhìn trộm",
+      "thiên đường",
+      "ấn tượng tương tự",
+      "hiệp ước"
+     ],
+     "answer": "nhìn trộm",
+     "hint": "偷窥 — tōu kuī — nhìn trộm"
+    }
+   ]
+  },
+  {
+   "id": "e_0926_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "头号",
+     "pinyin": "tóu hào",
+     "speech": "头号",
+     "options": [
+      "hàng nhất",
+      "cùng kỳ (trong năm khác, v.v.)",
+      "thấu hiểu",
+      "thiên thần"
+     ],
+     "answer": "hàng nhất",
+     "hint": "头号 — tóu hào — hàng nhất"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "痛心",
+     "pinyin": "tòng xīn",
+     "speech": "痛心",
+     "options": [
+      "đau buồn",
+      "cùng kỳ (trong năm khác, v.v.)",
+      "thấu hiểu",
+      "thiên thần"
+     ],
+     "answer": "đau buồn",
+     "hint": "痛心 — tòng xīn — đau buồn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "投奔",
+     "pinyin": "tóu bèn",
+     "speech": "投奔",
+     "options": [
+      "tìm nơi trú ẩn",
+      "cùng kỳ (trong năm khác, v.v.)",
+      "thấu hiểu",
+      "thiên thần"
+     ],
+     "answer": "tìm nơi trú ẩn",
+     "hint": "投奔 — tóu bèn — tìm nơi trú ẩn"
+    }
+   ]
+  },
+  {
+   "id": "e_0926_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "同舟共济",
+     "pinyin": "tóng zhōu gòng jì",
+     "speech": "同舟共济",
+     "options": [
+      "cùng chèo thuyền qua sông (thành ngữ)",
+      "thấu hiểu",
+      "hoàn toàn",
+      "kích động gây mất hòa hợp"
+     ],
+     "answer": "cùng chèo thuyền qua sông (thành ngữ)",
+     "hint": "同舟共济 — tóng zhōu gòng jì — cùng chèo thuyền qua sông (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "统治",
+     "pinyin": "tǒng zhì",
+     "speech": "统治",
+     "options": [
+      "cai trị (một quốc gia)",
+      "thấu hiểu",
+      "kế hoạch tổng thể",
+      "kích động gây mất hòa hợp"
+     ],
+     "answer": "cai trị (một quốc gia)",
+     "hint": "统治 — tǒng zhì — cai trị (một quốc gia)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "统筹",
+     "pinyin": "tǒng chóu",
+     "speech": "统筹",
+     "options": [
+      "kế hoạch tổng thể",
+      "thấu hiểu",
+      "hoàn toàn",
+      "kích động gây mất hòa hợp"
+     ],
+     "answer": "kế hoạch tổng thể",
+     "hint": "统筹 — tǒng chóu — kế hoạch tổng thể"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Phân tích biểu đồ & viết báo cáo. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 讨价还价(tǎo jià huán jià)、特此(tè cǐ)、特例(tè lì)、特权(tè quán)、特邀(tè yāo)、特制(tè zhì)、特质(tè zhì)、疼爱(téng ài)、腾(téng)、藤蔓(téng wàn)、剔除(tī chú)、提拔(tí bá)、提纲(tí gāng)、提及(tí jí)、提炼(tí liàn)、提名(tí míng)、提速(tí sù)、提心吊胆(tí xīn diào dǎn)、提议(tí yì)、体裁(tǐ cái)、体谅(tǐ liàng)、体面(tǐ miàn)、体能(tǐ néng)、体魄(tǐ pò)、体态(tǐ tài)、体贴(tǐ tiē)、体制(tǐ zhì)、体质(tǐ zhì)、剃(tì)、替补(tì bǔ)、替换(tì huàn)、天长地久(tiān cháng dì jiǔ)、天敌(tiān dí)、天地(tiān dì)、天鹅(tiān é)、天分(tiān fèn)、天赋(tiān fù)、天花板(tiān huā bǎn)、天经地义(tiān jīng dì yì)、天伦之乐(tiān lún zhī lè)、天平(tiān píng)、天桥(Tiān qiáo)、天生(tiān shēng)、天使(tiān shǐ)、天堂(tiān táng)、天线(tiān xiàn)、天性(tiān xìng)、添加剂(tiān jiā jì)、田间(tián jiān)、田野(tián yě)、田园(tián yuán)、甜美(tián měi)、甜蜜(tián mì)、填补(tián bǔ)、填充(tián chōng)、舔(tiǎn)、挑剔(tiāo ti)、条款(tiáo kuǎn)、条理(tiáo lǐ)、条例(tiáo lì)、条约(tiáo yuē)、调和(tiáo hé)、调剂(tiáo jì)、调解(tiáo jiě)、调侃(tiáo kǎn)、调控(tiáo kòng)、调料(tiáo liào)、调试(tiáo shì)、挑拨(tiǎo bō)、挑衅(tiǎo xìn)、眺望(tiào wàng)、跳槽(tiào cáo)、跳动(tiào dòng)、跳伞(tiào sǎn)、跳跃(tiào yuè)、贴切(tiē qiè)、帖子(tiě zi)、铁(Tiě)、听从(tīng cóng)、亭子(tíng zi)、停泊(tíng bó)、停顿(tíng dùn)、停放(tíng fàng)、停业(tíng yè)、停滞(tíng zhì)、挺拔(tǐng bá)、通报(tōng bào)、通畅(tōng chàng)、通车(tōng chē)、通红(tōng hóng)、通货膨胀(tōng huò  pén gzhàng)、通缉(tōng jī)、通顺(tōng shùn)、通俗(tōng sú)、通通(tōng tōng)、通宵(tōng xiāo)、同胞(tóng bāo)、同比(tóng bǐ)、同步(tóng bù)、同等(tóng děng)、同感(tóng gǎn)、同伙(tóng huǒ)、同盟(tóng méng)、同期(tóng qī)、同仁(tóng rén)、同志(tóng zhì)、同舟共济(tóng zhōu gòng jì)、统筹(tǒng chóu)、统统(tǒng tǒng)、统治(tǒng zhì)、捅(tǒng)、筒(tǒng)、痛心(tòng xīn)、偷窥(tōu kuī)、偷懒(tōu lǎn)、头号(tóu hào)、头条(Tóu tiáo)、头头是道(tóu tóu shì dào)、头衔(tóu xián)、投奔(tóu bèn). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "同舟共济",
+   "pinyin": "tóng zhōu gòng jì"
+  },
+  {
+   "hanzi": "统筹",
+   "pinyin": "tǒng chóu"
+  },
+  {
+   "hanzi": "统统",
+   "pinyin": "tǒng tǒng"
+  },
+  {
+   "hanzi": "统治",
+   "pinyin": "tǒng zhì"
+  },
+  {
+   "hanzi": "捅",
+   "pinyin": "tǒng"
+  },
+  {
+   "hanzi": "筒",
+   "pinyin": "tǒng"
+  },
+  {
+   "hanzi": "痛心",
+   "pinyin": "tòng xīn"
+  },
+  {
+   "hanzi": "偷窥",
+   "pinyin": "tōu kuī"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Phân tích biểu đồ & viết báo cáo. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Phân tích biểu đồ & viết báo cáo. Hôm nay bạn sẽ học 14 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: mô tả xu hướng Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 时间表示法 — 钟点表示法",
+   "body": "\"时间表示法 — 钟点表示法\" thuộc nhóm cách diễn đạt thời gian (时间表示法). Tiếng Trung diễn đạt thời gian rất trực quan: 点 chỉ giờ, 分 chỉ phút, 半 chỉ nửa, 刻 chỉ 15 phút. Thứ tự thời gian luôn là LỚN → NHỎ: 年→月→日→点→分, giống \"2025年3月5日下午3点\" — đọc từ năm xuống phút. Ngày trong tuần: 星期一 đến 星期日; lễ: 春节, 中秋节. Mẫu câu: Thời gian lớn → nhỏ: 年 → 月 → 日 → 点 → 分. Giải thích: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu. Ví dụ: 我学了三年中文。 (Wǒ xué le sān nián Zhōngwén.) — Tôi học tiếng Trung ba năm. ⚠️ Lỗi kinh điển: đọc thời gian sai thứ tự — phải lớn → nhỏ (3月5日 chứ không 5日3月). Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我学了三年中文。",
+     "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+     "vietnamese": "Tôi học tiếng Trung ba năm.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 精卫填海 (Tinh Vệ lấp biển — Ngụ ngôn Cổ văn) (《山海经·北山经》 (Sơn Hải Kinh)):\n炎帝之少女，名曰女娃。女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。\nYándì zhī shàonǚ, míng yuē Nǚwá. Nǚwá yóu yú Dōnghǎi, nì ér bù fǎn, gù wéi Jīngwèi, cháng xián Xīshān zhī mùshí, yǐ yīn yú Dōnghǎi.\nCon gái út của Viêm Đế tên là Nữ Oa. Nàng đi chơi ở biển Đông bị chìm mà không trở về, hóa thành chim Tinh Vệ, thường ngậm cành cây và đá ở núi Tây để lấp biển Đông. Thành ngữ hôm nay — 一笔不苟 (yī bǐ bù gǒu): nghĩa đen: không một nét bút nào cẩu thả (thành ngữ) Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "同舟共济",
+     "pinyin": "tóng zhōu gòng jì",
+     "vietnamese": "cùng chèo thuyền qua sông (thành ngữ)",
+     "note": "Hán-Việt: đồng chu cộng tể · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 27 nét · thanh 2,1,4,4 · tần suất #36268",
+     "example": {
+      "hanzi": "不管风雨多大，我们同舟共济",
+      "pinyin": "Bùguǎn fēngyǔ duō dà, wǒmen tóngzhōu gòngjì",
+      "vietnamese": "Dù mưa gió lớn thế nào, chúng ta cùng vượt qua"
+     }
+    },
+    {
+     "hanzi": "统筹",
+     "pinyin": "tǒng chóu",
+     "vietnamese": "kế hoạch tổng thể",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thống trù · bộ 纟 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 22 nét · thanh 3,2 · tần suất #23019"
+    },
+    {
+     "hanzi": "统统",
+     "pinyin": "tǒng tǒng",
+     "vietnamese": "hoàn toàn",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: thống thống · bộ 纟 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 18 nét · thanh 3,3 · tần suất #7958"
+    },
+    {
+     "hanzi": "统治",
+     "pinyin": "tǒng zhì",
+     "vietnamese": "cai trị (một quốc gia)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thống trì · bộ 纟 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 17 nét · thanh 3,4 · tần suất #4679"
+    },
+    {
+     "hanzi": "捅",
+     "pinyin": "tǒng",
+     "vietnamese": "chọc",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thòng · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 10 nét · thanh 3 · tần suất #6249"
+    },
+    {
+     "hanzi": "筒",
+     "pinyin": "tǒng",
+     "vietnamese": "ống",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: đồng · bộ ⺮ · 12 nét · thanh 3 · tần suất #6284"
+    },
+    {
+     "hanzi": "痛心",
+     "pinyin": "tòng xīn",
+     "vietnamese": "đau buồn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: thống tâm · bộ 疒 · bộ 疒 \"Bệnh tật / Đau ốm\" — Hễ thấy mái che có hai chấm bên trái này đều liên quan đến bệnh tật, chữa trị. · 16 nét · thanh 4,1 · tần suất #16344"
+    },
+    {
+     "hanzi": "偷窥",
+     "pinyin": "tōu kuī",
+     "vietnamese": "nhìn trộm",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thâu khuy · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 24 nét · thanh 1,1 · tần suất #15593"
+    },
+    {
+     "hanzi": "偷懒",
+     "pinyin": "tōu lǎn",
+     "vietnamese": "trốn làm biếng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thâu lại · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 27 nét · thanh 1,3 · tần suất #14374"
+    },
+    {
+     "hanzi": "头号",
+     "pinyin": "tóu hào",
+     "vietnamese": "hàng nhất",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: đầu hiệu · bộ 大 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 10 nét · thanh 2,4 · tần suất #7261"
+    },
+    {
+     "hanzi": "头条",
+     "pinyin": "Tóu tiáo",
+     "vietnamese": "tin nổi bật (trên tin tức)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: đầu điêu · bộ 大 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 12 nét · thanh 2,2 · tần suất #17548"
+    },
+    {
+     "hanzi": "头头是道",
+     "pinyin": "tóu tóu shì dào",
+     "vietnamese": "rõ ràng và logic",
+     "pos": "thành ngữ/cụm cố định",
+     "note": "thành ngữ/cụm cố định — Học nguyên cụm — không tách rời từng chữ. · Hán-Việt: đầu đầu thị đạo · bộ 大 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 31 nét · thanh 2,2,4,4 · tần suất #39740"
+    },
+    {
+     "hanzi": "头衔",
+     "pinyin": "tóu xián",
+     "vietnamese": "chức danh",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: đầu hàm · bộ 大 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 16 nét · thanh 2,2 · tần suất #9443"
+    },
+    {
+     "hanzi": "投奔",
+     "pinyin": "tóu bèn",
+     "vietnamese": "tìm nơi trú ẩn",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: đầu bôn · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 15 nét · thanh 2,4 · tần suất #22518"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “头头是道” theo âm Hán-Việt “đầu” rồi gắn nghĩa “rõ ràng và logic” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 头头是道 (tóu tóu shì dào) = rõ ràng và logic [Hán-Việt: đầu]\n• 同舟共济 (tóng zhōu gòng jì) = cùng chèo thuyền qua sông (thành ngữ) [Hán-Việt: đồng]\n• 偷懒 (tōu lǎn) = trốn làm biếng [Hán-Việt: thâu]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 头 (đầu)",
+   "seed": {
+    "hanzi": "头",
+    "pinyin": "tóu",
+    "meaning": "đầu; kiểu tóc; trên cùng; cuối",
+    "hanviet": "đầu",
+    "defEn": "head; top; chief, first; boss",
+    "radical": "大",
+    "strokes": 5,
+    "level": 2
+   },
+   "items": [
+    {
+     "hanzi": "头号",
+     "pinyin": "tóuhào",
+     "vietnamese": "hàng nhất"
+    },
+    {
+     "hanzi": "头衔",
+     "pinyin": "tóuxián",
+     "vietnamese": "chức danh"
+    },
+    {
+     "hanzi": "头条",
+     "pinyin": "tóutiáo",
+     "vietnamese": "Toutiao, ứng dụng đề xuất nội dung cá nhân hóa (viết tắt của 今日頭條|今日头条[Jin1 ri4 Tou2 tiao2])"
+    },
+    {
+     "hanzi": "头头是道",
+     "pinyin": "tóutóu-shìdào",
+     "vietnamese": "rõ ràng và logic"
+    },
+    {
+     "hanzi": "头发",
+     "pinyin": "tóufa",
+     "vietnamese": "tóc (trên đầu)"
+    },
+    {
+     "hanzi": "老头儿",
+     "pinyin": "lǎo tóu r",
+     "vietnamese": "xem 老頭子|老头子[lao3 tou2 zi5]"
+    },
+    {
+     "hanzi": "点头",
+     "pinyin": "diǎntóu",
+     "vietnamese": "gật đầu"
+    },
+    {
+     "hanzi": "抬头",
+     "pinyin": "táitóu",
+     "vietnamese": "ngẩng đầu"
+    },
+    {
+     "hanzi": "馒头",
+     "pinyin": "mántou",
+     "vietnamese": "bánh màn thầu"
+    },
+    {
+     "hanzi": "后头",
+     "pinyin": "hòu tou",
+     "vietnamese": "đằng sau"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 统筹 (tǒng chóu) — kế hoạch tổng thể 统 = thống \"truyền thống\" + 筹 = trù \"vé\" Âm Hán-Việt ghép: thống trù — gợi nhớ rất gần nghĩa thật. 2. 统统 (tǒng tǒng) — hoàn toàn 统 = thống \"truyền thống\" + 统 = thống \"truyền thống\" Âm Hán-Việt ghép: thống thống — gợi nhớ rất gần nghĩa thật. 3. 统治 (tǒng zhì) — cai trị (một quốc gia) 统 = thống \"truyền thống\" + 治 = trì \"quản lý\" Âm Hán-Việt ghép: thống trì — gợi nhớ rất gần nghĩa thật. 4. 痛心 (tòng xīn) — đau buồn 痛 = thống \"đau\" + 心 = tâm \"tim\" Âm Hán-Việt ghép: thống tâm — gợi nhớ rất gần nghĩa thật. 5. 偷窥 (tōu kuī) — nhìn trộm 偷 = thâu \"trộm\" + 窥 = khuy \"nhìn trộm\" Âm Hán-Việt ghép: thâu khuy — gợi nhớ rất gần nghĩa thật. 6. 偷懒 (tōu lǎn) — trốn làm biếng 偷 = thâu \"trộm\" + 懒 = lại \"lười biếng\" Âm Hán-Việt ghép: thâu lại — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 扌 — Bàn tay (bên trái) 济 () · 捅 (chọc) · 投 (bỏ phiếu) 2. Bộ 亻 — Con người (biến thể bên trái) 统 (truyền thống) · 偷 (trộm) · 窥 (nhìn trộm) 3. Bộ 大 — To lớn / Vĩ đại 头 (đầu) · 衔 () · 奔 (vội vàng) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 2. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 3. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Tập luyện & gym (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "你们经常跑步。",
+     "pinyin": "Nǐmen jīngcháng pǎobù",
+     "vietnamese": "Các bạn thường chạy bộ."
+    },
+    {
+     "hanzi": "咱们经常举重。",
+     "pinyin": "Zánmen jīngcháng jǔzhòng",
+     "vietnamese": "Chúng mình thường cử tạ."
+    },
+    {
+     "hanzi": "我们经常热身。",
+     "pinyin": "Wǒmen jīngcháng rèshēn",
+     "vietnamese": "Chúng tôi thường khởi động."
+    },
+    {
+     "hanzi": "你经常拉伸。",
+     "pinyin": "Nǐ jīngcháng lāshēn",
+     "vietnamese": "Bạn thường giãn cơ."
+    },
+    {
+     "hanzi": "他们经常出汗。",
+     "pinyin": "Tāmen jīngcháng chū hàn",
+     "vietnamese": "Họ thường ra mồ hôi."
+    },
+    {
+     "hanzi": "她经常制定训练计划。",
+     "pinyin": "Tā jīngcháng zhìdìng xùnliàn jìhuà",
+     "vietnamese": "Chị ấy thường lập kế hoạch tập."
+    },
+    {
+     "hanzi": "她很少健身。",
+     "pinyin": "Tā hěn shǎo jiànshēn",
+     "vietnamese": "Chị ấy ít khi tập gym."
+    },
+    {
+     "hanzi": "我很少跑步。",
+     "pinyin": "Wǒ hěn shǎo pǎobù",
+     "vietnamese": "Tôi ít khi chạy bộ."
+    },
+    {
+     "hanzi": "他很少举重。",
+     "pinyin": "Tā hěn shǎo jǔzhòng",
+     "vietnamese": "Anh ấy ít khi cử tạ."
+    },
+    {
+     "hanzi": "咱们很少热身。",
+     "pinyin": "Zánmen hěn shǎo rèshēn",
+     "vietnamese": "Chúng mình ít khi khởi động."
+    },
+    {
+     "hanzi": "我们很少拉伸。",
+     "pinyin": "Wǒmen hěn shǎo lāshēn",
+     "vietnamese": "Chúng tôi ít khi giãn cơ."
+    },
+    {
+     "hanzi": "你很少出汗。",
+     "pinyin": "Nǐ hěn shǎo chū hàn",
+     "vietnamese": "Bạn ít khi ra mồ hôi."
+    },
+    {
+     "hanzi": "他们很少制定训练计划。",
+     "pinyin": "Tāmen hěn shǎo zhìdìng xùnliàn jìhuà",
+     "vietnamese": "Họ ít khi lập kế hoạch tập."
+    },
+    {
+     "hanzi": "他们正在健身。",
+     "pinyin": "Tāmen zhèngzài jiànshēn",
+     "vietnamese": "Họ đang tập gym."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "他们正在借给别人。",
+     "pinyin": "Tāmen zhèngzài jiè gěi biérén",
+     "vietnamese": "Họ đang cho người khác mượn."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "她正在主动帮忙。",
+     "pinyin": "Tā zhèngzài zhǔdòng bāngmáng",
+     "vietnamese": "Chị ấy đang chủ động giúp đỡ."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "我正在感激帮助。",
+     "pinyin": "Wǒ zhèngzài gǎnjī bāngzhù",
+     "vietnamese": "Tôi đang biết ơn sự giúp đỡ."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "你们正在安慰别人。",
+     "pinyin": "Nǐmen zhèngzài ānwèi biérén",
+     "vietnamese": "Các bạn đang an ủi người khác."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "他正在倾听烦恼。",
+     "pinyin": "Tā zhèngzài qīngtīng fánnǎo",
+     "vietnamese": "Anh ấy đang lắng nghe phiền muộn."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "咱们正在提出建议。",
+     "pinyin": "Zánmen zhèngzài tíchū jiànyì",
+     "vietnamese": "Chúng mình đang đưa ra gợi ý."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"统治\" (tǒng zhì)",
+     "options": [
+      "hoàn toàn",
+      "tin nổi bật (trên tin tức)",
+      "hàng nhất",
+      "cai trị (một quốc gia)"
+     ],
+     "answer": 3,
+     "explain": "\"统治\" = cai trị (một quốc gia). Ví dụ: cai trị (một quốc gia)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"头衔\" (tóu xián)",
+     "options": [
+      "tìm nơi trú ẩn",
+      "chọc",
+      "tin nổi bật (trên tin tức)",
+      "chức danh"
+     ],
+     "answer": 3,
+     "explain": "\"头衔\" = chức danh. Ví dụ: chức danh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"偷懒\" (tōu lǎn)",
+     "options": [
+      "tìm nơi trú ẩn",
+      "trốn làm biếng",
+      "ống",
+      "hoàn toàn"
+     ],
+     "answer": 1,
+     "explain": "\"偷懒\" = trốn làm biếng. Ví dụ: trốn làm biếng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"痛心\"",
+     "options": [
+      "tòng xīn",
+      "tóu xián",
+      "Tóu tiáo",
+      "tǒng"
+     ],
+     "answer": 0,
+     "explain": "\"痛心\" đọc là tòng xīn = đau buồn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"投奔\"",
+     "options": [
+      "tōu lǎn",
+      "tǒng",
+      "tǒng tǒng",
+      "tóu bèn"
+     ],
+     "answer": 3,
+     "explain": "\"投奔\" đọc là tóu bèn = tìm nơi trú ẩn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们经常热身。\" nghĩa là gì?",
+     "options": [
+      "Chúng tôi thường khởi động",
+      "Chị ấy ít khi tập gym",
+      "Các bạn thường chạy bộ",
+      "Họ ít khi lập kế hoạch tập"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Chúng tôi thường khởi động."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们很少制定训练计划。\" nghĩa là gì?",
+     "options": [
+      "Các bạn thường chạy bộ",
+      "Chúng mình thường cử tạ",
+      "Họ ít khi lập kế hoạch tập",
+      "Chúng tôi ít khi giãn cơ"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Họ ít khi lập kế hoạch tập."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我学了三年中文。\" (ví dụ 时间表示法 — 钟点表示法) nghĩa là gì?",
+     "options": [
+      "Tôi học tiếng Trung ba năm",
+      "Chúng tôi thường khởi động",
+      "Các bạn thường chạy bộ",
+      "Chúng mình thường cử tạ"
+     ],
+     "answer": 0,
+     "explain": "Đây là ví dụ của 时间表示法 — 钟点表示法: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “不管风雨多大，我们＿＿” (Dù mưa gió lớn thế nào, chúng ta cùng vượt qua)",
+     "answer": "同舟共济",
+     "explain": "Câu đúng: 不管风雨多大，我们同舟共济 (Bùguǎn fēngyǔ duō dà, wǒmen tóngzhōu gòngjì) — “同舟共济” = cùng chèo thuyền qua sông (thành ngữ)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: ống",
+     "answer": "筒",
+     "explain": "Đáp án: 筒 (tǒng) = ống."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: hàng nhất",
+     "answer": "头号",
+     "explain": "Đáp án: 头号 (tóu hào) = hàng nhất."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “痛心” (đau buồn): “痛心” đọc là “＿＿”",
+     "answer": "tòng xīn",
+     "explain": "痛心 đọc là tòng xīn = đau buồn."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"时间表示法 — 钟点表示法\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"长\" (cháng) và \"厂\" (chǎng) chỉ khác thanh điệu. \"厂\" nghĩa là gì?",
+     "options": [
+      "bộ \"hán\" trong chữ Hán (bộ Khang Hy số 27), xuất hiện trong 原, 历, 压 v.v.",
+      "ống",
+      "chức danh",
+      "hàng nhất"
+     ],
+     "answer": 0,
+     "explain": "\"长\" = Dài · \"厂\" = bộ \"hán\" trong chữ Hán (bộ Khang Hy số 27), xuất hiện trong 原, 历, 压 v.v. — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"时间\" (shíjiān) và \"事件\" (shìjiàn) chỉ khác thanh điệu. \"事件\" nghĩa là gì?",
+     "options": [
+      "chức danh",
+      "sự kiện",
+      "chọc",
+      "tìm nơi trú ẩn"
+     ],
+     "answer": 1,
+     "explain": "\"时间\" = (khái niệm) thời gian · \"事件\" = sự kiện — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 他心脏停止了 / 跳动 / 死亡。 /, / 随即",
+     "answer": "他心脏停止了跳动, 随即死亡。",
+     "explain": "Câu đúng: 他心脏停止了跳动, 随即死亡。 (tā xīn zàng tíng zhǐ le tiào dòng, suí jí sǐ wáng 。) — Tim ông ta ngừng đập và chết ngay sau đó."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"大\" (To lớn / Vĩ đại), tổng 5 nét, âm Hán-Việt \"đầu\", pinyin bắt đầu \"t\" — là chữ gì?",
+     "answer": "头 (tóu) — đầu",
+     "explain": "Bộ 大 (To lớn / Vĩ đại) gợi nghĩa, 5 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 14 từ mới, 1 điểm ngữ pháp (时间表示法 — 钟点表示法). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 14 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Tổng ôn tuần 124: Phân tích biểu đồ & viết báo cáo — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 14 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 时间表示法 — 钟点表示法.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: mô tả xu hướng"
+ ],
+ "summary": "Ngày 926: Phân tích biểu đồ & viết báo cáo — Tình huống tổng hợp. 14 từ mới + 1 ngữ pháp (同舟共济 统筹 统统 统治 捅) — ngày mai: Tổng ôn tuần 124: Phân tích biểu đồ & viết báo cáo; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

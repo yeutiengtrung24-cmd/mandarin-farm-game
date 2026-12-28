@@ -1,0 +1,871 @@
+{
+ "meta": {
+  "day_id": 1003,
+  "day_code": "1003",
+  "theme": "Tổng ôn tuần 134: Phỏng vấn dài & hội thoại nhiều người",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Phỏng vấn dài & hội thoại nhiều người",
+  "week_global": 134,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 6,
+  "month": 34,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_1003_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “岩石”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "đá",
+      "một thời",
+      "kiểm tra",
+      "nghiêm trọng"
+     ],
+     "answer": "đá",
+     "hint": "“岩石” = đá"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “掩护”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "che chắn",
+      "một thời",
+      "kiểm tra",
+      "nghiêm trọng"
+     ],
+     "answer": "che chắn",
+     "hint": "“掩护” = che chắn"
+    }
+   ]
+  },
+  {
+   "id": "e_1003_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你的汉语老师非常漂亮。",
+     "options": [
+      "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.",
+      "mẫu",
+      "tiếp tục sử dụng (phương pháp cũ)",
+      "nghiêm ngặt"
+     ],
+     "answer": "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.",
+     "hint": "你的汉语老师非常漂亮。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我早上八点去上班。",
+     "options": [
+      "Buổi sáng tôi đi làm lúc 8 giờ.",
+      "mẫu",
+      "tiếp tục sử dụng (phương pháp cũ)",
+      "nghiêm ngặt"
+     ],
+     "answer": "Buổi sáng tôi đi làm lúc 8 giờ.",
+     "hint": "我早上八点去上班。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "请给我一杯热水，谢谢！",
+     "options": [
+      "Làm ơn cho tôi một ly nước ấm, cảm ơn!",
+      "mẫu",
+      "tiếp tục sử dụng (phương pháp cũ)",
+      "nghiêm ngặt"
+     ],
+     "answer": "Làm ơn cho tôi một ly nước ấm, cảm ơn!",
+     "hint": "请给我一杯热水，谢谢！"
+    }
+   ]
+  },
+  {
+   "id": "e_1003_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.”",
+     "options": [
+      "你的汉语老师非常漂亮。",
+      "我早上八点去上班。",
+      "他是我的好朋友，也是我的同学。",
+      "请给我一杯热水，谢谢！"
+     ],
+     "answer": "你的汉语老师非常漂亮。",
+     "hint": "你的汉语老师非常漂亮。 — Nǐ de Hànyǔ lǎoshī fēicháng piàoliang."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.”",
+     "options": [
+      "他是我的好朋友，也是我的同学。",
+      "你的汉语老师非常漂亮。",
+      "我早上八点去上班。",
+      "请给我一杯热水，谢谢！"
+     ],
+     "answer": "他是我的好朋友，也是我的同学。",
+     "hint": "他是我的好朋友，也是我的同学。 — Tā shì wǒ de hǎo péngyou, yě shì wǒ de tóngxué."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Buổi sáng tôi đi làm lúc 8 giờ.”",
+     "options": [
+      "我早上八点去上班。",
+      "你的汉语老师非常漂亮。",
+      "他是我的好朋友，也是我的同学。",
+      "请给我一杯热水，谢谢！"
+     ],
+     "answer": "我早上八点去上班。",
+     "hint": "我早上八点去上班。 — Wǒ zǎoshang bā diǎn qù shàngbān."
+    }
+   ]
+  },
+  {
+   "id": "e_1003_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ khen con.”",
+     "hanzi": "我会表____孩子。",
+     "pinyin": "Wǒ huì biǎoyáng háizi",
+     "speech": "我会表扬孩子。",
+     "options": [
+      "扬",
+      "演变",
+      "掩盖",
+      "杨树"
+     ],
+     "answer": "扬",
+     "hint": "Đáp án: 扬 = nâng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Mời ánh trăng để ký ức trong sáng”",
+     "hanzi": "____明月让回忆皎洁",
+     "pinyin": "Yāo míngyuè ràng huíyì jiǎojié",
+     "speech": "邀明月让回忆皎洁",
+     "options": [
+      "邀",
+      "演变",
+      "掩盖",
+      "阳性"
+     ],
+     "answer": "邀",
+     "hint": "Đáp án: 邀 = mời"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ xem pháo hoa.”",
+     "hanzi": "你会看____。",
+     "pinyin": "Nǐ huì kàn yānhuā",
+     "speech": "你会看烟花。",
+     "options": [
+      "烟花",
+      "演化",
+      "掩护",
+      "杨树"
+     ],
+     "answer": "烟花",
+     "hint": "Đáp án: 烟花 = pháo hoa"
+    }
+   ]
+  },
+  {
+   "id": "e_1003_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “一举两得”",
+     "hanzi": "一举两得",
+     "pinyin": "yī jǔ liǎng dé",
+     "speech": "一举两得",
+     "options": [
+      "một hành động, hai kết quả (thành ngữ)",
+      "không một sợi lỏng lẻo (thành ngữ)",
+      "trì hoãn",
+      "che giấu"
+     ],
+     "answer": "một hành động, hai kết quả (thành ngữ)",
+     "hint": "一举两得 — yī jǔ liǎng dé — một hành động, hai kết quả (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “样本”",
+     "hanzi": "样本",
+     "pinyin": "yàng běn",
+     "speech": "样本",
+     "options": [
+      "mẫu",
+      "bày tỏ ý kiến",
+      "bao trọn gói",
+      "một kỹ năng"
+     ],
+     "answer": "mẫu",
+     "hint": "样本 — yàng běn — mẫu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “要强”",
+     "hanzi": "要强",
+     "pinyin": "yào qiáng",
+     "speech": "要强",
+     "options": [
+      "háo thắng",
+      "không một sợi lỏng lẻo (thành ngữ)",
+      "trì hoãn",
+      "che giấu"
+     ],
+     "answer": "háo thắng",
+     "hint": "要强 — yào qiáng — háo thắng"
+    }
+   ]
+  },
+  {
+   "id": "e_1003_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “窑”",
+     "hanzi": "窑",
+     "pinyin": "yáo",
+     "speech": "窑",
+     "options": [
+      "lò nung",
+      "không thay đổi",
+      "nhìn lên",
+      "khu vực ven biển"
+     ],
+     "answer": "lò nung",
+     "hint": "窑 — yáo — lò nung"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “一举一动”",
+     "hanzi": "一举一动",
+     "pinyin": "yī jǔ yī dòng",
+     "speech": "一举一动",
+     "options": [
+      "mỗi cử động",
+      "biến thể của 一併|一并",
+      "nhìn lên",
+      "khu vực ven biển"
+     ],
+     "answer": "mỗi cử động",
+     "hint": "一举一动 — yī jǔ yī dòng — mỗi cử động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “夜班”",
+     "hanzi": "夜班",
+     "pinyin": "yè bān",
+     "speech": "夜班",
+     "options": [
+      "ca đêm",
+      "không thay đổi",
+      "nhìn lên",
+      "khu vực ven biển"
+     ],
+     "answer": "ca đêm",
+     "hint": "夜班 — yè bān — ca đêm"
+    }
+   ]
+  },
+  {
+   "id": "e_1003_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "洋溢",
+     "pinyin": "yáng yì",
+     "speech": "洋溢",
+     "options": [
+      "tràn đầy",
+      "một thời",
+      "bao trọn gói",
+      "rõ ràng ngay từ cái nhìn đầu tiên (thành ngữ)"
+     ],
+     "answer": "tràn đầy",
+     "hint": "洋溢 — yáng yì — tràn đầy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "一齐",
+     "pinyin": "yī qí",
+     "speech": "一齐",
+     "options": [
+      "cùng một lúc",
+      "bất động",
+      "mỗi cử động",
+      "một bên"
+     ],
+     "answer": "cùng một lúc",
+     "hint": "一齐 — yī qí — cùng một lúc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "厌烦",
+     "pinyin": "yàn fán",
+     "speech": "厌烦",
+     "options": [
+      "chán nản",
+      "một thời",
+      "bao trọn gói",
+      "rõ ràng ngay từ cái nhìn đầu tiên (thành ngữ)"
+     ],
+     "answer": "chán nản",
+     "hint": "厌烦 — yàn fán — chán nản"
+    }
+   ]
+  },
+  {
+   "id": "e_1003_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "一目了然",
+     "pinyin": "yī mù liǎo rán",
+     "speech": "一目了然",
+     "options": [
+      "rõ ràng ngay từ cái nhìn đầu tiên (thành ngữ)",
+      "một cái đầu",
+      "không thay đổi",
+      "cây dương"
+     ],
+     "answer": "rõ ràng ngay từ cái nhìn đầu tiên (thành ngữ)",
+     "hint": "一目了然 — yī mù liǎo rán — rõ ràng ngay từ cái nhìn đầu tiên (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "演化",
+     "pinyin": "yǎn huà",
+     "speech": "演化",
+     "options": [
+      "tiến hóa",
+      "một cái đầu",
+      "không tìm được giải pháp",
+      "tràn đầy"
+     ],
+     "answer": "tiến hóa",
+     "hint": "演化 — yǎn huà — tiến hóa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "阳性",
+     "pinyin": "yáng xìng",
+     "speech": "阳性",
+     "options": [
+      "dương tính",
+      "một cái đầu",
+      "không tìm được giải pháp",
+      "tràn đầy"
+     ],
+     "answer": "dương tính",
+     "hint": "阳性 — yáng xìng — dương tính"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Phỏng vấn dài & hội thoại nhiều người. CHỈ dùng các từ trong danh sách được phép: 芽(yá)、哑(yā)、咽喉(yān hóu)、烟囱(yān cōng)、烟花(yān huā)、烟火(yān huǒ)、延(Yán)、延缓(yán huǎn)、延误(yán wu)、严谨(yán jǐn)、严峻(yán jùn)、严密(yán mì)、言辞(yán cí)、言论(yán lùn)、言行(yán xíng)、岩石(yán shí)、沿岸(yán àn)、沿途(yán tú)、沿线(yán xiàn)、沿用(yán yòng)、衍生(yǎn shēng)、掩盖(yǎn gài)、掩护(yǎn hù)、掩饰(yǎn shì)、眼红(yǎn hóng)、眼界(yǎn jiè)、眼色(yǎn sè)、眼神(yǎn shén)、眼下(yǎn xià)、演变(yǎn biàn)、演化(yǎn huà)、演技(yǎn jì)、演练(yǎn liàn)、演示(yǎn shì)、演说(yǎn shuō)、演习(yǎn xí)、演绎(yǎn yì)、厌烦(yàn fán)、厌倦(yàn juàn)、厌恶(yàn wù)、咽(yān)、艳丽(yàn lì)、验(yàn)、验收(yàn shōu)、燕子(yàn zi)、秧歌(yāng ge)、扬(Yáng)、阳历(yáng lì)、阳性(yáng xìng)、杨树(yáng shù)、洋溢(yáng yì)、仰望(yǎng wàng)、养活(yǎng huo)、养生(yǎng shēng)、养育(yǎng yù)、养殖(yǎng zhí)、样本(yàng běn)、样品(yàng pǐn)、妖怪(yāo guài)、邀(yāo)、窑(yáo)、摇摆(yáo bǎi)、摇晃(yáo huàng)、摇篮(yáo lán)、摇摇欲坠(yáo yáo yù zhuì)、遥控(yáo kòng)、药材(yào cái)、药方(yào fāng)、要害(yào hài)、要好(yào hǎo)、要紧(yào jǐn)、要领(yào lǐng)、要命(yào mìng)、要强(yào qiáng)、耀眼(yào yǎn)、椰子(yē zi)、野餐(yě cān)、野蛮(yě mán)、野兽(yě shòu)、野心(yě xīn)、业绩(yè jì)、夜班(yè bān)、夜宵(yè xiāo)、夜校(yè xiào)、夜以继日(yè yǐ jì rì)、液晶(yè jīng)、一并(yí bìng)、一成不变(yī chéng bù biàn)、一筹莫展(yī chóu mò zhǎn)、一动不动(yī dòng bù dòng)、一度(yī dù)、一概(yī gài)、一概而论(yī gài ér lùn)、一干二净(yī gān èr jìng)、一鼓作气(yī gǔ zuò qì)、一晃(yī huǎng)、一技之长(yī jì zhī cháng)、一经(yī jīng)、一举(yī jǔ)、一举两得(yī jǔ liǎng dé)、一举一动(yī jǔ yī dòng)、一揽子(yī lǎn zi)、一连(yī lián)、一连串(yī lián chuàn)、一毛不拔(yī máo bù bá)、一面(yī miàn)、一目了然(yī mù liǎo rán)、一旁(yī páng)、一齐(yī qí)、一声不吭(yī shēng bù kēng)、一事无成(yī shì wú chéng)、一手(yī shǒu)、一丝不苟(yī sī bù gǒu)、一塌糊涂(yī tā hú tu)、一体(yī tǐ)、一头(yī tóu)、一味(yī wèi)、一无所有(yī wú suǒ yǒu)、一无所知(yī wú suǒ zhī)、一线(yī xiàn). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "芽",
+   "pinyin": "yá"
+  },
+  {
+   "hanzi": "哑",
+   "pinyin": "yā"
+  },
+  {
+   "hanzi": "咽喉",
+   "pinyin": "yān hóu"
+  },
+  {
+   "hanzi": "烟囱",
+   "pinyin": "yān cōng"
+  },
+  {
+   "hanzi": "烟花",
+   "pinyin": "yān huā"
+  },
+  {
+   "hanzi": "烟火",
+   "pinyin": "yān huǒ"
+  },
+  {
+   "hanzi": "延",
+   "pinyin": "Yán"
+  },
+  {
+   "hanzi": "延缓",
+   "pinyin": "yán huǎn"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Phỏng vấn dài & hội thoại nhiều người.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 72 từ của 5 ngày trước (ngày 998, 999, 1000, 1001, 1002). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "药材",
+     "pinyin": "yào cái",
+     "vietnamese": "dược liệu",
+     "note": "Hán-Việt: dược tài"
+    },
+    {
+     "hanzi": "要害",
+     "pinyin": "yào hài",
+     "vietnamese": "bộ phận quan trọng",
+     "note": "Hán-Việt: yếu hại"
+    },
+    {
+     "hanzi": "要命",
+     "pinyin": "yào mìng",
+     "vietnamese": "gây chết người",
+     "note": "Hán-Việt: yếu mệnh"
+    },
+    {
+     "hanzi": "野兽",
+     "pinyin": "yě shòu",
+     "vietnamese": "quái thú",
+     "note": "Hán-Việt: dã thú"
+    },
+    {
+     "hanzi": "样本",
+     "pinyin": "yàng běn",
+     "vietnamese": "mẫu",
+     "note": "Hán-Việt: dạng bổn",
+     "example": {
+      "hanzi": "诚然，该模型在宏观趋势预测上颇具说服力；然而从微观实证角度来看，样本偏差仍有待进一步修正。",
+      "pinyin": "Chéngrán, gāi móxíng zài hóngguān qūshì yùcè shàng pō jù shuōfúlì; ránér cóng wēiguān shízhèng jiǎodù lái kàn, yàngběn piānchā réng yǒudài jìnyíbù xiūzhèng.",
+      "vietnamese": "Quả thực mô hình này rất có sức thuyết phục về dự báo xu hướng vĩ mô; tuy nhiên xét từ góc độ thực chứng vi mô, sai lệch mẫu vẫn cần được hiệu chỉnh thêm."
+     }
+    },
+    {
+     "hanzi": "一举一动",
+     "pinyin": "yī jǔ yī dòng",
+     "vietnamese": "mỗi cử động",
+     "note": "Hán-Việt: nhất cử nhất động"
+    },
+    {
+     "hanzi": "野蛮",
+     "pinyin": "yě mán",
+     "vietnamese": "man rợ",
+     "note": "Hán-Việt: dã man"
+    },
+    {
+     "hanzi": "夜以继日",
+     "pinyin": "yè yǐ jì rì",
+     "vietnamese": "ngày đêm (thành ngữ)",
+     "note": "Hán-Việt: dạ dĩ kế nhật"
+    },
+    {
+     "hanzi": "一味",
+     "pinyin": "yī wèi",
+     "vietnamese": "một cách kiên trì",
+     "note": "Hán-Việt: nhất vị"
+    },
+    {
+     "hanzi": "椰子",
+     "pinyin": "yē zi",
+     "vietnamese": "cây dừa",
+     "note": "Hán-Việt: gia tử"
+    },
+    {
+     "hanzi": "一举",
+     "pinyin": "yī jǔ",
+     "vietnamese": "một động tác",
+     "note": "Hán-Việt: nhất cử"
+    },
+    {
+     "hanzi": "养殖",
+     "pinyin": "yǎng zhí",
+     "vietnamese": "nuôi trồng",
+     "note": "Hán-Việt: dưỡng thực"
+    },
+    {
+     "hanzi": "摇晃",
+     "pinyin": "yáo huàng",
+     "vietnamese": "đung đưa",
+     "note": "Hán-Việt: diêu quáng"
+    },
+    {
+     "hanzi": "一齐",
+     "pinyin": "yī qí",
+     "vietnamese": "cùng một lúc",
+     "note": "Hán-Việt: nhất tề"
+    },
+    {
+     "hanzi": "一并",
+     "pinyin": "yí bìng",
+     "vietnamese": "biến thể của 一併|一并",
+     "note": "Hán-Việt: nhất tịnh"
+    },
+    {
+     "hanzi": "一丝不苟",
+     "pinyin": "yī sī bù gǒu",
+     "vietnamese": "không một sợi lỏng lẻo (thành ngữ)",
+     "note": "Hán-Việt: nhất ti bất cẩu"
+    },
+    {
+     "hanzi": "一连串",
+     "pinyin": "yī lián chuàn",
+     "vietnamese": "một loạt",
+     "note": "Hán-Việt: nhất liên xuyến"
+    },
+    {
+     "hanzi": "野心",
+     "pinyin": "yě xīn",
+     "vietnamese": "tham vọng",
+     "note": "Hán-Việt: dã tâm"
+    },
+    {
+     "hanzi": "遥控",
+     "pinyin": "yáo kòng",
+     "vietnamese": "quản lý hoạt động từ xa",
+     "note": "Hán-Việt: diêu khống"
+    },
+    {
+     "hanzi": "摇篮",
+     "pinyin": "yáo lán",
+     "vietnamese": "cái nôi",
+     "note": "Hán-Việt: diêu lam"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “夜以继日” theo âm Hán-Việt “dạ” rồi gắn nghĩa “ngày đêm (thành ngữ)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 夜以继日 (yè yǐ jì rì) = ngày đêm (thành ngữ) [Hán-Việt: dạ]\n• 摇篮 (yáo lán) = cái nôi [Hán-Việt: diêu]\n• 一丝不苟 (yī sī bù gǒu) = không một sợi lỏng lẻo (thành ngữ) [Hán-Việt: nhất]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 时间表示法 — 钟点表示法 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Nghỉ việc & chuyển việc",
+   "sentences": [
+    {
+     "hanzi": "她能开始新工作。",
+     "pinyin": "Tā néng kāishǐ xīn gōngzuò",
+     "vietnamese": "Chị ấy có thể bắt đầu việc mới."
+    },
+    {
+     "hanzi": "她可以辞职吗？",
+     "pinyin": "Tā kěyǐ cízhí ma",
+     "vietnamese": "Chị ấy có thể nghỉ việc không?"
+    },
+    {
+     "hanzi": "我可以交接工作吗？",
+     "pinyin": "Wǒ kěyǐ jiāojiē gōngzuò ma",
+     "vietnamese": "Tôi có thể bàn giao công việc không?"
+    },
+    {
+     "hanzi": "你们可以办离职手续吗？",
+     "pinyin": "Nǐmen kěyǐ bàn lízhí shǒuxù ma",
+     "vietnamese": "Các bạn có thể làm thủ tục nghỉ việc không?"
+    },
+    {
+     "hanzi": "他可以找新工作吗？",
+     "pinyin": "Tā kěyǐ zhǎo xīn gōngzuò ma",
+     "vietnamese": "Anh ấy có thể tìm việc mới không?"
+    },
+    {
+     "hanzi": "咱们可以比较offer吗？",
+     "pinyin": "Zánmen kěyǐ bǐjiào offer ma",
+     "vietnamese": "Chúng mình có thể so sánh lời mời không?"
+    },
+    {
+     "hanzi": "我们可以谈入职时间吗？",
+     "pinyin": "Wǒmen kěyǐ tán rùzhí shíjiān ma",
+     "vietnamese": "Chúng tôi có thể thảo luận ngày nhận việc không?"
+    },
+    {
+     "hanzi": "他们可以开始新工作吗？",
+     "pinyin": "Tāmen kěyǐ kāishǐ xīn gōngzuò ma",
+     "vietnamese": "Họ có thể bắt đầu việc mới không?"
+    },
+    {
+     "hanzi": "他们喜欢辞职。",
+     "pinyin": "Tāmen xǐhuan cízhí",
+     "vietnamese": "Họ thích nghỉ việc."
+    },
+    {
+     "hanzi": "她喜欢交接工作。",
+     "pinyin": "Tā xǐhuan jiāojiē gōngzuò",
+     "vietnamese": "Chị ấy thích bàn giao công việc."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "你真的不介意我一个人去吗？",
+     "pinyin": "nǐ zhēn de bù jiè yì wǒ yí gè rén qù ma ？",
+     "vietnamese": "Anh đi một mình như vậy không sao chứ?"
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "我们是相见恨晚。",
+     "pinyin": "wǒ men shì xiāng jiàn hèn wǎn 。",
+     "vietnamese": "Chúng ta gặp nhau quá muộn."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "当时我没想到这个问题。",
+     "pinyin": "dāng shí wǒ méi xiǎng dào zhè ge wèn tí 。",
+     "vietnamese": "Lúc đó, tôi không nghĩ đến vấn đề này."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "我到了。",
+     "pinyin": "wǒ dào le 。",
+     "vietnamese": "Tôi đến."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "好疼! 停下!",
+     "pinyin": "hǎo téng ! tíng xià !",
+     "vietnamese": "Đau quá! Dừng lại!"
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "我很抱歉用这种方式把你请来。",
+     "pinyin": "wǒ hěn bào qiàn yòng zhè zhǒng fāng shì bǎ nǐ qǐng lái 。",
+     "vietnamese": "Tôi xin lỗi vì đã dùng cách này để đưa anh đến."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 阳性 (yáng xìng) — dương tính 阳 = dương \"\" + 性 = tính \"bản chất\" Âm Hán-Việt ghép: dương tính — gợi nhớ rất gần nghĩa thật. 2. 杨树 (yáng shù) — cây dương 杨 = dương \"cây dương\" + 树 = thụ \"cây\" Âm Hán-Việt ghép: dương thụ — gợi nhớ rất gần nghĩa thật. 3. 洋溢 (yáng yì) — tràn đầy 洋 = dương \"đại dương\" + 溢 = dật \"tràn\" Âm Hán-Việt ghép: dương dật — gợi nhớ rất gần nghĩa thật. 4. 仰望 (yǎng wàng) — nhìn lên 仰 = ngưỡng \"ngửa mặt\" + 望 = vọng \"trăng tròn\" Âm Hán-Việt ghép: ngưỡng vọng — gợi nhớ rất gần nghĩa thật. 5. 养活 (yǎng huo) — chu cấp 养 = dưỡng \"nuôi (động vật)\" + 活 = hoạt \"sống\" Âm Hán-Việt ghép: dưỡng hoạt — gợi nhớ rất gần nghĩa thật. 6. 养生 (yǎng shēng) — duy trì sức khỏe 养 = dưỡng \"nuôi (động vật)\" + 生 = sanh \"được sinh\" Âm Hán-Việt ghép: dưỡng sanh — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 木 — Cây cối / Gỗ 杨 (cây dương) · 树 (cây) · 样 (cách) · 本 (Quyển) 2. Bộ 氵 — Nước / Chất lỏng (bên trái) 洋 (đại dương) · 溢 (tràn) · 活 (sống) · 涂 (bôi (sơn) 3. Bộ 辶 — Bước đi / Di chuyển trên đường 邀 (mời) · 遥 (điều khiển từ xa) · 宵 (đêm) · 连 (liên kết) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 2. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 3. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"野兽\"?",
+     "options": [
+      "khía cạnh chính",
+      "mỗi cử động",
+      "quái thú",
+      "gộp chung các vấn đề khác nhau (thành ngữ)"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: quái thú."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"摇晃\"?",
+     "options": [
+      "nuôi dưỡng",
+      "làm việc một mạch với sự hăng hái",
+      "tham vọng",
+      "đung đưa"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: đung đưa."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"样本\"?",
+     "options": [
+      "mẫu",
+      "cái nôi",
+      "gây chết người",
+      "hỗn loạn và sụp đổ hoàn toàn (thành ngữ)"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: mẫu."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"椰子\"?",
+     "options": [
+      "làm việc một mạch với sự hăng hái",
+      "cây dừa",
+      "khía cạnh chính",
+      "một kỹ năng"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: cây dừa."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"药材\"?",
+     "options": [
+      "yào cái",
+      "yǎng yù",
+      "yè yǐ jì rì",
+      "yǎng shēng"
+     ],
+     "answer": 0,
+     "explain": "药材 = yào cái."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"一齐\"?",
+     "options": [
+      "yī shēng bù kēng",
+      "yī qí",
+      "yī lǎn zi",
+      "yě cān"
+     ],
+     "answer": 1,
+     "explain": "一齐 = yī qí."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"一举\"?",
+     "options": [
+      "yī jǔ",
+      "yī tóu",
+      "yāo",
+      "yǎng huo"
+     ],
+     "answer": 0,
+     "explain": "一举 = yī jǔ."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"一\" (Nhất), tổng 5 nét, âm Hán-Việt \"ti\", pinyin bắt đầu \"s\" — là chữ gì?",
+     "answer": "丝 (sī) — lụa",
+     "explain": "Bộ 一 (Nhất) gợi nghĩa, 5 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: quái thú",
+     "answer": "野兽",
+     "explain": "Đáp án: 野兽 (yě shòu) = quái thú."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 一连 / 他常常坐着看书 / 好几个小时。",
+     "answer": "他常常坐着看书一连好几个小时。",
+     "explain": "Câu đúng: 他常常坐着看书一连好几个小时。 (tā cháng cháng zuò zhe kàn shū yī lián hǎo jǐ gè xiǎo shí 。) — Cô ấy thường ngồi xem sách vài tiếng liền."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 998, 999, 1000, 1001, 1002. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 998, 999, 1000, 1001, 1002.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 1003: ôn 5 ngày trước, 20 từ mẫu. 1 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   6,
+   "7-9"
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

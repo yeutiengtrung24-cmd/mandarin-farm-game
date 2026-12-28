@@ -1,0 +1,814 @@
+{
+ "meta": {
+  "day_id": 389,
+  "day_code": "0389",
+  "theme": "Tổng ôn tháng 13: Xã hội Trung Quốc đương đại",
+  "target_goals": "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+  "week_topic": "Tổng ôn tháng",
+  "week_global": null,
+  "level": "HSK 3.0 · Band 6",
+  "day_type": "month_review",
+  "phase": 4,
+  "month": 13,
+  "week": 5,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tháng, không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0389_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “点燃”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "đánh lửa",
+      "làm cảm động",
+      "thành phố",
+      "chất độc"
+     ],
+     "answer": "đánh lửa",
+     "hint": "“点燃” = đánh lửa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “蛋白质”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "protein",
+      "làm cảm động",
+      "thành phố",
+      "chất độc"
+     ],
+     "answer": "protein",
+     "hint": "“蛋白质” = protein"
+    }
+   ]
+  },
+  {
+   "id": "e_0389_2",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "典型",
+     "pinyin": "diǎn xíng",
+     "speech": "典型",
+     "options": [
+      "hình mẫu",
+      "một đơn vị đo chiều dài",
+      "định nghĩa",
+      "đại diện cho ai đó trong một vị trí trách nhiệm"
+     ],
+     "answer": "hình mẫu",
+     "hint": "典型 — diǎn xíng — hình mẫu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "搭",
+     "pinyin": "dā",
+     "speech": "搭",
+     "options": [
+      "dựng",
+      "một đơn vị đo chiều dài",
+      "định nghĩa",
+      "dẫn dắt"
+     ],
+     "answer": "dựng",
+     "hint": "搭 — dā — dựng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "脆",
+     "pinyin": "cuì",
+     "speech": "脆",
+     "options": [
+      "giòn",
+      "thất bại",
+      "định nghĩa",
+      "dẫn dắt"
+     ],
+     "answer": "giòn",
+     "hint": "脆 — cuì — giòn"
+    }
+   ]
+  },
+  {
+   "id": "e_0389_3",
+   "type": "synonym_choice",
+   "feature_id": 25,
+   "prompt": "Chọn từ đồng nghĩa.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “当场”",
+     "hanzi": "当场",
+     "pinyin": "dāng chǎng",
+     "speech": "当场",
+     "options": [
+      "tại hiện trường",
+      "lễ",
+      "trì hoãn",
+      "địa hình"
+     ],
+     "answer": "tại hiện trường",
+     "hint": "当场 — dāng chǎng — tại hiện trường"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “渡”",
+     "hanzi": "渡",
+     "pinyin": "dù",
+     "speech": "渡",
+     "options": [
+      "băng qua",
+      "địa chất",
+      "trì hoãn",
+      "đường hầm"
+     ],
+     "answer": "băng qua",
+     "hint": "渡 — dù — băng qua"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “多余”",
+     "hanzi": "多余",
+     "pinyin": "duō yú",
+     "speech": "多余",
+     "options": [
+      "thừa",
+      "địa chất",
+      "trì hoãn",
+      "đường hầm"
+     ],
+     "answer": "thừa",
+     "hint": "多余 — duō yú — thừa"
+    }
+   ]
+  },
+  {
+   "id": "e_0389_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Nghĩ càng thêm sợ, càng sợ càng hoảng, thế rồi sinh bệnh thật.”",
+     "hanzi": "他越想越____，越想越害怕，居然生起病来了。",
+     "pinyin": "Tā yuè xiǎng yuè ěxīn, yuè xiǎng yuè hàipà, jūrán shēng qǐ bìng lái le.",
+     "speech": "他越想越恶心，越想越害怕，居然生起病来了。",
+     "options": [
+      "恶心",
+      "抵抗",
+      "定制",
+      "订单"
+     ],
+     "answer": "恶心",
+     "hint": "Đáp án: 恶心 = buồn nôn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Doanh nghiệp đa quốc gia này nhờ vào năng lực đổi mới vượt trội và sự kiểm soát chất lượng khắt khe đã chiếm trọn niềm tin của khách hàng toàn cầu.”",
+     "hanzi": "这家跨国企业凭借卓越的创新能力与严苛的品质把控赢____全球客户。",
+     "pinyin": "Zhè jiā kuàguó qǐyè píngjiè zhuóyuè de chuàngxīn nénglì yǔ yánkē de pǐnzhì bǎkòng yíngdé le quánqiú kèhù.",
+     "speech": "这家跨国企业凭借卓越的创新能力与严苛的品质把控赢得了全球客户。",
+     "options": [
+      "得了",
+      "地道",
+      "动机",
+      "订婚"
+     ],
+     "answer": "得了",
+     "hint": "Đáp án: 得了 = được rồi!"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đổi mới công nghệ là động lực quan trọng thúc đẩy phát triển kinh tế.”",
+     "hanzi": "科技创新是推动经济发展的重要____。",
+     "pinyin": "Kējì chuàngxīn shì tuīdòng jīngjì fāzhǎn de zhòngyào dònglì.",
+     "speech": "科技创新是推动经济发展的重要动力。",
+     "options": [
+      "动力",
+      "抵抗",
+      "定制",
+      "订单"
+     ],
+     "answer": "动力",
+     "hint": "Đáp án: 动力 = động lực (vật lý)"
+    }
+   ]
+  },
+  {
+   "id": "e_0389_5",
+   "type": "sentence_order",
+   "feature_id": 25,
+   "prompt": "Sắp xếp các câu thành đoạn mạch lạc.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “打架”",
+     "hanzi": "打架",
+     "pinyin": "dǎ jià",
+     "speech": "打架",
+     "options": [
+      "đánh nhau",
+      "làm cảm động",
+      "ngốc",
+      "nhấn"
+     ],
+     "answer": "đánh nhau",
+     "hint": "打架 — dǎ jià — đánh nhau"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “答复”",
+     "hanzi": "答复",
+     "pinyin": "dá fù",
+     "speech": "答复",
+     "options": [
+      "trả lời",
+      "đánh",
+      "ngốc",
+      "nhấn"
+     ],
+     "answer": "trả lời",
+     "hint": "答复 — dá fù — trả lời"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “多亏”",
+     "hanzi": "多亏",
+     "pinyin": "duō kuī",
+     "speech": "多亏",
+     "options": [
+      "nhờ vào",
+      "làm cảm động",
+      "hơn kém",
+      "hình mẫu"
+     ],
+     "answer": "nhờ vào",
+     "hint": "多亏 — duō kuī — nhờ vào"
+    }
+   ]
+  },
+  {
+   "id": "e_0389_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “电饭锅”",
+     "hanzi": "电饭锅",
+     "pinyin": "diàn fàn guō",
+     "speech": "电饭锅",
+     "options": [
+      "nồi cơm điện",
+      "tiếp xúc với",
+      "tạo ra",
+      "(nhân viên) chấm công vào (hoặc ra)"
+     ],
+     "answer": "nồi cơm điện",
+     "hint": "电饭锅 — diàn fàn guō — nồi cơm điện"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “打击”",
+     "hanzi": "打击",
+     "pinyin": "dǎ jī",
+     "speech": "打击",
+     "options": [
+      "đánh",
+      "(nhân viên) chấm công vào (hoặc ra)",
+      "đánh trận",
+      "sấm rền"
+     ],
+     "answer": "đánh",
+     "hint": "打击 — dǎ jī — đánh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “订单”",
+     "hanzi": "订单",
+     "pinyin": "dìng dān",
+     "speech": "订单",
+     "options": [
+      "đơn đặt hàng",
+      "tiếp xúc với",
+      "tạo ra",
+      "(nhân viên) chấm công vào (hoặc ra)"
+     ],
+     "answer": "đơn đặt hàng",
+     "hint": "订单 — dìng dān — đơn đặt hàng"
+    }
+   ]
+  },
+  {
+   "id": "e_0389_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "短缺",
+     "pinyin": "duǎn quē",
+     "speech": "短缺",
+     "options": [
+      "sự thiếu hụt",
+      "trêu chọc (một cách vui vẻ)",
+      "đánh",
+      "tại hiện trường"
+     ],
+     "answer": "sự thiếu hụt",
+     "hint": "短缺 — duǎn quē — sự thiếu hụt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "醋",
+     "pinyin": "cù",
+     "speech": "醋",
+     "options": [
+      "giấm",
+      "thành phố",
+      "đánh nhau",
+      "lúc đó"
+     ],
+     "answer": "giấm",
+     "hint": "醋 — cù — giấm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "倒车",
+     "pinyin": "dǎo chē",
+     "speech": "倒车",
+     "options": [
+      "đổi xe buýt, xe lửa, v.v.",
+      "thành phố",
+      "đánh",
+      "tại hiện trường"
+     ],
+     "answer": "đổi xe buýt, xe lửa, v.v.",
+     "hint": "倒车 — dǎo chē — đổi xe buýt, xe lửa, v.v."
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "dictation",
+  "synonym_choice",
+  "cloze",
+  "sentence_order",
+  "meaning_choice",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Ôn tổng hợp tháng 13: Hiểu chủ đề xã hội, nêu ý kiến đơn giản CHỈ dùng các từ trong danh sách được phép: 从业(cóng yè)、醋(cù)、脆(cuì)、脆弱(cuì ruò)、村庄(cūn zhuāng)、寸(cùn)、挫折(cuò zhé)、搭(dā)、搭配(dā pèi)、答复(dá fù)、打动(dǎ dòng)、打击(dǎ jī)、打架(dǎ jià)、打交道(dǎ jiāo dào)、打卡(dǎ kǎ)、打雷(dǎ léi)、打造(dǎ zào)、打仗(dǎ zhàng)、大臣(dà chén)、大吃一惊(dà chī yī jīng)、大地(dà dì)、大都(Dà dū)、大方(dà fāng)、大幅(dà fú)、大伙儿(dà huǒ r)、大师(dà shī)、大使(dà shǐ)、大洋洲(Dà yáng zhōu)、大致(dà zhì)、呆(dāi)、代价(dài jià)、代理(dài lǐ)、带领(dài lǐng)、贷款(dài kuǎn)、担忧(dān yōu)、单纯(dān chún)、单调(dān diào)、耽误(dān wu)、诞生(dàn shēng)、蛋白质(dàn bái zhì)、当场(dāng chǎng)、当初(dāng chū)、当代(dāng dài)、当今(dāng jīn)、当面(dāng miàn)、当下(dāng xià)、当选(dāng xuǎn)、当天(dāng tiān)、档案(dàng àn)、导师(dǎo shī)、岛(dǎo)、倒闭(dǎo bì)、倒车(dǎo chē)、倒是(dào shi)、道德(dào dé)、得了(dé le)、得以(dé yǐ)、得知(dé zhī)、灯笼(dēng lóng)、等级(děng jí)、滴(dī)、抵达(dǐ dá)、抵抗(dǐ kàng)、地道(dì dào)、地形(dì xíng)、地域(dì yù)、地质(dì zhì)、典礼(diǎn lǐ)、典型(diǎn xíng)、点击(diǎn jī)、点燃(diǎn rán)、电饭锅(diàn fàn guō)、电力(diàn lì)、电源(diàn yuán)、店铺(diàn pù)、吊(diào)、钓鱼(diào yú)、调动(diào dòng)、跌(diē)、顶(dǐng)、订单(dìng dān)、订婚(dìng hūn)、定价(dìng jià)、定时(dìng shí)、定位(dìng wèi)、定义(dìng yì)、定制(dìng zhì)、动机(dòng jī)、动力(dòng lì)、动漫(dòng màn)、动态(dòng tài)、动听(dòng tīng)、栋(dòng)、斗争(dòu zhēng)、逗(dòu)、都市(dū shì)、毒(dú)、渡(dù)、端(duān)、短缺(duǎn quē)、对称(duì chèn)、对接(duì jiē)、对抗(duì kàng)、对立(duì lì)、对应(duì yìng)、蹲(dūn)、顿时(dùn shí)、多亏(duō kuī)、多媒体(duō méi tǐ)、多余(duō yú)、多元(duō yuán)、夺(duó)、夺取(duó qǔ)、恶心(ě xīn)、恶劣(è liè)、儿科(ér kē)、耳环(ěr huán)、发病(fā bìng)、发愁(fā chóu)、发电(fā diàn). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "从业",
+   "pinyin": "cóng yè"
+  },
+  {
+   "hanzi": "醋",
+   "pinyin": "cù"
+  },
+  {
+   "hanzi": "脆",
+   "pinyin": "cuì"
+  },
+  {
+   "hanzi": "脆弱",
+   "pinyin": "cuì ruò"
+  },
+  {
+   "hanzi": "村庄",
+   "pinyin": "cūn zhuāng"
+  },
+  {
+   "hanzi": "寸",
+   "pinyin": "cùn"
+  },
+  {
+   "hanzi": "挫折",
+   "pinyin": "cuò zhé"
+  },
+  {
+   "hanzi": "搭",
+   "pinyin": "dā"
+  }
+ ],
+ "prompt_brief": "Ôn tổng hợp tháng 13: Hiểu chủ đề xã hội, nêu ý kiến đơn giản",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Mục tiêu ngày hôm nay",
+   "body": "Tổng ôn tháng 13: Xã hội Trung Quốc đương đại Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight Đây là ngày đặc biệt trong lộ trình — tập trung vào mục tiêu, kết hợp ôn tập từ vựng, không cần học từ mới."
+  },
+  {
+   "kind": "words",
+   "title": "Từ vựng ôn tập (từ vựng tháng 13)",
+   "items": [
+    {
+     "hanzi": "动力",
+     "pinyin": "dòng lì",
+     "vietnamese": "động lực (vật lý)",
+     "example": {
+      "hanzi": "科技创新是推动经济发展的重要动力。",
+      "pinyin": "Kējì chuàngxīn shì tuīdòng jīngjì fāzhǎn de zhòngyào dònglì.",
+      "vietnamese": "Đổi mới công nghệ là động lực quan trọng thúc đẩy phát triển kinh tế."
+     }
+    },
+    {
+     "hanzi": "创立",
+     "pinyin": "chuàng lì",
+     "vietnamese": "thành lập"
+    },
+    {
+     "hanzi": "常规",
+     "pinyin": "cháng guī",
+     "vietnamese": "quy tắc ứng xử",
+     "example": {
+      "hanzi": "你们经常规划职业。",
+      "pinyin": "Nǐmen jīngcháng guīhuà zhíyè",
+      "vietnamese": "Các bạn thường hoạch định nghề nghiệp."
+     }
+    },
+    {
+     "hanzi": "不许",
+     "pinyin": "bù xǔ",
+     "vietnamese": "không cho phép"
+    },
+    {
+     "hanzi": "侧",
+     "pinyin": "cè",
+     "vietnamese": "một bên",
+     "example": {
+      "hanzi": "侧脸还是很美",
+      "pinyin": "Cèliǎn háishì hěn měi",
+      "vietnamese": "Gương nghiêng vẫn rất đẹp"
+     }
+    },
+    {
+     "hanzi": "搭配",
+     "pinyin": "dā pèi",
+     "vietnamese": "ghép đôi",
+     "example": {
+      "hanzi": "我们想搭配衣服。",
+      "pinyin": "Wǒmen xiǎng dāpèi yīfu",
+      "vietnamese": "Chúng tôi muốn phối đồ."
+     }
+    },
+    {
+     "hanzi": "部位",
+     "pinyin": "bù wèi",
+     "vietnamese": "phần (đặc biệt là của cơ thể"
+    },
+    {
+     "hanzi": "病毒",
+     "pinyin": "bìng dú",
+     "vietnamese": "vi rút"
+    },
+    {
+     "hanzi": "抄",
+     "pinyin": "chāo",
+     "vietnamese": "sao chép",
+     "example": {
+      "hanzi": "咱们想抄送领导。",
+      "pinyin": "Zánmen xiǎng chāosòng lǐngdǎo",
+      "vietnamese": "Chúng mình muốn CC sếp."
+     }
+    },
+    {
+     "hanzi": "代价",
+     "pinyin": "dài jià",
+     "vietnamese": "giá"
+    },
+    {
+     "hanzi": "奔跑",
+     "pinyin": "bēn pǎo",
+     "vietnamese": "chạy"
+    },
+    {
+     "hanzi": "长短",
+     "pinyin": "cháng duǎn",
+     "vietnamese": "chiều dài"
+    },
+    {
+     "hanzi": "差异",
+     "pinyin": "chā yì",
+     "vietnamese": "sự khác biệt"
+    },
+    {
+     "hanzi": "动机",
+     "pinyin": "dòng jī",
+     "vietnamese": "động cơ"
+    },
+    {
+     "hanzi": "抵抗",
+     "pinyin": "dǐ kàng",
+     "vietnamese": "kháng cự"
+    },
+    {
+     "hanzi": "大吃一惊",
+     "pinyin": "dà chī yī jīng",
+     "vietnamese": "rất ngạc nhiên (thành ngữ)"
+    },
+    {
+     "hanzi": "不曾",
+     "pinyin": "bù céng",
+     "vietnamese": "chưa từng"
+    },
+    {
+     "hanzi": "得以",
+     "pinyin": "dé yǐ",
+     "vietnamese": "có thể"
+    },
+    {
+     "hanzi": "冲击",
+     "pinyin": "chōng jī",
+     "vietnamese": "tấn công"
+    },
+    {
+     "hanzi": "岛",
+     "pinyin": "dǎo",
+     "vietnamese": "đảo"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “大吃一惊” theo âm Hán-Việt “đại” rồi gắn nghĩa “rất ngạc nhiên (thành ngữ)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 大吃一惊 (dà chī yī jīng) = rất ngạc nhiên (thành ngữ) [Hán-Việt: đại]\n• 搭配 (dā pèi) = ghép đôi [Hán-Việt: đáp]\n• 奔跑 (bēn pǎo) = chạy [Hán-Việt: bôn]"
+  },
+  {
+   "kind": "reading",
+   "title": "Câu luyện tập",
+   "sentences": [
+    {
+     "hanzi": "我可以退衣服吗？",
+     "pinyin": "Wǒ kěyǐ tuì yīfu ma",
+     "vietnamese": "Tôi có thể trả quần áo không?"
+    },
+    {
+     "hanzi": "你们可以搭配衣服吗？",
+     "pinyin": "Nǐmen kěyǐ dāpèi yīfu ma",
+     "vietnamese": "Các bạn có thể phối đồ không?"
+    },
+    {
+     "hanzi": "他喜欢买衣服。",
+     "pinyin": "Tā xǐhuan mǎi yīfu",
+     "vietnamese": "Anh ấy thích mua quần áo."
+    },
+    {
+     "hanzi": "咱们喜欢试穿。",
+     "pinyin": "Zánmen xǐhuan shìchuān",
+     "vietnamese": "Chúng mình thích mặc thử."
+    },
+    {
+     "hanzi": "我们喜欢问尺码。",
+     "pinyin": "Wǒmen xǐhuan wèn mǎmǎ",
+     "vietnamese": "Chúng tôi thích hỏi size."
+    },
+    {
+     "hanzi": "你喜欢换颜色。",
+     "pinyin": "Nǐ xǐhuan huàn yánsè",
+     "vietnamese": "Bạn thích đổi màu."
+    },
+    {
+     "hanzi": "他们喜欢打折。",
+     "pinyin": "Tāmen xǐhuan dǎzhé",
+     "vietnamese": "Họ thích giảm giá."
+    },
+    {
+     "hanzi": "她喜欢退衣服。",
+     "pinyin": "Tā xǐhuan tuì yīfu",
+     "vietnamese": "Chị ấy thích trả quần áo."
+    },
+    {
+     "hanzi": "我喜欢搭配衣服。",
+     "pinyin": "Wǒ xǐhuan dāpèi yīfu",
+     "vietnamese": "Tôi thích phối đồ."
+    },
+    {
+     "hanzi": "你们不喜欢买衣服。",
+     "pinyin": "Nǐmen bù xǐhuan mǎi yīfu",
+     "vietnamese": "Các bạn không thích mua quần áo."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我们现在想听有声书。",
+     "pinyin": "Wǒmen xiànzài xiǎng tīng yǒushēng shū",
+     "vietnamese": "Chúng tôi bây giờ muốn nghe sách nói."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你现在想上网课。",
+     "pinyin": "Nǐ xiànzài xiǎng shàng wǎngkè",
+     "vietnamese": "Bạn bây giờ muốn học online."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "他们现在想看讲座。",
+     "pinyin": "Tāmen xiànzài xiǎng kàn jiǎngzuò",
+     "vietnamese": "Họ bây giờ muốn xem bài giảng."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "她现在想做读书笔记。",
+     "pinyin": "Tā xiànzài xiǎng zuò dúshū bǐjì",
+     "vietnamese": "Chị ấy bây giờ muốn ghi chép khi đọc."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我现在想分享书单。",
+     "pinyin": "Wǒ xiànzài xiǎng fēnxiǎng shūdān",
+     "vietnamese": "Tôi bây giờ muốn chia sẻ danh sách sách."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你们现在想加入读书会。",
+     "pinyin": "Nǐmen xiànzài xiǎng jiārù dúshū huì",
+     "vietnamese": "Các bạn bây giờ muốn tham gia câu lạc bộ sách."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 动力 (dòng lì) — động lực (vật lý) 动 = động \"di chuyển\" + 力 = lực \"sức mạnh\" Âm Hán-Việt ghép: động lực — gợi nhớ rất gần nghĩa thật. 2. 创立 (chuàng lì) — thành lập 创 = sang \"làm bị thương\" + 立 = lập \"đứng\" Âm Hán-Việt ghép: sang lập — gợi nhớ rất gần nghĩa thật. 3. 常规 (cháng guī) — quy tắc ứng xử 常 = thường \"luôn luôn\" + 规 = quy \"quy tắc ứng xử\" Âm Hán-Việt ghép: thường quy — gợi nhớ rất gần nghĩa thật. 4. 不许 (bù xǔ) — không cho phép 不 = bất \"Không (phủ định)\" + 许 = hứa \"cho phép\" Âm Hán-Việt ghép: bất hứa — gợi nhớ rất gần nghĩa thật. 5. 搭配 (dā pèi) — ghép đôi 搭 = đáp \"dựng\" + 配 = phối \"kết hợp\" Âm Hán-Việt ghép: đáp phối — gợi nhớ rất gần nghĩa thật. 6. 病毒 (bìng dú) — vi rút 病 = bệnh \"bệnh\" + 毒 = độc \"chất độc\" Âm Hán-Việt ghép: bệnh độc — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) 侧 (một bên) · 位 (vị trí) · 代 (thay thế) · 价 (giá trị) 2. Bộ 扌 — Bàn tay (bên trái) 搭 (dựng) · 抄 (sao chép) · 抵 (mâu thuẫn) · 抗 (kháng cự) 3. Bộ 力 — Sức lực / Nỗ lực 动 (di chuyển) · 力 (sức mạnh) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi dịch từng chữ (翻译腔): \"我非常喜欢这个颜色\" dịch sát sẽ gượng — tiếng Trung thành ngữ/cụm từ phải học nguyên cụm. 2. Phân biệt 面子/里子, 关系/感情: từ trừu tượng xã hội không có từ Việt tương đương — học qua ngữ cảnh câu, đừng dịch từng chữ. 3. 成语 đọc sai biến thành từ khác: \"一见钟情\" (yī jiàn zhōng qíng) — người Việt đọc \"chung tình\" sai thành \"trung tình\". Học pinyin trước khi học chữ. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"动力\"?",
+     "options": [
+      "sao chép",
+      "động lực (vật lý)",
+      "có thể",
+      "chiều dài"
+     ],
+     "answer": 1,
+     "explain": "động lực (vật lý)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"创立\"?",
+     "options": [
+      "đảo",
+      "thành lập",
+      "có thể",
+      "rất ngạc nhiên (thành ngữ)"
+     ],
+     "answer": 1,
+     "explain": "thành lập"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"常规\"?",
+     "options": [
+      "không cho phép",
+      "quy tắc ứng xử",
+      "vi rút",
+      "một bên"
+     ],
+     "answer": 1,
+     "explain": "quy tắc ứng xử"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"不许\"?",
+     "options": [
+      "không cho phép",
+      "kháng cự",
+      "sao chép",
+      "động cơ"
+     ],
+     "answer": 0,
+     "explain": "không cho phép"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"侧\"?",
+     "options": [
+      "dā pèi",
+      "chuàng lì",
+      "bēn pǎo",
+      "cè"
+     ],
+     "answer": 3,
+     "explain": "侧 = cè."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"搭配\"?",
+     "options": [
+      "dā pèi",
+      "cháng duǎn",
+      "dǎo",
+      "dà chī yī jīng"
+     ],
+     "answer": 0,
+     "explain": "搭配 = dā pèi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"一\" (Nhất), tổng 4 nét, âm Hán-Việt \"bất\", pinyin bắt đầu \"b\" — là chữ gì?",
+     "answer": "不 (bù) — Không (phủ định)",
+     "explain": "Bộ 一 (Nhất) gợi nghĩa, 4 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: tấn công",
+     "answer": "冲击",
+     "explain": "Đáp án: 冲击 (chōng jī) = tấn công."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 衣服了。 / 咱们已经 / 搭配",
+     "answer": "咱们已经搭配衣服了。",
+     "explain": "Câu đúng: 咱们已经搭配衣服了。 (Zánmen yǐjīng dāpèi yīfu le) — Chúng mình đã phối đồ rồi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+     "answer": "Tự đánh giá theo mục tiêu.",
+     "explain": "Ngày đặc biệt — hoàn thành nhiệm vụ chính."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Hoàn thành ngày đặc biệt — tiếp tục lộ trình."
+  }
+ ],
+ "objectives": [
+  "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+  "Hoàn thành hoạt động chính của ngày.",
+  "Ôn 20 từ vựng từ vựng tháng 13."
+ ],
+ "summary": "month_review ngày 389: Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight — kèm ôn 20 từ.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   4
+  ],
+  "note": "Chỉ ôn, không từ mới"
+ }
+}

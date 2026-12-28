@@ -1,0 +1,30 @@
+/* Mandarin Bloom Interaction Effects — import once. */
+:root { --mb-ease: cubic-bezier(.2,.75,.25,1); --mb-duration:220ms; }
+.mb-motion { transition: transform var(--mb-duration) var(--mb-ease), box-shadow var(--mb-duration) var(--mb-ease), filter var(--mb-duration) var(--mb-ease); }
+.mb-hover-lift:hover { transform:translateY(-4px); box-shadow:0 12px 28px rgba(74,52,43,.14); }
+.mb-hover-glow:hover { filter:drop-shadow(0 0 10px rgba(232,180,78,.55)); }
+.mb-press:active { transform:scale(.97); }
+.mb-focus:focus-visible { outline:3px solid #E8B44E; outline-offset:3px; }
+.mb-fade-in { animation:mbFadeIn .35s ease both; }
+.mb-rise-in { animation:mbRiseIn .42s var(--mb-ease) both; }
+.mb-pop-in { animation:mbPopIn .32s var(--mb-ease) both; }
+.mb-float { animation:mbFloat 4s ease-in-out infinite; }
+.mb-breathe { animation:mbBreathe 3.2s ease-in-out infinite; }
+.mb-wiggle { animation:mbWiggle .45s ease-in-out; }
+.mb-shimmer { background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.55) 45%,transparent 70%); background-size:220% 100%; animation:mbShimmer 1.8s linear infinite; }
+.mb-petal-drift { animation:mbPetalDrift 7s ease-in-out infinite; }
+.mb-success-pulse { animation:mbSuccessPulse .55s ease-out; }
+.mb-loading-dots::after { content:'…'; display:inline-block; overflow:hidden; vertical-align:bottom; width:0; animation:mbDots 1.2s steps(4,end) infinite; }
+@keyframes mbFadeIn {from{opacity:0}to{opacity:1}}
+@keyframes mbRiseIn {from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes mbPopIn {0%{opacity:0;transform:scale(.88)}75%{transform:scale(1.04)}100%{opacity:1;transform:scale(1)}}
+@keyframes mbFloat {0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes mbBreathe {0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@keyframes mbWiggle {0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}
+@keyframes mbShimmer {from{background-position:120% 0}to{background-position:-120% 0}}
+@keyframes mbPetalDrift {0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(12px,18px) rotate(12deg)}}
+@keyframes mbSuccessPulse {0%{box-shadow:0 0 0 0 rgba(120,155,114,.45)}100%{box-shadow:0 0 0 14px rgba(120,155,114,0)}}
+@keyframes mbDots {to{width:1.25em}}
+@media(prefers-reduced-motion:reduce) {
+ *,*::before,*::after {scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}

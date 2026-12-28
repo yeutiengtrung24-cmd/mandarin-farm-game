@@ -1,0 +1,870 @@
+{
+ "meta": {
+  "day_id": 2,
+  "day_code": "0002",
+  "theme": "Thanh mẫu nhóm môi & đầu lưỡi: b p m f · d t n l",
+  "target_goals": "Đọc đúng 8 thanh mẫu b p m f d t n l; phân biệt âm không bật hơi (b, d) và bật hơi (p, t); thuộc 6 từ mới; viết đúng nét 撇 và 捺; nói được 你好 / 他好 / 不好",
+  "week_topic": "Thanh điệu & thanh mẫu: 4 thanh, 6 vận mẫu đơn, b p m f · d t n l · g k h · j q x · zh ch sh r · z c s",
+  "week_global": 1,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "new",
+  "phase": 1,
+  "month": 1,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "你",
+   "pinyin": "nǐ",
+   "hanViet": "nễ",
+   "vietBoi": "ní",
+   "vietnamese": "bạn, anh/chị",
+   "strokes": 7,
+   "tone": 3,
+   "example": {
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "vietnamese": "bạn, anh/chị"
+   }
+  },
+  {
+   "hanzi": "他",
+   "pinyin": "tā",
+   "hanViet": "tha",
+   "vietBoi": "tha",
+   "vietnamese": "anh ấy, ông ấy",
+   "strokes": 5,
+   "tone": 1,
+   "example": {
+    "hanzi": "他",
+    "pinyin": "tā",
+    "vietnamese": "anh ấy, ông ấy"
+   }
+  },
+  {
+   "hanzi": "她",
+   "pinyin": "tā",
+   "hanViet": "tha",
+   "vietBoi": "tha",
+   "vietnamese": "cô ấy, bà ấy",
+   "strokes": 6,
+   "tone": 1,
+   "example": {
+    "hanzi": "她",
+    "pinyin": "tā",
+    "vietnamese": "cô ấy, bà ấy"
+   }
+  },
+  {
+   "hanzi": "不",
+   "pinyin": "bù",
+   "hanViet": "bất",
+   "vietBoi": "pu",
+   "vietnamese": "không",
+   "strokes": 4,
+   "tone": 4,
+   "example": {
+    "hanzi": "不",
+    "pinyin": "bù",
+    "vietnamese": "không"
+   }
+  },
+  {
+   "hanzi": "大",
+   "pinyin": "dà",
+   "hanViet": "đại",
+   "vietBoi": "ta",
+   "vietnamese": "to, lớn",
+   "strokes": 3,
+   "tone": 4,
+   "example": {
+    "hanzi": "大",
+    "pinyin": "dà",
+    "vietnamese": "to, lớn"
+   }
+  },
+  {
+   "hanzi": "来",
+   "pinyin": "lái",
+   "hanViet": "lai",
+   "vietBoi": "lái",
+   "vietnamese": "đến, tới",
+   "strokes": 7,
+   "tone": 2,
+   "example": {
+    "hanzi": "来",
+    "pinyin": "lái",
+    "vietnamese": "đến, tới"
+   }
+  }
+ ],
+ "pinyin_focus": {
+  "initials": [
+   {
+    "initial": "b",
+    "viet_hint": "gần 'p' trong 'pa', KHÔNG bật hơi"
+   },
+   {
+    "initial": "p",
+    "viet_hint": "gần 'ph' bật hơi mạnh (thổi tờ giấy bay)"
+   },
+   {
+    "initial": "m",
+    "viet_hint": "như 'm' tiếng Việt"
+   },
+   {
+    "initial": "f",
+    "viet_hint": "như 'ph' tiếng Việt (răng trên chạm môi dưới)"
+   },
+   {
+    "initial": "d",
+    "viet_hint": "gần 't' trong 'ta', KHÔNG bật hơi"
+   },
+   {
+    "initial": "t",
+    "viet_hint": "gần 'th' bật hơi"
+   },
+   {
+    "initial": "n",
+    "viet_hint": "như 'n' tiếng Việt"
+   },
+   {
+    "initial": "l",
+    "viet_hint": "như 'l' tiếng Việt"
+   }
+  ]
+ },
+ "strokes": [
+  {
+   "stroke": "撇",
+   "name": "piě",
+   "viet": "nét phẩy",
+   "example": "人"
+  },
+  {
+   "stroke": "捺",
+   "name": "nà",
+   "viet": "nét mác",
+   "example": "人"
+  }
+ ],
+ "radicals": [
+  {
+   "radical": "亻",
+   "pinyin": "rén",
+   "hanViet": "nhân (đứng)",
+   "meaning": "người",
+   "appears_in": [
+    "你",
+    "他"
+   ]
+  },
+  {
+   "radical": "大",
+   "pinyin": "dà",
+   "hanViet": "đại",
+   "meaning": "to lớn",
+   "appears_in": [
+    "大"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g_0002_1",
+   "title": "Câu tính từ: Chủ ngữ + 好",
+   "rule": "Tiếng Trung dùng tính từ trực tiếp làm vị ngữ, không cần động từ 'là'.",
+   "example": {
+    "hanzi": "他好。",
+    "pinyin": "Tā hǎo.",
+    "vietnamese": "Anh ấy khỏe."
+   }
+  },
+  {
+   "id": "g_0002_2",
+   "title": "Phủ định bằng 不 + tính từ/động từ",
+   "rule": "Đặt 不 ngay trước từ cần phủ định.",
+   "example": {
+    "hanzi": "你不来。",
+    "pinyin": "Nǐ bù lái.",
+    "vietnamese": "Bạn không đến."
+   }
+  }
+ ],
+ "focus": "Nền tảng: thanh điệu, vận mẫu, nét viết",
+ "vocab_quota": 6,
+ "idiom_quota": 0,
+ "radical_quota": 2,
+ "grammar_points": [
+  "Câu tính từ: Chủ ngữ + 好",
+  "Phủ định bằng 不 + tính từ/động từ"
+ ],
+ "exercises": [
+  {
+   "id": "e_0002_1",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu thành âm tiết.",
+   "items": [
+    {
+     "parts": [
+      "b",
+      "a"
+     ],
+     "answer": "ba"
+    },
+    {
+     "parts": [
+      "m",
+      "a"
+     ],
+     "answer": "ma"
+    },
+    {
+     "parts": [
+      "f",
+      "u"
+     ],
+     "answer": "fu"
+    },
+    {
+     "parts": [
+      "d",
+      "a"
+     ],
+     "answer": "da"
+    },
+    {
+     "parts": [
+      "t",
+      "i"
+     ],
+     "answer": "ti"
+    },
+    {
+     "parts": [
+      "n",
+      "i"
+     ],
+     "answer": "ni"
+    },
+    {
+     "parts": [
+      "l",
+      "e"
+     ],
+     "answer": "le"
+    }
+   ]
+  },
+  {
+   "id": "e_0002_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn: bật hơi hay không bật hơi?",
+   "items": [
+    {
+     "audio_text": "bà",
+     "choices": [
+      "bà",
+      "pà"
+     ],
+     "answer": "bà",
+     "audio_hanzi": "坝"
+    },
+    {
+     "audio_text": "dà",
+     "choices": [
+      "dà",
+      "tà"
+     ],
+     "answer": "dà",
+     "audio_hanzi": "大"
+    },
+    {
+     "audio_text": "tā",
+     "choices": [
+      "dā",
+      "tā"
+     ],
+     "answer": "tā",
+     "audio_hanzi": "他"
+    },
+    {
+     "audio_text": "pà",
+     "choices": [
+      "bà",
+      "pà"
+     ],
+     "answer": "pà",
+     "audio_hanzi": "怕"
+    }
+   ]
+  },
+  {
+   "id": "e_0002_3",
+   "type": "pinyin_flashcard",
+   "feature_id": 9,
+   "prompt": "Lật thẻ thanh mẫu.",
+   "items": [
+    {
+     "front": "b",
+     "back": "gần 'p', không bật hơi"
+    },
+    {
+     "front": "p",
+     "back": "gần 'ph', bật hơi"
+    },
+    {
+     "front": "m",
+     "back": "như 'm'"
+    },
+    {
+     "front": "f",
+     "back": "như 'ph'"
+    },
+    {
+     "front": "d",
+     "back": "gần 't', không bật hơi"
+    },
+    {
+     "front": "t",
+     "back": "gần 'th', bật hơi"
+    },
+    {
+     "front": "n",
+     "back": "như 'n'"
+    },
+    {
+     "front": "l",
+     "back": "như 'l'"
+    }
+   ]
+  },
+  {
+   "id": "e_0002_4",
+   "type": "stroke_trace",
+   "feature_id": 10,
+   "prompt": "Viết theo mẫu: 撇 và 捺 (ghép lại thành 人).",
+   "items": [
+    {
+     "stroke": "撇",
+     "name": "piě",
+     "example": "人"
+    },
+    {
+     "stroke": "捺",
+     "name": "nà",
+     "example": "人"
+    }
+   ]
+  },
+  {
+   "id": "e_0002_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng.",
+   "items": [
+    {
+     "hanzi": "你",
+     "choices": [
+      "bạn",
+      "anh ấy",
+      "cô ấy",
+      "không"
+     ],
+     "answer": "bạn"
+    },
+    {
+     "hanzi": "不",
+     "choices": [
+      "đến",
+      "không",
+      "to",
+      "tốt"
+     ],
+     "answer": "không"
+    },
+    {
+     "hanzi": "大",
+     "choices": [
+      "nhỏ",
+      "to, lớn",
+      "đến",
+      "người"
+     ],
+     "answer": "to, lớn"
+    },
+    {
+     "hanzi": "来",
+     "choices": [
+      "đi",
+      "đến, tới",
+      "bố",
+      "tám"
+     ],
+     "answer": "đến, tới"
+    }
+   ]
+  },
+  {
+   "id": "e_0002_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp thành câu đúng.",
+   "items": [
+    {
+     "tokens": [
+      "好",
+      "你"
+     ],
+     "answer": "你好"
+    },
+    {
+     "tokens": [
+      "不",
+      "好",
+      "他"
+     ],
+     "answer": "他不好"
+    },
+    {
+     "tokens": [
+      "来",
+      "不",
+      "她"
+     ],
+     "answer": "她不来"
+    }
+   ]
+  },
+  {
+   "id": "e_0002_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Nối bộ thủ với chữ chứa nó.",
+   "items": [
+    {
+     "radical": "亻",
+     "answers": [
+      "你",
+      "他"
+     ]
+    },
+    {
+     "radical": "女",
+     "answers": [
+      "她",
+      "妈",
+      "好"
+     ]
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "pinyin_builder",
+  "minimal_pair",
+  "pinyin_flashcard",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match"
+ ],
+ "dialogue_ai_prompt": "Bạn là 小明, một người bạn Trung Quốc thân thiện. Người học mới học 2 ngày. CHỈ dùng các chữ: 你 他 她 不 大 来 好 妈 爸 人 马 八 và chunk 吗 (hiện kèm pinyin ma, giải thích đây là từ để hỏi). Câu tối đa 4 chữ, luôn kèm pinyin. Mở đầu: 你好！ rồi hỏi 你来吗？ và 妈妈好吗？ Người học trả lời bằng 我来 / 你好 / 妈妈好 / 妈妈不好 (chấp nhận gõ pinyin). Nếu sai thanh điệu hoặc thanh mẫu, nhắc NGẮN bằng tiếng Việt rồi cho nói lại.",
+ "speaking_targets": [
+  {
+   "hanzi": "你好",
+   "pinyin": "nǐ hǎo"
+  },
+  {
+   "hanzi": "他不好",
+   "pinyin": "tā bù hǎo"
+  },
+  {
+   "hanzi": "你来",
+   "pinyin": "nǐ lái"
+  }
+ ],
+ "prompt_brief": "Ôn 6 từ nền tảng và các điểm ngữ pháp của ngày.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Thanh mẫu là gì — và toàn cảnh 21 thanh mẫu",
+   "body": "Thanh mẫu (声母) là phụ âm đứng ĐẦU âm tiết, quyết định “điểm chạm” khi phát âm. Tiếng Trung phổ thông có 21 thanh mẫu, chia 6 nhóm theo vị trí lưỡi/môi: Nhóm môi: b p m f Nhóm đầu lưỡi: d t n l Nhóm gốc lưỡi: g k h Nhóm mặt lưỡi: j q x Lưỡi cong: zh ch sh r Lưỡi phẳng: z c s Hôm nay học 2 nhóm đầu (8 thanh mẫu). Các nhóm còn lại lần lượt đến ngày 3, 4, 5 — cuối tuần 1 bạn sẽ thuộc trọn 21 thanh mẫu. Quy tắc vàng: hầu hết thanh mẫu đi theo cặp “không bật hơi / bật hơi” — b/p, d/t, g/k, j/q, zh/ch, z/c. Âm KHÔNG bật hơi phát âm ngắn, căng; âm bật hơi phải THỔI HƠI rõ (mẹo: kẹp giấy trước miệng, đọc b thì giấy không động, đọc p thì giấy bay).",
+   "examples": [
+    {
+     "hanzi": "b",
+     "pinyin": "b",
+     "vietnamese": "như “p” trong “pa”, KHÔNG bật hơi",
+     "note": "thanh mẫu — học thuộc lòng cả chữ lẫn cách đọc"
+    },
+    {
+     "hanzi": "p",
+     "pinyin": "p",
+     "vietnamese": "như “ph” bật hơi mạnh",
+     "note": "cặp bật hơi của b"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "2. Tám thanh mẫu hôm nay: b p m f · d t n l",
+   "body": "Nhóm môi (môi và răng trên chạm nhau):\nb — gần “p” nhưng không bật hơi: bà, bā.\np — “ph” bật hơi: pà (dẫm).\nm — như “m” tiếng Việt: mā, mǎ.\nf — như “ph” trong “phở”: fù. Nhóm đầu lưỡi (đầu lưỡi chạm chân răng cửa trên):\nd — gần “t” không bật hơi: dà.\nt — “th” bật hơi: tā (anh ấy).\nn — như “n” tiếng Việt: nǐ (bạn).\nl — như “l” tiếng Việt: lái (đến). Lỗi kinh điển của người Việt: đọc p như “p” trần và b như “b” mạnh — thực ra b KHÔNG bật hơi (như p trong “spin” tiếng Anh), còn p PHẢI bật hơi (như p trong “pin”). Tập cặp tối thiểu: ba/pà? → bà (bố) vs pà? Hãy so bà/pà, dà/tā, nǐ/lái.",
+   "examples": [
+    {
+     "hanzi": "爸",
+     "pinyin": "bà",
+     "vietnamese": "bố — b không bật hơi",
+     "note": "âm tiết: b + a + thanh 4"
+    },
+    {
+     "hanzi": "他",
+     "pinyin": "tā",
+     "vietnamese": "anh ấy — t bật hơi",
+     "note": "âm tiết: t + a + thanh 1"
+    },
+    {
+     "hanzi": "你",
+     "pinyin": "nǐ",
+     "vietnamese": "bạn — n như tiếng Việt",
+     "note": "âm tiết: n + i + thanh 3"
+    },
+    {
+     "hanzi": "来",
+     "pinyin": "lái",
+     "vietnamese": "đến — l như tiếng Việt",
+     "note": "âm tiết: l + ai + thanh 2"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Ngữ pháp nền đầu tiên: tính từ làm vị ngữ + 不",
+   "body": "Tiếng Trung KHÔNG có động từ “là” khi nói về tính chất — tính từ đứng trực tiếp sau chủ ngữ: 他好。 = Tā hǎo. = Anh ấy khỏe. (KHÔNG nói “他是好”) Phủ định: đặt 不 (bù — không) ngay trước tính từ/động từ: 你不来。 = Nǐ bù lái. = Bạn không đến. 他不好。 = Tā bù hǎo. = Anh ấy không khỏe. ⚠️ 不 luôn đọc bù (thanh 4) ở bài này — quy tắc biến điệu bú sẽ học ngày 5. 他 (tā) = anh ấy/ông ấy, 她 (tā) = cô ấy/bà ấy — CÙNG pinyin, khác chữ Hán và khác nghĩa. Tiếng nói không phân biệt được; chỉ văn bản mới rõ. Đây là lý do người Trung nói chuyện thường thêm tên hoặc ngữ cảnh.",
+   "examples": [
+    {
+     "hanzi": "他好。",
+     "pinyin": "Tā hǎo.",
+     "vietnamese": "Anh ấy khỏe.",
+     "note": "chủ ngữ + tính từ, không cần “là”"
+    },
+    {
+     "hanzi": "你不来。",
+     "pinyin": "Nǐ bù lái.",
+     "vietnamese": "Bạn không đến.",
+     "note": "不 phủ định động từ 来"
+    },
+    {
+     "hanzi": "她不来。",
+     "pinyin": "Tā bù lái.",
+     "vietnamese": "Cô ấy không đến.",
+     "note": "她 khác 他 ở chữ Hán, đọc giống hệt"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Sáu từ mới — đại từ nhân xưng & phủ định đầu tiên",
+   "items": [
+    {
+     "hanzi": "你",
+     "pinyin": "nǐ",
+     "vietnamese": "bạn, anh/chị (xưng hô thân mật)",
+     "note": "thanh 3 · thanh mẫu n · bộ 亻 \"Con người (biến thể bên trái)\" · 7 nét · tần suất #5 · bộ 亻 \"Con người (biến thể bên trái)\" · bộ 亻 \"Con người (biến thể bên trái)\"",
+     "example": {
+      "hanzi": "你好吗？",
+      "pinyin": "Nǐ hǎo ma?",
+      "vietnamese": "Bạn khỏe không?"
+     }
+    },
+    {
+     "hanzi": "他",
+     "pinyin": "tā",
+     "vietnamese": "anh ấy, ông ấy",
+     "note": "thanh 1 · thanh mẫu t bật hơi · Hán-Việt: tha · bộ 亻 \"Con người (biến thể bên trái)\" · 5 nét · tần suất #10 · bộ 亻 \"Con người (biến thể bên trái)\" · bộ 亻 \"Con người (biến thể bên trái)\"",
+     "example": {
+      "hanzi": "他好。",
+      "pinyin": "Tā hǎo.",
+      "vietnamese": "Anh ấy khỏe."
+     }
+    },
+    {
+     "hanzi": "她",
+     "pinyin": "tā",
+     "vietnamese": "cô ấy, bà ấy",
+     "note": "cùng âm tā với 他 — chỉ khác chữ viết · bộ 女 \"Nữ giới\" · 6 nét · tần suất #38 · bộ 女 \"Nữ giới\" · bộ 女 \"Nữ giới\"",
+     "example": {
+      "hanzi": "她不来。",
+      "pinyin": "Tā bù lái.",
+      "vietnamese": "Cô ấy không đến."
+     }
+    },
+    {
+     "hanzi": "不",
+     "pinyin": "bù",
+     "vietnamese": "không (phủ định)",
+     "note": "thanh 4 · đứng trước động từ/tính từ · Hán-Việt: bất · 4 nét · tần suất #9",
+     "example": {
+      "hanzi": "我不去。",
+      "pinyin": "Wǒ bù qù.",
+      "vietnamese": "Tôi không đi. (我/去 học ngày 3–4)"
+     }
+    },
+    {
+     "hanzi": "大",
+     "pinyin": "dà",
+     "vietnamese": "to, lớn",
+     "note": "thanh 4 · thanh mẫu d không bật hơi · Hán-Việt: đại · bộ 大 \"To lớn / Vĩ đại\" · 3 nét · tần suất #66 · bộ 大 \"To lớn / Vĩ đại\" · bộ 大 \"To lớn / Vĩ đại\"",
+     "example": {
+      "hanzi": "大人",
+      "pinyin": "dà rén",
+      "vietnamese": "người lớn"
+     }
+    },
+    {
+     "hanzi": "来",
+     "pinyin": "lái",
+     "vietnamese": "đến, tới",
+     "note": "thanh 2 · thanh mẫu l · Hán-Việt: lai · bộ 木 \"Cây cối / Gỗ\" · 7 nét · tần suất #31 · bộ 木 \"Cây cối / Gỗ\" · bộ 木 \"Cây cối / Gỗ\"",
+     "example": {
+      "hanzi": "你来。",
+      "pinyin": "Nǐ lái.",
+      "vietnamese": "Bạn đến."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Những câu đầu đời",
+   "sentences": [
+    {
+     "hanzi": "你好吗？",
+     "pinyin": "Nǐ hǎo ma?",
+     "vietnamese": "Bạn khỏe không? (吗 học sau — tạm đọc như câu hỏi ngữ điệu)"
+    },
+    {
+     "hanzi": "我好。",
+     "pinyin": "Wǒ hǎo.",
+     "vietnamese": "Tôi khỏe. (我 học ngày 3 — gặp trước để làm quen)"
+    },
+    {
+     "hanzi": "他好。",
+     "pinyin": "Tā hǎo.",
+     "vietnamese": "Anh ấy khỏe."
+    },
+    {
+     "hanzi": "她不来。",
+     "pinyin": "Tā bù lái.",
+     "vietnamese": "Cô ấy không đến."
+    },
+    {
+     "hanzi": "你不来。",
+     "pinyin": "Nǐ bù lái.",
+     "vietnamese": "Bạn không đến."
+    },
+    {
+     "hanzi": "人好。",
+     "pinyin": "Rén hǎo.",
+     "vietnamese": "Người tốt."
+    },
+    {
+     "hanzi": "他不大。",
+     "pinyin": "Tā bù dà.",
+     "vietnamese": "Anh ấy không lớn."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — thanh mẫu & cấu trúc câu",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Cặp nào là “không bật hơi / bật hơi”?",
+     "options": [
+      "m / f",
+      "b / p",
+      "n / l",
+      "d / n"
+     ],
+     "answer": 1,
+     "explain": "b không bật hơi, p bật hơi — giống cặp d/t, g/k, j/q, zh/ch, z/c."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Âm tiết “bà” có cấu trúc nào?",
+     "options": [
+      "thanh mẫu b + vận mẫu à",
+      "thanh mẫu à + vận mẫu b",
+      "chỉ có vận mẫu a + thanh 4",
+      "thanh mẫu p + vận mẫu a"
+     ],
+     "answer": 2,
+     "explain": "bà = b(thanh mẫu) + a(vận mẫu) + thanh 4(dấu huyền). Không có thanh mẫu riêng cho nguyên âm."
+    },
+    {
+     "kind": "choice",
+     "prompt": "“他不来。” nghĩa là gì?",
+     "options": [
+      "Anh ấy đến.",
+      "Anh ấy không đến.",
+      "Bạn không khỏe.",
+      "Anh ấy rất to."
+     ],
+     "answer": 1,
+     "explain": "他=anh ấy, 不=không, 来=đến. Tính từ/động từ làm vị ngữ không cần “là”."
+    },
+    {
+     "kind": "choice",
+     "prompt": "他 (tā) và 她 (tā) khác nhau thế nào?",
+     "options": [
+      "Khác pinyin",
+      "Khác nghĩa nhưng đọc giống nhau",
+      "Một từ chỉ vật, một từ chỉ người",
+      "Không khác gì"
+     ],
+     "answer": 1,
+     "explain": "他=anh ấy, 她=cô ấy — cùng âm tā, chỉ khác chữ Hán và ngữ cảnh."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền chữ Hán: “cô ấy không đến” = Tā ___ lái.",
+     "answer": "她",
+     "explain": "她 (cô ấy) + 不 (không) + 来 (đến). Nếu là nam giới dùng 他."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ phủ định: “你___来。” (Bạn không đến.)",
+     "answer": "不",
+     "explain": "不 (bù) đứng ngay trước động từ 来 để phủ định."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp thành câu: 他 / 不 / 好",
+     "answer": "他不好。",
+     "explain": "Chủ ngữ + 不 + tính từ: “Anh ấy không khỏe.”"
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự tạo 2 câu: một câu “X khỏe” (dùng 他/她/你) và một câu phủ định “X không đến”.",
+     "answer": "Ví dụ: 你好吗？— 我好。他不来。",
+     "explain": "Nhớ cấu trúc: [người] + [tính từ] và [người] + 不 + [động từ]."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Vần -n/-ng cuối khác nhau hoàn toàn: \"tian\" vs \"tiang\" — đừng nuốt âm ng. 2. Thanh 2 (hỏi) đi LÊN không phải xuống như thanh hỏi tiếng Việt. 3. Thanh 3 (hỏi) đọc NGẮN + bật hơi, không kéo thành nặng. Đây là các lỗi đặc trưng của người Việt. Mỗi ngày 3 lỗi — ôn lại trong đầu, khi nói chú ý không lặp lại. 1. Bộ 女 — Nữ giới 她 (Cô ấy) · 妈 (mẹ) · 好 (Tốt) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 大 (đại)",
+   "seed": {
+    "hanzi": "大",
+    "pinyin": "dà",
+    "meaning": "To; Lớn; to; lớn",
+    "hanviet": "đại",
+    "defEn": "big, great, vast, large, high",
+    "radical": "大",
+    "strokes": 3,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "不大",
+     "pinyin": "bù dà",
+     "vietnamese": "không quá"
+    },
+    {
+     "hanzi": "大人",
+     "pinyin": "dàren",
+     "vietnamese": "người lớn"
+    },
+    {
+     "hanzi": "大大",
+     "pinyin": "dàdà",
+     "vietnamese": "rất nhiều"
+    },
+    {
+     "hanzi": "大妈",
+     "pinyin": "dàmā",
+     "vietnamese": "vợ của anh trai bố"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “你” theo âm Hán-Việt “nễ” rồi gắn nghĩa “bạn” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 你 (nǐ) = bạn [Hán-Việt: nễ]\n• 来 (lái) = đến [Hán-Việt: lai]\n• 她 (tā) = cô ấy [Hán-Việt: tha]"
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 她 (Cô ấy) · 妈 (mẹ) · 好 (Tốt) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 她 (Cô ấy) · 妈 (mẹ) · 好 (Tốt) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 她 (Cô ấy) · 妈 (mẹ) · 好 (Tốt) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 她 (Cô ấy) · 妈 (mẹ) · 好 (Tốt) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 她 (Cô ấy) · 妈 (mẹ) · 好 (Tốt) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 她 (Cô ấy) · 妈 (mẹ) · 好 (Tốt) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 她 (Cô ấy) · 妈 (mẹ) · 好 (Tốt) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 她 (Cô ấy) · 妈 (mẹ) · 好 (Tốt) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  }
+ ],
+ "objectives": [
+  "Phát âm đúng 8 thanh mẫu đầu tiên: b p m f · d t n l.",
+  "Phân biệt âm bật hơi và không bật hơi (b/p, d/t).",
+  "Dùng tính từ làm vị ngữ: 他好 = Anh ấy khỏe (không cần “là”).",
+  "Phủ định bằng 不 đứng trước động từ/tính từ: 你不来."
+ ],
+ "summary": "Hôm nay mở khóa “nửa đầu” của bảng thanh mẫu: 8 âm b p m f · d t n l, trong đó các cặp b/p và d/t phân biệt bằng bật hơi — mẹo giấy bay trước miệng. Ngữ pháp nền đầu tiên: tính từ làm vị ngữ không cần “là” (他好), phủ định bằng 不 (你不来), và lưu ý 他/她 đồng âm khác nghĩa. 6 từ mới: 你 nǐ (bạn), 他 tā (anh ấy), 她 tā (cô ấy), 不 bù (không), 大 dà, 来 lái (đến). Ngày mai: g k h + biến điệu thanh 3.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

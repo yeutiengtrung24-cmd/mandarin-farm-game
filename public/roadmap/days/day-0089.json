@@ -1,0 +1,831 @@
+{
+ "meta": {
+  "day_id": 89,
+  "day_code": "0089",
+  "theme": "Tổng ôn tháng 3: Nhịp sống hằng ngày",
+  "target_goals": "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+  "week_topic": "Tổng ôn tháng",
+  "week_global": null,
+  "level": "HSK 3.0 · Band 3",
+  "day_type": "month_review",
+  "phase": 2,
+  "month": 3,
+  "week": 5,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tháng, không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0089_1",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “路口”",
+     "hanzi": "路口",
+     "pinyin": "lù kǒu",
+     "speech": "路口",
+     "options": [
+      "giao lộ",
+      "đột ngột",
+      "xe hơi",
+      "hiểu"
+     ],
+     "answer": "giao lộ",
+     "hint": "路口 — lù kǒu — giao lộ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “马上”",
+     "hanzi": "马上",
+     "pinyin": "mǎ shàng",
+     "speech": "马上",
+     "options": [
+      "ngay lập tức",
+      "đột ngột",
+      "xe hơi",
+      "hiểu"
+     ],
+     "answer": "ngay lập tức",
+     "hint": "马上 — mǎ shàng — ngay lập tức"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “外卖”",
+     "hanzi": "外卖",
+     "pinyin": "wài mài",
+     "speech": "外卖",
+     "options": [
+      "kinh doanh đồ ăn mang về",
+      "tóc (trên đầu)",
+      "(của máy bay) cất cánh",
+      "hiểu"
+     ],
+     "answer": "kinh doanh đồ ăn mang về",
+     "hint": "外卖 — wài mài — kinh doanh đồ ăn mang về"
+    }
+   ]
+  },
+  {
+   "id": "e_0089_2",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "南方",
+     "pinyin": "nán fāng",
+     "speech": "南方",
+     "options": [
+      "phía nam",
+      "sân vận động",
+      "Hài lòng",
+      "ghế sô pha (từ mượn)"
+     ],
+     "answer": "phía nam",
+     "hint": "南方 — nán fāng — phía nam"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "头发",
+     "pinyin": "tóu fa",
+     "speech": "头发",
+     "options": [
+      "tóc (trên đầu)",
+      "mùa thu",
+      "nhảy",
+      "tóc"
+     ],
+     "answer": "tóc (trên đầu)",
+     "hint": "头发 — tóu fa — tóc (trên đầu)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "年轻",
+     "pinyin": "nián qīng",
+     "speech": "年轻",
+     "options": [
+      "trẻ",
+      "sân vận động",
+      "nghe (nói)",
+      "tóc"
+     ],
+     "answer": "trẻ",
+     "hint": "年轻 — nián qīng — trẻ"
+    }
+   ]
+  },
+  {
+   "id": "e_0089_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “提高”",
+     "hanzi": "提高",
+     "pinyin": "tí gāo",
+     "speech": "提高",
+     "options": [
+      "Nâng cao",
+      "chải",
+      "thường lệ",
+      "dậy"
+     ],
+     "answer": "Nâng cao",
+     "hint": "提高 — tí gāo — Nâng cao"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “难听”",
+     "hanzi": "难听",
+     "pinyin": "nán tīng",
+     "speech": "难听",
+     "options": [
+      "khó nghe",
+      "hai",
+      "chai",
+      "(của máy bay) cất cánh"
+     ],
+     "answer": "khó nghe",
+     "hint": "难听 — nán tīng — khó nghe"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “邻居”",
+     "hanzi": "邻居",
+     "pinyin": "lín jū",
+     "speech": "邻居",
+     "options": [
+      "hàng xóm",
+      "hai",
+      "chai",
+      "(của máy bay) cất cánh"
+     ],
+     "answer": "hàng xóm",
+     "hint": "邻居 — lín jū — hàng xóm"
+    }
+   ]
+  },
+  {
+   "id": "e_0089_4",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn nhận bao lì xì.”",
+     "hanzi": "你想____红包。",
+     "pinyin": "Nǐ xiǎng shōudào hóngbāo",
+     "speech": "你想收到红包。",
+     "options": [
+      "收到",
+      "邻居",
+      "热情",
+      "南"
+     ],
+     "answer": "收到",
+     "hint": "Đáp án: 收到 = nhận được"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ dọn bát đũa.”",
+     "hanzi": "我会收拾____筷。",
+     "pinyin": "Wǒ huì shōushi wǎnkuài",
+     "speech": "我会收拾碗筷。",
+     "options": [
+      "碗",
+      "邻居",
+      "热情",
+      "南"
+     ],
+     "answer": "碗",
+     "hint": "Đáp án: 碗 = Cái bát"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn dậy sớm.”",
+     "hanzi": "我想早____。",
+     "pinyin": "Wǒ xiǎng zǎoqǐ",
+     "speech": "我想早起。",
+     "options": [
+      "起",
+      "邻居",
+      "认得",
+      "南"
+     ],
+     "answer": "起",
+     "hint": "Đáp án: 起 = dậy"
+    }
+   ]
+  },
+  {
+   "id": "e_0089_5",
+   "type": "shadowing",
+   "feature_id": 25,
+   "prompt": "Nhại theo audio, bắt chước ngữ điệu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “面前”",
+     "hanzi": "面前",
+     "pinyin": "miàn qián",
+     "speech": "面前",
+     "options": [
+      "trước mặt",
+      "nữ sinh",
+      "thẳng",
+      "núi"
+     ],
+     "answer": "trước mặt",
+     "hint": "面前 — miàn qián — trước mặt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “热情”",
+     "hanzi": "热情",
+     "pinyin": "rè qíng",
+     "speech": "热情",
+     "options": [
+      "Nhiệt tình",
+      "phụ nữ",
+      "thẳng",
+      "núi"
+     ],
+     "answer": "Nhiệt tình",
+     "hint": "热情 — rè qíng — Nhiệt tình"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “年级”",
+     "hanzi": "年级",
+     "pinyin": "nián jí",
+     "speech": "年级",
+     "options": [
+      "lớp",
+      "nữ sinh",
+      "thẳng",
+      "núi"
+     ],
+     "answer": "lớp",
+     "hint": "年级 — nián jí — lớp"
+    }
+   ]
+  },
+  {
+   "id": "e_0089_6",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "试",
+     "pinyin": "shì",
+     "speech": "试",
+     "options": [
+      "thử",
+      "ngay lập tức",
+      "em trai của bố",
+      "chải"
+     ],
+     "answer": "thử",
+     "hint": "试 — shì — thử"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "受到",
+     "pinyin": "shòu dào",
+     "speech": "受到",
+     "options": [
+      "nhận được (lời khen ngợi, sự giáo dục, hình phạt, v.v.)",
+      "ngay lập tức",
+      "em trai của bố",
+      "chải"
+     ],
+     "answer": "nhận được (lời khen ngợi, sự giáo dục, hình phạt, v.v.)",
+     "hint": "受到 — shòu dào — nhận được (lời khen ngợi, sự giáo dục, hình phạt, v.v.)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "沙发",
+     "pinyin": "shā fā",
+     "speech": "沙发",
+     "options": [
+      "ghế sô pha (từ mượn)",
+      "ngay lập tức",
+      "em trai của bố",
+      "chải"
+     ],
+     "answer": "ghế sô pha (từ mượn)",
+     "hint": "沙发 — shā fā — ghế sô pha (từ mượn)"
+    }
+   ]
+  },
+  {
+   "id": "e_0089_7",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Cây bút chì trong tay”",
+     "hanzi": "手中的____",
+     "pinyin": "Shǒu zhōng de qiānbǐ",
+     "speech": "手中的铅笔",
+     "options": [
+      "铅笔",
+      "努力",
+      "球场",
+      "提高"
+     ],
+     "answer": "铅笔",
+     "hint": "Đáp án: 铅笔 = Bút chì"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Trong trường học có nhiều sân bóng bàn.”",
+     "hanzi": "学校里有很多乒乓____。",
+     "pinyin": "Xuéxiào lǐ yǒu hěnduō pīngpāngqiú chǎng.",
+     "speech": "学校里有很多乒乓球场。",
+     "options": [
+      "球场",
+      "努力",
+      "秋天",
+      "提高"
+     ],
+     "answer": "球场",
+     "hint": "Đáp án: 球场 = sân vận động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ leo Vạn Lý Trường Thành.”",
+     "hanzi": "我会____长城。",
+     "pinyin": "Wǒ huì pá Chángchéng",
+     "speech": "我会爬长城。",
+     "options": [
+      "爬",
+      "努力",
+      "球场",
+      "提高"
+     ],
+     "answer": "爬",
+     "hint": "Đáp án: 爬 = bò"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "meaning_choice",
+  "listen_choice",
+  "sentence_builder",
+  "fill_blank",
+  "shadowing",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Ôn tổng hợp tháng 3: Kể thói quen, việc đã làm, đang làm; hỏi đường cơ bản CHỈ dùng các từ trong danh sách được phép: 练(liàn)、练习(liàn xí)、凉快(liáng kuai)、辆(liàng)、聊(liáo)、聊天儿(liáo tiān r)、了解(liǎo jiě)、邻居(lín jū)、留学(liú xué)、留学生(liú xué shēng)、路边(lù biān)、路口(lù kǒu)、马路(mǎ lù)、马上(mǎ shàng)、满意(mǎn yì)、毛(Máo)、米(Mǐ)、面前(miàn qián)、名单(míng dān)、名人(míng rén)、明白(míng bai)、男人(nán rén)、男生(nán shēng)、南(Nán)、南方(nán fāng)、难(nán)、难过(nán guò)、难看(nán kàn)、难题(nán tí)、难听(nán tīng)、年级(nián jí)、年轻(nián qīng)、牛(Niú)、努力(nǔ lì)、女人(nǚ rén)、女生(nǚ shēng)、爬(pá)、怕(Pà)、拍照(pāi zhào)、盘子(pán zi)、胖(pán)、平时(píng shí)、瓶子(píng zi)、其实(qí shí)、其他(qí tā)、奇怪(qí guài)、骑(jì)、起(qǐ)、起飞(qǐ fēi)、汽车(qì chē)、铅笔(qiān bǐ)、前年(qián nián)、前天(qián tiān)、清楚(qīng chu)、请假(qǐng jià)、请客(qǐng kè)、秋天(qiū tiān)、球场(qiú chǎng)、裙子(qún zi)、然后(rán hòu)、热情(rè qíng)、认得(rèn de)、认为(rèn wéi)、认真(rèn zhēn)、容易(róng yì)、如果(rú guǒ)、伞(sǎn)、扫(sǎo)、沙发(shā fā)、山(Shān)、上衣(shàng yī)、勺子(sháo zi)、身边(shēn biān)、身高(shēn gāo)、生活(shēng huó)、生气(shēng qì)、声(shēng)、声音(shēng yīn)、世界(shì jiè)、市(shì)、试(shì)、室(Shì)、收(shōu)、收到(shōu dào)、受(shòu)、受到(shòu dào)、瘦(shòu)、叔叔(shū shu)、树(shù)、数学(shù xué)、刷(shuā)、双(Shuāng)、水平(shuǐ píng)、司机(sī jī)、四季(sì jì)、太阳(tài yang)、糖(táng)、特别(tè bié)、提高(tí gāo)、体育(tǐ yù)、体育馆(tǐ yù guǎn)、甜(tián)、跳(tiào)、听说(tīng shuō)、挺(tǐng)、同事(tóng shì)、同意(tóng yì)、头发(tóu fa)、突然(tū rán)、图书馆(tú shū guǎn)、腿(tuǐ)、外地(wài dì)、外卖(wài mài)、外语(wài yǔ)、完成(wán chéng)、晚点(wǎn diǎn)、晚会(wǎn huì)、碗(wǎn)、网球(wǎng qiú)、网站(wǎng zhàn). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "练",
+   "pinyin": "liàn"
+  },
+  {
+   "hanzi": "练习",
+   "pinyin": "liàn xí"
+  },
+  {
+   "hanzi": "凉快",
+   "pinyin": "liáng kuai"
+  },
+  {
+   "hanzi": "辆",
+   "pinyin": "liàng"
+  },
+  {
+   "hanzi": "聊",
+   "pinyin": "liáo"
+  },
+  {
+   "hanzi": "聊天儿",
+   "pinyin": "liáo tiān r"
+  },
+  {
+   "hanzi": "了解",
+   "pinyin": "liǎo jiě"
+  },
+  {
+   "hanzi": "邻居",
+   "pinyin": "lín jū"
+  }
+ ],
+ "prompt_brief": "Ôn tổng hợp tháng 3: Kể thói quen, việc đã làm, đang làm; hỏi đường cơ bản",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Mục tiêu ngày hôm nay",
+   "body": "Tổng ôn tháng 3: Nhịp sống hằng ngày Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight Đây là ngày đặc biệt trong lộ trình — tập trung vào mục tiêu, kết hợp ôn tập từ vựng, không cần học từ mới."
+  },
+  {
+   "kind": "words",
+   "title": "Từ vựng ôn tập (từ vựng tháng 3)",
+   "items": [
+    {
+     "hanzi": "奇怪",
+     "pinyin": "qí guài",
+     "vietnamese": "kỳ lạ"
+    },
+    {
+     "hanzi": "复习",
+     "pinyin": "fù xí",
+     "vietnamese": "xem lại",
+     "example": {
+      "hanzi": "我们想一起复习。",
+      "pinyin": "Wǒmen xiǎng yìqǐ fùxí",
+      "vietnamese": "Chúng tôi muốn cùng ôn bài."
+     }
+    },
+    {
+     "hanzi": "打算",
+     "pinyin": "dǎ suàn",
+     "vietnamese": "Dự định"
+    },
+    {
+     "hanzi": "上衣",
+     "pinyin": "shàng yī",
+     "vietnamese": "áo khoác"
+    },
+    {
+     "hanzi": "感兴趣",
+     "pinyin": "gǎn xìng qù",
+     "vietnamese": "cảm thấy hứng thú"
+    },
+    {
+     "hanzi": "声",
+     "pinyin": "shēng",
+     "vietnamese": "âm thanh",
+     "example": {
+      "hanzi": "说声我爱你",
+      "pinyin": "Shuō shēng wǒ ài nǐ",
+      "vietnamese": "Nói lời tôi yêu em"
+     }
+    },
+    {
+     "hanzi": "关于",
+     "pinyin": "guān yú",
+     "vietnamese": "liên quan đến"
+    },
+    {
+     "hanzi": "老",
+     "pinyin": "lǎo",
+     "vietnamese": "tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc"
+    },
+    {
+     "hanzi": "留学",
+     "pinyin": "liú xué",
+     "vietnamese": "du học"
+    },
+    {
+     "hanzi": "耳朵",
+     "pinyin": "ěr duo",
+     "vietnamese": "tai"
+    },
+    {
+     "hanzi": "马上",
+     "pinyin": "mǎ shàng",
+     "vietnamese": "ngay lập tức"
+    },
+    {
+     "hanzi": "节",
+     "pinyin": "jiē",
+     "vietnamese": "khớp",
+     "example": {
+      "hanzi": "春节旅行让更多人了解中国文化。",
+      "pinyin": "Chūnjié lǚxíng ràng gèng duō rén liǎojiě Zhōngguó wénhuà.",
+      "vietnamese": "Du lịch Tết giúp nhiều người hiểu văn hóa Trung Quốc hơn."
+     }
+    },
+    {
+     "hanzi": "课文",
+     "pinyin": "kè wén",
+     "vietnamese": "bài đọc",
+     "example": {
+      "hanzi": "老师让我们读课文。",
+      "pinyin": "Lǎoshī ràng wǒmen dú kèwén.",
+      "vietnamese": "Thầy bảo chúng tôi đọc bài khoá."
+     }
+    },
+    {
+     "hanzi": "满意",
+     "pinyin": "mǎn yì",
+     "vietnamese": "Hài lòng",
+     "example": {
+      "hanzi": "我对这个结果很满意。",
+      "pinyin": "Wǒ duì zhège jiéguǒ hěn mǎnyì.",
+      "vietnamese": "Tôi rất hài lòng với kết quả này."
+     }
+    },
+    {
+     "hanzi": "名单",
+     "pinyin": "míng dān",
+     "vietnamese": "danh sách tên"
+    },
+    {
+     "hanzi": "山",
+     "pinyin": "Shān",
+     "vietnamese": "núi"
+    },
+    {
+     "hanzi": "黑板",
+     "pinyin": "hēi bǎn",
+     "vietnamese": "bảng đen"
+    },
+    {
+     "hanzi": "国家",
+     "pinyin": "guó jiā",
+     "vietnamese": "quốc gia"
+    },
+    {
+     "hanzi": "如果",
+     "pinyin": "rú guǒ",
+     "vietnamese": "Nếu như"
+    },
+    {
+     "hanzi": "丢",
+     "pinyin": "diū",
+     "vietnamese": "mất"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “感兴趣” theo âm Hán-Việt “cảm” rồi gắn nghĩa “cảm thấy hứng thú” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 感兴趣 (gǎn xìng qù) = cảm thấy hứng thú [Hán-Việt: cảm]\n• 满意 (mǎn yì) = Hài lòng [Hán-Việt: mãn]\n• 黑板 (hēi bǎn) = bảng đen [Hán-Việt: hắc]"
+  },
+  {
+   "kind": "reading",
+   "title": "Câu luyện tập",
+   "sentences": [
+    {
+     "hanzi": "她打算记意思。",
+     "pinyin": "Tā dǎsuàn jì yìsi",
+     "vietnamese": "Chị ấy định nhớ nghĩa."
+    },
+    {
+     "hanzi": "你们打算听发音。",
+     "pinyin": "Nǐmen dǎsuàn tīng fāyīn",
+     "vietnamese": "Các bạn định nghe phát âm."
+    },
+    {
+     "hanzi": "你会查单词。",
+     "pinyin": "Nǐ huì chá dāncí",
+     "vietnamese": "Bạn sẽ tra từ."
+    },
+    {
+     "hanzi": "他们会记意思。",
+     "pinyin": "Tāmen huì jì yìsi",
+     "vietnamese": "Họ sẽ nhớ nghĩa."
+    },
+    {
+     "hanzi": "我会听发音。",
+     "pinyin": "Wǒ huì tīng fāyīn",
+     "vietnamese": "Tôi sẽ nghe phát âm."
+    },
+    {
+     "hanzi": "他会复习生词。",
+     "pinyin": "Tā huì fùxí shēngcí",
+     "vietnamese": "Anh ấy sẽ ôn từ mới."
+    },
+    {
+     "hanzi": "我们能查单词。",
+     "pinyin": "Wǒmen néng chá dāncí",
+     "vietnamese": "Chúng tôi có thể tra từ."
+    },
+    {
+     "hanzi": "你能记意思。",
+     "pinyin": "Nǐ néng jì yìsi",
+     "vietnamese": "Bạn có thể nhớ nghĩa."
+    },
+    {
+     "hanzi": "她能听发音。",
+     "pinyin": "Tā néng tīng fāyīn",
+     "vietnamese": "Chị ấy có thể nghe phát âm."
+    },
+    {
+     "hanzi": "你们能复习生词。",
+     "pinyin": "Nǐmen néng fùxí shēngcí",
+     "vietnamese": "Các bạn có thể ôn từ mới."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "我准备好了。",
+     "pinyin": "Wǒ zhǔnbèi hǎo le.",
+     "vietnamese": "Tôi đã sẵn sàng."
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "我明白了。",
+     "pinyin": "Wǒ míngbai le.",
+     "vietnamese": "Tôi hiểu rồi."
+    },
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "对不起，我迟到了。",
+     "pinyin": "Duìbuqǐ, wǒ chídào le.",
+     "vietnamese": "Xin lỗi, tôi đến trễ."
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "你们想送孩子上学。",
+     "pinyin": "Nǐmen xiǎng sòng háizi shàngxué",
+     "vietnamese": "Các bạn muốn đưa con đi học."
+    },
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "我们想带孩子玩。",
+     "pinyin": "Wǒmen xiǎng dài háizi wán",
+     "vietnamese": "Chúng tôi muốn dẫn con đi chơi."
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "我现在想送孩子上学。",
+     "pinyin": "Wǒ xiànzài xiǎng sòng háizi shàngxué",
+     "vietnamese": "Tôi bây giờ muốn đưa con đi học."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 奇怪 (qí guài) — kỳ lạ 奇 = kì \"số lẻ\" + 怪 = quái \"kỳ quái\" Âm Hán-Việt ghép: kì quái — gợi nhớ rất gần nghĩa thật. 2. 复习 (fù xí) — xem lại 复 = phục \"đi rồi quay lại\" + 习 = tập \"\" Âm Hán-Việt ghép: phục tập — gợi nhớ rất gần nghĩa thật. 3. 打算 (dǎ suàn) — Dự định 打 = đả \"tá (từ mượn)\" + 算 = toán \"coi như\" Âm Hán-Việt ghép: đả toán — gợi nhớ rất gần nghĩa thật. 4. 上衣 (shàng yī) — áo khoác 上 = thượng \"Trên\" + 衣 = y \"áo sơ mi\" Âm Hán-Việt ghép: thượng y — gợi nhớ rất gần nghĩa thật. 5. 关于 (guān yú) — liên quan đến 关 = quan \"ải núi\" + 于 = vu \"đi\" Âm Hán-Việt ghép: quan vu — gợi nhớ rất gần nghĩa thật. 6. 留学 (liú xué) — du học 留 = lưu \"giữ lại\" + 学 = học \"học\" Âm Hán-Việt ghép: lưu học — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 木 — Cây cối / Gỗ 朵 (bông hoa) · 意 () · 板 (tấm) 2. Bộ 扌 — Bàn tay (bên trái) 复 (đi rồi quay lại) · 打 (tá (từ mượn)) 3. Bộ 一 — Nhất 上 (Trên) · 丢 (mất) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 再/才: 再 = thêm/lần nữa (再来一杯), 才 = mới chỉ (他才来). Đừng nhầm khi nói thời gian và số lượng. 2. 的/得/地 — bộ ba khó nhất: 的+noun, 地+verb (trạng từ), 得+verb+bổ ngữ (mức độ). Người Việt gần như không phân biệt được vì tiếng Việt không có hệ này. 3. 把/被: cấu trúc đảo ngữ — \"我把书给他\" (tôi đưa sách cho anh ấy) vs \"书被他拿走\" (sách bị anh ấy lấy). Tập dịch câu chủ động→bị động. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"奇怪\"?",
+     "options": [
+      "núi",
+      "cảm thấy hứng thú",
+      "ngay lập tức",
+      "kỳ lạ"
+     ],
+     "answer": 3,
+     "explain": "kỳ lạ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"复习\"?",
+     "options": [
+      "danh sách tên",
+      "xem lại",
+      "liên quan đến",
+      "kỳ lạ"
+     ],
+     "answer": 1,
+     "explain": "xem lại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"打算\"?",
+     "options": [
+      "tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc",
+      "Dự định",
+      "khớp",
+      "cảm thấy hứng thú"
+     ],
+     "answer": 1,
+     "explain": "Dự định"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"上衣\"?",
+     "options": [
+      "áo khoác",
+      "khớp",
+      "núi",
+      "cảm thấy hứng thú"
+     ],
+     "answer": 0,
+     "explain": "áo khoác"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"感兴趣\"?",
+     "options": [
+      "jiē",
+      "diū",
+      "gǎn xìng qù",
+      "shēng"
+     ],
+     "answer": 2,
+     "explain": "感兴趣 = gǎn xìng qù."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"声\"?",
+     "options": [
+      "guān yú",
+      "shēng",
+      "lǎo",
+      "qí guài"
+     ],
+     "answer": 1,
+     "explain": "声 = shēng."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"讠\" (Lời nói / Ngôn ngữ), tổng 10 nét, âm Hán-Việt \"khóa\", pinyin bắt đầu \"k\" — là chữ gì?",
+     "answer": "课 (kè) — môn học",
+     "explain": "Bộ 讠 (Lời nói / Ngôn ngữ) gợi nghĩa, 10 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “说＿＿我爱你” (Nói lời tôi yêu em)",
+     "answer": "声",
+     "explain": "Câu đúng: 说声我爱你 (Shuō shēng wǒ ài nǐ) — “声” = âm thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 打算 / 搬家。 / 我们明天也",
+     "answer": "我们明天也打算搬家。",
+     "explain": "Câu đúng: 我们明天也打算搬家。 (Wǒmen míngtiān yě dǎsuàn bānjiā) — Chúng tôi ngày mai cũng định chuyển nhà."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+     "answer": "Tự đánh giá theo mục tiêu.",
+     "explain": "Ngày đặc biệt — hoàn thành nhiệm vụ chính."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Hoàn thành ngày đặc biệt — tiếp tục lộ trình."
+  }
+ ],
+ "objectives": [
+  "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+  "Hoàn thành hoạt động chính của ngày.",
+  "Ôn 20 từ vựng từ vựng tháng 3."
+ ],
+ "summary": "month_review ngày 89: Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight — kèm ôn 20 từ.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   2
+  ],
+  "note": "Chỉ ôn, không từ mới"
+ }
+}

@@ -1,0 +1,1253 @@
+{
+ "meta": {
+  "day_id": 972,
+  "day_code": "0972",
+  "theme": "IT, internet, AI — Tình huống tổng hợp",
+  "target_goals": "Thuộc 12 từ mới; nắm: 算法 / 数据 / 系统",
+  "week_topic": "IT, internet, AI",
+  "week_global": 130,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 33,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "泄漏",
+   "pinyin": "xiè lòu",
+   "hanViet": "tiết lậu",
+   "vietBoi": "xia lou",
+   "vietnamese": "tiết lộ",
+   "strokes": 22,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "泄漏",
+    "pinyin": "xiè lòu",
+    "vietnamese": "tiết lộ"
+   }
+  },
+  {
+   "hanzi": "泄露",
+   "pinyin": "xiè lù",
+   "hanViet": "tiết lộ",
+   "vietBoi": "xia lu",
+   "vietnamese": "rò rỉ (thông tin)",
+   "strokes": 29,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "泄露",
+    "pinyin": "xiè lù",
+    "vietnamese": "rò rỉ (thông tin)"
+   }
+  },
+  {
+   "hanzi": "泄密",
+   "pinyin": "xiè mì",
+   "hanViet": "tiết mật",
+   "vietBoi": "xia mỉ",
+   "vietnamese": "làm lộ bí mật",
+   "strokes": 19,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "泄密",
+    "pinyin": "xiè mì",
+    "vietnamese": "làm lộ bí mật"
+   }
+  },
+  {
+   "hanzi": "泄气",
+   "pinyin": "xiè qì",
+   "hanViet": "tiết khí",
+   "vietBoi": "xia chi",
+   "vietnamese": "rò rỉ (khí)",
+   "strokes": 12,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动、形",
+   "band": 7,
+   "example": {
+    "hanzi": "泄气",
+    "pinyin": "xiè qì",
+    "vietnamese": "rò rỉ (khí)"
+   }
+  },
+  {
+   "hanzi": "泻",
+   "pinyin": "xiè",
+   "hanViet": "tả",
+   "vietBoi": "xia",
+   "vietnamese": "chảy ra nhanh",
+   "strokes": 8,
+   "tone": 4,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "泻",
+    "pinyin": "xiè",
+    "vietnamese": "chảy ra nhanh"
+   }
+  },
+  {
+   "hanzi": "卸",
+   "pinyin": "xiè",
+   "hanViet": "tá",
+   "vietBoi": "xia",
+   "vietnamese": "dỡ",
+   "strokes": 9,
+   "tone": 4,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "我想卸妆。",
+    "pinyin": "Wǒ xiǎng xièzhuāng",
+    "vietnamese": "Tôi muốn tẩy trang."
+   }
+  },
+  {
+   "hanzi": "卸任",
+   "pinyin": "xiè rèn",
+   "hanViet": "tá nhâm",
+   "vietBoi": "tá nhâm",
+   "vietnamese": "rời khỏi chức vụ",
+   "strokes": 15,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "卸任",
+    "pinyin": "xiè rèn",
+    "vietnamese": "rời khỏi chức vụ"
+   }
+  },
+  {
+   "hanzi": "卸载",
+   "pinyin": "xiè zài",
+   "hanViet": "tá tái",
+   "vietBoi": "tá tái",
+   "vietnamese": "dỡ hàng",
+   "strokes": 19,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "卸载",
+    "pinyin": "xiè zài",
+    "vietnamese": "dỡ hàng"
+   }
+  },
+  {
+   "hanzi": "谢绝",
+   "pinyin": "xiè jué",
+   "hanViet": "tạ tuyệt",
+   "vietBoi": "xia xhue",
+   "vietnamese": "từ chối khéo",
+   "strokes": 21,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "谢绝",
+    "pinyin": "xiè jué",
+    "vietnamese": "từ chối khéo"
+   }
+  },
+  {
+   "hanzi": "心安理得",
+   "pinyin": "xīn ān lǐ dé",
+   "hanViet": "tâm an lý đắc",
+   "vietBoi": "xin an li the",
+   "vietnamese": "lương tâm thanh thản",
+   "strokes": 32,
+   "tone": [
+    1,
+    1,
+    3,
+    2
+   ],
+   "pos": "Động từ",
+   "band": 7,
+   "example": {
+    "hanzi": "心安理得",
+    "pinyin": "xīn ān lǐ dé",
+    "vietnamese": "lương tâm thanh thản"
+   }
+  },
+  {
+   "hanzi": "心病",
+   "pinyin": "xīn bìng",
+   "hanViet": "tâm bệnh",
+   "vietBoi": "xin phinc",
+   "vietnamese": "lo âu",
+   "strokes": 14,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "心病",
+    "pinyin": "xīn bìng",
+    "vietnamese": "lo âu"
+   }
+  },
+  {
+   "hanzi": "心肠",
+   "pinyin": "xīn cháng",
+   "hanViet": "tâm tràng",
+   "vietBoi": "xin trảng",
+   "vietnamese": "trái tim",
+   "strokes": 11,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "心肠",
+    "pinyin": "xīn cháng",
+    "vietnamese": "trái tim"
+   }
+  },
+  {
+   "hanzi": "心得",
+   "pinyin": "xīn dé",
+   "hanViet": "tâm đắc",
+   "vietBoi": "xin the",
+   "vietnamese": "những gì người ta học được (qua kinh nghiệm, đọc sách, v.v.)",
+   "strokes": 15,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "心得",
+    "pinyin": "xīn dé",
+    "vietnamese": "những gì người ta học được (qua kinh nghiệm, đọc sách, v.v.)"
+   }
+  },
+  {
+   "hanzi": "心慌",
+   "pinyin": "xīn huāng",
+   "hanViet": "tâm hoảng",
+   "vietBoi": "xin huanc",
+   "vietnamese": "hoảng hốt",
+   "strokes": 16,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "心慌",
+    "pinyin": "xīn huāng",
+    "vietnamese": "hoảng hốt"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0972_1",
+   "title": "时间表示法 — 钟点表示法",
+   "rule": "Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+   "example": {
+    "hanzi": "我学了三年中文。",
+    "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+    "vietnamese": "Tôi học tiếng Trung ba năm."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 14,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "算法 / 数据 / 系统"
+ ],
+ "exercises": [
+  {
+   "id": "e_0972_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “谢绝”: Các bạn bây giờ muốn tẩy trang. Các bạn có thể tẩy trang không? Các bạn không thích tẩy tr",
+     "hanzi": "你们现在想卸妆。你们可以卸妆吗？你们不喜欢卸妆。你们已经卸妆了。",
+     "speech": "你们现在想卸妆。你们可以卸妆吗？你们不喜欢卸妆。你们已经卸妆了。",
+     "options": [
+      "từ chối khéo",
+      "hiến pháp (của một quốc gia)",
+      "tiết lộ",
+      "dây cung"
+     ],
+     "answer": "từ chối khéo",
+     "hint": "“谢绝” = từ chối khéo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “卸任”: Các bạn bây giờ muốn tẩy trang. Các bạn có thể tẩy trang không? Các bạn không thích tẩy tr",
+     "hanzi": "你们现在想卸妆。你们可以卸妆吗？你们不喜欢卸妆。你们已经卸妆了。",
+     "speech": "你们现在想卸妆。你们可以卸妆吗？你们不喜欢卸妆。你们已经卸妆了。",
+     "options": [
+      "rời khỏi chức vụ",
+      "hiến pháp (của một quốc gia)",
+      "tiết lộ",
+      "dây cung"
+     ],
+     "answer": "rời khỏi chức vụ",
+     "hint": "“卸任” = rời khỏi chức vụ"
+    }
+   ]
+  },
+  {
+   "id": "e_0972_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你们已经卸妆了。",
+     "options": [
+      "Các bạn đã tẩy trang rồi.",
+      "dễ thấy",
+      "trầm cảm",
+      "làm cho sợ"
+     ],
+     "answer": "Các bạn đã tẩy trang rồi.",
+     "hint": "你们已经卸妆了。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你们可以卸妆吗？",
+     "options": [
+      "Các bạn có thể tẩy trang không?",
+      "dễ thấy",
+      "trầm cảm",
+      "làm cho sợ"
+     ],
+     "answer": "Các bạn có thể tẩy trang không?",
+     "hint": "你们可以卸妆吗？"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你们不喜欢卸妆。",
+     "options": [
+      "Các bạn không thích tẩy trang.",
+      "dễ thấy",
+      "trầm cảm",
+      "làm cho sợ"
+     ],
+     "answer": "Các bạn không thích tẩy trang.",
+     "hint": "你们不喜欢卸妆。"
+    }
+   ]
+  },
+  {
+   "id": "e_0972_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Các bạn đã tẩy trang rồi.”",
+     "options": [
+      "你们已经卸妆了。",
+      "你们现在想卸妆。",
+      "你们可以卸妆吗？",
+      "你们不喜欢卸妆。"
+     ],
+     "answer": "你们已经卸妆了。",
+     "hint": "你们已经卸妆了。 — Nǐmen yǐjīng xièzhuāng le"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Các bạn không thích tẩy trang.”",
+     "options": [
+      "你们不喜欢卸妆。",
+      "你们现在想卸妆。",
+      "你们可以卸妆吗？",
+      "你们已经卸妆了。"
+     ],
+     "answer": "你们不喜欢卸妆。",
+     "hint": "你们不喜欢卸妆。 — Nǐmen bù xǐhuan xièzhuāng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Các bạn bây giờ muốn tẩy trang.”",
+     "options": [
+      "你们现在想卸妆。",
+      "你们可以卸妆吗？",
+      "你们不喜欢卸妆。",
+      "你们已经卸妆了。"
+     ],
+     "answer": "你们现在想卸妆。",
+     "hint": "你们现在想卸妆。 — Nǐmen xiànzài xiǎng xièzhuāng"
+    }
+   ]
+  },
+  {
+   "id": "e_0972_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn tẩy trang.”",
+     "hanzi": "我想____妆。",
+     "pinyin": "Wǒ xiǎng xièzhuāng",
+     "speech": "我想卸妆。",
+     "options": [
+      "卸",
+      "先锋",
+      "下坠",
+      "消"
+     ],
+     "answer": "卸",
+     "hint": "Đáp án: 卸 = dỡ"
+    }
+   ]
+  },
+  {
+   "id": "e_0972_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “卸载”",
+     "hanzi": "卸载",
+     "pinyin": "xiè zài",
+     "speech": "卸载",
+     "options": [
+      "dỡ hàng",
+      "làm sẵn",
+      "nông thôn",
+      "chất xơ"
+     ],
+     "answer": "dỡ hàng",
+     "hint": "卸载 — xiè zài — dỡ hàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “心肠”",
+     "hanzi": "心肠",
+     "pinyin": "xīn cháng",
+     "speech": "心肠",
+     "options": [
+      "trái tim",
+      "làm sẵn",
+      "nông thôn",
+      "chất xơ"
+     ],
+     "answer": "trái tim",
+     "hint": "心肠 — xīn cháng — trái tim"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “卸任”",
+     "hanzi": "卸任",
+     "pinyin": "xiè rèn",
+     "speech": "卸任",
+     "options": [
+      "rời khỏi chức vụ",
+      "làm sẵn",
+      "nông thôn",
+      "chất xơ"
+     ],
+     "answer": "rời khỏi chức vụ",
+     "hint": "卸任 — xiè rèn — rời khỏi chức vụ"
+    }
+   ]
+  },
+  {
+   "id": "e_0972_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “卸任”",
+     "hanzi": "卸任",
+     "pinyin": "xiè rèn",
+     "speech": "卸任",
+     "options": [
+      "rời khỏi chức vụ",
+      "máu",
+      "cuộc trò chuyện phiếm",
+      "tham vấn"
+     ],
+     "answer": "rời khỏi chức vụ",
+     "hint": "卸任 — xiè rèn — rời khỏi chức vụ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “泻”",
+     "hanzi": "泻",
+     "pinyin": "xiè",
+     "speech": "泻",
+     "options": [
+      "chảy ra nhanh",
+      "máu",
+      "cuộc trò chuyện phiếm",
+      "tham vấn"
+     ],
+     "answer": "chảy ra nhanh",
+     "hint": "泻 — xiè — chảy ra nhanh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “心安理得”",
+     "hanzi": "心安理得",
+     "pinyin": "xīn ān lǐ dé",
+     "speech": "心安理得",
+     "options": [
+      "lương tâm thanh thản",
+      "máu",
+      "cuộc trò chuyện phiếm",
+      "tham vấn"
+     ],
+     "answer": "lương tâm thanh thản",
+     "hint": "心安理得 — xīn ān lǐ dé — lương tâm thanh thản"
+    }
+   ]
+  },
+  {
+   "id": "e_0972_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "泻",
+     "pinyin": "xiè",
+     "speech": "泻",
+     "options": [
+      "chảy ra nhanh",
+      "rời khỏi chức vụ",
+      "dỡ hàng",
+      "chân dung (tranh, ảnh, v.v.)"
+     ],
+     "answer": "chảy ra nhanh",
+     "hint": "泻 — xiè — chảy ra nhanh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "泄露",
+     "pinyin": "xiè lù",
+     "speech": "泄露",
+     "options": [
+      "rò rỉ (thông tin)",
+      "rời khỏi chức vụ",
+      "dỡ hàng",
+      "chân dung (tranh, ảnh, v.v.)"
+     ],
+     "answer": "rò rỉ (thông tin)",
+     "hint": "泄露 — xiè lù — rò rỉ (thông tin)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "谢绝",
+     "pinyin": "xiè jué",
+     "speech": "谢绝",
+     "options": [
+      "từ chối khéo",
+      "dỡ",
+      "rời khỏi chức vụ",
+      "chân dung (tranh, ảnh, v.v.)"
+     ],
+     "answer": "từ chối khéo",
+     "hint": "谢绝 — xiè jué — từ chối khéo"
+    }
+   ]
+  },
+  {
+   "id": "e_0972_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "心病",
+     "pinyin": "xīn bìng",
+     "speech": "心病",
+     "options": [
+      "lo âu",
+      "đáp lại",
+      "màn hình (máy tính)",
+      "chất xơ"
+     ],
+     "answer": "lo âu",
+     "hint": "心病 — xīn bìng — lo âu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "泄密",
+     "pinyin": "xiè mì",
+     "speech": "泄密",
+     "options": [
+      "làm lộ bí mật",
+      "đáp lại",
+      "màn hình (máy tính)",
+      "chất xơ"
+     ],
+     "answer": "làm lộ bí mật",
+     "hint": "泄密 — xiè mì — làm lộ bí mật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "泄漏",
+     "pinyin": "xiè lòu",
+     "speech": "泄漏",
+     "options": [
+      "tiết lộ",
+      "đáp lại",
+      "màn hình (máy tính)",
+      "chất xơ"
+     ],
+     "answer": "tiết lộ",
+     "hint": "泄漏 — xiè lòu — tiết lộ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: IT, internet, AI. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 下调(xià diào)、下行(xià xíng)、下意识(xià yì shí)、下游(xià yóu)、下坠(xià zhuì)、吓人(xià rén)、仙鹤(xiān hè)、仙女(xiān nǚ)、先锋(xiān fēng)、先例(xiān lì)、先天(xiān tiān)、纤维(xiān wéi)、掀(xiān)、掀起(xiān qǐ)、鲜活(xiān huó)、鲜美(xiān měi)、鲜血(xiān xuè)、闲话(xián huà)、闲置(xián zhì)、弦(xián)、衔接(xián jiē)、嫌弃(xián qì)、嫌疑(xián yí)、显而易见(xiǎn ér yì jiàn)、显赫(xiǎn hè)、显露(xiǎn lù)、显示器(xiǎn shì qì)、显微镜(xiǎn wēi jìng)、显现(xiǎn xiàn)、显性(xiǎn xìng)、显眼(xiǎn yǎn)、鲜为人知(xiǎn wéi rén zhī)、现成(xiàn chéng)、现任(xiàn rèn)、现行(xiàn xíng)、限定(xiàn dìng)、线条(xiàn tiáo)、宪法(xiàn fǎ)、陷(xiàn)、陷害(xiàn hài)、陷阱(xiàn jǐng)、馅(xiàn)、献(xiàn)、乡亲(xiāng qīn)、乡下(xiāng xia)、相伴(xiāng bàn)、相辅相成(xiāng fǔ xiāng chéng)、相继(xiāng jì)、相近(xiāng jìn)、相识(xiāng shí)、相提并论(xiāng tí bìng lùn)、相通(xiāng tōng)、相遇(xiāng yù)、相约(xiāng yuē)、香料(xiāng liào)、香油(xiāng yóu)、镶(xiāng)、镶嵌(xiāng qiàn)、详尽(xiáng jìn)、祥和(xiáng hé)、享(xiǎng)、享用(xiǎng yòng)、享有(xiǎng yǒu)、响亮(xiǎng liàng)、响应(xiǎng yìng)、想方设法(xiǎng fāng shè fǎ)、向导(xiàng dǎo)、向来(xiàng lái)、巷(xiàng)、相貌(xiàng mào)、像样(xiàng yàng)、橡胶(xiàng jiāo)、削(xiāo)、消(xiāo)、消沉(xiāo chén)、消磨(xiāo mó)、消遣(xiāo qiǎn)、萧条(xiāo tiáo)、销(xiāo)、销毁(xiāo huǐ)、潇洒(xiāo sǎ)、嚣张(xiāo zhāng)、小丑(xiǎo chǒu)、小费(xiǎo fèi)、小看(xiǎo kàn)、小康(Xiǎo kāng)、小品(xiǎo pǐn)、小人(xiǎo rén)、小提琴(xiǎo tí qín)、小心翼翼(xiǎo xīn yì yì)、孝敬(xiào jìng)、孝顺(xiào shùn)、肖像(xiào xiàng)、效仿(xiào fǎng)、效力(xiào lì)、效益(xiào yì)、协定(xié dìng)、协商(xié shāng)、协同(xié tóng)、协作(xié zuò)、邪(xié)、邪恶(xié è)、挟持(xié chí)、携手(xié shǒu)、写照(xiě zhào)、泄(xiè)、泄漏(xiè lòu)、泄露(xiè lù)、泄密(xiè mì)、泄气(xiè qì)、泻(xiè)、卸(xiè)、卸任(xiè rèn)、卸载(xiè zài)、谢绝(xiè jué)、心安理得(xīn ān lǐ dé)、心病(xīn bìng)、心肠(xīn cháng)、心得(xīn dé)、心慌(xīn huāng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "泄漏",
+   "pinyin": "xiè lòu"
+  },
+  {
+   "hanzi": "泄露",
+   "pinyin": "xiè lù"
+  },
+  {
+   "hanzi": "泄密",
+   "pinyin": "xiè mì"
+  },
+  {
+   "hanzi": "泄气",
+   "pinyin": "xiè qì"
+  },
+  {
+   "hanzi": "泻",
+   "pinyin": "xiè"
+  },
+  {
+   "hanzi": "卸",
+   "pinyin": "xiè"
+  },
+  {
+   "hanzi": "卸任",
+   "pinyin": "xiè rèn"
+  },
+  {
+   "hanzi": "卸载",
+   "pinyin": "xiè zài"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: IT, internet, AI. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: IT, internet, AI. Hôm nay bạn sẽ học 14 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: 算法 / 数据 / 系统 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 时间表示法 — 钟点表示法",
+   "body": "\"时间表示法 — 钟点表示法\" thuộc nhóm cách diễn đạt thời gian (时间表示法). Tiếng Trung diễn đạt thời gian rất trực quan: 点 chỉ giờ, 分 chỉ phút, 半 chỉ nửa, 刻 chỉ 15 phút. Thứ tự thời gian luôn là LỚN → NHỎ: 年→月→日→点→分, giống \"2025年3月5日下午3点\" — đọc từ năm xuống phút. Ngày trong tuần: 星期一 đến 星期日; lễ: 春节, 中秋节. Mẫu câu: Thời gian lớn → nhỏ: 年 → 月 → 日 → 点 → 分. Giải thích: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu. Ví dụ: 我学了三年中文。 (Wǒ xué le sān nián Zhōngwén.) — Tôi học tiếng Trung ba năm. ⚠️ Lỗi kinh điển: đọc thời gian sai thứ tự — phải lớn → nhỏ (3月5日 chứ không 5日3月). Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我学了三年中文。",
+     "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+     "vietnamese": "Tôi học tiếng Trung ba năm.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 学而时习之 (Học và ôn tập đúng lúc) (《论语·学而》 (Luận Ngữ)):\n子曰：“学而时习之，不亦说乎？有朋自远方来，不亦乐乎？温故而知新，可以为师矣。”\nZǐ yuē: \"Xué ér shí xí zhī, bú yì yuè hū? Yǒu péng zì yuǎnfāng lái, bú yì lè hū? Wēn gù ér zhī xīn, kěyǐ wéi shī yǐ.\"\nKhổng Tử nói: \"Học rồi thường xuyên ôn tập lại, chẳng phải rất vui sao? Có bạn bè từ phương xa tới, chẳng phải rất hoan hỉ sao? Ôn lại cái cũ mà hiểu ra cái mới, đã có thể làm thầy được rồi.\" Thành ngữ hôm nay — 一雪前耻 (yī xuě qián chǐ): rửa sạch nỗi nhục trước đây (thành ngữ) Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "泄漏",
+     "pinyin": "xiè lòu",
+     "vietnamese": "tiết lộ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tiết lậu · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 22 nét · thanh 4,4 · tần suất #8141"
+    },
+    {
+     "hanzi": "泄露",
+     "pinyin": "xiè lù",
+     "vietnamese": "rò rỉ (thông tin)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tiết lộ · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 29 nét · thanh 4,4 · tần suất #7731"
+    },
+    {
+     "hanzi": "泄密",
+     "pinyin": "xiè mì",
+     "vietnamese": "làm lộ bí mật",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tiết mật · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 19 nét · thanh 4,4 · tần suất #18653"
+    },
+    {
+     "hanzi": "泄气",
+     "pinyin": "xiè qì",
+     "vietnamese": "rò rỉ (khí)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tiết khí · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 12 nét · thanh 4,4 · tần suất #22620"
+    },
+    {
+     "hanzi": "泻",
+     "pinyin": "xiè",
+     "vietnamese": "chảy ra nhanh",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tả · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 8 nét · thanh 4 · tần suất #15896"
+    },
+    {
+     "hanzi": "卸",
+     "pinyin": "xiè",
+     "vietnamese": "dỡ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tá · bộ 卩 · 9 nét · thanh 4 · tần suất #8077",
+     "example": {
+      "hanzi": "我想卸妆。",
+      "pinyin": "Wǒ xiǎng xièzhuāng",
+      "vietnamese": "Tôi muốn tẩy trang."
+     }
+    },
+    {
+     "hanzi": "卸任",
+     "pinyin": "xiè rèn",
+     "vietnamese": "rời khỏi chức vụ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tá nhâm · bộ 卩 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 15 nét · thanh 4,4"
+    },
+    {
+     "hanzi": "卸载",
+     "pinyin": "xiè zài",
+     "vietnamese": "dỡ hàng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tá tái · bộ 卩 · bộ 手 \"Tay / Động tác tay (biến thể 扌)\" — Chỉ các hành động cầm, nắm, kéo, đánh, mở bằng bàn tay. · 19 nét · thanh 4,4"
+    },
+    {
+     "hanzi": "谢绝",
+     "pinyin": "xiè jué",
+     "vietnamese": "từ chối khéo",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tạ tuyệt · bộ 讠 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 21 nét · thanh 4,2 · tần suất #24810"
+    },
+    {
+     "hanzi": "心安理得",
+     "pinyin": "xīn ān lǐ dé",
+     "vietnamese": "lương tâm thanh thản",
+     "note": "Hán-Việt: tâm an lý đắc · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 32 nét · thanh 1,1,3,2 · tần suất #25820"
+    },
+    {
+     "hanzi": "心病",
+     "pinyin": "xīn bìng",
+     "vietnamese": "lo âu",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tâm bệnh · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 14 nét · thanh 1,4 · tần suất #27340"
+    },
+    {
+     "hanzi": "心肠",
+     "pinyin": "xīn cháng",
+     "vietnamese": "trái tim",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tâm tràng · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 11 nét · thanh 1,2 · tần suất #17817"
+    },
+    {
+     "hanzi": "心得",
+     "pinyin": "xīn dé",
+     "vietnamese": "những gì người ta học được (qua kinh nghiệm, đọc sách, v.v.)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tâm đắc · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 15 nét · thanh 1,2 · tần suất #14908"
+    },
+    {
+     "hanzi": "心慌",
+     "pinyin": "xīn huāng",
+     "vietnamese": "hoảng hốt",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tâm hoảng · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 16 nét · thanh 1,1 · tần suất #27384"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “心安理得” theo âm Hán-Việt “tâm” rồi gắn nghĩa “lương tâm thanh thản” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 心安理得 (xīn ān lǐ dé) = lương tâm thanh thản [Hán-Việt: tâm]\n• 泄露 (xiè lù) = rò rỉ (thông tin) [Hán-Việt: tiết]\n• 泄漏 (xiè lòu) = tiết lộ [Hán-Việt: tiết]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 心 (tâm)",
+   "seed": {
+    "hanzi": "心",
+    "pinyin": "xīn",
+    "meaning": "tim; tâm; trái tim; trung tâm",
+    "hanviet": "tâm",
+    "defEn": "heart; mind, intelligence; soul; 5th lunar mansion, determinative star α Scorpii",
+    "radical": "心",
+    "strokes": 4,
+    "level": 3
+   },
+   "items": [
+    {
+     "hanzi": "心得",
+     "pinyin": "xīndé",
+     "vietnamese": "những gì người ta học được (qua kinh nghiệm, đọc sách, v.v.)"
+    },
+    {
+     "hanzi": "心肠",
+     "pinyin": "xīncháng",
+     "vietnamese": "trái tim"
+    },
+    {
+     "hanzi": "心安理得",
+     "pinyin": "xīn’ān-lǐdé",
+     "vietnamese": "lương tâm thanh thản"
+    },
+    {
+     "hanzi": "心病",
+     "pinyin": "xīnbìng",
+     "vietnamese": "lo âu"
+    },
+    {
+     "hanzi": "心慌",
+     "pinyin": "xīnhuāng",
+     "vietnamese": "hoảng hốt"
+    },
+    {
+     "hanzi": "心中",
+     "pinyin": "xīn zhōng",
+     "vietnamese": "điểm trung tâm"
+    },
+    {
+     "hanzi": "担心",
+     "pinyin": "dānxīn",
+     "vietnamese": "lo lắng"
+    },
+    {
+     "hanzi": "开心",
+     "pinyin": "kāixīn",
+     "vietnamese": "cảm thấy vui"
+    },
+    {
+     "hanzi": "关心",
+     "pinyin": "guānxīn",
+     "vietnamese": "quan tâm đến"
+    },
+    {
+     "hanzi": "心里",
+     "pinyin": "xīnlǐ",
+     "vietnamese": "ngực"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 泄漏 (xiè lòu) — tiết lộ 泄 = tiết \"xả ra\" + 漏 = lậu \"rò rỉ\" Âm Hán-Việt ghép: tiết lậu — gợi nhớ rất gần nghĩa thật. 2. 泄露 (xiè lù) — rò rỉ (thông tin) 泄 = tiết \"xả ra\" + 露 = lộ \"thể hiện\" Âm Hán-Việt ghép: tiết lộ — gợi nhớ rất gần nghĩa thật. 3. 泄密 (xiè mì) — làm lộ bí mật 泄 = tiết \"xả ra\" + 密 = mật \"bí mật\" Âm Hán-Việt ghép: tiết mật — gợi nhớ rất gần nghĩa thật. 4. 泄气 (xiè qì) — rò rỉ (khí) 泄 = tiết \"xả ra\" + 气 = khí \"khí\" Âm Hán-Việt ghép: tiết khí — gợi nhớ rất gần nghĩa thật. 5. 卸任 (xiè rèn) — rời khỏi chức vụ 卸 = tá \"dỡ\" + 任 = nhâm \"bổ nhiệm\" Âm Hán-Việt ghép: tá nhâm — gợi nhớ rất gần nghĩa thật. 6. 卸载 (xiè zài) — dỡ hàng 卸 = tá \"dỡ\" + 载 = tái \"chịu tải\" Âm Hán-Việt ghép: tá tái — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 氵 — Nước / Chất lỏng (bên trái) 泄 (xả ra) · 漏 (rò rỉ) · 泻 (chảy ra nhanh) 2. Bộ 宀 — Mái nhà che chở 密 (bí mật) · 安 (bình yên) 3. Bộ 心 — Trái tim / Tâm trí (biến thể 忄) 谢 (Cảm tạ) · 心 Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 2. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 3. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Dự án & deadline (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "她喜欢汇报进展。",
+     "pinyin": "Tā xǐhuan huìbào jìnbùi",
+     "vietnamese": "Chị ấy thích báo cáo tiến triển."
+    },
+    {
+     "hanzi": "我喜欢解决问题。",
+     "pinyin": "Wǒ xǐhuan jiějué wèntí",
+     "vietnamese": "Tôi thích giải quyết vấn đề."
+    },
+    {
+     "hanzi": "你们喜欢完成交付。",
+     "pinyin": "Nǐmen xǐhuan wánchéng jiāofù",
+     "vietnamese": "Các bạn thích hoàn thành bàn giao."
+    },
+    {
+     "hanzi": "你们不喜欢推进项目。",
+     "pinyin": "Nǐmen bù xǐhuan tuījìn xiàngmù",
+     "vietnamese": "Các bạn không thích đẩy dự án."
+    },
+    {
+     "hanzi": "他不喜欢分配任务。",
+     "pinyin": "Tā bù xǐhuan fēnpèi rènwu",
+     "vietnamese": "Anh ấy không thích phân công nhiệm vụ."
+    },
+    {
+     "hanzi": "咱们不喜欢赶进度。",
+     "pinyin": "Zánmen bù xǐhuan gǎn jìndù",
+     "vietnamese": "Chúng mình không thích đẩy nhanh tiến độ."
+    },
+    {
+     "hanzi": "我们没想到会延期。",
+     "pinyin": "Wǒmen méi xiǎngdào huì yánqī",
+     "vietnamese": "Chúng tôi không ngờ sẽ trễ hạn."
+    },
+    {
+     "hanzi": "你不喜欢检查质量。",
+     "pinyin": "Nǐ bù xǐhuan jiǎnchá zhìliàng",
+     "vietnamese": "Bạn không thích kiểm tra chất lượng."
+    },
+    {
+     "hanzi": "他们不喜欢汇报进展。",
+     "pinyin": "Tāmen bù xǐhuan huìbào jìnbùi",
+     "vietnamese": "Họ không thích báo cáo tiến triển."
+    },
+    {
+     "hanzi": "她不喜欢解决问题。",
+     "pinyin": "Tā bù xǐhuan jiějué wèntí",
+     "vietnamese": "Chị ấy không thích giải quyết vấn đề."
+    },
+    {
+     "hanzi": "我不喜欢完成交付。",
+     "pinyin": "Wǒ bù xǐhuan wánchéng jiāofù",
+     "vietnamese": "Tôi không thích hoàn thành bàn giao."
+    },
+    {
+     "hanzi": "我经常推进项目。",
+     "pinyin": "Wǒ jīngcháng tuījìn xiàngmù",
+     "vietnamese": "Tôi thường đẩy dự án."
+    },
+    {
+     "hanzi": "你们经常分配任务。",
+     "pinyin": "Nǐmen jīngcháng fēnpèi rènwu",
+     "vietnamese": "Các bạn thường phân công nhiệm vụ."
+    },
+    {
+     "hanzi": "他经常赶进度。",
+     "pinyin": "Tā jīngcháng gǎn jìndù",
+     "vietnamese": "Anh ấy thường đẩy nhanh tiến độ."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "你们会处理投诉。",
+     "pinyin": "Nǐmen huì chǔlǐ tóusù",
+     "vietnamese": "Các bạn sẽ xử lý khiếu nại."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "他会维护关系。",
+     "pinyin": "Tā huì wéihù guānxi",
+     "vietnamese": "Anh ấy sẽ duy trì quan hệ."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "他能接待客户。",
+     "pinyin": "Tā néng jiēdài kèhù",
+     "vietnamese": "Anh ấy có thể tiếp khách."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "咱们能介绍产品。",
+     "pinyin": "Zánmen néng jièshào chǎnpǐn",
+     "vietnamese": "Chúng mình có thể giới thiệu sản phẩm."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "我们能报价。",
+     "pinyin": "Wǒmen néng bào jià",
+     "vietnamese": "Chúng tôi có thể báo giá."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "你能谈条件。",
+     "pinyin": "Nǐ néng tán tiáojiàn",
+     "vietnamese": "Bạn có thể thảo luận điều kiện."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"泄漏\" (xiè lòu)",
+     "options": [
+      "dỡ",
+      "dỡ hàng",
+      "từ chối khéo",
+      "tiết lộ"
+     ],
+     "answer": 3,
+     "explain": "\"泄漏\" = tiết lộ. Ví dụ: tiết lộ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"心病\" (xīn bìng)",
+     "options": [
+      "hoảng hốt",
+      "lo âu",
+      "rời khỏi chức vụ",
+      "từ chối khéo"
+     ],
+     "answer": 1,
+     "explain": "\"心病\" = lo âu. Ví dụ: lo âu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"心得\" (xīn dé)",
+     "options": [
+      "những gì người ta học được (qua kinh nghiệm",
+      "dỡ hàng",
+      "lo âu",
+      "rò rỉ (khí)"
+     ],
+     "answer": 0,
+     "explain": "\"心得\" = những gì người ta học được (qua kinh nghiệm. Ví dụ: những gì người ta học được (qua kinh nghiệm, đọc sách, v.v.)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"泄密\"",
+     "options": [
+      "xiè",
+      "xiè zài",
+      "xiè mì",
+      "xīn ān lǐ dé"
+     ],
+     "answer": 2,
+     "explain": "\"泄密\" đọc là xiè mì = làm lộ bí mật."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"泄气\"",
+     "options": [
+      "xiè mì",
+      "xīn bìng",
+      "xiè lòu",
+      "xiè qì"
+     ],
+     "answer": 3,
+     "explain": "\"泄气\" đọc là xiè qì = rò rỉ (khí)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们不喜欢汇报进展。\" nghĩa là gì?",
+     "options": [
+      "Tôi thích giải quyết vấn đề",
+      "Họ không thích báo cáo tiến triển",
+      "Anh ấy thường đẩy nhanh tiến độ",
+      "Chúng mình không thích đẩy nhanh tiến độ"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Họ không thích báo cáo tiến triển."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我经常推进项目。\" nghĩa là gì?",
+     "options": [
+      "Họ không thích báo cáo tiến triển",
+      "Tôi thường đẩy dự án",
+      "Bạn không thích kiểm tra chất lượng",
+      "Anh ấy thường đẩy nhanh tiến độ"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Tôi thường đẩy dự án."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我学了三年中文。\" (ví dụ 时间表示法 — 钟点表示法) nghĩa là gì?",
+     "options": [
+      "Tôi thích giải quyết vấn đề",
+      "Tôi học tiếng Trung ba năm",
+      "Chị ấy thích báo cáo tiến triển",
+      "Các bạn thích hoàn thành bàn giao"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 时间表示法 — 钟点表示法: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我想＿＿妆。” (Tôi muốn tẩy trang.)",
+     "answer": "卸",
+     "explain": "Câu đúng: 我想卸妆。 (Wǒ xiǎng xièzhuāng) — “卸” = dỡ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: chảy ra nhanh",
+     "answer": "泻",
+     "explain": "Đáp án: 泻 (xiè) = chảy ra nhanh."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: từ chối khéo",
+     "answer": "谢绝",
+     "explain": "Đáp án: 谢绝 (xiè jué) = từ chối khéo."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “泄密” (làm lộ bí mật): “泄密” đọc là “＿＿”",
+     "answer": "xiè mì",
+     "explain": "泄密 đọc là xiè mì = làm lộ bí mật."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"时间表示法 — 钟点表示法\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"死\" (sǐ) và \"寺\" (sì) chỉ khác thanh điệu. \"寺\" nghĩa là gì?",
+     "options": [
+      "lương tâm thanh thản",
+      "những gì người ta học được (qua kinh nghiệm",
+      "hoảng hốt",
+      "chùa Phật giáo"
+     ],
+     "answer": 3,
+     "explain": "\"死\" = chết · \"寺\" = chùa Phật giáo — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"无比\" (wúbǐ) và \"务必\" (wùbì) chỉ khác thanh điệu. \"务必\" nghĩa là gì?",
+     "options": [
+      "phải",
+      "trái tim",
+      "từ chối khéo",
+      "lương tâm thanh thản"
+     ],
+     "answer": 0,
+     "explain": "\"无比\" = không gì sánh được · \"务必\" = phải — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 忽然海上刮起了狂风， / 掀起 / 了滔天的大浪。",
+     "answer": "忽然海上刮起了狂风，掀起了滔天的大浪。",
+     "explain": "Câu đúng: 忽然海上刮起了狂风，掀起了滔天的大浪。 (Hūrán hǎishàng guā qǐ le kuángfēng, xiān qǐ le tāotiān de dàlàng.) — Đột nhiên trên biển nổi lên cuồng phong, dâng cao những đợt sóng dữ dội."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"心\" (Trái tim / Tâm trí (biến thể 忄)), tổng 4 nét, âm Hán-Việt \"tâm\", pinyin bắt đầu \"x\" — là chữ gì?",
+     "answer": "心 (xīn) — tim",
+     "explain": "Bộ 心 (Trái tim / Tâm trí (biến thể 忄)) gợi nghĩa, 4 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 14 từ mới, 1 điểm ngữ pháp (时间表示法 — 钟点表示法). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 14 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Tổng ôn tuần 130: IT, internet, AI — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 14 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 时间表示法 — 钟点表示法.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: 算法 / 数据 / 系统"
+ ],
+ "summary": "Ngày 972: IT, internet, AI — Tình huống tổng hợp. 14 từ mới + 1 ngữ pháp (泄漏 泄露 泄密 泄气 泻) — ngày mai: Tổng ôn tuần 130: IT, internet, AI; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

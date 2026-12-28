@@ -1,0 +1,727 @@
+{
+  "name": "Mandarin Bloom Master Ecosystem",
+  "version": "2.0-foundation",
+  "assetCount": 120,
+  "assets": [
+    {
+      "id": "brand.design-tokens",
+      "path": "brand/design-tokens.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "references.mandarin-bloom-master-visual-board",
+      "path": "references/mandarin-bloom-master-visual-board.png",
+      "format": "png",
+      "status": "reference-only"
+    },
+    {
+      "id": "festival-themes.qixi",
+      "path": "festival-themes/qixi.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.lantern-festival",
+      "path": "festival-themes/lantern-festival.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.lunar-new-year",
+      "path": "festival-themes/lunar-new-year.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.christmas",
+      "path": "festival-themes/christmas.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.mid-autumn",
+      "path": "festival-themes/mid-autumn.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.back-to-school",
+      "path": "festival-themes/back-to-school.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.double-ninth",
+      "path": "festival-themes/double-ninth.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.summer-vacation",
+      "path": "festival-themes/summer-vacation.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.halloween",
+      "path": "festival-themes/halloween.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.mid-year-review",
+      "path": "festival-themes/mid-year-review.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.qingming",
+      "path": "festival-themes/qingming.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.dragon-boat",
+      "path": "festival-themes/dragon-boat.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.spring-season",
+      "path": "festival-themes/spring-season.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "festival-themes.winter-solstice",
+      "path": "festival-themes/winter-solstice.json",
+      "format": "json",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.confetti",
+      "path": "decorations/florals/confetti.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.sparkle",
+      "path": "decorations/florals/sparkle.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.ribbon",
+      "path": "decorations/florals/ribbon.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.speech-bubble",
+      "path": "decorations/florals/speech-bubble.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.cloud",
+      "path": "decorations/florals/cloud.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.corner-floral",
+      "path": "decorations/florals/corner-floral.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.lantern",
+      "path": "decorations/florals/lantern.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.leaf-sprig",
+      "path": "decorations/florals/leaf-sprig.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.moon",
+      "path": "decorations/florals/moon.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.heart",
+      "path": "decorations/florals/heart.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.divider-flower",
+      "path": "decorations/florals/divider-flower.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "decorations.florals.cherry-blossom",
+      "path": "decorations/florals/cherry-blossom.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.navigation.settings",
+      "path": "icons/navigation/settings.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.navigation.logout",
+      "path": "icons/navigation/logout.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.navigation.bell",
+      "path": "icons/navigation/bell.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.navigation.home",
+      "path": "icons/navigation/home.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.navigation.learn",
+      "path": "icons/navigation/learn.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.navigation.back",
+      "path": "icons/navigation/back.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.navigation.profile",
+      "path": "icons/navigation/profile.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.navigation.calendar",
+      "path": "icons/navigation/calendar.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.navigation.shop",
+      "path": "icons/navigation/shop.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.navigation.menu",
+      "path": "icons/navigation/menu.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.navigation.next",
+      "path": "icons/navigation/next.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.user",
+      "path": "icons/learning/user.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.listening",
+      "path": "icons/learning/listening.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.sound-off",
+      "path": "icons/learning/sound-off.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.bookmark",
+      "path": "icons/learning/bookmark.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.camera",
+      "path": "icons/learning/camera.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.lightbulb",
+      "path": "icons/learning/lightbulb.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.flower",
+      "path": "icons/learning/flower.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.target",
+      "path": "icons/learning/target.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.sparkle",
+      "path": "icons/learning/sparkle.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.headphones",
+      "path": "icons/learning/headphones.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.microphone",
+      "path": "icons/learning/microphone.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.character",
+      "path": "icons/learning/character.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.sound-on",
+      "path": "icons/learning/sound-on.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.book-open",
+      "path": "icons/learning/book-open.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.translate",
+      "path": "icons/learning/translate.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.vocabulary",
+      "path": "icons/learning/vocabulary.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.cloud",
+      "path": "icons/learning/cloud.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.hint",
+      "path": "icons/learning/hint.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.lock",
+      "path": "icons/learning/lock.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.flashcard",
+      "path": "icons/learning/flashcard.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.brush",
+      "path": "icons/learning/brush.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.speaking",
+      "path": "icons/learning/speaking.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.message",
+      "path": "icons/learning/message.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.check-circle",
+      "path": "icons/learning/check-circle.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.incorrect",
+      "path": "icons/learning/incorrect.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.unlock",
+      "path": "icons/learning/unlock.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.chart",
+      "path": "icons/learning/chart.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.homework",
+      "path": "icons/learning/homework.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.book",
+      "path": "icons/learning/book.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.flag",
+      "path": "icons/learning/flag.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.lantern",
+      "path": "icons/learning/lantern.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.calendar-check",
+      "path": "icons/learning/calendar-check.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.mail",
+      "path": "icons/learning/mail.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.grammar",
+      "path": "icons/learning/grammar.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.clock",
+      "path": "icons/learning/clock.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.rocket",
+      "path": "icons/learning/rocket.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.leaf",
+      "path": "icons/learning/leaf.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.send",
+      "path": "icons/learning/send.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.moon",
+      "path": "icons/learning/moon.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.globe",
+      "path": "icons/learning/globe.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.correct",
+      "path": "icons/learning/correct.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.language",
+      "path": "icons/learning/language.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.writing",
+      "path": "icons/learning/writing.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.graduation",
+      "path": "icons/learning/graduation.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.pinyin",
+      "path": "icons/learning/pinyin.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.sun",
+      "path": "icons/learning/sun.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.users",
+      "path": "icons/learning/users.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.volume",
+      "path": "icons/learning/volume.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.learning.reading",
+      "path": "icons/learning/reading.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.plus",
+      "path": "icons/system/plus.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.filter",
+      "path": "icons/system/filter.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.arrow-right",
+      "path": "icons/system/arrow-right.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.chevron-down",
+      "path": "icons/system/chevron-down.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.close",
+      "path": "icons/system/close.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.warning",
+      "path": "icons/system/warning.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.more",
+      "path": "icons/system/more.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.check",
+      "path": "icons/system/check.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.dots",
+      "path": "icons/system/dots.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.refresh",
+      "path": "icons/system/refresh.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.minus",
+      "path": "icons/system/minus.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.download",
+      "path": "icons/system/download.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.help",
+      "path": "icons/system/help.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.search",
+      "path": "icons/system/search.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.pause",
+      "path": "icons/system/pause.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.upload",
+      "path": "icons/system/upload.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.question",
+      "path": "icons/system/question.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.info",
+      "path": "icons/system/info.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.system.play",
+      "path": "icons/system/play.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.trophy",
+      "path": "icons/gamification/trophy.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.certificate",
+      "path": "icons/gamification/certificate.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.badge",
+      "path": "icons/gamification/badge.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.crown",
+      "path": "icons/gamification/crown.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.coin",
+      "path": "icons/gamification/coin.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.fire",
+      "path": "icons/gamification/fire.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.level",
+      "path": "icons/gamification/level.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.streak",
+      "path": "icons/gamification/streak.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.gift",
+      "path": "icons/gamification/gift.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.star",
+      "path": "icons/gamification/star.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.medal",
+      "path": "icons/gamification/medal.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "icons.gamification.heart",
+      "path": "icons/gamification/heart.svg",
+      "format": "svg",
+      "status": "ready"
+    },
+    {
+      "id": "animations.css.mandarin-bloom-motion",
+      "path": "animations/css/mandarin-bloom-motion.css",
+      "format": "css",
+      "status": "ready"
+    }
+  ]
+}

@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- The hosted site's privacy note (multi mode: server/multi.js serves it at /privacy). Every sentence is checked
+       against the code (docs/agent-notes/mf-server.md "Privacy"). Both languages are in this file: without JavaScript
+       both show, one under the other; js/privacy.js shows ?lang=, else the language this device chose on the site
+       (localStorage 'hh.lang'), else the browser's (bg* -> Bulgarian, else English), switches on the toggle (and
+       remembers it) and sends the privacy request form. Static: no build stamp needed. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4C9A3E">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="What Mandarin Bloom keeps about you, why, for how long, and how to ask for a copy or a deletion. In English and Bulgarian.">
+  <title>Privacy · Mandarin Bloom</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/pwa/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/baloo2-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/privacy.css">
+</head>
+<body class="pv-page">
+  <header class="pv-top">
+    <a class="pv-home" href="/"><img src="/assets/art/logo-wide.png" alt="Mandarin Bloom" width="1400" height="336"></a>
+    <nav class="pv-lang" aria-label="Language · Език">
+      <a href="?lang=en" lang="en" hreflang="en" data-lang="en">English</a>
+      <a href="?lang=bg" lang="bg" hreflang="bg" data-lang="bg">Български</a>
+      <a href="?lang=vi" lang="vi" hreflang="vi" data-lang="vi">Tiếng Việt</a>
+      <a href="?lang=zh" lang="zh" hreflang="zh" data-lang="zh">简体中文</a>
+    </nav>
+  </header>
+
+  <main id="pv-main" class="pv-main">
+
+<!-- ================================================ ENGLISH ================================================ -->
+<article class="pv-doc paper" id="en" lang="en" data-lang="en" data-title="Privacy · Mandarin Bloom" aria-labelledby="en-title">
+  <h1 class="pv-h1" id="en-title">Privacy at Mandarin Bloom</h1>
+  <p class="pv-lead">Mandarin Bloom is a free little farm game for two. It needs very little about you, keeps it only as long as it has to, never
+    sells it, and hands it to no one but the company that hosts the site. Here is all of it, in plain words.</p>
+  <p class="pv-updated">Last updated: <time datetime="2026-10-13">13 October 2026</time></p>
+
+  <section class="pv-short" aria-labelledby="en-short">
+    <h2 class="pv-h2" id="en-short">In short</h2>
+    <ul>
+      <li>No account, no e-mail, no tracking cookies, no analytics, no ads.</li>
+      <li>A farm nobody visits for 7 days is deleted, and you can delete yours yourself at any time.</li>
+      <li>Ideas and privacy requests are kept 12 months at most.</li>
+      <li>Your IP address is used only in the server's memory, to keep spam and abuse out.</li>
+      <li>The site is hosted by Railway, in the United States.</li>
+      <li>The in-game helper sends your requests only to the AI you pick, under your own account. Sharing them with us is off
+        until you turn it on.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="en-who">
+    <h2 class="pv-h2" id="en-who">Who runs it</h2>
+    <p>Mandarin Bloom is a free hobby project run by one person who lives in Bulgaria. They decide what this site keeps
+      and why (in legal words, they are the controller of your data). There is no company behind it, no advertising and nothing to buy.</p>
+    <p>To reach them, use the <a href="#en-request">privacy request form</a> at the end of this page.</p>
+  </section>
+
+  <section aria-labelledby="en-what">
+    <h2 class="pv-h2" id="en-what">What is kept, and why</h2>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🌾</span> Your farm</h3>
+      <p><b>What:</b> the names you type (your farmer's, the farm's, your animals'), your farmer's colour and look, the notes you pin
+        for your partner, and the game itself: fields, animals, buildings, coins and progress. Also when each farmer joined and was last
+        there, and the time zone of the browser that started the farm, so the farm's midnight is your midnight.</p>
+      <p><b>Why:</b> so your farm is waiting when you come back, for both of you.</p>
+      <p><b>Keys:</b> the server never stores your personal farm link, invite links or new-key links. It keeps only a scrambled
+        fingerprint of each (a hash), enough to recognise them and useless to anyone who reads it, us included.</p>
+      <p><b>Where:</b> on the server, in the farm's own folder, with a few automatic backups from the last three days.</p>
+      <p><b>Chat:</b> chat lines pass through the server to reach your partner. While the farm is open, the server keeps the last 50 in
+        its memory for a farmer who arrives; they are never written to disk.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">💡</span> The ideas box</h3>
+      <p><b>What:</b> what your idea is about, the idea itself, a name and a contact if you give them, the farm it came from if you sent
+        it from inside a farm, your language, and your browser's family, like “Safari on iOS” (no version, no device). Never your IP
+        address.</p>
+      <p><b>Why:</b> to read your idea, to know where a bug happened, and to reply if you asked us to. The contact is used only to reply
+        to you.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">✉️</span> Privacy requests</h3>
+      <p><b>What:</b> what you ask for, your description, a contact if you give one, and your language. No IP address, no browser.</p>
+      <p><b>Why:</b> to do what you asked, and to keep a record that it was done.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">📱</span> On your device</h3>
+      <p>Your browser's storage keeps this device's keys to its farms, your settings (language, sound, graphics, controls), the list of farms you
+        opened here, small reminders (which tips you have seen, where the camera was) and the pictures in your farm's Memory Book. The
+        pictures never leave your browser. A farm's key is sent only to this site, to let you into that farm.</p>
+      <p>There are <strong>no tracking cookies, no analytics and no ads</strong>, and nothing on these pages loads from another site.
+        To remove all of it from a device, clear this site's data in your browser.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="en-helper">
+    <h2 class="pv-h2" id="en-helper">The in-game helper</h2>
+    <p>The helper changes your farm when you ask it to, by typing or speaking: a new crop, a recipe, a decoration. You can play
+      without it; nothing below happens until you use it.</p>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🤖</span> Your request goes to the AI you choose</h3>
+      <p><b>What:</b> the farm's server sends your request, the farm's level and your game language, the game's modding guide, lists
+        of what already exists in the game, and the helper's changes your farm already has (small data files) to the AI provider you
+        picked: OpenAI (ChatGPT) or Anthropic
+        (Claude). Never your farm's save, your farm key or anyone's sign-in.</p>
+      <p><b>Under your own account:</b> you sign in with your own ChatGPT or Claude plan, on the provider's own sign-in page; we never
+        see your password. The work counts against your plan, and the provider handles your request under its own privacy rules
+        (<a href="https://openai.com/policies/privacy-policy/" rel="noopener">OpenAI</a>,
+        <a href="https://www.anthropic.com/legal/privacy" rel="noopener">Anthropic</a>).</p>
+      <p><b>Your sign-in:</b> kept only on the farm's server, in the farm's own folder, for the farmer who signed in. ChatGPT's
+        sign-in is a file only the server itself can read; it is never written to a log and never shared. For Claude the server runs
+        Claude Code, which keeps its own login in a private folder our code never opens. Sign out in Settings › Harvey and it is
+        removed; it also goes when the farm is deleted.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🧩</span> The changes on your farm</h3>
+      <p>What the helper built for you (its files, the checks it passed, your request and its short summary) is kept with the farm, so
+        both of you can see the history and undo a change. The record of a request is deleted after 30 days and its work files after
+        7; the changes you applied stay with the farm until the farm is deleted.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🎙️</span> Speaking to the helper</h3>
+      <p>The microphone button uses your browser's own speech recognition. Your browser may send the sound to its maker's service to
+        turn it into text (Chrome to Google, Safari to Apple, for example). We never receive the sound, only the words that appear in
+        the box. Reading an answer aloud happens in your browser.</p>
+    </div>
+
+    <div class="pv-item pv-share">
+      <h3 class="pv-h3"><span aria-hidden="true">📤</span> Sharing your requests with us: off unless you say yes</h3>
+      <p>The first time you use the helper, it asks whether to share your requests with the Mandarin Bloom team, so we can improve
+        the game for everyone. Until you say yes, nothing about your requests is shared with us. You can change your mind at any time
+        in Settings › Harvey; turning it off also deletes what was still waiting to be sent.</p>
+      <p><b>What is shared when it is on:</b> what you asked, in your words; the helper's changes (its data files); what they added,
+        changed or removed; whether the checks passed, with their error codes; whether you applied, discarded or undid the change; the
+        AI provider and model; your game language; the game's version; and a random install code. Never your sign-in, account, e-mail,
+        farm address, farm key, IP address or files, and no farmer or farm names unless you typed them into your request. Anything in a
+        request that looks like a key, a password, an e-mail, a farm's address or a file path is blanked out before it leaves.</p>
+      <p><b>Where and how long:</b> on this site's server, kept 12 months at most, then deleted automatically. Only the game's maker
+        reads them, to make the game better.</p>
+      <p><b>Taking it back:</b> Settings › Harvey shows your install code. Send it with a <a href="#en-request">privacy request</a> and
+        everything shared under it is deleted.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="en-long">
+    <h2 class="pv-h2" id="en-long">How long</h2>
+    <dl class="pv-times">
+      <div><dt>Farms</dt><dd>A farm nobody visits for 7 days is deleted with all its files and backups. While you play, it stays. You can
+        also <a href="#en-delete">delete it yourself</a> at any time.</dd></div>
+      <div><dt>Ideas</dt><dd>12 months at most, then they are deleted automatically. Ask, and yours goes sooner.</dd></div>
+      <div><dt>Privacy requests</dt><dd>12 months, as a record that we answered, then they are deleted automatically.</dd></div>
+      <div><dt>The helper's work</dt><dd>The record of a request: 30 days. Its work files: 7 days. The changes you applied: as long as
+        the farm.</dd></div>
+      <div><dt>Shared helper requests</dt><dd>Only if you said yes: 12 months at most, then they are deleted automatically. Send your
+        install code, and yours go sooner.</dd></div>
+      <div><dt>Chat</dt><dd>Only in the server's memory, gone when the farm goes to sleep (about ten minutes after you both leave).</dd></div>
+      <div><dt>Server logs</dt><dd>Short lines like “a farm was created” or an error, so we can keep the game running. They name a farm
+        only by a short tag, never by its address, and carry no key and no full IP address; when something breaks, a line can include
+        the game action that failed. Railway, the host, keeps the logs for a limited time under its own rules.</dd></div>
+      <div><dt>Your device</dt><dd>Until you clear it, forget a farm on the start page, or delete the farm.</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="en-ip">
+    <h2 class="pv-h2" id="en-ip">Your IP address</h2>
+    <p>Every visit comes with your internet address (IP address). Mandarin Bloom uses it only in the server's memory, to keep spam and
+      abuse out: for example, at most 5 new farms an hour from one address, and limits on ideas, invites and connections. It is never
+      written into a farm, an idea, a request or a shared helper request.</p>
+    <p>Our own log lines carry no full address. When a connection is closed for abuse, the line shows only the network part of the
+      address (like 203.0.113.0). Railway, the host, also records every request in its own logs: the time, the page, the IP address and
+      the browser's description.</p>
+  </section>
+
+  <section aria-labelledby="en-who-else">
+    <h2 class="pv-h2" id="en-who-else">Who else is involved</h2>
+    <p><strong>Railway</strong> (Railway Corporation, San Francisco) hosts this site on its servers in the <strong>United States</strong>.
+      Everything described here is stored there, so when you play, your data travels to the US.</p>
+    <p>When you use the helper, the AI provider you chose (OpenAI or Anthropic) receives your requests under your own account, as
+      described in <a href="#en-helper">The in-game helper</a>. Apart from that, no one else. No analytics, no ads, no fonts or scripts
+      from other sites. Links to the music's sources take you to those sites, which
+      have their own privacy rules.</p>
+  </section>
+
+  <section aria-labelledby="en-basis">
+    <h2 class="pv-h2" id="en-basis">Why we are allowed to</h2>
+    <p>We keep what the game needs because running it safely is our <strong>legitimate interest</strong>, and yours: your farm is saved,
+      two farmers can play together, and spam and abuse stay out (GDPR, Article 6(1)(f)). Nothing is used to profile you, and no
+      decision about you is made by a machine.</p>
+    <p>The contact field in the ideas box and in the request form is optional. If you fill it in, you <strong>consent</strong> to us using
+      it to reply to you (Article 6(1)(a)). You can take that back at any time with a privacy request; leave it empty and we simply
+      cannot reply.</p>
+    <p>Sharing your helper requests with us is also based on your <strong>consent</strong> (Article 6(1)(a)): it is off until you turn
+      it on, and you can turn it off at any time in Settings › Harvey.</p>
+  </section>
+
+  <section aria-labelledby="en-rights">
+    <h2 class="pv-h2" id="en-rights">Your rights</h2>
+    <ul>
+      <li><b>Access:</b> ask what we keep about you, and get a copy.</li>
+      <li><b>Deletion:</b> ask us to delete it (a farm you can also delete yourself).</li>
+      <li><b>Objection:</b> object to how we use it, and we stop unless we must keep it to keep the game safe.</li>
+      <li><b>Correction:</b> ask us to fix something that is wrong.</li>
+    </ul>
+    <p>Use the <a href="#en-request">request form</a> below; we answer within one month. There are no accounts, so we only know which farm
+      is yours if you tell us: its address (/f/…) helps, and for shared helper requests, the install code from Settings › Harvey. Never
+      send your personal farm link with its #k= part: that is your key.</p>
+    <p>You can also complain to the Bulgarian data protection authority, the Commission for Personal Data Protection
+      (<span lang="bg">КЗЛД</span>, <a href="https://www.cpdp.bg/" rel="noopener">cpdp.bg</a>), or to the authority where you live.</p>
+  </section>
+
+  <section aria-labelledby="en-delete">
+    <h2 class="pv-h2" id="en-delete">Delete your farm yourself</h2>
+    <ol class="pv-steps">
+      <li>Open your farm and go to <b>Settings › Farm</b>.</li>
+      <li>Choose <b>Delete this farm now</b>.</li>
+      <li>Read what goes, then confirm. “Keep my farm” is always the safe way out.</li>
+    </ol>
+    <p>Any farmer of the farm can do it. Everything goes at once, for both farmers: the farm, both farmers and all progress, and every
+      backup. If your partner is playing, their screen says the farm was deleted, and this device forgets it. It cannot be undone.</p>
+    <p>Lost your way into a farm? A farm nobody visits for 7 days is deleted by itself. If your partner still plays there, or you want it
+      gone sooner, send a request below with the farm's address. To forget a farm only on one device, tap ✕ next to it on the start
+      page.</p>
+  </section>
+
+  <section class="pv-ask" aria-labelledby="en-request">
+    <h2 class="pv-h2" id="en-request">Ask us</h2>
+    <form class="pv-form" data-lang="en" novalidate>
+      <fieldset class="pv-kinds">
+        <legend class="pv-label">What would you like?</legend>
+        <label class="pv-kind"><input type="radio" name="kind" value="idea" required> <span>Delete my idea</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="farm"> <span>Delete a farm I lost access to</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="copy"> <span>A copy of my data</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="other"> <span>Something else</span></label>
+        <p class="pv-err" data-err="kind" role="alert" hidden></p>
+      </fieldset>
+      <div class="pv-field">
+        <label class="pv-label" for="en-text">Tell us more</label>
+        <textarea class="pv-input pv-text" id="en-text" name="text" rows="5" maxlength="2000" required aria-describedby="en-text-hint"></textarea>
+        <p class="pv-hint" id="en-text-hint">Which idea or farm (the farm's address, never its #k= part) or the install code of shared helper requests, and anything that helps us find it.</p>
+        <p class="pv-err" data-err="text" role="alert" hidden></p>
+      </div>
+      <div class="pv-field">
+        <label class="pv-label" for="en-contact">How can we reach you? <span class="pv-opt">(optional)</span></label>
+        <input class="pv-input" id="en-contact" name="contact" type="text" maxlength="120" autocomplete="email" inputmode="email" aria-describedby="en-contact-hint">
+        <p class="pv-hint" id="en-contact-hint">An e-mail or a handle, only to answer this request. Without one we cannot reply.</p>
+        <p class="pv-err" data-err="contact" role="alert" hidden></p>
+      </div>
+      <div class="pv-trap" aria-hidden="true"><label for="en-website">Leave this field empty</label><input id="en-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="pv-acts"><button class="btn pv-send" type="submit">Send my request</button></div>
+      <p class="pv-status" role="status" aria-live="polite"></p>
+    </form>
+    <div class="pv-done" tabindex="-1" hidden>
+      <p class="pv-done-title">Thank you!</p>
+      <p>Your request has arrived. If you left a contact, you will hear back within one month.</p>
+    </div>
+    <noscript><p class="pv-hint">The form needs JavaScript.</p></noscript>
+  </section>
+
+  <p class="pv-note">We are not lawyers. We wrote this page to be true and complete for this small game, and we keep it in step with its
+    code, which anyone can read. If something here is unclear or wrong, tell us and we will fix it.</p>
+</article>
+
+<!-- ================================================ БЪЛГАРСКИ ================================================ -->
+<article class="pv-doc paper" id="bg" lang="bg" data-lang="bg" data-title="Поверителност · Mandarin Bloom" aria-labelledby="bg-title">
+  <h1 class="pv-h1" id="bg-title">Поверителност в Mandarin Bloom</h1>
+  <p class="pv-lead">Mandarin Bloom е малка безплатна игра за ферма за двама. Иска съвсем малко за теб, пази го само докато е нужно,
+    никога не го продава и не го дава на никого освен на фирмата, която хоства сайта. Ето всичко, с прости думи.</p>
+  <p class="pv-updated">Последна промяна: <time datetime="2026-10-13">13 октомври 2026 г.</time></p>
+
+  <section class="pv-short" aria-labelledby="bg-short">
+    <h2 class="pv-h2" id="bg-short">Накратко</h2>
+    <ul>
+      <li>Без профил, без имейл, без проследяващи бисквитки, без статистики за посещенията, без реклами.</li>
+      <li>Ферма, която никой не е посещавал 7 дни, се изтрива, а своята можеш да изтриеш от играта по всяко време.</li>
+      <li>Идеите и запитванията за поверителност се пазят най-много 12 месеца.</li>
+      <li>IP адресът ти се ползва само в паметта на сървъра, за да спира спама и злоупотребите.</li>
+      <li>Сайтът се хоства от Railway, в Съединените щати.</li>
+      <li>Помощникът в играта праща молбите ти само до изкуствения интелект, който избереш, през твоя собствен профил там. Споделянето
+        им с нас е изключено, докато не го включиш.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="bg-who">
+    <h2 class="pv-h2" id="bg-who">Кой стои зад играта</h2>
+    <p>Mandarin Bloom е безплатен проект-хоби, поддържан от един човек, който живее в България. Той решава какво пази сайтът и
+      защо (на езика на закона: той е администраторът на данните ти). Зад играта няма фирма, няма реклами и няма нищо за купуване.</p>
+    <p>Най-лесно ще се свържеш с него чрез <a href="#bg-request">формуляра за запитвания</a> в края на страницата.</p>
+  </section>
+
+  <section aria-labelledby="bg-what">
+    <h2 class="pv-h2" id="bg-what">Какво пазим и защо</h2>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🌾</span> Твоята ферма</h3>
+      <p><b>Какво:</b> имената, които въвеждаш (на фермера ти, на фермата, на животните), цвета и облика на фермера ти, бележките, които
+        закачаш за партньора си, и самата игра: ниви, животни, постройки, монети и напредък. Също кога всеки фермер се е присъединил и
+        кога е идвал за последно, и часовата зона на браузъра, който е създал фермата, за да настъпва полунощ във фермата по твоето време.</p>
+      <p><b>Защо:</b> за да те чака фермата, когато се върнеш, и двама ви.</p>
+      <p><b>Ключовете:</b> сървърът никога не записва личния ти линк към фермата, линковете за покана и линковете за нов ключ. Пази
+        само техен „отпечатък“ (хеш): стига, за да ги разпознае, и е безполезен за всеки, който го прочете, включително за нас.</p>
+      <p><b>Къде:</b> на сървъра, в отделна папка на фермата, с няколко автоматични резервни копия от последните три дни.</p>
+      <p><b>Чатът:</b> редовете от чата минават през сървъра, за да стигнат до партньора ти. Докато фермата е отворена, сървърът помни
+        последните 50 в паметта си за фермер, който влиза по-късно; никога не ги записва на диска.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">💡</span> Кутията за идеи</h3>
+      <p><b>Какво:</b> за какво е идеята ти, самата идея, име и контакт, ако ги дадеш, фермата, от която е дошла, ако е пратена от
+        играта, езика ти и вида на браузъра, например „Safari on iOS“ (без версия и без устройство). Никога IP адреса ти.</p>
+      <p><b>Защо:</b> за да прочетем идеята, да знаем къде е станала някоя грешка и да ти отговорим, ако искаш. Контакта ползваме
+        само за да ти отговорим.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">✉️</span> Запитванията за поверителност</h3>
+      <p><b>Какво:</b> какво искаш, описанието ти, контакт, ако дадеш такъв, и езика ти. Без IP адрес и без браузър.</p>
+      <p><b>Защо:</b> за да изпълним молбата ти и да имаме запис, че е изпълнена.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">📱</span> На твоето устройство</h3>
+      <p>Хранилището на браузъра ти пази ключовете на това устройство към фермите му, настройките ти (език, звук, графика, управление),
+        списъка с фермите, отваряни на това устройство, дребни напомняния (кои съвети вече са показани, къде е била камерата) и снимките
+        в Книгата на спомените на фермата ти. Снимките никога не напускат браузъра ти. Ключът на една ферма се изпраща само до този
+        сайт, за да те пусне в нея.</p>
+      <p>Няма <strong>проследяващи бисквитки, статистики и реклами</strong>, и нищо на тези страници не се зарежда от друг сайт. За да
+        махнеш всичко това от едно устройство, изчисти данните на сайта в браузъра си.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="bg-helper">
+    <h2 class="pv-h2" id="bg-helper">Помощникът в играта</h2>
+    <p>Помощникът променя фермата ти, когато го помолиш – с писане или с глас: нова култура, рецепта, украса. Можеш да играеш и без
+      него; нищо от описаното тук не се случва, докато не го ползваш.</p>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🤖</span> Молбата ти отива при изкуствения интелект, който избереш</h3>
+      <p><b>Какво:</b> сървърът на фермата праща молбата ти, нивото на фермата и езика на играта, ръководството за промени в играта,
+        списъци с това, което вече има в нея, и промените на помощника, които фермата ти вече има (малки файлове с данни), до
+        доставчика по твой избор: OpenAI (ChatGPT) или Anthropic (Claude). Никога записа на фермата, ключа ѝ или нечий вход.</p>
+      <p><b>През твоя собствен профил:</b> влизаш със своя абонамент за ChatGPT или Claude, на страницата за вход на самия доставчик;
+        паролата ти никога не стига до нас. Работата се отчита към твоя абонамент, а доставчикът обработва молбата ти по своите правила
+        за поверителност (<a href="https://openai.com/policies/privacy-policy/" rel="noopener">OpenAI</a>,
+        <a href="https://www.anthropic.com/legal/privacy" rel="noopener">Anthropic</a>).</p>
+      <p><b>Входът ти:</b> пази се само на сървъра на фермата, в нейната папка, за фермера, който влезе. Входът в ChatGPT е файл,
+        който може да чете само самият сървър; никога не се записва в дневник и никога не се споделя. За Claude сървърът пуска Claude
+        Code, който пази входа си в своя лична папка, която нашият код никога не отваря. Излез от профила в Настройки › Харви
+        (Settings › Harvey) и входът се изтрива; изчезва и когато фермата бъде изтрита.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🧩</span> Промените във фермата ти</h3>
+      <p>Това, което помощникът направи за теб (файловете му, проверките, които е минал, молбата ти и краткото му описание), се пази с
+        фермата, за да виждате и двамата историята и да можете да отмените промяна. Записът на една молба се изтрива след 30 дни, а
+        работните ѝ файлове – след 7; приложените промени остават с фермата, докато тя не бъде изтрита.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🎙️</span> Когато говориш на помощника</h3>
+      <p>Бутонът с микрофона ползва разпознаването на говор на самия браузър. Браузърът ти може да прати звука до услуга на своя
+        производител, за да го превърне в текст (например Chrome до Google, Safari до Apple). Ние никога не получаваме звука, а само
+        думите, които се появяват в полето. Прочитането на отговор на глас става в браузъра ти.</p>
+    </div>
+
+    <div class="pv-item pv-share">
+      <h3 class="pv-h3"><span aria-hidden="true">📤</span> Споделяне на молбите ти с нас: изключено, докато не кажеш „да“</h3>
+      <p>Първия път, когато ползваш помощника, той те пита дали да споделя молбите ти с екипа на Mandarin Bloom, за да подобряваме
+        играта за всички. Докато не кажеш „да“, нищо от молбите ти не се споделя с нас. Можеш да промениш решението си по всяко време от
+        Настройки › Харви; като го изключиш, се изтрива и това, което още чака да бъде изпратено.</p>
+      <p><b>Какво се споделя, когато е включено:</b> какво поиска, с твоите думи; промените на помощника (файловете му с данни);
+        какво са добавили, променили или махнали; дали са минали проверките и с какви кодове за грешка; дали приложи, отказа или
+        отмени промяната; доставчикът и моделът; езикът на играта; версията на играта; и случаен код на инсталацията. Никога входът ти,
+        профилът ти, имейлът ти, адресът или ключът на фермата, IP адресът ти или файлове, и никакви имена на фермери или ферми, освен ако
+        не ги написа в молбата. Всичко в молбата, което прилича на ключ, парола, имейл, адрес на ферма или път до файл, се заличава,
+        преди да тръгне.</p>
+      <p><b>Къде и колко дълго:</b> на сървъра на този сайт, най-много 12 месеца, после се изтрива само. Чете ги само създателят на
+        играта, за да я прави по-добра.</p>
+      <p><b>Ако се откажеш:</b> в Настройки › Харви е показан кодът на инсталацията ти. Прати го със
+        <a href="#bg-request">запитване за поверителност</a> и всичко, споделено с него, се изтрива.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="bg-long">
+    <h2 class="pv-h2" id="bg-long">Колко дълго</h2>
+    <dl class="pv-times">
+      <div><dt>Фермите</dt><dd>Ферма, която никой не е посещавал 7 дни, се изтрива с всичките си файлове и резервни копия. Докато играеш,
+        тя остава. Можеш и <a href="#bg-delete">да я изтриеш от играта</a> по всяко време.</dd></div>
+      <div><dt>Идеите</dt><dd>Най-много 12 месеца, после се изтриват сами. Поискай и твоята ще изчезне по-рано.</dd></div>
+      <div><dt>Запитванията за поверителност</dt><dd>12 месеца, като запис, че сме отговорили, после се изтриват сами.</dd></div>
+      <div><dt>Работата на помощника</dt><dd>Записът на една молба: 30 дни. Работните ѝ файлове: 7 дни. Приложените промени: колкото и
+        фермата.</dd></div>
+      <div><dt>Споделените молби към помощника</dt><dd>Само ако каза „да“: най-много 12 месеца, после се изтриват сами. Прати кода
+        на инсталацията си и твоите ще изчезнат по-рано.</dd></div>
+      <div><dt>Чатът</dt><dd>Само в паметта на сървъра; изчезва, когато фермата заспи (около десет минути, след като и двамата излезете).</dd></div>
+      <div><dt>Записите на сървъра</dt><dd>Кратки редове като „създадена е ферма“ или някоя грешка, за да поддържаме играта жива.
+        Наричат фермата само с кратък етикет, никога с адреса ѝ, и не съдържат ключове и пълни IP адреси; когато нещо се счупи, един ред
+        може да съдържа действието в играта, което не е минало. Railway, хостингът, пази записите ограничено време по своите правила.</dd></div>
+      <div><dt>Твоето устройство</dt><dd>Докато не го изчистиш, не забравиш фермата от началната страница или не изтриеш фермата.</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="bg-ip">
+    <h2 class="pv-h2" id="bg-ip">IP адресът ти</h2>
+    <p>Всяко посещение идва с интернет адреса ти (IP адрес). Mandarin Bloom го ползва само в паметта на сървъра, за да спира спама и
+      злоупотребите: например най-много 5 нови ферми на час от един адрес и граници за идеите, поканите и връзките. Никога не се
+      записва във ферма, идея, запитване или споделена молба към помощника.</p>
+    <p>Нашите собствени записи не съдържат пълен адрес. Когато някоя връзка бъде затворена заради злоупотреба, редът показва само
+      мрежовата част на адреса (например 203.0.113.0). Railway, хостингът, също записва всяка заявка в своите записи: часа, страницата,
+      IP адреса и описанието на браузъра.</p>
+  </section>
+
+  <section aria-labelledby="bg-who-else">
+    <h2 class="pv-h2" id="bg-who-else">Кой още участва</h2>
+    <p><strong>Railway</strong> (Railway Corporation, Сан Франциско) хоства сайта на своите сървъри в <strong>Съединените щати</strong>.
+      Всичко описано тук се пази там, така че докато играеш, данните ти пътуват до САЩ.</p>
+    <p>Когато ползваш помощника, доставчикът на изкуствен интелект по твой избор (OpenAI или Anthropic), получава молбите ти през
+      твоя собствен профил, както е описано в <a href="#bg-helper">Помощникът в играта</a>. Освен него – никой друг. Без статистики, без
+      реклами, без шрифтове или скриптове от други сайтове. Линковете към източниците на
+      музиката те водят към тези сайтове, които имат свои правила за поверителност.</p>
+  </section>
+
+  <section aria-labelledby="bg-basis">
+    <h2 class="pv-h2" id="bg-basis">На какво основание</h2>
+    <p>Пазим това, от което играта има нужда, защото да я поддържаме безопасна е наш <strong>законен интерес</strong>, а и твой:
+      фермата ти е запазена, двама фермери могат да играят заедно, а спамът и злоупотребите остават навън (ОРЗД, чл. 6, пар. 1, буква „е“).
+      Нищо не се ползва за профилиране и никакви решения за теб не се вземат автоматично.</p>
+    <p>Полето за контакт в кутията за идеи и във формуляра за запитвания не е задължително. Ако го попълниш, даваш <strong>съгласие</strong>
+      да го ползваме, за да ти отговорим (чл. 6, пар. 1, буква „а“). Можеш да оттеглиш съгласието си по всяко време със запитване; ако
+      оставиш полето празно, просто няма как да ти отговорим.</p>
+    <p>Споделянето на молбите ти към помощника с нас също се основава на твоето <strong>съгласие</strong> (чл. 6, пар. 1, буква „а“):
+      изключено е, докато не го включиш, и можеш да го изключиш по всяко време от Настройки › Харви.</p>
+  </section>
+
+  <section aria-labelledby="bg-rights">
+    <h2 class="pv-h2" id="bg-rights">Твоите права</h2>
+    <ul>
+      <li><b>Достъп:</b> да попиташ какво пазим за теб и да получиш копие.</li>
+      <li><b>Изтриване:</b> да поискаш да го изтрием (фермата си можеш да изтриеш и от играта).</li>
+      <li><b>Възражение:</b> да възразиш срещу начина, по който го ползваме, и ние спираме, освен ако не е нужно, за да пазим играта.</li>
+      <li><b>Поправка:</b> да поискаш да оправим нещо, което не е вярно.</li>
+    </ul>
+    <p>Използвай <a href="#bg-request">формуляра за запитвания</a> по-долу; отговаряме до един месец. Профили няма, така че знаем коя
+      ферма е твоята само ако ни кажеш: адресът ѝ (/f/…) помага, а за споделените молби към помощника – кодът на инсталацията от
+      Настройки › Харви. Никога не изпращай личния си линк към фермата с частта #k=: това е ключът ти.</p>
+    <p>Можеш да подадеш и жалба до Комисията за защита на личните данни (КЗЛД, <a href="https://www.cpdp.bg/" rel="noopener">cpdp.bg</a>)
+      или до органа по защита на данните там, където живееш.</p>
+  </section>
+
+  <section aria-labelledby="bg-delete">
+    <h2 class="pv-h2" id="bg-delete">Как да изтриеш фермата си</h2>
+    <ol class="pv-steps">
+      <li>Отвори фермата си и влез в <b>Настройки › Ферма</b> (Settings › Farm).</li>
+      <li>Избери <b>Изтрий фермата сега</b> (Delete this farm now).</li>
+      <li>Прочети какво изчезва и потвърди. „Запази фермата“ (Keep my farm) винаги е безопасният изход.</li>
+    </ol>
+    <p>Всеки фермер от фермата може да го направи. Всичко изчезва наведнъж и за двамата: фермата, двамата фермери с целия им напредък
+      и всички резервни копия. Ако партньорът ти играе в този момент, на екрана му пише, че фермата е изтрита, а това устройство я
+      забравя. Действието е необратимо.</p>
+    <p>Нямаш вече достъп до някоя ферма? Ферма, която никой не е посещавал 7 дни, се изтрива сама. Ако партньорът ти още играе там или
+      искаш да изчезне по-рано, прати запитване по-долу с адреса на фермата. За да забравиш ферма само на едно устройство, натисни ✕
+      до нея на началната страница.</p>
+  </section>
+
+  <section class="pv-ask" aria-labelledby="bg-request">
+    <h2 class="pv-h2" id="bg-request">Пиши ни</h2>
+    <form class="pv-form" data-lang="bg" novalidate>
+      <fieldset class="pv-kinds">
+        <legend class="pv-label">Какво искаш?</legend>
+        <label class="pv-kind"><input type="radio" name="kind" value="idea" required> <span>Изтрийте идеята ми</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="farm"> <span>Изтрийте ферма, до която вече нямам достъп</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="copy"> <span>Копие от данните ми</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="other"> <span>Нещо друго</span></label>
+        <p class="pv-err" data-err="kind" role="alert" hidden></p>
+      </fieldset>
+      <div class="pv-field">
+        <label class="pv-label" for="bg-text">Разкажи ни повече</label>
+        <textarea class="pv-input pv-text" id="bg-text" name="text" rows="5" maxlength="2000" required aria-describedby="bg-text-hint"></textarea>
+        <p class="pv-hint" id="bg-text-hint">Коя идея или ферма (адресът на фермата, никога частта #k=) или кодът на инсталацията за споделени молби към помощника, и всичко, което ще ни помогне да я намерим.</p>
+        <p class="pv-err" data-err="text" role="alert" hidden></p>
+      </div>
+      <div class="pv-field">
+        <label class="pv-label" for="bg-contact">Как да се свържем с теб? <span class="pv-opt">(по желание)</span></label>
+        <input class="pv-input" id="bg-contact" name="contact" type="text" maxlength="120" autocomplete="email" inputmode="email" aria-describedby="bg-contact-hint">
+        <p class="pv-hint" id="bg-contact-hint">Имейл или потребителско име, само за да отговорим на това запитване. Без контакт няма как да ти отговорим.</p>
+        <p class="pv-err" data-err="contact" role="alert" hidden></p>
+      </div>
+      <div class="pv-trap" aria-hidden="true"><label for="bg-website">Остави това поле празно</label><input id="bg-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="pv-acts"><button class="btn pv-send" type="submit">Изпрати запитването</button></div>
+      <p class="pv-status" role="status" aria-live="polite"></p>
+    </form>
+    <div class="pv-done" tabindex="-1" hidden>
+      <p class="pv-done-title">Благодарим!</p>
+      <p>Запитването ти пристигна. Ако има оставен контакт, ще ти отговорим до един месец.</p>
+    </div>
+    <noscript><p class="pv-hint">Формулярът иска JavaScript.</p></noscript>
+  </section>
+
+  <p class="pv-note">Не сме юристи. Написахме тази страница така, че да е вярна и пълна за тази малка игра, и я държим в крак с кода ѝ,
+    който всеки може да прочете. Ако нещо не е ясно или не е вярно, пиши ни и ще го оправим.</p>
+</article>
+
+  
+<!-- ================================================ VIETNAMESE =============================================== -->
+<article class="pv-doc paper" id="vi" lang="vi" data-lang="vi" data-title="Quyền riêng tư · Khai thác rỗng" aria-labelledby="vi-title">
+  <h1 class="pv-h1" id="vi-title">Quyền riêng tư tại Mandarin Bloom</h1>
+  <p class="pv-lead">Mandarin Bloom là một trò chơi nông trại nhỏ miễn phí dành cho hai người. Nó cần rất ít về bạn, chỉ giữ nó trong chừng mực cần thiết, không bao giờ
+    bán nó và không giao nó cho ai ngoài công ty lưu trữ trang web. Đây là tất cả, nói một cách dễ hiểu.</p>
+  <p class="pv-updated">Last updated: <time datetime="2026-10-13">13 tháng 10 năm 2026</time></p>
+
+  <section class="pv-short" aria-labelledby="vi-short">
+    <h2 class="pv-h2" id="vi-short">Tóm lại</h2>
+    <ul>
+      <li>Không có tài khoản, không có e-mail, không có cookie theo dõi, không có phân tích, không có quảng cáo.</li>
+      <li>Trang trại không có ai ghé thăm trong 7 ngày sẽ bị xóa và bạn có thể tự xóa trang trại của mình bất kỳ lúc nào.</li>
+      <li>Các ý tưởng và yêu cầu về quyền riêng tư được lưu giữ tối đa 12 tháng.</li>
+      <li>Địa chỉ IP của bạn chỉ được sử dụng trong bộ nhớ của máy chủ để tránh spam và lạm dụng.</li>
+      <li>Trang web được quản lý bởi Đường sắt ở Hoa Kỳ.</li>
+      <li>Người trợ giúp trong trò chơi chỉ gửi yêu cầu của bạn tới AI bạn chọn, trong tài khoản của chính bạn. Việc chia sẻ chúng với chúng tôi đang tắt
+        cho đến khi bạn bật nó lên.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="vi-who">
+    <h2 class="pv-h2" id="vi-who">Ai điều hành nó</h2>
+    <p>Mandarin Bloom là một dự án sở thích miễn phí do một người sống ở Bulgaria điều hành. Người đó quyết định trang web này lưu giữ những gì
+      và tại sao (nói theo pháp luật, đó là người kiểm soát dữ liệu của bạn). Không có công ty nào đằng sau nó, không có quảng cáo và không có gì để mua.</p>
+    <p>Để liên hệ, hãy dùng <a href="#en-request">mẫu yêu cầu quyền riêng tư</a> ở cuối trang này.</p>
+  </section>
+
+  <section aria-labelledby="vi-what">
+    <h2 class="pv-h2" id="vi-what">Những gì được giữ và tại sao</h2>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🌾</span> Your farm</h3>
+      <p><b>Cái gì:</b> the names you type (your farmer's, the farm's, your animals'), your farmer's colour and look, the notes you pin
+        for your partner, and the game itself: fields, animals, buildings, coins and progress. Also when each farmer joined and was last
+        there, and the time zone of the browser that started the farm, so the farm's midnight is your midnight.</p>
+      <p><b>Tại sao:</b> so your farm is waiting when you come back, for both of you.</p>
+      <p><b>Phím:</b> the server never stores your personal farm link, invite links or new-key links. It keeps only a scrambled
+        fingerprint of each (a hash), enough to recognise them and useless to anyone who reads it, us included.</p>
+      <p><b>Ở đâu:</b> on the server, in the farm's own folder, with a few automatic backups from the last three days.</p>
+      <p><b>Trò chuyện:</b> chat lines pass through the server to reach your partner. While the farm is open, the server keeps the last 50 in
+        its memory for a farmer who arrives; they are never written to disk.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">💡</span> The ideas box</h3>
+      <p><b>Cái gì:</b> what your idea is about, the idea itself, a name and a contact if you give them, the farm it came from if you sent
+        it from inside a farm, your language, and your browser's family, like “Safari on iOS” (no version, no device). Never your IP
+        address.</p>
+      <p><b>Tại sao:</b> to read your idea, to know where a bug happened, and to reply if you asked us to. The contact is used only to reply
+        to you.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">✉️</span> Yêu cầu quyền riêng tư</h3>
+      <p><b>Cái gì:</b> what you ask for, your description, a contact if you give one, and your language. No IP address, no browser.</p>
+      <p><b>Tại sao:</b> to do what you asked, and to keep a record that it was done.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">📱</span> On your device</h3>
+      <p>Bộ lưu trữ trên trình duyệt của bạn lưu giữ các khóa truy cập trang trại của thiết bị này, cài đặt của bạn (ngôn ngữ, âm thanh, đồ họa, điều khiển), danh sách trang trại mà bạn
+        đã mở ở đây, những lời nhắc nhở nhỏ (những mẹo bạn đã xem, máy ảnh ở đâu) và những hình ảnh trong Sách Ký ức về trang trại của bạn. các
+        hình ảnh không bao giờ rời khỏi trình duyệt của bạn. Chìa khóa của trang trại chỉ được gửi đến trang này để cho phép bạn vào trang trại đó.</p>
+      <p>There are <strong>không có cookie theo dõi, không có phân tích và không có quảng cáo</strong>và không có gì trên các trang này tải từ một trang web khác.
+        Để xóa tất cả nội dung đó khỏi thiết bị, hãy xóa dữ liệu của trang web này trong trình duyệt của bạn.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="vi-helper">
+    <h2 class="pv-h2" id="vi-helper">Người trợ giúp trong trò chơi</h2>
+    <p>Người trợ giúp thay đổi trang trại của bạn khi bạn yêu cầu, bằng cách gõ hoặc nói: một loại cây trồng mới, một công thức nấu ăn, một vật trang trí. Bạn có thể chơi
+      không có nó; không có gì dưới đây xảy ra cho đến khi bạn sử dụng nó.</p>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🤖</span> Your request goes to the AI you choose</h3>
+      <p><b>Cái gì:</b> the farm's server sends your request, the farm's level and your game language, the game's modding guide, lists
+        of what already exists in the game, and the helper's changes your farm already has (small data files) to the AI provider you
+        picked: OpenAI (ChatGPT) or Anthropic
+        (Claude). Never your farm's save, your farm key or anyone's sign-in.</p>
+      <p><b>Trong tài khoản của chính bạn:</b> you sign in with your own ChatGPT or Claude plan, on the provider's own sign-in page; we never
+        see your password. The work counts against your plan, and the provider handles your request under its own privacy rules
+        (<a href="https://openai.com/policies/privacy-policy/" rel="noopener">OpenAI</a>,
+        <a href="https://www.anthropic.com/legal/privacy" rel="noopener">nhân loại</a>).</p>
+      <p><b>Đăng nhập của bạn:</b> kept only on the farm's server, in the farm's own folder, for the farmer who signed in. ChatGPT's
+        sign-in is a file only the server itself can read; it is never written to a log and never shared. For Claude the server runs
+        Claude Code, which keeps its own login in a private folder our code never opens. Sign out in Settings › Harvey and it is
+        removed; it also goes when the farm is deleted.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🧩</span> The changes on your farm</h3>
+      <p>Những gì người trợ giúp đã xây dựng cho bạn (tệp của nó, các bước kiểm tra mà nó đã vượt qua, yêu cầu của bạn và bản tóm tắt ngắn gọn của nó) đều được lưu giữ trong trang trại, vì vậy
+        cả hai bạn đều có thể xem lịch sử và hoàn tác thay đổi. Bản ghi của một yêu cầu sẽ bị xóa sau 30 ngày và các tập tin công việc của nó sẽ bị xóa sau
+        7; những thay đổi bạn áp dụng vẫn còn với trang trại cho đến khi trang trại bị xóa.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🎙️</span> Speaking to the helper</h3>
+      <p>Nút micrô sử dụng tính năng nhận dạng giọng nói của chính trình duyệt của bạn. Trình duyệt của bạn có thể gửi âm thanh đến dịch vụ của nhà sản xuất nó tới
+        biến nó thành văn bản (ví dụ: Chrome sang Google, Safari sang Apple). Chúng ta không bao giờ nhận được âm thanh mà chỉ nhận được những từ xuất hiện trong
+        cái hộp. Việc đọc to câu trả lời sẽ diễn ra trong trình duyệt của bạn.</p>
+    </div>
+
+    <div class="pv-item pv-share">
+      <h3 class="pv-h3"><span aria-hidden="true">📤</span> Sharing your requests with us: off unless you say yes</h3>
+      <p>Lần đầu tiên bạn sử dụng trình trợ giúp, nó sẽ hỏi xem bạn có chia sẻ yêu cầu của mình với nhóm Mandarin Bloom hay không để chúng tôi có thể cải thiện
+        trò chơi dành cho tất cả mọi người. Cho đến khi bạn đồng ý, chúng tôi sẽ không chia sẻ yêu cầu nào của bạn với chúng tôi. Bạn có thể thay đổi quyết định bất cứ lúc nào
+        trong Cài đặt &gt; Harvey; tắt nó đi cũng sẽ xóa những gì vẫn đang chờ gửi.</p>
+      <p><b>Nội dung được chia sẻ khi tính năng này được bật:</b> what you asked, in your words; the helper's changes (its data files); what they added,
+        changed or removed; whether the checks passed, with their error codes; whether you applied, discarded or undid the change; the
+        AI provider and model; your game language; the game's version; and a random install code. Never your sign-in, account, e-mail,
+        farm address, farm key, IP address or files, and no farmer or farm names unless you typed them into your request. Anything in a
+        request that looks like a key, a password, an e-mail, a farm's address or a file path is blanked out before it leaves.</p>
+      <p><b>Ở đâu và bao lâu:</b> on this site's server, kept 12 months at most, then deleted automatically. Only the game's maker
+        reads them, to make the game better.</p>
+      <p><b>Lấy lại:</b> Settings › Harvey shows your install code. Send it with a <a href="#en-request">yêu cầu riêng tư</a> and
+        everything shared under it is deleted.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="vi-long">
+    <h2 class="pv-h2" id="vi-long">bao lâu</h2>
+    <dl class="pv-times">
+      <div><dt>Trang trại</dt><dd>A farm nobody visits for 7 days is deleted with all its files and backups. While you play, it stays. You can
+        also <a href="#en-delete">tự mình xóa nó đi</a> at any time.</dd></div>
+      <div><dt>Ý tưởng</dt><dd>Tối đa 12 tháng, sau đó chúng sẽ tự động bị xóa. Hãy hỏi, và của bạn sẽ đi sớm hơn.</dd></div>
+      <div><dt>Yêu cầu quyền riêng tư</dt><dd>12 tháng, như một bản ghi mà chúng tôi đã trả lời, sau đó chúng sẽ tự động bị xóa.</dd></div>
+      <div><dt>Công việc của người giúp việc</dt><dd>Hồ sơ yêu cầu: 30 ngày. Hồ sơ công việc của nó: 7 ngày. Những thay đổi bạn đã áp dụng: miễn là
+        trang trại.</dd></div>
+      <div><dt>Yêu cầu trợ giúp được chia sẻ</dt><dd>Chỉ khi bạn đồng ý: tối đa là 12 tháng thì chúng sẽ tự động bị xóa. Gửi của bạn
+        cài đặt mã và mã của bạn sẽ hoạt động sớm hơn.</dd></div>
+      <div><dt>Trò chuyện</dt><dd>Chỉ trong bộ nhớ của máy chủ, biến mất khi trang trại đi ngủ (khoảng mười phút sau khi cả hai rời đi).</dd></div>
+      <div><dt>Nhật ký máy chủ</dt><dd>Những dòng ngắn gọn như “một trang trại đã được tạo” hoặc có lỗi, để chúng ta có thể tiếp tục trò chơi. Họ đặt tên cho một trang trại
+        chỉ bằng một thẻ ngắn, không bao giờ theo địa chỉ của nó và không mang theo khóa cũng như không có địa chỉ IP đầy đủ; khi một cái gì đó bị hỏng, một dòng có thể bao gồm
+        hành động trò chơi không thành công. Đường sắt, chủ nhà, lưu giữ nhật ký trong một thời gian giới hạn theo quy định riêng của mình.</dd></div>
+      <div><dt>Thiết bị của bạn</dt><dd>Cho đến khi bạn xóa nó, hãy quên trang trại trên trang bắt đầu hoặc xóa trang trại.</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="vi-ip">
+    <h2 class="pv-h2" id="vi-ip">Địa chỉ IP của bạn</h2>
+    <p>Mỗi lượt truy cập đều có địa chỉ internet của bạn (địa chỉ IP). Mandarin Bloom chỉ sử dụng nó trong bộ nhớ của máy chủ để giữ thư rác và
+      lạm dụng: ví dụ: tối đa 5 trang trại mới mỗi giờ từ một địa chỉ và giới hạn ý tưởng, lời mời và kết nối. Nó không bao giờ
+      được viết thành một trang trại, một ý tưởng, một yêu cầu hoặc một yêu cầu trợ giúp chung.</p>
+    <p>Dòng nhật ký riêng của chúng tôi không có địa chỉ đầy đủ. Khi một kết nối bị đóng do lạm dụng, dòng này chỉ hiển thị phần mạng của
+      địa chỉ (như 203.0.113.0). Đường sắt, chủ nhà, cũng ghi lại mọi yêu cầu trong nhật ký riêng của mình: thời gian, trang, địa chỉ IP và
+      mô tả của trình duyệt.</p>
+  </section>
+
+  <section aria-labelledby="vi-who-else">
+    <h2 class="pv-h2" id="vi-who-else">Ai khác có liên quan</h2>
+    <p><strong>Đường sắt</strong> (Railway Corporation, San Francisco) hosts this site on its servers in the <strong>Hoa Kỳ</strong>.
+      Mọi thứ được mô tả ở đây đều được lưu trữ ở đó, vì vậy khi bạn chơi, dữ liệu của bạn sẽ được chuyển đến Hoa Kỳ.</p>
+    <p>When you use the helper, the AI provider you chose (OpenAI or Anthropic) receives your requests under your own account, as
+      described in <a href="#en-helper">Người trợ giúp trong trò chơi</a>. Ngoài ra không có ai khác. Không có phân tích, không có quảng cáo, không có phông chữ hoặc tập lệnh
+      từ các trang web khác. Các liên kết tới các nguồn âm nhạc sẽ đưa bạn đến các trang web đó,
+      có quy tắc riêng tư của riêng họ.</p>
+  </section>
+
+  <section aria-labelledby="vi-basis">
+    <h2 class="pv-h2" id="vi-basis">Tại sao chúng tôi được phép</h2>
+    <p>We keep what the game needs because running it safely is our <strong>lợi ích chính đáng</strong>và của bạn: trang trại của bạn đã được cứu,
+      hai nông dân có thể chơi cùng nhau và tránh spam và lạm dụng (GDPR, Điều 6(1)(f)). Không có gì được sử dụng để lập hồ sơ về bạn và không
+      quyết định về bạn được thực hiện bởi một cái máy.</p>
+    <p>The contact field in the ideas box and in the request form is optional. If you fill it in, you <strong>sự đồng ý</strong> to us using
+      it to reply to you (Article 6(1)(a)). You can take that back at any time with a privacy request; leave it empty and we simply
+      cannot reply.</p>
+    <p>Sharing your helper requests with us is also based on your <strong>sự đồng ý</strong> (Article 6(1)(a)): it is off until you turn
+      it on, and you can turn it off at any time in Settings › Harvey.</p>
+  </section>
+
+  <section aria-labelledby="vi-rights">
+    <h2 class="pv-h2" id="vi-rights">Quyền của bạn</h2>
+    <ul>
+      <li><b>Truy cập:</b> ask what we keep about you, and get a copy.</li>
+      <li><b>Xóa:</b> ask us to delete it (a farm you can also delete yourself).</li>
+      <li><b>Phản đối:</b> object to how we use it, and we stop unless we must keep it to keep the game safe.</li>
+      <li><b>Sửa chữa:</b> ask us to fix something that is wrong.</li>
+    </ul>
+    <p>Use the <a href="#en-request">mẫu đơn yêu cầu</a> below; we answer within one month. There are no accounts, so we only know which farm
+      is yours if you tell us: its address (/f/…) helps, and for shared helper requests, the install code from Settings › Harvey. Never
+      send your personal farm link with its #k= part: that is your key.</p>
+    <p>Bạn cũng có thể khiếu nại với cơ quan bảo vệ dữ liệu của Bulgaria, Ủy ban bảo vệ dữ liệu cá nhân
+      (<span lang="bg">КЗЛД</span>, <a href="https://www.cpdp.bg/" rel="noopener">cpdp.bg</a>) hoặc tới cơ quan có thẩm quyền nơi bạn sinh sống.</p>
+  </section>
+
+  <section aria-labelledby="vi-delete">
+    <h2 class="pv-h2" id="vi-delete">Tự xóa trang trại của bạn</h2>
+    <ol class="pv-steps">
+      <li>Open your farm and go to <b>Cài đặt &gt; Trang trại</b>.</li>
+      <li>Choose <b>Xóa trang trại này ngay bây giờ</b>.</li>
+      <li>Đọc những gì diễn ra, sau đó xác nhận. “Giữ trang trại của tôi” luôn là lối thoát an toàn.</li>
+    </ol>
+    <p>Bất kỳ người nông dân nào của trang trại đều có thể làm được. Mọi thứ diễn ra cùng một lúc, cho cả nông dân: trang trại, cả nông dân và mọi tiến bộ, và mọi
+      sao lưu. Nếu đối tác của bạn đang chơi, màn hình của họ cho biết trang trại đã bị xóa và thiết bị này sẽ quên thông báo đó. Nó không thể được hoàn tác.</p>
+    <p>Lạc đường vào một trang trại? Trang trại không có ai ghé thăm trong 7 ngày sẽ tự động bị xóa. Nếu đối tác của bạn vẫn chơi ở đó hoặc bạn muốn nó
+      đi sớm hơn, hãy gửi yêu cầu bên dưới kèm theo địa chỉ của trang trại. Để quên trang trại chỉ trên một thiết bị, hãy nhấn ✕ bên cạnh trang trại đó khi bắt đầu
+      trang.</p>
+  </section>
+
+  <section class="pv-ask" aria-labelledby="vi-request">
+    <h2 class="pv-h2" id="vi-request">Hỏi chúng tôi</h2>
+    <form class="pv-form" data-lang="vi" novalidate>
+      <fieldset class="pv-kinds">
+        <legend class="pv-label">Bạn muốn gì?</legend>
+        <label class="pv-kind"><input type="radio" name="kind" value="idea" required> <span>Xóa ý tưởng của tôi</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="farm"> <span>Xóa trang trại mà tôi mất quyền truy cập</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="copy"> <span>Bản sao dữ liệu của tôi</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="other"> <span>Cái gì khác</span></label>
+        <p class="pv-err" data-err="kind" role="alert" hidden></p>
+      </fieldset>
+      <div class="pv-field">
+        <label class="pv-label" for="vi-text">Hãy cho chúng tôi biết thêm</label>
+        <textarea class="pv-input pv-text" id="vi-text" name="text" rows="5" maxlength="2000" required aria-describedby="vi-text-hint"></textarea>
+        <p class="pv-hint" id="vi-text-hint">Ý tưởng hoặc trang trại nào (địa chỉ của trang trại, không bao giờ là phần #k=) hoặc mã cài đặt của các yêu cầu trợ giúp được chia sẻ và bất kỳ điều gì giúp chúng tôi tìm thấy nó.</p>
+        <p class="pv-err" data-err="text" role="alert" hidden></p>
+      </div>
+      <div class="pv-field">
+        <label class="pv-label" for="vi-contact">How can we reach you? <span class="pv-opt">(tùy chọn)</span></label>
+        <input class="pv-input" id="vi-contact" name="contact" type="text" maxlength="120" autocomplete="email" inputmode="email" aria-describedby="vi-contact-hint">
+        <p class="pv-hint" id="vi-contact-hint">Một e-mail hoặc một địa chỉ, chỉ để trả lời yêu cầu này. Không có ai, chúng tôi không thể trả lời.</p>
+        <p class="pv-err" data-err="contact" role="alert" hidden></p>
+      </div>
+      <div class="pv-trap" aria-hidden="true"><label for="vi-website">Để trống trường này</label><input id="vi-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="pv-acts"><button class="btn pv-send" type="submit">Gửi yêu cầu của tôi</button></div>
+      <p class="pv-status" role="status" aria-live="polite"></p>
+    </form>
+    <div class="pv-done" tabindex="-1" hidden>
+      <p class="pv-done-title">Cảm ơn!</p>
+      <p>Yêu cầu của bạn đã đến. Nếu bạn để lại liên hệ, bạn sẽ nhận được phản hồi trong vòng một tháng.</p>
+    </div>
+    <noscript><p class="pv-hint">Biểu mẫu cần có JavaScript.</p></noscript>
+  </section>
+
+  <p class="pv-note">Chúng tôi không phải là luật sư. Chúng tôi viết trang này là đúng và đầy đủ cho trò chơi nhỏ này và chúng tôi luôn tuân thủ các quy định của nó.
+    mã mà bất cứ ai cũng có thể đọc được. Nếu có điều gì đó không rõ ràng hoặc sai sót ở đây, hãy cho chúng tôi biết và chúng tôi sẽ khắc phục.</p>
+</article>
+
+<!-- ================================================ 简体中文 =============================================== -->
+<article class="pv-doc paper" id="zh" lang="zh-CN" data-lang="zh" data-title="隐私·Mandarin Bloom" aria-labelledby="zh-title">
+  <h1 class="pv-h1" id="zh-title">Mandarin Bloom 的隐私</h1>
+  <p class="pv-lead">Mandarin Bloom 是一款免费的两人农场小游戏。它对你的需求很少，只在必要时保留它，从不
+    出售它，并将其交给托管该网站的公司以外的任何人。用简单的话来说，这就是全部内容。</p>
+  <p class="pv-updated">Last updated: <time datetime="2026-10-13">2026 年 10 月 13 日</time></p>
+
+  <section class="pv-short" aria-labelledby="zh-short">
+    <h2 class="pv-h2" id="zh-short">简而言之</h2>
+    <ul>
+      <li>没有帐户，没有电子邮件，没有跟踪cookie，没有分析，没有广告。</li>
+      <li>7 天无人访问的农场将被删除，您可以随时自行删除。</li>
+      <li>想法和隐私请求最多保留 12 个月。</li>
+      <li>您的 IP 地址仅在服务器内存中使用，以防止垃圾邮件和滥用行为。</li>
+      <li>该网站由美国铁路公司托管。</li>
+      <li>游戏内助手仅将您的请求发送到您在您自己的帐户下选择的 AI。与我们分享已关闭
+        直到你打开它。</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="zh-who">
+    <h2 class="pv-h2" id="zh-who">谁运行它</h2>
+    <p>Mandarin Bloom 是一款免费的业余项目，由一位生活在保加利亚的个人运营。运营者决定这个网站保留什么
+      以及为什么（用法律术语来说，运营者是您数据的控制者）。它背后没有公司，没有广告，也没有什么可买的。</p>
+    <p>如需联系，请使用本页末尾的<a href="#en-request">隐私请求表</a>。</p>
+  </section>
+
+  <section aria-labelledby="zh-what">
+    <h2 class="pv-h2" id="zh-what">保留什么以及为什么</h2>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🌾</span> Your farm</h3>
+      <p><b>什么：</b> the names you type (your farmer's, the farm's, your animals'), your farmer's colour and look, the notes you pin
+        for your partner, and the game itself: fields, animals, buildings, coins and progress. Also when each farmer joined and was last
+        there, and the time zone of the browser that started the farm, so the farm's midnight is your midnight.</p>
+      <p><b>为什么：</b> so your farm is waiting when you come back, for both of you.</p>
+      <p><b>按键：</b> the server never stores your personal farm link, invite links or new-key links. It keeps only a scrambled
+        fingerprint of each (a hash), enough to recognise them and useless to anyone who reads it, us included.</p>
+      <p><b>其中：</b> on the server, in the farm's own folder, with a few automatic backups from the last three days.</p>
+      <p><b>聊天：</b> chat lines pass through the server to reach your partner. While the farm is open, the server keeps the last 50 in
+        its memory for a farmer who arrives; they are never written to disk.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">💡</span> The ideas box</h3>
+      <p><b>什么：</b> what your idea is about, the idea itself, a name and a contact if you give them, the farm it came from if you sent
+        it from inside a farm, your language, and your browser's family, like “Safari on iOS” (no version, no device). Never your IP
+        address.</p>
+      <p><b>为什么：</b> to read your idea, to know where a bug happened, and to reply if you asked us to. The contact is used only to reply
+        to you.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">✉️</span> 隐私要求</h3>
+      <p><b>什么：</b> what you ask for, your description, a contact if you give one, and your language. No IP address, no browser.</p>
+      <p><b>为什么：</b> to do what you asked, and to keep a record that it was done.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">📱</span> On your device</h3>
+      <p>您的浏览器存储保留该设备的农场密钥、您的设置（语言、声音、图形、控件）、您的农场列表
+        在这里打开，小提醒（您已经看到的提示，相机在哪里）以及您农场的记忆簿中的图片。的
+        图片永远不会离开您的浏览器。农场的密钥仅发送到此站点，以便您进入该农场。</p>
+      <p>There are <strong>没有跟踪cookie，没有分析，没有广告</strong>，并且这些页面上没有从其他站点加载任何内容。
+        要从设备中删除所有内容，请在浏览器中清除该网站的数据。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="zh-helper">
+    <h2 class="pv-h2" id="zh-helper">游戏内的小帮手</h2>
+    <p>当您提出要求时，助手会通过输入或语音来改变您的农场：新作物、食谱、装饰。你可以玩
+      没有它；在您使用它之前，下面不会发生任何事情。</p>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🤖</span> Your request goes to the AI you choose</h3>
+      <p><b>什么：</b> the farm's server sends your request, the farm's level and your game language, the game's modding guide, lists
+        of what already exists in the game, and the helper's changes your farm already has (small data files) to the AI provider you
+        picked: OpenAI (ChatGPT) or Anthropic
+        (Claude). Never your farm's save, your farm key or anyone's sign-in.</p>
+      <p><b>在您自己的帐户下：</b> you sign in with your own ChatGPT or Claude plan, on the provider's own sign-in page; we never
+        see your password. The work counts against your plan, and the provider handles your request under its own privacy rules
+        (<a href="https://openai.com/policies/privacy-policy/" rel="noopener">开放人工智能</a>,
+        <a href="https://www.anthropic.com/legal/privacy" rel="noopener">人择</a>).</p>
+      <p><b>您的登录：</b> kept only on the farm's server, in the farm's own folder, for the farmer who signed in. ChatGPT's
+        sign-in is a file only the server itself can read; it is never written to a log and never shared. For Claude the server runs
+        Claude Code, which keeps its own login in a private folder our code never opens. Sign out in Settings › Harvey and it is
+        removed; it also goes when the farm is deleted.</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🧩</span> The changes on your farm</h3>
+      <p>助手为您构建的内容（其文件、通过的检查、您的请求及其简短摘要）均保存在服务器场中，因此
+        你们俩都可以查看历史记录并撤消更改。请求记录将在 30 天后删除，其工作文件将在 30 天后删除
+        7；您应用的更改将保留在场中，直到场被删除为止。</p>
+    </div>
+
+    <div class="pv-item">
+      <h3 class="pv-h3"><span aria-hidden="true">🎙️</span> Speaking to the helper</h3>
+      <p>麦克风按钮使用浏览器自己的语音识别功能。您的浏览器可能会将声音发送到其制造商的服务
+        将其转换为文本（例如，Chrome 转换为 Google，Safari 转换为 Apple）。我们接收不到声音，只接收到出现的单词
+        盒子。大声朗读答案发生在您的浏览器中。</p>
+    </div>
+
+    <div class="pv-item pv-share">
+      <h3 class="pv-h3"><span aria-hidden="true">📤</span> Sharing your requests with us: off unless you say yes</h3>
+      <p>当您第一次使用该助手时，它会询问是否与 Mandarin Bloom 团队分享您的请求，以便我们改进
+        适合所有人的游戏。在您同意之前，我们不会与您分享任何有关您的请求的信息。你可以随时改变主意
+        在“设置”&gt; 哈维；关闭它还会删除仍在等待发送的内容。</p>
+      <p><b>开启时共享的内容：</b> what you asked, in your words; the helper's changes (its data files); what they added,
+        changed or removed; whether the checks passed, with their error codes; whether you applied, discarded or undid the change; the
+        AI provider and model; your game language; the game's version; and a random install code. Never your sign-in, account, e-mail,
+        farm address, farm key, IP address or files, and no farmer or farm names unless you typed them into your request. Anything in a
+        request that looks like a key, a password, an e-mail, a farm's address or a file path is blanked out before it leaves.</p>
+      <p><b>地点和时间：</b> on this site's server, kept 12 months at most, then deleted automatically. Only the game's maker
+        reads them, to make the game better.</p>
+      <p><b>收回来：</b> Settings › Harvey shows your install code. Send it with a <a href="#en-request">隐私请求</a> and
+        everything shared under it is deleted.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="zh-long">
+    <h2 class="pv-h2" id="zh-long">多长时间</h2>
+    <dl class="pv-times">
+      <div><dt>农场</dt><dd>A farm nobody visits for 7 days is deleted with all its files and backups. While you play, it stays. You can
+        also <a href="#en-delete">自己删除</a> at any time.</dd></div>
+      <div><dt>想法</dt><dd>最多12个月，然后它们会被自动删除。问一下，你的就会更快。</dd></div>
+      <div><dt>隐私要求</dt><dd>12个月，作为我们回答的记录，然后它们会被自动删除。</dd></div>
+      <div><dt>帮手的工作</dt><dd>请求记录：30天。其工作档案：7天。您应用的更改：只要
+        农场。</dd></div>
+      <div><dt>共享助手请求</dt><dd>仅当您同意：最多 12 个月时，它们才会被自动删除。发送您的
+        安装代码，你的就会更快。</dd></div>
+      <div><dt>聊天</dt><dd>仅存在于服务器的内存中，当服务器场进入睡眠状态时（大约在你们离开后十分钟），该内存就会消失。</dd></div>
+      <div><dt>服务器日志</dt><dd>像“农场已创建”或错误这样的短行，这样我们就可以保持游戏运行。他们为一个农场命名
+        仅通过短标签，从不通过其地址，并且不携带密钥和完整的 IP 地址；当出现问题时，一行可以包含
+        失败的游戏动作。主办方Railway根据自己的规则在有限的时间内保留日志。</dd></div>
+      <div><dt>您的设备</dt><dd>在您清除它之前，请在开始页面上忘记某个场，或者删除该场。</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="zh-ip">
+    <h2 class="pv-h2" id="zh-ip">您的IP地址</h2>
+    <p>每次访问都会附带您的互联网地址（IP 地址）。 Mandarin Bloom 仅在服务器内存中使用它，以保留垃圾邮件和
+      滥用：例如，一个地址每小时最多 5 个新农场，并对想法、邀请和联系进行限制。从来都不是
+      写入农场、想法、请求或共享助手请求。</p>
+    <p>我们自己的日志行没有完整的地址。当连接因滥用而关闭时，该行仅显示该连接的网络部分
+      地址（如 203.0.113.0）。 Railway 作为主机，还在自己的日志中记录每个请求：时间、页面、IP 地址和
+      浏览器的描述。</p>
+  </section>
+
+  <section aria-labelledby="zh-who-else">
+    <h2 class="pv-h2" id="zh-who-else">还有谁参与其中</h2>
+    <p><strong>铁路</strong> (Railway Corporation, San Francisco) hosts this site on its servers in the <strong>美国</strong>。
+      这里描述的所有内容都存储在那里，因此当您玩游戏时，您的数据会传输到美国。</p>
+    <p>When you use the helper, the AI provider you chose (OpenAI or Anthropic) receives your requests under your own account, as
+      described in <a href="#en-helper">游戏内的小帮手</a>。除此之外，再无其他人。没有分析、没有广告、没有字体或脚本
+      来自其他网站。音乐来源的链接会将您带到这些网站，它们
+      有自己的隐私规则。</p>
+  </section>
+
+  <section aria-labelledby="zh-basis">
+    <h2 class="pv-h2" id="zh-basis">为什么我们被允许</h2>
+    <p>We keep what the game needs because running it safely is our <strong>合法权益</strong>和你的：你的农场得救了，
+      两个农民可以一起玩，杜绝垃圾邮件和滥用行为（GDPR，第 6(1)(f) 条）。没有任何东西可以用来描述您，也没有
+      关于你的决定是由机器做出的。</p>
+    <p>The contact field in the ideas box and in the request form is optional. If you fill it in, you <strong>同意</strong> to us using
+      it to reply to you (Article 6(1)(a)). You can take that back at any time with a privacy request; leave it empty and we simply
+      cannot reply.</p>
+    <p>Sharing your helper requests with us is also based on your <strong>同意</strong> (Article 6(1)(a)): it is off until you turn
+      it on, and you can turn it off at any time in Settings › Harvey.</p>
+  </section>
+
+  <section aria-labelledby="zh-rights">
+    <h2 class="pv-h2" id="zh-rights">您的权利</h2>
+    <ul>
+      <li><b>访问：</b> ask what we keep about you, and get a copy.</li>
+      <li><b>删除：</b> ask us to delete it (a farm you can also delete yourself).</li>
+      <li><b>反对意见：</b> object to how we use it, and we stop unless we must keep it to keep the game safe.</li>
+      <li><b>更正：</b> ask us to fix something that is wrong.</li>
+    </ul>
+    <p>Use the <a href="#en-request">请求表</a> below; we answer within one month. There are no accounts, so we only know which farm
+      is yours if you tell us: its address (/f/…) helps, and for shared helper requests, the install code from Settings › Harvey. Never
+      send your personal farm link with its #k= part: that is your key.</p>
+    <p>您还可以向保加利亚数据保护机构个人数据保护委员会投诉
+      （<span lang="bg">КЗЛД</span>, <a href="https://www.cpdp.bg/" rel="noopener">cpdp.bg</a>），或向您居住地的当局提出。</p>
+  </section>
+
+  <section aria-labelledby="zh-delete">
+    <h2 class="pv-h2" id="zh-delete">自己删除你的农场</h2>
+    <ol class="pv-steps">
+      <li>Open your farm and go to <b>设置 › 农场</b>.</li>
+      <li>Choose <b>立即删除该农场</b>.</li>
+      <li>阅读发生的情况，然后确认。 “保留我的农场”永远是安全的出路。</li>
+    </ol>
+    <p>任何一个农场的农民都可以做到。对于两个农民来说，一切都会立即进行：农场、农民和所有进步，以及每一个
+      备份。如果您的伙伴正在玩游戏，他们的屏幕会显示农场已被删除，而该设备会忘记它。它无法撤消。</p>
+    <p>迷路进入农场？ 7天无人访问的农场将自行删除。如果您的伴侣仍然在那里玩，或者您想要它
+      早点离开，请在下面发送带有农场地址的请求。要仅在一台设备上忘记农场，请在开始时点击它旁边的 ✕
+      页。</p>
+  </section>
+
+  <section class="pv-ask" aria-labelledby="zh-request">
+    <h2 class="pv-h2" id="zh-request">询问我们</h2>
+    <form class="pv-form" data-lang="zh" novalidate>
+      <fieldset class="pv-kinds">
+        <legend class="pv-label">你想要什么？</legend>
+        <label class="pv-kind"><input type="radio" name="kind" value="idea" required> <span>删除我的想法</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="farm"> <span>删除我无法访问的农场</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="copy"> <span>我的数据的副本</span></label>
+        <label class="pv-kind"><input type="radio" name="kind" value="other"> <span>其他的东西</span></label>
+        <p class="pv-err" data-err="kind" role="alert" hidden></p>
+      </fieldset>
+      <div class="pv-field">
+        <label class="pv-label" for="zh-text">告诉我们更多</label>
+        <textarea class="pv-input pv-text" id="zh-text" name="text" rows="5" maxlength="2000" required aria-describedby="zh-text-hint"></textarea>
+        <p class="pv-hint" id="zh-text-hint">哪个想法或农场（农场的地址，而不是它的 #k= 部分）或共享帮助程序请求的安装代码，以及任何可以帮助我们找到它的东西。</p>
+        <p class="pv-err" data-err="text" role="alert" hidden></p>
+      </div>
+      <div class="pv-field">
+        <label class="pv-label" for="zh-contact">How can we reach you? <span class="pv-opt">（可选）</span></label>
+        <input class="pv-input" id="zh-contact" name="contact" type="text" maxlength="120" autocomplete="email" inputmode="email" aria-describedby="zh-contact-hint">
+        <p class="pv-hint" id="zh-contact-hint">电子邮件或句柄，仅用于回答此请求。没有人我们就无法回复。</p>
+        <p class="pv-err" data-err="contact" role="alert" hidden></p>
+      </div>
+      <div class="pv-trap" aria-hidden="true"><label for="zh-website">将此字段留空</label><input id="zh-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="pv-acts"><button class="btn pv-send" type="submit">发送我的请求</button></div>
+      <p class="pv-status" role="status" aria-live="polite"></p>
+    </form>
+    <div class="pv-done" tabindex="-1" hidden>
+      <p class="pv-done-title">谢谢你！</p>
+      <p>您的请求已到达。如果您留下了联系方式，您将在一个月内收到回复。</p>
+    </div>
+    <noscript><p class="pv-hint">该表单需要 JavaScript。</p></noscript>
+  </section>
+
+  <p class="pv-note">我们不是律师。我们写这个页面是为了这个小游戏的真实和完整，并且我们让它与它的步伐保持一致
+    代码，任何人都可以阅读。如果这里有不清楚或错误的地方，请告诉我们，我们会修复它。</p>
+</article>
+</main>
+
+  <footer class="pv-foot">
+    <nav class="pv-links" aria-label="Mandarin Bloom">
+      <a href="/" data-pv="home"><span lang="en">Start page</span><span class="pv-sep" aria-hidden="true"> · </span><span lang="bg">Начална страница</span></a>
+    </nav>
+  </footer>
+  <script type="module" src="/js/privacy.js"></script>
+</body>
+</html>

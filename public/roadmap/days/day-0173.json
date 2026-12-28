@@ -1,0 +1,1333 @@
+{
+ "meta": {
+  "day_id": 173,
+  "day_code": "0173",
+  "theme": "Tổng hợp HSK 2 — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 6 từ mới, 1 bộ thủ; nắm: Ôn 750 từ & ~35 cấu trúc",
+  "week_topic": "Tổng hợp HSK 2",
+  "week_global": 24,
+  "level": "HSK 3.0 · Band 4",
+  "day_type": "new",
+  "phase": 2,
+  "month": 6,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "体检",
+   "pinyin": "tǐ jiǎn",
+   "hanViet": "thể kiểm",
+   "vietBoi": "thi chen",
+   "vietnamese": "viết tắt của 體格檢查|体格检查",
+   "strokes": 18,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "我们想体检。",
+    "pinyin": "Wǒmen xiǎng tǐjiǎn",
+    "vietnamese": "Chúng tôi muốn khám tổng quát."
+   }
+  },
+  {
+   "hanzi": "体温",
+   "pinyin": "tǐ wēn",
+   "hanViet": "thể ôn",
+   "vietBoi": "thi quơn",
+   "vietnamese": "nhiệt độ (cơ thể)",
+   "strokes": 19,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "你会量体温。",
+    "pinyin": "Nǐ huì liáng tǐwēn",
+    "vietnamese": "Bạn sẽ đo nhiệt độ."
+   }
+  },
+  {
+   "hanzi": "体重",
+   "pinyin": "tǐ zhòng",
+   "hanViet": "thể trọng",
+   "vietBoi": "thi trung",
+   "vietnamese": "trọng lượng cơ thể",
+   "strokes": 16,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "体重",
+    "pinyin": "tǐ zhòng",
+    "vietnamese": "trọng lượng cơ thể"
+   }
+  },
+  {
+   "hanzi": "填写",
+   "pinyin": "tián xiě",
+   "hanViet": "điền tả",
+   "vietBoi": "then xia",
+   "vietnamese": "điền vào biểu mẫu",
+   "strokes": 18,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "填写",
+    "pinyin": "tián xiě",
+    "vietnamese": "điền vào biểu mẫu"
+   }
+  },
+  {
+   "hanzi": "条件",
+   "pinyin": "tiáo jiàn",
+   "hanViet": "điêu kiện",
+   "vietBoi": "thiao chen",
+   "vietnamese": "điều kiện",
+   "strokes": 13,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "你们想谈条件。",
+    "pinyin": "Nǐmen xiǎng tán tiáojiàn",
+    "vietnamese": "Các bạn muốn thảo luận điều kiện."
+   }
+  },
+  {
+   "hanzi": "听力",
+   "pinyin": "tīng lì",
+   "hanViet": "thính lực",
+   "vietBoi": "thinc li",
+   "vietnamese": "thính giác",
+   "strokes": 9,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "你想练听力。",
+    "pinyin": "Nǐ xiǎng liàn tīnglì",
+    "vietnamese": "Bạn muốn luyện nghe."
+   }
+  },
+  {
+   "hanzi": "听众",
+   "pinyin": "tīng zhòng",
+   "hanViet": "thính chúng",
+   "vietBoi": "thinc trung",
+   "vietnamese": "khán giả",
+   "strokes": 13,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "听众",
+    "pinyin": "tīng zhòng",
+    "vietnamese": "khán giả"
+   }
+  },
+  {
+   "hanzi": "停",
+   "pinyin": "tíng",
+   "hanViet": "đình",
+   "vietBoi": "thinc",
+   "vietnamese": "dừng",
+   "strokes": 11,
+   "tone": 2,
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "下午雨停了，天晴了。",
+    "pinyin": "Xiàwǔ yǔ tíng le, tiān qíng le.",
+    "vietnamese": "Buổi chiều mưa tạnh, trời quang đãng."
+   }
+  },
+  {
+   "hanzi": "停车",
+   "pinyin": "tíng chē",
+   "hanViet": "đình xa",
+   "vietBoi": "thinc chơ",
+   "vietnamese": "dừng xe (dừng phương tiện)",
+   "strokes": 15,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "咱们想停车。",
+    "pinyin": "Zánmen xiǎng tíng chē",
+    "vietnamese": "Chúng mình muốn đậu xe."
+   }
+  },
+  {
+   "hanzi": "停车场",
+   "pinyin": "tíng chē chǎng",
+   "hanViet": "đình xa tràng",
+   "vietBoi": "thính chơ trảng",
+   "vietnamese": "Bãi đỗ xe",
+   "strokes": 21,
+   "tone": [
+    2,
+    1,
+    3
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "停车场",
+    "pinyin": "tíng chē chǎng",
+    "vietnamese": "Bãi đỗ xe"
+   }
+  },
+  {
+   "hanzi": "停止",
+   "pinyin": "tíng zhǐ",
+   "hanViet": "đình chỉ",
+   "vietBoi": "thinc thri",
+   "vietnamese": "dừng",
+   "strokes": 15,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "停止",
+    "pinyin": "tíng zhǐ",
+    "vietnamese": "dừng"
+   }
+  },
+  {
+   "hanzi": "通",
+   "pinyin": "tōng",
+   "hanViet": "thông",
+   "vietBoi": "thonc",
+   "vietnamese": "đi qua",
+   "strokes": 10,
+   "tone": 1,
+   "pos": "动、形、（量）",
+   "band": 4,
+   "example": {
+    "hanzi": "咱们想通关。",
+    "pinyin": "Zánmen xiǎng tōngguān",
+    "vietnamese": "Chúng mình muốn hoàn thành màn chơi."
+   }
+  },
+  {
+   "hanzi": "通过",
+   "pinyin": "tōng guò",
+   "hanViet": "thông quá",
+   "vietBoi": "thonc quỏ",
+   "vietnamese": "đi qua",
+   "strokes": 16,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动、介",
+   "band": 4,
+   "example": {
+    "hanzi": "老师可以通过视频给学生讲课。",
+    "pinyin": "Lǎoshī kěyǐ tōngguò shìpín gěi xuéshēng jiǎngkè.",
+    "vietnamese": "Giáo viên có thể giảng bài cho học sinh qua video."
+   }
+  },
+  {
+   "hanzi": "通知",
+   "pinyin": "tōng zhī",
+   "hanViet": "thông tri",
+   "vietBoi": "thonc thri",
+   "vietnamese": "thông báo",
+   "strokes": 18,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动、名",
+   "band": 4,
+   "example": {
+    "hanzi": "好，面试到此结束，我们会在一周内通知你结果。",
+    "pinyin": "Hǎo, miànshì dào cǐ jiéshù, wǒmen huì zài yì zhōu nèi tōngzhī nǐ jiéguǒ.",
+    "vietnamese": "Được, buổi phỏng vấn đến đây kết thúc, chúng tôi sẽ báo kết quả trong một tuần."
+   }
+  },
+  {
+   "hanzi": "同时",
+   "pinyin": "tóng shí",
+   "hanViet": "đồng thì",
+   "vietBoi": "thonc sư",
+   "vietnamese": "đồng thời",
+   "strokes": 13,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名、连",
+   "band": 4,
+   "example": {
+    "hanzi": "同时",
+    "pinyin": "tóng shí",
+    "vietnamese": "đồng thời"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0173_1",
+   "title": "固定格式 — X就X（点儿）吧",
+   "rule": "要是 + Điều kiện, 就 + Kết quả. Biến thể khẩu ngữ của 如果, thường gặp trong hội thoại.",
+   "example": {
+    "hanzi": "也不太贵",
+    "pinyin": "ye bu tai gui",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "Ôn 750 từ & ~35 cấu trúc"
+ ],
+ "exercises": [
+  {
+   "id": "e_0173_1",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “停车”",
+     "hanzi": "停车",
+     "pinyin": "tíng chē",
+     "speech": "停车",
+     "options": [
+      "dừng xe (dừng phương tiện)",
+      "một chút",
+      "nghe (chương trình phát thanh)",
+      "Đau lòng"
+     ],
+     "answer": "dừng xe (dừng phương tiện)",
+     "hint": "停车 — tíng chē — dừng xe (dừng phương tiện)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “体重”",
+     "hanzi": "体重",
+     "pinyin": "tǐ zhòng",
+     "speech": "体重",
+     "options": [
+      "trọng lượng cơ thể",
+      "một chút",
+      "nghe (chương trình phát thanh)",
+      "Đau lòng"
+     ],
+     "answer": "trọng lượng cơ thể",
+     "hint": "体重 — tǐ zhòng — trọng lượng cơ thể"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “同时”",
+     "hanzi": "同时",
+     "pinyin": "tóng shí",
+     "speech": "同时",
+     "options": [
+      "đồng thời",
+      "một chút",
+      "nghe (chương trình phát thanh)",
+      "Đau lòng"
+     ],
+     "answer": "đồng thời",
+     "hint": "同时 — tóng shí — đồng thời"
+    }
+   ]
+  },
+  {
+   "id": "e_0173_2",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "条件",
+     "pinyin": "tiáo jiàn",
+     "speech": "条件",
+     "options": [
+      "điều kiện",
+      "tất cả",
+      "sinh lực",
+      "bậc thầy"
+     ],
+     "answer": "điều kiện",
+     "hint": "条件 — tiáo jiàn — điều kiện"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "停",
+     "pinyin": "tíng",
+     "speech": "停",
+     "options": [
+      "dừng",
+      "sinh lực",
+      "tiết kiệm",
+      "bậc thầy"
+     ],
+     "answer": "dừng",
+     "hint": "停 — tíng — dừng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "体检",
+     "pinyin": "tǐ jiǎn",
+     "speech": "体检",
+     "options": [
+      "viết tắt của 體格檢查|体格检查",
+      "tất cả",
+      "sinh lực",
+      "bậc thầy"
+     ],
+     "answer": "viết tắt của 體格檢查|体格检查",
+     "hint": "体检 — tǐ jiǎn — viết tắt của 體格檢查|体格检查"
+    }
+   ]
+  },
+  {
+   "id": "e_0173_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “停车”",
+     "hanzi": "停车",
+     "pinyin": "tíng chē",
+     "speech": "停车",
+     "options": [
+      "dừng xe (dừng phương tiện)",
+      "hàng hóa",
+      "thực phẩm",
+      "đi qua"
+     ],
+     "answer": "dừng xe (dừng phương tiện)",
+     "hint": "停车 — tíng chē — dừng xe (dừng phương tiện)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “填写”",
+     "hanzi": "填写",
+     "pinyin": "tián xiě",
+     "speech": "填写",
+     "options": [
+      "điền vào biểu mẫu",
+      "hàng hóa",
+      "thực phẩm",
+      "đi qua"
+     ],
+     "answer": "điền vào biểu mẫu",
+     "hint": "填写 — tián xiě — điền vào biểu mẫu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “通”",
+     "hanzi": "通",
+     "pinyin": "tōng",
+     "speech": "通",
+     "options": [
+      "đi qua",
+      "giáo viên và học sinh",
+      "hàng hóa",
+      "thông báo"
+     ],
+     "answer": "đi qua",
+     "hint": "通 — tōng — đi qua"
+    }
+   ]
+  },
+  {
+   "id": "e_0173_4",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ đo nhiệt độ.”",
+     "hanzi": "你会量____。",
+     "pinyin": "Nǐ huì liáng tǐwēn",
+     "speech": "你会量体温。",
+     "options": [
+      "体温",
+      "抬",
+      "随便",
+      "体检"
+     ],
+     "answer": "体温",
+     "hint": "Đáp án: 体温 = nhiệt độ (cơ thể)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng tôi muốn kiểm soát cân nặng.”",
+     "hanzi": "我们想控制____。",
+     "pinyin": "Wǒmen xiǎng kòngzhì tǐzhòng",
+     "speech": "我们想控制体重。",
+     "options": [
+      "体重",
+      "抬",
+      "随便",
+      "体检"
+     ],
+     "answer": "体重",
+     "hint": "Đáp án: 体重 = trọng lượng cơ thể"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Buổi chiều mưa tạnh, trời quang đãng.”",
+     "hanzi": "下午雨____了，天晴了。",
+     "pinyin": "Xiàwǔ yǔ tíng le, tiān qíng le.",
+     "speech": "下午雨停了，天晴了。",
+     "options": [
+      "停",
+      "抬",
+      "随便",
+      "体检"
+     ],
+     "answer": "停",
+     "hint": "Đáp án: 停 = dừng"
+    }
+   ]
+  },
+  {
+   "id": "e_0173_5",
+   "type": "shadowing",
+   "feature_id": 25,
+   "prompt": "Nhại theo audio, bắt chước ngữ điệu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “通”",
+     "hanzi": "通",
+     "pinyin": "tōng",
+     "speech": "通",
+     "options": [
+      "đi qua",
+      "ghét",
+      "dừng xe (dừng phương tiện)",
+      "coi như"
+     ],
+     "answer": "đi qua",
+     "hint": "通 — tōng — đi qua"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “体温”",
+     "hanzi": "体温",
+     "pinyin": "tǐ wēn",
+     "speech": "体温",
+     "options": [
+      "nhiệt độ (cơ thể)",
+      "giải thích",
+      "tuỳ ý",
+      "giáo viên và học sinh"
+     ],
+     "answer": "nhiệt độ (cơ thể)",
+     "hint": "体温 — tǐ wēn — nhiệt độ (cơ thể)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “停车”",
+     "hanzi": "停车",
+     "pinyin": "tíng chē",
+     "speech": "停车",
+     "options": [
+      "dừng xe (dừng phương tiện)",
+      "giải thích",
+      "tuỳ ý",
+      "giáo viên và học sinh"
+     ],
+     "answer": "dừng xe (dừng phương tiện)",
+     "hint": "停车 — tíng chē — dừng xe (dừng phương tiện)"
+    }
+   ]
+  },
+  {
+   "id": "e_0173_6",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "条件",
+     "pinyin": "tiáo jiàn",
+     "speech": "条件",
+     "options": [
+      "điều kiện",
+      "rất",
+      "nhựa",
+      "đạn"
+     ],
+     "answer": "điều kiện",
+     "hint": "条件 — tiáo jiàn — điều kiện"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "通知",
+     "pinyin": "tōng zhī",
+     "speech": "通知",
+     "options": [
+      "thông báo",
+      "rất",
+      "nhựa",
+      "đạn"
+     ],
+     "answer": "thông báo",
+     "hint": "通知 — tōng zhī — thông báo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "填写",
+     "pinyin": "tián xiě",
+     "speech": "填写",
+     "options": [
+      "điền vào biểu mẫu",
+      "rất",
+      "nhựa",
+      "đạn"
+     ],
+     "answer": "điền vào biểu mẫu",
+     "hint": "填写 — tián xiě — điền vào biểu mẫu"
+    }
+   ]
+  },
+  {
+   "id": "e_0173_7",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng mình muốn hoàn thành màn chơi.”",
+     "hanzi": "咱们想____关。",
+     "pinyin": "Zánmen xiǎng tōngguān",
+     "speech": "咱们想通关。",
+     "options": [
+      "通",
+      "省",
+      "身",
+      "体重"
+     ],
+     "answer": "通",
+     "hint": "Đáp án: 通 = đi qua"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng mình muốn đậu xe.”",
+     "hanzi": "咱们想____。",
+     "pinyin": "Zánmen xiǎng tíng chē",
+     "speech": "咱们想停车。",
+     "options": [
+      "停车",
+      "省",
+      "身",
+      "体重"
+     ],
+     "answer": "停车",
+     "hint": "Đáp án: 停车 = dừng xe (dừng phương tiện)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng tôi muốn kiểm soát cân nặng.”",
+     "hanzi": "我们想控制____。",
+     "pinyin": "Wǒmen xiǎng kòngzhì tǐzhòng",
+     "speech": "我们想控制体重。",
+     "options": [
+      "体重",
+      "省",
+      "身",
+      "填写"
+     ],
+     "answer": "体重",
+     "hint": "Đáp án: 体重 = trọng lượng cơ thể"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "meaning_choice",
+  "listen_choice",
+  "sentence_builder",
+  "fill_blank",
+  "shadowing",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Tổng hợp HSK 2. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 散步(sàn bù)、扫码(sǎo mǎ)、森林(sēn lín)、伤心(shāng xīn)、商量(shāng liang)、商品(shāng pǐn)、上门(shàng mén)、稍(shāo)、稍微(shāo wēi)、少见(shǎo jiàn)、少量(shǎo liàng)、少数(shǎo shù)、少年(shào nián)、社会(shè huì)、摄氏度(Shè shì dù)、申请(shēn qǐng)、身(shēn)、身份证(shēn fèn zhèng)、深(shēn)、甚至(shèn zhì)、生(shēng)、生命(shēng mìng)、生意(shēng yì)、省(shěng)、剩(shèng)、失败(shī bài)、失去(shī qù)、失望(shī wàng)、师傅(shī fu)、师生(shī shēng)、十分(shí fēn)、十字路口(shí zì lù kǒu)、时间表(shí jiān biǎo)、实际(shí jì)、实际上(shí jì shàng)、实在(shí zài)、食品(shí pǐn)、食堂(shí táng)、食物(shí wù)、使(shǐ)、使馆(shǐ guǎn)、使用(shǐ yòng)、世纪(shì jì)、市场(shì chǎng)、市区(shì qū)、试题(shì tí)、视频(shì pín)、是否(shì fǒu)、适合(shì hé)、适应(shì yìng)、收费(shōu fèi)、收入(shōu rù)、收拾(shōu shi)、收听(shōu tīng)、首(shǒu)、首都(shǒu dū)、首先(shǒu xiān)、受不了(shòu bù liǎo)、受伤(shòu shāng)、售票员(shòu piào yuán)、输(shū)、熟(shú)、熟悉(shú xī)、暑假(shǔ jià)、树林(Shù lín)、数(shǔ)、数量(shù liàng)、数字(shù zì)、帅(Shuài)、顺便(shùn biàn)、顺利(shùn lì)、顺序(shùn xù)、说法(shuō fǎ)、说明(shuō míng)、说明书(shuō míng shū)、硕士(shuò shì)、死(sǐ)、速度(sù dù)、塑料(sù liào)、酸(suān)、酸奶(suān nǎi)、算(suàn)、随便(suí biàn)、随着(suí zhe)、孙女(sūn nǚ)、孙子(Sūn zǐ)、所有(suǒ yǒu)、台(Tái)、抬(tái)、抬头(tái tóu)、态度(tài du)、谈(Tán)、弹(dàn)、汤(Tāng)、躺(tǎng)、趟(tāng)、讨论(tǎo lùn)、讨厌(tǎo yàn)、特点(tè diǎn)、提(dī)、提出(tí chū)、提到(tí dào)、提供(tí gōng)、提前(tí qián)、提醒(tí xǐng)、体检(tǐ jiǎn)、体温(tǐ wēn)、体重(tǐ zhòng)、填写(tián xiě)、条件(tiáo jiàn)、听力(tīng lì)、听众(tīng zhòng)、停(tíng)、停车(tíng chē)、停车场(tíng chē chǎng)、停止(tíng zhǐ)、通(tōng)、通过(tōng guò)、通知(tōng zhī)、同时(tóng shí). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "体检",
+   "pinyin": "tǐ jiǎn"
+  },
+  {
+   "hanzi": "体温",
+   "pinyin": "tǐ wēn"
+  },
+  {
+   "hanzi": "体重",
+   "pinyin": "tǐ zhòng"
+  },
+  {
+   "hanzi": "填写",
+   "pinyin": "tián xiě"
+  },
+  {
+   "hanzi": "条件",
+   "pinyin": "tiáo jiàn"
+  },
+  {
+   "hanzi": "听力",
+   "pinyin": "tīng lì"
+  },
+  {
+   "hanzi": "听众",
+   "pinyin": "tīng zhòng"
+  },
+  {
+   "hanzi": "停",
+   "pinyin": "tíng"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Tổng hợp HSK 2. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Tổng hợp HSK 2. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 1 bộ thủ; nắm: Ôn 750 từ & ~35 cấu trúc Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 固定格式 — X就X（点儿）吧",
+   "body": "\"固定格式 — X就X（点儿）吧\" thuộc nhóm cấu trúc cố định (固定格式). Cấu trúc cố định là mẫu câu \"đóng khung\" — phải học nguyên cụm, không suy luận được từ quy tắc: 放着X不Y (thà…còn hơn), 不是…就是… (không phải…chính là…), 又A又B (vừa…vừa…), 一会儿…一会儿… (lúc…lúc…). Mẫu câu: Học nguyên mẫu — không suy luận được, phải nhớ cụm. Giải thích: 要是 + Điều kiện, 就 + Kết quả. Biến thể khẩu ngữ của 如果, thường gặp trong hội thoại. Ví dụ: 也不太贵 — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (固定格式): X就X（点儿）吧 Câu mẫu chuẩn: 买就买（点儿）吧，也不太贵。 / 慢就慢（点儿）吧，能做完就行。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "也不太贵",
+     "pinyin": "ye bu tai gui",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "体检",
+     "pinyin": "tǐ jiǎn",
+     "vietnamese": "viết tắt của 體格檢查|体格检查",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thể kiểm · bộ 亻 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 18 nét · thanh 3,3 · tần suất #8459",
+     "example": {
+      "hanzi": "我们想体检。",
+      "pinyin": "Wǒmen xiǎng tǐjiǎn",
+      "vietnamese": "Chúng tôi muốn khám tổng quát."
+     }
+    },
+    {
+     "hanzi": "体温",
+     "pinyin": "tǐ wēn",
+     "vietnamese": "nhiệt độ (cơ thể)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thể ôn · bộ 亻 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 19 nét · thanh 3,1 · tần suất #7596",
+     "example": {
+      "hanzi": "你会量体温。",
+      "pinyin": "Nǐ huì liáng tǐwēn",
+      "vietnamese": "Bạn sẽ đo nhiệt độ."
+     }
+    },
+    {
+     "hanzi": "体重",
+     "pinyin": "tǐ zhòng",
+     "vietnamese": "trọng lượng cơ thể",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thể trọng · bộ 亻 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 16 nét · thanh 3,4 · tần suất #4003"
+    },
+    {
+     "hanzi": "填写",
+     "pinyin": "tián xiě",
+     "vietnamese": "điền vào biểu mẫu",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: điền tả · bộ 土 · bộ 土 \"Đất đai / Thổ nhưỡng\" — Chỉ mặt đất, vị trí địa lý, bờ thành, tường đất. · 18 nét · thanh 2,3 · tần suất #10133"
+    },
+    {
+     "hanzi": "条件",
+     "pinyin": "tiáo jiàn",
+     "vietnamese": "điều kiện",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: điêu kiện · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 13 nét · thanh 2,4 · tần suất #1104",
+     "example": {
+      "hanzi": "你们想谈条件。",
+      "pinyin": "Nǐmen xiǎng tán tiáojiàn",
+      "vietnamese": "Các bạn muốn thảo luận điều kiện."
+     }
+    },
+    {
+     "hanzi": "听力",
+     "pinyin": "tīng lì",
+     "vietnamese": "thính giác",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thính lực · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 9 nét · thanh 1,4 · tần suất #10212",
+     "example": {
+      "hanzi": "你想练听力。",
+      "pinyin": "Nǐ xiǎng liàn tīnglì",
+      "vietnamese": "Bạn muốn luyện nghe."
+     }
+    },
+    {
+     "hanzi": "听众",
+     "pinyin": "tīng zhòng",
+     "vietnamese": "khán giả",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thính chúng · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 13 nét · thanh 1,4 · tần suất #8461"
+    },
+    {
+     "hanzi": "停",
+     "pinyin": "tíng",
+     "vietnamese": "dừng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: đình · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 11 nét · thanh 2 · tần suất #768",
+     "example": {
+      "hanzi": "下午雨停了，天晴了。",
+      "pinyin": "Xiàwǔ yǔ tíng le, tiān qíng le.",
+      "vietnamese": "Buổi chiều mưa tạnh, trời quang đãng."
+     }
+    },
+    {
+     "hanzi": "停车",
+     "pinyin": "tíng chē",
+     "vietnamese": "dừng xe (dừng phương tiện)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: đình xa · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 15 nét · thanh 2,1 · tần suất #3222",
+     "example": {
+      "hanzi": "咱们想停车。",
+      "pinyin": "Zánmen xiǎng tíng chē",
+      "vietnamese": "Chúng mình muốn đậu xe."
+     }
+    },
+    {
+     "hanzi": "停车场",
+     "pinyin": "tíng chē chǎng",
+     "vietnamese": "Bãi đỗ xe",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: đình xa tràng · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 21 nét · thanh 2,1,3 · tần suất #5453"
+    },
+    {
+     "hanzi": "停止",
+     "pinyin": "tíng zhǐ",
+     "vietnamese": "dừng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: đình chỉ · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 15 nét · thanh 2,3 · tần suất #1632"
+    },
+    {
+     "hanzi": "通",
+     "pinyin": "tōng",
+     "vietnamese": "đi qua",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thông · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 10 nét · thanh 1 · tần suất #1155",
+     "example": {
+      "hanzi": "咱们想通关。",
+      "pinyin": "Zánmen xiǎng tōngguān",
+      "vietnamese": "Chúng mình muốn hoàn thành màn chơi."
+     }
+    },
+    {
+     "hanzi": "通过",
+     "pinyin": "tōng guò",
+     "vietnamese": "đi qua",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thông quá · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 16 nét · thanh 1,4 · tần suất #343",
+     "example": {
+      "hanzi": "老师可以通过视频给学生讲课。",
+      "pinyin": "Lǎoshī kěyǐ tōngguò shìpín gěi xuéshēng jiǎngkè.",
+      "vietnamese": "Giáo viên có thể giảng bài cho học sinh qua video."
+     }
+    },
+    {
+     "hanzi": "通知",
+     "pinyin": "tōng zhī",
+     "vietnamese": "thông báo",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thông tri · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 18 nét · thanh 1,1 · tần suất #1246",
+     "example": {
+      "hanzi": "好，面试到此结束，我们会在一周内通知你结果。",
+      "pinyin": "Hǎo, miànshì dào cǐ jiéshù, wǒmen huì zài yì zhōu nèi tōngzhī nǐ jiéguǒ.",
+      "vietnamese": "Được, buổi phỏng vấn đến đây kết thúc, chúng tôi sẽ báo kết quả trong một tuần."
+     }
+    },
+    {
+     "hanzi": "同时",
+     "pinyin": "tóng shí",
+     "vietnamese": "đồng thời",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: đồng thì · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 13 nét · thanh 2,2 · tần suất #566"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “停车场” theo âm Hán-Việt “đình” rồi gắn nghĩa “Bãi đỗ xe” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 停车场 (tíng chē chǎng) = Bãi đỗ xe [Hán-Việt: đình]\n• 体温 (tǐ wēn) = nhiệt độ (cơ thể) [Hán-Việt: thể]\n• 体检 (tǐ jiǎn) = viết tắt của 體格檢查|体格检查 [Hán-Việt: thể]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 大 — To lớn / Vĩ đại Chỉ kích thước lớn, người trưởng thành dang tay dang chân. Mẹo nhớ: 大 hình người đứng dang hai tay hai chân rộng hết cỡ. 2. Bộ 宀 — Mái nhà che chở Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. Mẹo nhớ: 宀 mái nhà chữ A úp xuống. 3. Bộ 土 — Đất đai / Thổ nhưỡng Chỉ mặt đất, vị trí địa lý, bờ thành, tường đất. Mẹo nhớ: 土 mầm cây vươn lên từ lòng đất mẹ. 4. Bộ 木 — Cây cối / Gỗ Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. Mẹo nhớ: 木 hình cây xanh có thân thẳng, cành lá tỏa ra và rễ cắm sâu. 5. Bộ 亻 — Con người (biến thể bên trái) Chỉ người, hành động của con người, đại từ nhân xưng. Mẹo nhớ: 亻 người đứng thẳng lưng bên trái chữ. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 停 (đình)",
+   "seed": {
+    "hanzi": "停",
+    "pinyin": "tíng",
+    "meaning": "dừng; ngừng; đỗ",
+    "hanviet": "đình",
+    "defEn": "stop, suspend, delay; suitable",
+    "radical": "亻",
+    "strokes": 11,
+    "level": 4
+   },
+   "items": [
+    {
+     "hanzi": "停止",
+     "pinyin": "tíngzhǐ",
+     "vietnamese": "dừng"
+    },
+    {
+     "hanzi": "停车",
+     "pinyin": "tíngchē",
+     "vietnamese": "dừng xe (dừng phương tiện)"
+    },
+    {
+     "hanzi": "停车场",
+     "pinyin": "tíngchēchǎng",
+     "vietnamese": "Bãi đỗ xe"
+    },
+    {
+     "hanzi": "停下",
+     "pinyin": "tíng xià",
+     "vietnamese": "dừng lại"
+    },
+    {
+     "hanzi": "停留",
+     "pinyin": "tíngliú",
+     "vietnamese": "ở lại tạm thời"
+    },
+    {
+     "hanzi": "不停",
+     "pinyin": "bù tíng",
+     "vietnamese": "không ngừng"
+    },
+    {
+     "hanzi": "停电",
+     "pinyin": "tíng diàn",
+     "vietnamese": "bị mất điện"
+    },
+    {
+     "hanzi": "停车位",
+     "pinyin": "tíng chē wèi",
+     "vietnamese": "chỗ đỗ xe"
+    },
+    {
+     "hanzi": "停顿",
+     "pinyin": "tíngdùn",
+     "vietnamese": "tạm dừng"
+    },
+    {
+     "hanzi": "停业",
+     "pinyin": "tíngyè",
+     "vietnamese": "ngừng kinh doanh (tạm thời hoặc vĩnh viễn)"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 体检 (tǐ jiǎn) — viết tắt của 體格檢查|体格检查 体 = thể \"nói chung\" + 检 = kiểm \"\" Âm Hán-Việt ghép: thể kiểm — gợi nhớ rất gần nghĩa thật. 2. 体温 (tǐ wēn) — nhiệt độ (cơ thể) 体 = thể \"nói chung\" + 温 = ôn \"nhiệt độ phòng\" Âm Hán-Việt ghép: thể ôn — gợi nhớ rất gần nghĩa thật. 3. 体重 (tǐ zhòng) — trọng lượng cơ thể 体 = thể \"nói chung\" + 重 = trọng \"lặp lại\" Âm Hán-Việt ghép: thể trọng — gợi nhớ rất gần nghĩa thật. 4. 填写 (tián xiě) — điền vào biểu mẫu 填 = điền \"lấp hoặc nhồi\" + 写 = tả \"Viết\" Âm Hán-Việt ghép: điền tả — gợi nhớ rất gần nghĩa thật. 5. 条件 (tiáo jiàn) — điều kiện 条 = điêu \"dải\" + 件 = kiện \"món\" Âm Hán-Việt ghép: điêu kiện — gợi nhớ rất gần nghĩa thật. 6. 听力 (tīng lì) — thính giác 听 = thính \"Nghe\" + 力 = lực \"sức mạnh\" Âm Hán-Việt ghép: thính lực — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 土 — Đất đai / Thổ nhưỡng 填 (lấp hoặc nhồi) · 场 (sân phơi) 2. Bộ 亻 — Con người (biến thể bên trái) 件 (món) · 停 (dừng) 3. Bộ 口 — Miệng / Khẩu 听 · 同 (giống) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 还是/或者: câu hỏi chọn 1 dùng 还是 (你喝茶还是咖啡?), câu trần thuật dùng 或者 (茶或者咖啡都行). 2. 比较/比: 比较 = tương đối (比较好), 比 = so sánh hơn (A比B大). \"我比较他高\" SAI — phải \"我比他高\" hoặc \"我比较高\". 3. 多/少 + 动词: \"多吃\" (ăn thêm) vs \"吃多\" (ăn nhiều) — vị trí thay đổi nghĩa. Người Việt hay đảo vì quen \"nhiều + động từ\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Lái xe & gửi xe (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "他们不喜欢开车。",
+     "pinyin": "Tāmen bù xǐhuan kāi chē",
+     "vietnamese": "Họ không thích lái xe."
+    },
+    {
+     "hanzi": "她不喜欢找停车位。",
+     "pinyin": "Tā bù xǐhuan zhǎo tíngchē wèi",
+     "vietnamese": "Chị ấy không thích tìm chỗ đậu xe."
+    },
+    {
+     "hanzi": "我不喜欢停车。",
+     "pinyin": "Wǒ bù xǐhuan tíng chē",
+     "vietnamese": "Tôi không thích đậu xe."
+    },
+    {
+     "hanzi": "你们不喜欢加油。",
+     "pinyin": "Nǐmen bù xǐhuan jiā yóu",
+     "vietnamese": "Các bạn không thích đổ xăng."
+    },
+    {
+     "hanzi": "我们没想到会堵车。",
+     "pinyin": "Wǒmen méi xiǎngdào huì dǔ chē",
+     "vietnamese": "Chúng tôi không ngờ sẽ kẹt xe."
+    },
+    {
+     "hanzi": "你经常开车。",
+     "pinyin": "Nǐ jīngcháng kāi chē",
+     "vietnamese": "Bạn thường lái xe."
+    },
+    {
+     "hanzi": "他们经常找停车位。",
+     "pinyin": "Tāmen jīngcháng zhǎo tíngchē wèi",
+     "vietnamese": "Họ thường tìm chỗ đậu xe."
+    },
+    {
+     "hanzi": "她经常停车。",
+     "pinyin": "Tā jīngcháng tíng chē",
+     "vietnamese": "Chị ấy thường đậu xe."
+    },
+    {
+     "hanzi": "我经常加油。",
+     "pinyin": "Wǒ jīngcháng jiā yóu",
+     "vietnamese": "Tôi thường đổ xăng."
+    },
+    {
+     "hanzi": "咱们一直担心会堵车。",
+     "pinyin": "Zánmen yìzhí dānxīn huì dǔ chē",
+     "vietnamese": "Chúng mình luôn lo sẽ kẹt xe."
+    },
+    {
+     "hanzi": "我们很少开车。",
+     "pinyin": "Wǒmen hěn shǎo kāi chē",
+     "vietnamese": "Chúng tôi ít khi lái xe."
+    },
+    {
+     "hanzi": "你很少找停车位。",
+     "pinyin": "Nǐ hěn shǎo zhǎo tíngchē wèi",
+     "vietnamese": "Bạn ít khi tìm chỗ đậu xe."
+    },
+    {
+     "hanzi": "他们很少停车。",
+     "pinyin": "Tāmen hěn shǎo tíng chē",
+     "vietnamese": "Họ ít khi đậu xe."
+    },
+    {
+     "hanzi": "她很少加油。",
+     "pinyin": "Tā hěn shǎo jiā yóu",
+     "vietnamese": "Chị ấy ít khi đổ xăng."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "她不喜欢练发音。",
+     "pinyin": "Tā bù xǐhuan liàn fāyīn",
+     "vietnamese": "Chị ấy không thích luyện phát âm."
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "我不喜欢背单词。",
+     "pinyin": "Wǒ bù xǐhuan bèi dāncí",
+     "vietnamese": "Tôi không thích học thuộc từ vựng."
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "你们不喜欢写汉字。",
+     "pinyin": "Nǐmen bù xǐhuan xiě hànzì",
+     "vietnamese": "Các bạn không thích viết chữ Hán."
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "咱们不喜欢说汉语。",
+     "pinyin": "Zánmen bù xǐhuan shuō hànyǔ",
+     "vietnamese": "Chúng mình không thích nói tiếng Trung."
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "我们不喜欢看中文书。",
+     "pinyin": "Wǒmen bù xǐhuan kàn Zhōngwén shū",
+     "vietnamese": "Chúng tôi không thích đọc sách tiếng Trung."
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "你不喜欢问老师问题。",
+     "pinyin": "Nǐ bù xǐhuan wèn lǎoshī wèntí",
+     "vietnamese": "Bạn không thích hỏi thầy cô."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"停车\" (tíng chē)",
+     "options": [
+      "Bãi đỗ xe",
+      "trọng lượng cơ thể",
+      "đồng thời",
+      "dừng xe (dừng phương tiện)"
+     ],
+     "answer": 3,
+     "explain": "\"停车\" = dừng xe (dừng phương tiện). Ví dụ: Chúng mình muốn đậu xe."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"停车场\" (tíng chē chǎng)",
+     "options": [
+      "Bãi đỗ xe",
+      "dừng",
+      "nhiệt độ (cơ thể)",
+      "đi qua"
+     ],
+     "answer": 0,
+     "explain": "\"停车场\" = Bãi đỗ xe. Ví dụ: Bãi đỗ xe"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"听力\" (tīng lì)",
+     "options": [
+      "đồng thời",
+      "nhiệt độ (cơ thể)",
+      "thính giác",
+      "dừng xe (dừng phương tiện)"
+     ],
+     "answer": 2,
+     "explain": "\"听力\" = thính giác. Ví dụ: Bạn muốn luyện nghe."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"体重\"",
+     "options": [
+      "tōng guò",
+      "tǐ jiǎn",
+      "tīng lì",
+      "tǐ zhòng"
+     ],
+     "answer": 3,
+     "explain": "\"体重\" đọc là tǐ zhòng = trọng lượng cơ thể."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"停止\"",
+     "options": [
+      "tíng zhǐ",
+      "tíng",
+      "tōng guò",
+      "tōng zhī"
+     ],
+     "answer": 0,
+     "explain": "\"停止\" đọc là tíng zhǐ = dừng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们不喜欢开车。\" nghĩa là gì?",
+     "options": [
+      "Họ không thích lái xe",
+      "Chị ấy không thích tìm chỗ đậu xe",
+      "Các bạn không thích đổ xăng",
+      "Chúng mình luôn lo sẽ kẹt xe"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Họ không thích lái xe."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你们不喜欢加油。\" nghĩa là gì?",
+     "options": [
+      "Tôi không thích đậu xe",
+      "Họ không thích lái xe",
+      "Tôi thường đổ xăng",
+      "Các bạn không thích đổ xăng"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Các bạn không thích đổ xăng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “咱们想＿＿。” (Chúng mình muốn đậu xe.)",
+     "answer": "停车",
+     "explain": "Câu đúng: 咱们想停车。 (Zánmen xiǎng tíng chē) — “停车” = dừng xe (dừng phương tiện)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我们想＿＿。” (Chúng tôi muốn khám tổng quát.)",
+     "answer": "体检",
+     "explain": "Câu đúng: 我们想体检。 (Wǒmen xiǎng tǐjiǎn) — “体检” = viết tắt của 體格檢查|体格检查."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你会量＿＿。” (Bạn sẽ đo nhiệt độ.)",
+     "answer": "体温",
+     "explain": "Câu đúng: 你会量体温。 (Nǐ huì liáng tǐwēn) — “体温” = nhiệt độ (cơ thể)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “通” (đi qua): “通” đọc là “＿＿”",
+     "answer": "tōng",
+     "explain": "通 đọc là tōng = đi qua."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"固定格式 — X就X（点儿）吧\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: 要是 + Điều kiện, 就 + Kết quả. Biến thể khẩu ngữ của 如果, thường gặp trong hội thoại.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"这\" (zhè) và \"者\" (zhě) chỉ khác thanh điệu. \"者\" nghĩa là gì?",
+     "options": [
+      "điều kiện",
+      "trọng lượng cơ thể",
+      "thông báo",
+      "(sau động từ hoặc tính từ) người mà..."
+     ],
+     "answer": 3,
+     "explain": "\"这\" = Đây · \"者\" = (sau động từ hoặc tính từ) người mà... — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"书\" (shū) và \"束\" (shù) chỉ khác thanh điệu. \"束\" nghĩa là gì?",
+     "options": [
+      "họ [Shu4]",
+      "thính giác",
+      "dừng xe (dừng phương tiện)",
+      "thông báo"
+     ],
+     "answer": 0,
+     "explain": "\"书\" = Sách vở · \"束\" = họ [Shu4] — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 我认为这个消息应该＿＿大家。",
+     "options": [
+      "听众",
+      "通知",
+      "填写",
+      "停止"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 我认为这个消息应该通知大家。 (wǒ rèn wéi zhè ge xiāo xī yīng gāi tōng zhī dà jiā 。) — Tôi thấy tin đó nên báo cho mọi người biết. · \"通知\" = thông báo."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: ＿＿大声说话。",
+     "options": [
+      "填写",
+      "条件",
+      "通知",
+      "停止"
+     ],
+     "answer": 3,
+     "explain": "Câu đúng: 停止大声说话。 (tíng zhǐ dà shēng shuō huà 。) — Cấm nói lớn tiếng. · \"停止\" = dừng."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 提出 / 请求了。 / 你们已经",
+     "answer": "你们已经提出请求了。",
+     "explain": "Câu đúng: 你们已经提出请求了。 (Nǐmen yǐjīng tíchū qǐngqiú le) — Các bạn đã đưa ra yêu cầu rồi."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (固定格式 — X就X（点儿）吧). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Tổng hợp HSK 2 — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 固定格式 — X就X（点儿）吧.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 1 bộ thủ; nắm: Ôn 750 từ & ~35 cấu trúc"
+ ],
+ "summary": "Ngày 173: Tổng hợp HSK 2 — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (体检 体温 体重 填写 条件) — ngày mai: Tổng hợp HSK 2 — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   4
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

@@ -1,0 +1,2418 @@
+{
+  "name": "Mandarin Bloom — Web VFX & Decoration Asset Kit",
+  "version": "1.0.0",
+  "exportedAt": "2026-12-22T01:40:31+00:00",
+  "brand": "Mandarin Bloom / Yêu Tiếng Trung",
+  "format": "PNG RGBA + animated WebP + animated SVG + CSS/JS + SVG icons",
+  "transparentCutouts": true,
+  "noExternalDependencies": true,
+  "entrypoints": {
+    "demo": "demo.html",
+    "css": "css/bloom-vfx.css",
+    "js": "js/bloom-vfx.js",
+    "readme": "README.md",
+    "manifest": "manifest.json",
+    "contactSheet": "preview/contact-sheet.jpg"
+  },
+  "counts": {
+    "txt": 1,
+    "md": 1,
+    "anim": 5,
+    "backgrounds": 9,
+    "config": 15,
+    "css": 1,
+    "html": 1,
+    "docs": 2,
+    "js": 1,
+    "png": 41,
+    "preview": 1,
+    "svg": 103,
+    "vfx": 8
+  },
+  "totalFiles": 189,
+  "motion": {
+    "animatedWebp": [
+      "girl-bob.webp",
+      "mascot-cheer.webp",
+      "mascot-heart.webp",
+      "mascot-idle.webp",
+      "mascot-pose-sequence.webp"
+    ],
+    "animatedSvg": [
+      "cloud-drift.svg",
+      "confetti-pop.svg",
+      "heart-float.svg",
+      "lantern-sway.svg",
+      "leaf-swirl.svg",
+      "petal-drift.svg",
+      "sparkle-burst.svg",
+      "star-twinkle.svg"
+    ],
+    "cssUtilities": [
+      "mb-float",
+      "mb-bob",
+      "mb-sway",
+      "mb-sparkle",
+      "mb-twinkle",
+      "mb-pop",
+      "mb-pulse",
+      "mb-heartbeat",
+      "mb-breathe",
+      "mb-spin-slow",
+      "mb-shake",
+      "mb-correct-pop",
+      "mb-level-up",
+      "mb-rise"
+    ],
+    "jsApi": [
+      "burst",
+      "ambient",
+      "popText",
+      "feedback",
+      "attachBurstOnClick",
+      "prefersReducedMotion"
+    ]
+  },
+  "assets": [
+    {
+      "id": "LICENSE",
+      "path": "LICENSE.txt",
+      "category": "txt",
+      "type": "txt",
+      "bytes": 906,
+      "tags": [
+        "txt"
+      ]
+    },
+    {
+      "id": "README",
+      "path": "README.md",
+      "category": "md",
+      "type": "md",
+      "bytes": 8108,
+      "tags": [
+        "md"
+      ]
+    },
+    {
+      "id": "anim__girl-bob",
+      "path": "anim/girl-bob.webp",
+      "category": "anim",
+      "type": "webp",
+      "bytes": 518470,
+      "width": 343,
+      "height": 416,
+      "animated": true,
+      "frames": 12,
+      "motion": "Cô Mai gật nhẹ khi học bài, lặp vô hạn (14 frame)",
+      "tags": [
+        "animated",
+        "webp",
+        "mascot",
+        "loop"
+      ]
+    },
+    {
+      "id": "anim__mascot-cheer",
+      "path": "anim/mascot-cheer.webp",
+      "category": "anim",
+      "type": "webp",
+      "bytes": 230480,
+      "width": 224,
+      "height": 248,
+      "animated": true,
+      "frames": 16,
+      "motion": "Mầm Mây nhảy reo, lặp vô hạn (16 frame)",
+      "tags": [
+        "animated",
+        "webp",
+        "mascot",
+        "loop"
+      ]
+    },
+    {
+      "id": "anim__mascot-heart",
+      "path": "anim/mascot-heart.webp",
+      "category": "anim",
+      "type": "webp",
+      "bytes": 163854,
+      "width": 184,
+      "height": 266,
+      "animated": true,
+      "frames": 16,
+      "motion": "Mầm Mây ôm tim lắc lư, lặp vô hạn (16 frame)",
+      "tags": [
+        "animated",
+        "webp",
+        "mascot",
+        "loop"
+      ]
+    },
+    {
+      "id": "anim__mascot-idle",
+      "path": "anim/mascot-idle.webp",
+      "category": "anim",
+      "type": "webp",
+      "bytes": 221140,
+      "width": 216,
+      "height": 260,
+      "animated": true,
+      "frames": 16,
+      "motion": "Mầm Mây đung đưa nhẹ, lặp vô hạn (16 frame)",
+      "tags": [
+        "animated",
+        "webp",
+        "mascot",
+        "loop"
+      ]
+    },
+    {
+      "id": "anim__mascot-pose-sequence",
+      "path": "anim/mascot-pose-sequence.webp",
+      "category": "anim",
+      "type": "webp",
+      "bytes": 49722,
+      "width": 126,
+      "height": 148,
+      "animated": true,
+      "frames": 5,
+      "motion": "Chuỗi 5 pose Mầm Mây, lặp vô hạn",
+      "tags": [
+        "animated",
+        "webp",
+        "mascot",
+        "loop"
+      ]
+    },
+    {
+      "id": "backgrounds__scene-1",
+      "path": "backgrounds/scene-1.png",
+      "category": "backgrounds",
+      "type": "png",
+      "bytes": 38687,
+      "width": 154,
+      "height": 128,
+      "animated": false,
+      "transparent": false,
+      "tags": [
+        "background",
+        "scene",
+        "cover"
+      ]
+    },
+    {
+      "id": "backgrounds__scene-2",
+      "path": "backgrounds/scene-2.png",
+      "category": "backgrounds",
+      "type": "png",
+      "bytes": 42231,
+      "width": 155,
+      "height": 128,
+      "animated": false,
+      "transparent": false,
+      "tags": [
+        "background",
+        "scene",
+        "cover"
+      ]
+    },
+    {
+      "id": "backgrounds__scene-3",
+      "path": "backgrounds/scene-3.png",
+      "category": "backgrounds",
+      "type": "png",
+      "bytes": 39034,
+      "width": 156,
+      "height": 128,
+      "animated": false,
+      "transparent": false,
+      "tags": [
+        "background",
+        "scene",
+        "cover"
+      ]
+    },
+    {
+      "id": "backgrounds__scene-4",
+      "path": "backgrounds/scene-4.png",
+      "category": "backgrounds",
+      "type": "png",
+      "bytes": 40258,
+      "width": 150,
+      "height": 128,
+      "animated": false,
+      "transparent": false,
+      "tags": [
+        "background",
+        "scene",
+        "cover"
+      ]
+    },
+    {
+      "id": "backgrounds__scene-5",
+      "path": "backgrounds/scene-5.png",
+      "category": "backgrounds",
+      "type": "png",
+      "bytes": 41371,
+      "width": 158,
+      "height": 128,
+      "animated": false,
+      "transparent": false,
+      "tags": [
+        "background",
+        "scene",
+        "cover"
+      ]
+    },
+    {
+      "id": "backgrounds__season-1",
+      "path": "backgrounds/season-1.png",
+      "category": "backgrounds",
+      "type": "png",
+      "bytes": 19180,
+      "width": 94,
+      "height": 92,
+      "animated": false,
+      "transparent": false,
+      "tags": [
+        "background",
+        "scene",
+        "cover"
+      ]
+    },
+    {
+      "id": "backgrounds__season-2",
+      "path": "backgrounds/season-2.png",
+      "category": "backgrounds",
+      "type": "png",
+      "bytes": 18341,
+      "width": 94,
+      "height": 92,
+      "animated": false,
+      "transparent": false,
+      "tags": [
+        "background",
+        "scene",
+        "cover"
+      ]
+    },
+    {
+      "id": "backgrounds__season-3",
+      "path": "backgrounds/season-3.png",
+      "category": "backgrounds",
+      "type": "png",
+      "bytes": 19101,
+      "width": 94,
+      "height": 92,
+      "animated": false,
+      "transparent": false,
+      "tags": [
+        "background",
+        "scene",
+        "cover"
+      ]
+    },
+    {
+      "id": "backgrounds__season-4",
+      "path": "backgrounds/season-4.png",
+      "category": "backgrounds",
+      "type": "png",
+      "bytes": 18839,
+      "width": 94,
+      "height": 92,
+      "animated": false,
+      "transparent": false,
+      "tags": [
+        "background",
+        "scene",
+        "cover"
+      ]
+    },
+    {
+      "id": "config__design-tokens",
+      "path": "config/design-tokens.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 603,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__back-to-school",
+      "path": "config/festival-themes/back-to-school.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 479,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__christmas",
+      "path": "config/festival-themes/christmas.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 445,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__double-ninth",
+      "path": "config/festival-themes/double-ninth.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 476,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__dragon-boat",
+      "path": "config/festival-themes/dragon-boat.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 465,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__halloween",
+      "path": "config/festival-themes/halloween.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 450,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__lantern-festival",
+      "path": "config/festival-themes/lantern-festival.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 485,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__lunar-new-year",
+      "path": "config/festival-themes/lunar-new-year.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 473,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__mid-autumn",
+      "path": "config/festival-themes/mid-autumn.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 455,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__mid-year-review",
+      "path": "config/festival-themes/mid-year-review.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 477,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__qingming",
+      "path": "config/festival-themes/qingming.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 458,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__qixi",
+      "path": "config/festival-themes/qixi.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 433,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__spring-season",
+      "path": "config/festival-themes/spring-season.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 479,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__summer-vacation",
+      "path": "config/festival-themes/summer-vacation.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 475,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "config__festival-themes__winter-solstice",
+      "path": "config/festival-themes/winter-solstice.json",
+      "category": "config",
+      "type": "json",
+      "bytes": 477,
+      "tags": [
+        "tokens",
+        "theme",
+        "config"
+      ]
+    },
+    {
+      "id": "css__bloom-vfx",
+      "path": "css/bloom-vfx.css",
+      "category": "css",
+      "type": "css",
+      "bytes": 9640,
+      "tags": [
+        "css",
+        "keyframes",
+        "vfx"
+      ],
+      "description": "Keyframe utilities, particle/ambient styles, reduced-motion support"
+    },
+    {
+      "id": "demo",
+      "path": "demo.html",
+      "category": "html",
+      "type": "html",
+      "bytes": 17692,
+      "tags": [
+        "html"
+      ],
+      "description": "Self-contained demo page (open in browser to preview all assets/VFX)"
+    },
+    {
+      "id": "docs__ecosystem-readme",
+      "path": "docs/ecosystem-readme.md",
+      "category": "docs",
+      "type": "md",
+      "bytes": 1090,
+      "tags": [
+        "docs"
+      ]
+    },
+    {
+      "id": "docs__provenance",
+      "path": "docs/provenance.md",
+      "category": "docs",
+      "type": "md",
+      "bytes": 1865,
+      "tags": [
+        "docs"
+      ]
+    },
+    {
+      "id": "js__bloom-vfx",
+      "path": "js/bloom-vfx.js",
+      "category": "js",
+      "type": "js",
+      "bytes": 8130,
+      "tags": [
+        "js",
+        "api",
+        "particles"
+      ],
+      "description": "ES module: burst(), ambient(), popText(), feedback(), attachBurstOnClick()"
+    },
+    {
+      "id": "png__badges__badge_crown",
+      "path": "png/badges/badge_crown.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 3582,
+      "width": 47,
+      "height": 31,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__badge_gift",
+      "path": "png/badges/badge_gift.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 4528,
+      "width": 47,
+      "height": 38,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__badge_lantern",
+      "path": "png/badges/badge_lantern.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 5751,
+      "width": 41,
+      "height": 71,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__badge_pagoda",
+      "path": "png/badges/badge_pagoda.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 5945,
+      "width": 38,
+      "height": 71,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__badge_scroll",
+      "path": "png/badges/badge_scroll.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 5599,
+      "width": 62,
+      "height": 71,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__badge_shield_blue",
+      "path": "png/badges/badge_shield_blue.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 6572,
+      "width": 43,
+      "height": 61,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__badge_shield_star",
+      "path": "png/badges/badge_shield_star.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 6486,
+      "width": 41,
+      "height": 61,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__badge_star_medal",
+      "path": "png/badges/badge_star_medal.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 7622,
+      "width": 53,
+      "height": 69,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__badge_star_ribbon",
+      "path": "png/badges/badge_star_ribbon.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 6593,
+      "width": 47,
+      "height": 61,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__badge_trophy",
+      "path": "png/badges/badge_trophy.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 3120,
+      "width": 47,
+      "height": 27,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__reward_crown",
+      "path": "png/badges/reward_crown.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 5394,
+      "width": 47,
+      "height": 50,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__reward_day_1095",
+      "path": "png/badges/reward_day_1095.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 7684,
+      "width": 56,
+      "height": 58,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__reward_day_365",
+      "path": "png/badges/reward_day_365.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 5979,
+      "width": 38,
+      "height": 58,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__reward_day_730",
+      "path": "png/badges/reward_day_730.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 6404,
+      "width": 41,
+      "height": 58,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__reward_star",
+      "path": "png/badges/reward_star.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 7153,
+      "width": 49,
+      "height": 58,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__badges__reward_trophy",
+      "path": "png/badges/reward_trophy.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 6104,
+      "width": 54,
+      "height": 53,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__characters__character_group",
+      "path": "png/characters/character_group.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 89383,
+      "width": 183,
+      "height": 279,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__characters__character_head_1",
+      "path": "png/characters/character_head_1.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 28775,
+      "width": 98,
+      "height": 122,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__characters__character_head_3",
+      "path": "png/characters/character_head_3.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 26016,
+      "width": 117,
+      "height": 125,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__characters__girl_studying",
+      "path": "png/characters/girl_studying.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 199618,
+      "width": 307,
+      "height": 380,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__decor__decor_flower_single",
+      "path": "png/decor/decor_flower_single.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 2566,
+      "width": 30,
+      "height": 42,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__decor__decor_flower_sprig",
+      "path": "png/decor/decor_flower_sprig.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 7133,
+      "width": 47,
+      "height": 66,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_01_reading",
+      "path": "png/mascot/mascot_01_reading.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 18077,
+      "width": 84,
+      "height": 106,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_02_smile",
+      "path": "png/mascot/mascot_02_smile.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 17967,
+      "width": 85,
+      "height": 108,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_03_happy",
+      "path": "png/mascot/mascot_03_happy.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 18149,
+      "width": 88,
+      "height": 100,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_04_sparkle",
+      "path": "png/mascot/mascot_04_sparkle.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 18296,
+      "width": 83,
+      "height": 97,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_05_heart",
+      "path": "png/mascot/mascot_05_heart.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 13396,
+      "width": 68,
+      "height": 109,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_06_wave",
+      "path": "png/mascot/mascot_06_wave.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 16490,
+      "width": 86,
+      "height": 86,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_07_love",
+      "path": "png/mascot/mascot_07_love.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 17111,
+      "width": 85,
+      "height": 92,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_08_wink",
+      "path": "png/mascot/mascot_08_wink.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 10113,
+      "width": 65,
+      "height": 75,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_09_cheer",
+      "path": "png/mascot/mascot_09_cheer.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 16992,
+      "width": 78,
+      "height": 99,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_pose_01",
+      "path": "png/mascot/mascot_pose_01.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 13327,
+      "width": 67,
+      "height": 86,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_pose_02",
+      "path": "png/mascot/mascot_pose_02.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 13014,
+      "width": 72,
+      "height": 84,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_pose_03",
+      "path": "png/mascot/mascot_pose_03.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 13286,
+      "width": 72,
+      "height": 87,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_pose_04",
+      "path": "png/mascot/mascot_pose_04.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 13666,
+      "width": 72,
+      "height": 82,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_pose_05",
+      "path": "png/mascot/mascot_pose_05.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 14173,
+      "width": 73,
+      "height": 89,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_sticker_01",
+      "path": "png/mascot/mascot_sticker_01.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 15670,
+      "width": 80,
+      "height": 86,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_sticker_02",
+      "path": "png/mascot/mascot_sticker_02.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 13898,
+      "width": 74,
+      "height": 87,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_sticker_03",
+      "path": "png/mascot/mascot_sticker_03.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 15426,
+      "width": 84,
+      "height": 95,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_sticker_04",
+      "path": "png/mascot/mascot_sticker_04.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 19876,
+      "width": 87,
+      "height": 104,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "png__mascot__mascot_sticker_speech_bubble",
+      "path": "png/mascot/mascot_sticker_speech_bubble.png",
+      "category": "png",
+      "type": "png",
+      "bytes": 13295,
+      "width": 87,
+      "height": 78,
+      "animated": false,
+      "transparent": true,
+      "tags": [
+        "png"
+      ]
+    },
+    {
+      "id": "preview__contact-sheet",
+      "path": "preview/contact-sheet.jpg",
+      "category": "preview",
+      "type": "jpg",
+      "bytes": 347256,
+      "width": 1108,
+      "height": 1360,
+      "animated": false,
+      "tags": [
+        "preview"
+      ],
+      "description": "Contact sheet of all transparent PNG cutouts on checkerboard"
+    },
+    {
+      "id": "svg__decorations__cherry-blossom",
+      "path": "svg/decorations/cherry-blossom.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__decorations__cloud",
+      "path": "svg/decorations/cloud.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__decorations__confetti",
+      "path": "svg/decorations/confetti.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__decorations__corner-floral",
+      "path": "svg/decorations/corner-floral.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__decorations__divider-flower",
+      "path": "svg/decorations/divider-flower.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__decorations__heart",
+      "path": "svg/decorations/heart.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__decorations__lantern",
+      "path": "svg/decorations/lantern.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__decorations__leaf-sprig",
+      "path": "svg/decorations/leaf-sprig.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__decorations__moon",
+      "path": "svg/decorations/moon.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__decorations__ribbon",
+      "path": "svg/decorations/ribbon.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__decorations__sparkle",
+      "path": "svg/decorations/sparkle.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__decorations__speech-bubble",
+      "path": "svg/decorations/speech-bubble.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 259,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__badge",
+      "path": "svg/icons/gamification/badge.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__certificate",
+      "path": "svg/icons/gamification/certificate.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 503,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__coin",
+      "path": "svg/icons/gamification/coin.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__crown",
+      "path": "svg/icons/gamification/crown.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__fire",
+      "path": "svg/icons/gamification/fire.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__gift",
+      "path": "svg/icons/gamification/gift.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__heart",
+      "path": "svg/icons/gamification/heart.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__level",
+      "path": "svg/icons/gamification/level.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__medal",
+      "path": "svg/icons/gamification/medal.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__star",
+      "path": "svg/icons/gamification/star.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__streak",
+      "path": "svg/icons/gamification/streak.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__gamification__trophy",
+      "path": "svg/icons/gamification/trophy.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__book-open",
+      "path": "svg/icons/learning/book-open.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 501,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__book",
+      "path": "svg/icons/learning/book.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__bookmark",
+      "path": "svg/icons/learning/bookmark.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 500,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__brush",
+      "path": "svg/icons/learning/brush.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__calendar-check",
+      "path": "svg/icons/learning/calendar-check.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 506,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__camera",
+      "path": "svg/icons/learning/camera.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__character",
+      "path": "svg/icons/learning/character.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 501,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__chart",
+      "path": "svg/icons/learning/chart.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__check-circle",
+      "path": "svg/icons/learning/check-circle.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 504,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__clock",
+      "path": "svg/icons/learning/clock.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__cloud",
+      "path": "svg/icons/learning/cloud.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__correct",
+      "path": "svg/icons/learning/correct.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 499,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__flag",
+      "path": "svg/icons/learning/flag.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__flashcard",
+      "path": "svg/icons/learning/flashcard.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 501,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__flower",
+      "path": "svg/icons/learning/flower.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__globe",
+      "path": "svg/icons/learning/globe.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__graduation",
+      "path": "svg/icons/learning/graduation.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 502,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__grammar",
+      "path": "svg/icons/learning/grammar.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 499,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__headphones",
+      "path": "svg/icons/learning/headphones.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 502,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__hint",
+      "path": "svg/icons/learning/hint.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__homework",
+      "path": "svg/icons/learning/homework.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 500,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__incorrect",
+      "path": "svg/icons/learning/incorrect.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 501,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__language",
+      "path": "svg/icons/learning/language.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 500,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__lantern",
+      "path": "svg/icons/learning/lantern.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 499,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__leaf",
+      "path": "svg/icons/learning/leaf.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__lightbulb",
+      "path": "svg/icons/learning/lightbulb.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 501,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__listening",
+      "path": "svg/icons/learning/listening.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 501,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__lock",
+      "path": "svg/icons/learning/lock.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__mail",
+      "path": "svg/icons/learning/mail.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__message",
+      "path": "svg/icons/learning/message.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 499,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__microphone",
+      "path": "svg/icons/learning/microphone.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 502,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__moon",
+      "path": "svg/icons/learning/moon.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__pinyin",
+      "path": "svg/icons/learning/pinyin.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__reading",
+      "path": "svg/icons/learning/reading.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 499,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__rocket",
+      "path": "svg/icons/learning/rocket.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__send",
+      "path": "svg/icons/learning/send.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__sound-off",
+      "path": "svg/icons/learning/sound-off.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 501,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__sound-on",
+      "path": "svg/icons/learning/sound-on.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 500,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__sparkle",
+      "path": "svg/icons/learning/sparkle.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 499,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__speaking",
+      "path": "svg/icons/learning/speaking.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 500,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__sun",
+      "path": "svg/icons/learning/sun.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 495,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__target",
+      "path": "svg/icons/learning/target.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__translate",
+      "path": "svg/icons/learning/translate.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 501,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__unlock",
+      "path": "svg/icons/learning/unlock.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__user",
+      "path": "svg/icons/learning/user.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__users",
+      "path": "svg/icons/learning/users.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__vocabulary",
+      "path": "svg/icons/learning/vocabulary.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 502,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__volume",
+      "path": "svg/icons/learning/volume.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__learning__writing",
+      "path": "svg/icons/learning/writing.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 499,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__navigation__back",
+      "path": "svg/icons/navigation/back.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__navigation__bell",
+      "path": "svg/icons/navigation/bell.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__navigation__calendar",
+      "path": "svg/icons/navigation/calendar.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 500,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__navigation__home",
+      "path": "svg/icons/navigation/home.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__navigation__learn",
+      "path": "svg/icons/navigation/learn.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__navigation__logout",
+      "path": "svg/icons/navigation/logout.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__navigation__menu",
+      "path": "svg/icons/navigation/menu.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__navigation__next",
+      "path": "svg/icons/navigation/next.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__navigation__profile",
+      "path": "svg/icons/navigation/profile.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 499,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__navigation__settings",
+      "path": "svg/icons/navigation/settings.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 500,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__navigation__shop",
+      "path": "svg/icons/navigation/shop.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__arrow-right",
+      "path": "svg/icons/system/arrow-right.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 503,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__check",
+      "path": "svg/icons/system/check.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__chevron-down",
+      "path": "svg/icons/system/chevron-down.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 504,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__close",
+      "path": "svg/icons/system/close.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__dots",
+      "path": "svg/icons/system/dots.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__download",
+      "path": "svg/icons/system/download.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 500,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__filter",
+      "path": "svg/icons/system/filter.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__help",
+      "path": "svg/icons/system/help.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__info",
+      "path": "svg/icons/system/info.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__minus",
+      "path": "svg/icons/system/minus.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__more",
+      "path": "svg/icons/system/more.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__pause",
+      "path": "svg/icons/system/pause.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 497,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__play",
+      "path": "svg/icons/system/play.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__plus",
+      "path": "svg/icons/system/plus.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 496,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__question",
+      "path": "svg/icons/system/question.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 500,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__refresh",
+      "path": "svg/icons/system/refresh.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 499,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__search",
+      "path": "svg/icons/system/search.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__upload",
+      "path": "svg/icons/system/upload.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 498,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "svg__icons__system__warning",
+      "path": "svg/icons/system/warning.svg",
+      "category": "svg",
+      "type": "svg",
+      "bytes": 499,
+      "transparent": true,
+      "tags": [
+        "svg"
+      ]
+    },
+    {
+      "id": "vfx__cloud-drift",
+      "path": "vfx/cloud-drift.svg",
+      "category": "vfx",
+      "type": "svg",
+      "bytes": 1411,
+      "transparent": true,
+      "animated": true,
+      "motion": "Mây trôi ngang, loop bằng SMIL",
+      "tags": [
+        "vfx",
+        "svg",
+        "animated",
+        "loop"
+      ]
+    },
+    {
+      "id": "vfx__confetti-pop",
+      "path": "vfx/confetti-pop.svg",
+      "category": "vfx",
+      "type": "svg",
+      "bytes": 6674,
+      "transparent": true,
+      "animated": true,
+      "motion": "Confetti bung tỏa liên tục, loop bằng SMIL",
+      "tags": [
+        "vfx",
+        "svg",
+        "animated",
+        "loop"
+      ]
+    },
+    {
+      "id": "vfx__heart-float",
+      "path": "vfx/heart-float.svg",
+      "category": "vfx",
+      "type": "svg",
+      "bytes": 2421,
+      "transparent": true,
+      "animated": true,
+      "motion": "Tim bay lên và mờ dần, loop bằng SMIL",
+      "tags": [
+        "vfx",
+        "svg",
+        "animated",
+        "loop"
+      ]
+    },
+    {
+      "id": "vfx__lantern-sway",
+      "path": "vfx/lantern-sway.svg",
+      "category": "vfx",
+      "type": "svg",
+      "bytes": 2185,
+      "transparent": true,
+      "animated": true,
+      "motion": "Đèn lồng đung đưa + quầng sáng, loop bằng SMIL",
+      "tags": [
+        "vfx",
+        "svg",
+        "animated",
+        "loop"
+      ]
+    },
+    {
+      "id": "vfx__leaf-swirl",
+      "path": "vfx/leaf-swirl.svg",
+      "category": "vfx",
+      "type": "svg",
+      "bytes": 1876,
+      "transparent": true,
+      "animated": true,
+      "motion": "Lá xanh xoay quanh tâm, loop bằng SMIL",
+      "tags": [
+        "vfx",
+        "svg",
+        "animated",
+        "loop"
+      ]
+    },
+    {
+      "id": "vfx__petal-drift",
+      "path": "vfx/petal-drift.svg",
+      "category": "vfx",
+      "type": "svg",
+      "bytes": 2191,
+      "transparent": true,
+      "animated": true,
+      "motion": "Cánh hoa rơi lượn, loop bằng SMIL",
+      "tags": [
+        "vfx",
+        "svg",
+        "animated",
+        "loop"
+      ]
+    },
+    {
+      "id": "vfx__sparkle-burst",
+      "path": "vfx/sparkle-burst.svg",
+      "category": "vfx",
+      "type": "svg",
+      "bytes": 2669,
+      "transparent": true,
+      "animated": true,
+      "motion": "Sparkle nở/tắt lấp lánh, loop bằng SMIL",
+      "tags": [
+        "vfx",
+        "svg",
+        "animated",
+        "loop"
+      ]
+    },
+    {
+      "id": "vfx__star-twinkle",
+      "path": "vfx/star-twinkle.svg",
+      "category": "vfx",
+      "type": "svg",
+      "bytes": 3203,
+      "transparent": true,
+      "animated": true,
+      "motion": "Sao lấp lánh đổi kích thước, loop bằng SMIL",
+      "tags": [
+        "vfx",
+        "svg",
+        "animated",
+        "loop"
+      ]
+    }
+  ]
+}

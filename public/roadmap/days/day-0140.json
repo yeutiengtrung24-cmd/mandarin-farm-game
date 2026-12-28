@@ -1,0 +1,894 @@
+{
+ "meta": {
+  "day_id": 140,
+  "day_code": "0140",
+  "theme": "Tổng ôn tuần 19: Sở thích & thể thao",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Sở thích & thể thao",
+  "week_global": 19,
+  "level": "HSK 3.0 · Band 4",
+  "day_type": "review",
+  "phase": 2,
+  "month": 5,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0140_1",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “精彩”",
+     "hanzi": "精彩",
+     "pinyin": "jīng cǎi",
+     "speech": "精彩",
+     "options": [
+      "Đặc sắc",
+      "sông",
+      "trả hóa đơn",
+      "gọi"
+     ],
+     "answer": "Đặc sắc",
+     "hint": "精彩 — jīng cǎi — Đặc sắc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “交”",
+     "hanzi": "交",
+     "pinyin": "jiāo",
+     "speech": "交",
+     "options": [
+      "giao nộp",
+      "sông",
+      "Giải thích",
+      "người hướng dẫn"
+     ],
+     "answer": "giao nộp",
+     "hint": "交 — jiāo — giao nộp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “减”",
+     "hanzi": "减",
+     "pinyin": "jiǎn",
+     "speech": "减",
+     "options": [
+      "hạ",
+      "sẽ",
+      "Giải thích",
+      "người hướng dẫn"
+     ],
+     "answer": "hạ",
+     "hint": "减 — jiǎn — hạ"
+    }
+   ]
+  },
+  {
+   "id": "e_0140_2",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "获取",
+     "pinyin": "huò qǔ",
+     "speech": "获取",
+     "options": [
+      "giành được",
+      "trở nên mát hơn",
+      "giáo dục",
+      "lẫn nhau"
+     ],
+     "answer": "giành được",
+     "hint": "获取 — huò qǔ — giành được"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "互联网",
+     "pinyin": "Hù lián wǎng",
+     "speech": "互联网",
+     "options": [
+      "Internet",
+      "trở nên mát hơn",
+      "giáo dục",
+      "Y tá"
+     ],
+     "answer": "Internet",
+     "hint": "互联网 — Hù lián wǎng — Internet"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "好处",
+     "pinyin": "hǎo chǔ",
+     "speech": "好处",
+     "options": [
+      "dễ hòa hợp",
+      "trở nên mát hơn",
+      "giáo dục",
+      "Y tá"
+     ],
+     "answer": "dễ hòa hợp",
+     "hint": "好处 — hǎo chǔ — dễ hòa hợp"
+    }
+   ]
+  },
+  {
+   "id": "e_0140_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “警察”",
+     "hanzi": "警察",
+     "pinyin": "jǐng chá",
+     "speech": "警察",
+     "options": [
+      "cảnh sát",
+      "Y tá",
+      "hàng hóa",
+      "sống"
+     ],
+     "answer": "cảnh sát",
+     "hint": "警察 — jǐng chá — cảnh sát"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “回信”",
+     "hanzi": "回信",
+     "pinyin": "huí xìn",
+     "speech": "回信",
+     "options": [
+      "trả lời",
+      "tập thể dục",
+      "Kinh kịch",
+      "chủ động"
+     ],
+     "answer": "trả lời",
+     "hint": "回信 — huí xìn — trả lời"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “健身”",
+     "hanzi": "健身",
+     "pinyin": "jiàn shēn",
+     "speech": "健身",
+     "options": [
+      "tập thể dục",
+      "thành viên",
+      "Kinh kịch",
+      "giành được"
+     ],
+     "answer": "tập thể dục",
+     "hint": "健身 — jiàn shēn — tập thể dục"
+    }
+   ]
+  },
+  {
+   "id": "e_0140_4",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Cuộc họp sẽ thảo luận các vấn đề mang tính toàn cầu.”",
+     "hanzi": "会议____讨论全球性问题。",
+     "pinyin": "Huìyì jiāng tǎolùn quánqiúxìng wèntí.",
+     "speech": "会议将讨论全球性问题。",
+     "options": [
+      "将",
+      "盒子",
+      "坏处",
+      "活"
+     ],
+     "answer": "将",
+     "hint": "Đáp án: 将 = sẽ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Hình thức thanh toán này không chỉ nhanh mà còn rất an toàn.”",
+     "hanzi": "这种支付方式不____快，而且很安全。",
+     "pinyin": "Zhè zhǒng zhīfù fāngshì bùjǐn kuài, érqiě hěn ānquán.",
+     "speech": "这种支付方式不仅快，而且很安全。",
+     "options": [
+      "仅",
+      "盒子",
+      "坏处",
+      "活"
+     ],
+     "answer": "仅",
+     "hint": "Đáp án: 仅 = hầu như"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn hỏi thưởng.”",
+     "hanzi": "我想问____金。",
+     "pinyin": "Wǒ xiǎng wèn jiǎngjīn",
+     "speech": "我想问奖金。",
+     "options": [
+      "奖",
+      "盒子",
+      "坏处",
+      "活"
+     ],
+     "answer": "奖",
+     "hint": "Đáp án: 奖 = giải thưởng"
+    }
+   ]
+  },
+  {
+   "id": "e_0140_5",
+   "type": "shadowing",
+   "feature_id": 25,
+   "prompt": "Nhại theo audio, bắt chước ngữ điệu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “竞争”",
+     "hanzi": "竞争",
+     "pinyin": "jìng zhēng",
+     "speech": "竞争",
+     "options": [
+      "cạnh tranh",
+      "tổ chức",
+      "thêm dầu",
+      "giảm giá"
+     ],
+     "answer": "cạnh tranh",
+     "hint": "竞争 — jìng zhēng — cạnh tranh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “假”",
+     "hanzi": "假",
+     "pinyin": "gēi",
+     "speech": "假",
+     "options": [
+      "giả",
+      "tổ chức",
+      "thêm dầu",
+      "hạ xuống"
+     ],
+     "answer": "giả",
+     "hint": "假 — gēi — giả"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “好处”",
+     "hanzi": "好处",
+     "pinyin": "hǎo chǔ",
+     "speech": "好处",
+     "options": [
+      "dễ hòa hợp",
+      "tổ chức",
+      "Trạm xăng dầu",
+      "hạ xuống"
+     ],
+     "answer": "dễ hòa hợp",
+     "hint": "好处 — hǎo chǔ — dễ hòa hợp"
+    }
+   ]
+  },
+  {
+   "id": "e_0140_6",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "交",
+     "pinyin": "jiāo",
+     "speech": "交",
+     "options": [
+      "giao nộp",
+      "giáo viên",
+      "Rốt cuộc",
+      "tích lũy"
+     ],
+     "answer": "giao nộp",
+     "hint": "交 — jiāo — giao nộp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "后悔",
+     "pinyin": "hòu huǐ",
+     "speech": "后悔",
+     "options": [
+      "Hối hận",
+      "giáo viên",
+      "Rốt cuộc",
+      "cơ bản"
+     ],
+     "answer": "Hối hận",
+     "hint": "后悔 — hòu huǐ — Hối hận"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "减",
+     "pinyin": "jiǎn",
+     "speech": "减",
+     "options": [
+      "hạ",
+      "giáo viên",
+      "Rốt cuộc",
+      "tích lũy"
+     ],
+     "answer": "hạ",
+     "hint": "减 — jiǎn — hạ"
+    }
+   ]
+  },
+  {
+   "id": "e_0140_7",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Cơ sở hạ tầng trạm sạc được xây dựng nhanh chóng.”",
+     "hanzi": "充电基础设施____建设。",
+     "pinyin": "Chōngdiàn jīchǔ shèshī jiākuài jiànshè.",
+     "speech": "充电基础设施加快建设。",
+     "options": [
+      "加快",
+      "减轻",
+      "街道",
+      "好处"
+     ],
+     "answer": "加快",
+     "hint": "Đáp án: 加快 = tăng tốc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ giải thích lý do.”",
+     "hanzi": "你会____原因。",
+     "pinyin": "Nǐ huì jiěshì yuányīn",
+     "speech": "你会解释原因。",
+     "options": [
+      "解释",
+      "减",
+      "接着",
+      "好处"
+     ],
+     "answer": "解释",
+     "hint": "Đáp án: 解释 = Giải thích"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Phương pháp giảng dạy mới chú trọng hơn vào năng lực thực hành.”",
+     "hanzi": "新的____方法更加注重实践能力。",
+     "pinyin": "Xīn de jiàoxué fāngfǎ gèngjiā zhùzhòng shíjiàn nénglì.",
+     "speech": "新的教学方法更加注重实践能力。",
+     "options": [
+      "教学",
+      "减",
+      "街道",
+      "好处"
+     ],
+     "answer": "教学",
+     "hint": "Đáp án: 教学 = dạy (như một giáo sư)"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "meaning_choice",
+  "listen_choice",
+  "sentence_builder",
+  "fill_blank",
+  "shadowing",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Sở thích & thể thao. CHỈ dùng các từ trong danh sách được phép: 好处(hǎo chǔ)、好好(hǎo hǎo)、好笑(hǎo xiào)、合格(hé gé)、盒子(hé zi)、红包(hóng bāo)、后悔(hòu huǐ)、厚(hòu)、忽然(hū rán)、互联网(Hù lián wǎng)、互相(hù xiāng)、护士(hù shi)、话剧(huà jù)、怀疑(huái yí)、坏处(huài chu)、环保(huán bǎo)、换乘(huàn chéng)、回复(huí fù)、回信(huí xìn)、回忆(huí yì)、会员(huì yuán)、活(huó)、活动(huó dòng)、活泼(huó po)、火(Huǒ)、货(huò)、获得(huò dé)、获奖(huò jiǎng)、获取(huò qǔ)、积极(jī jí)、积累(jī lěi)、基本(jī běn)、基本上(jī běn shang)、基础(jī chǔ)、激动(jī dòng)、及时(jí shí)、即使(jí shǐ)、计划(jì huà)、记者(jì zhě)、技术(jì shù)、继续(jì xù)、寄(jì)、加班(jiā bān)、加快(jiā kuài)、加强(jiā qiáng)、加入(jiā rù)、加上(jiā shàng)、加油(jiā yóu)、加油站(jiā yóu zhàn)、家具(jiā jù)、家庭(jiā tíng)、家乡(jiā xiāng)、家长(jiā zhǎng)、假(gēi)、价格(jià gé)、价钱(jià qian)、假日(jià rì)、减(jiǎn)、减轻(jiǎn qīng)、减少(jiǎn shǎo)、建议(jiàn yì)、健身(jiàn shēn)、健身房(jiàn shēn fáng)、江(Jiāng)、将(jiāng)、将来(jiāng lái)、将要(jiāng yào)、奖(jiǎng)、奖金(jiǎng jīn)、奖学金(jiǎng xué jīn)、降(jiàng)、降低(jiàng dī)、降价(jiàng jià)、降落(jiàng luò)、降温(jiàng wēn)、交(jiāo)、交警(jiāo jǐng)、交流(jiāo liú)、交通(jiāo tōng)、郊区(jiāo qū)、骄傲(jiāo ào)、叫作(jiào zuò)、教练(jiào liàn)、教师(jiào shī)、教授(jiào shòu)、教学(jiāo xué)、教育(jiào yù)、接受(jiē shòu)、接着(jiē zhe)、街道(jiē dào)、节假日(jié jià rì)、节约(jié yuē)、结果(jiē guǒ)、结账(jié zhàng)、解释(jiě shì)、今后(jīn hòu)、仅(jǐn)、仅仅(jǐn jǐn)、尽管(jǐn guǎn)、紧张(jǐn zhāng)、进入(jìn rù)、进行(jìn xíng)、禁止(jìn zhǐ)、京剧(Jīng jù)、经济(jīng jì)、经历(jīng lì)、经验(jīng yàn)、精彩(jīng cǎi)、景点(jǐng diǎn)、景区(jǐng qū)、景色(jǐng sè)、警察(jǐng chá)、竞争(jìng zhēng)、竟然(jìng rán)、镜子(jìng zi)、究竟(jiū jìng)、就是(jiù shì)、举(jǔ)、举办(jǔ bàn)、举例(jǔ lì). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "好处",
+   "pinyin": "hǎo chǔ"
+  },
+  {
+   "hanzi": "好好",
+   "pinyin": "hǎo hǎo"
+  },
+  {
+   "hanzi": "好笑",
+   "pinyin": "hǎo xiào"
+  },
+  {
+   "hanzi": "合格",
+   "pinyin": "hé gé"
+  },
+  {
+   "hanzi": "盒子",
+   "pinyin": "hé zi"
+  },
+  {
+   "hanzi": "红包",
+   "pinyin": "hóng bāo"
+  },
+  {
+   "hanzi": "后悔",
+   "pinyin": "hòu huǐ"
+  },
+  {
+   "hanzi": "厚",
+   "pinyin": "hòu"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Sở thích & thể thao.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 135, 136, 137, 138, 139). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "建议",
+     "pinyin": "jiàn yì",
+     "vietnamese": "đề xuất",
+     "note": "Hán-Việt: kiến nghị",
+     "example": {
+      "hanzi": "你想提出建议。",
+      "pinyin": "Nǐ xiǎng tíchū jiànyì",
+      "vietnamese": "Bạn muốn đưa ra gợi ý."
+     }
+    },
+    {
+     "hanzi": "警察",
+     "pinyin": "jǐng chá",
+     "vietnamese": "cảnh sát",
+     "note": "Hán-Việt: cảnh sát"
+    },
+    {
+     "hanzi": "仅仅",
+     "pinyin": "jǐn jǐn",
+     "vietnamese": "hầu như không",
+     "note": "Hán-Việt: cận cận"
+    },
+    {
+     "hanzi": "将来",
+     "pinyin": "jiāng lái",
+     "vietnamese": "trong tương lai",
+     "note": "Hán-Việt: tương lai"
+    },
+    {
+     "hanzi": "教学",
+     "pinyin": "jiāo xué",
+     "vietnamese": "dạy (như một giáo sư)",
+     "note": "Hán-Việt: giáo học"
+    },
+    {
+     "hanzi": "进行",
+     "pinyin": "jìn xíng",
+     "vietnamese": "tiến hành",
+     "note": "Hán-Việt: tiến hành"
+    },
+    {
+     "hanzi": "仅",
+     "pinyin": "jǐn",
+     "vietnamese": "hầu như",
+     "note": "Hán-Việt: cận"
+    },
+    {
+     "hanzi": "竟然",
+     "pinyin": "jìng rán",
+     "vietnamese": "một cách bất ngờ",
+     "note": "Hán-Việt: cánh nhiên"
+    },
+    {
+     "hanzi": "尽管",
+     "pinyin": "jǐn guǎn",
+     "vietnamese": "mặc dù",
+     "note": "Hán-Việt: tận quản"
+    },
+    {
+     "hanzi": "价钱",
+     "pinyin": "jià qian",
+     "vietnamese": "giá cả",
+     "note": "Hán-Việt: giới tiễn"
+    },
+    {
+     "hanzi": "节假日",
+     "pinyin": "jié jià rì",
+     "vietnamese": "ngày nghỉ công cộng",
+     "note": "Hán-Việt: tiết giả nhật"
+    },
+    {
+     "hanzi": "解释",
+     "pinyin": "jiě shì",
+     "vietnamese": "Giải thích",
+     "note": "Hán-Việt: giải thích"
+    },
+    {
+     "hanzi": "节约",
+     "pinyin": "jié yuē",
+     "vietnamese": "tiết kiệm",
+     "note": "Hán-Việt: tiết ước"
+    },
+    {
+     "hanzi": "交",
+     "pinyin": "jiāo",
+     "vietnamese": "giao nộp",
+     "note": "Hán-Việt: giao",
+     "example": {
+      "hanzi": "我想交朋友。",
+      "pinyin": "Wǒ xiǎng jiāo péngyou",
+      "vietnamese": "Tôi muốn kết bạn."
+     }
+    },
+    {
+     "hanzi": "加入",
+     "pinyin": "jiā rù",
+     "vietnamese": "trở thành thành viên",
+     "note": "Hán-Việt: gia nhập",
+     "example": {
+      "hanzi": "咱们想加入购物车。",
+      "pinyin": "Zánmen xiǎng jiārù gòuwùchē",
+      "vietnamese": "Chúng mình muốn thêm vào giỏ."
+     }
+    },
+    {
+     "hanzi": "降",
+     "pinyin": "jiàng",
+     "vietnamese": "rơi",
+     "note": "Hán-Việt: hàng"
+    },
+    {
+     "hanzi": "奖学金",
+     "pinyin": "jiǎng xué jīn",
+     "vietnamese": "học bổng",
+     "note": "Hán-Việt: tưởng học kim"
+    },
+    {
+     "hanzi": "接受",
+     "pinyin": "jiē shòu",
+     "vietnamese": "chấp nhận (đề nghị",
+     "note": "Hán-Việt: tiếp thụ",
+     "example": {
+      "hanzi": "你会接受自己。",
+      "pinyin": "Nǐ huì jiēshòu zìjǐ",
+      "vietnamese": "Bạn sẽ chấp nhận bản thân."
+     }
+    },
+    {
+     "hanzi": "假日",
+     "pinyin": "jià rì",
+     "vietnamese": "kỳ nghỉ",
+     "note": "Hán-Việt: giả nhật"
+    },
+    {
+     "hanzi": "经验",
+     "pinyin": "jīng yàn",
+     "vietnamese": "kinh nghiệm",
+     "note": "Hán-Việt: kinh nghiệm",
+     "example": {
+      "hanzi": "我想介绍经验。",
+      "pinyin": "Wǒ xiǎng jièshào jīngyàn",
+      "vietnamese": "Tôi muốn giới thiệu kinh nghiệm."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “警察” theo âm Hán-Việt “cảnh” rồi gắn nghĩa “cảnh sát” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 警察 (jǐng chá) = cảnh sát [Hán-Việt: cảnh]\n• 奖学金 (jiǎng xué jīn) = học bổng [Hán-Việt: tưởng]\n• 解释 (jiě shì) = Giải thích [Hán-Việt: giải]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 连词 — 不光、不仅、另外、要是、因此、由于2、加上\n2. 固定短语 — 一A一B\n3. 固定短语 — 有A有B Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Chợ & siêu thị",
+   "sentences": [
+    {
+     "hanzi": "他正在问价格。",
+     "pinyin": "Tā zhèngzài wèn jiàgé",
+     "vietnamese": "Anh ấy đang hỏi giá."
+    },
+    {
+     "hanzi": "她正在排队结账。",
+     "pinyin": "Tā zhèngzài páiduì jiézhàng",
+     "vietnamese": "Chị ấy đang xếp hàng thanh toán."
+    },
+    {
+     "hanzi": "我正在找零钱。",
+     "pinyin": "Wǒ zhèngzài zhǎo língqián",
+     "vietnamese": "Tôi đang nhận tiền thối."
+    },
+    {
+     "hanzi": "我已经买菜了。",
+     "pinyin": "Wǒ yǐjīng mǎi cài le",
+     "vietnamese": "Tôi đã mua rau rồi."
+    },
+    {
+     "hanzi": "你们已经问价格了。",
+     "pinyin": "Nǐmen yǐjīng wèn jiàgé le",
+     "vietnamese": "Các bạn đã hỏi giá rồi."
+    },
+    {
+     "hanzi": "他们已经排队结账了。",
+     "pinyin": "Tāmen yǐjīng páiduì jiézhàng le",
+     "vietnamese": "Họ đã xếp hàng thanh toán rồi."
+    },
+    {
+     "hanzi": "她已经找零钱了。",
+     "pinyin": "Tā yǐjīng zhǎo língqián le",
+     "vietnamese": "Chị ấy đã nhận tiền thối rồi."
+    },
+    {
+     "hanzi": "她昨天买菜了。",
+     "pinyin": "Tā zuótiān mǎi cài le",
+     "vietnamese": "Chị ấy hôm qua đã mua rau."
+    },
+    {
+     "hanzi": "我昨天问价格了。",
+     "pinyin": "Wǒ zuótiān wèn jiàgé le",
+     "vietnamese": "Tôi hôm qua đã hỏi giá."
+    },
+    {
+     "hanzi": "你昨天排队结账了。",
+     "pinyin": "Nǐ zuótiān páiduì jiézhàng le",
+     "vietnamese": "Bạn hôm qua đã xếp hàng thanh toán."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại chủ đề: Lương & phúc lợi",
+   "lines": [
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "她可以问奖金吗？",
+     "pinyin": "Tā kěyǐ wèn jiǎngjīn ma",
+     "vietnamese": "Chị ấy có thể hỏi thưởng không?"
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "你不喜欢问奖金。",
+     "pinyin": "Nǐ bù xǐhuan wèn jiǎngjīn",
+     "vietnamese": "Bạn không thích hỏi thưởng."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "你们可以请假吗？",
+     "pinyin": "Nǐmen kěyǐ qǐngjià ma",
+     "vietnamese": "Các bạn có thể xin nghỉ phép không?"
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "她不喜欢请假。",
+     "pinyin": "Tā bù xǐhuan qǐngjià",
+     "vietnamese": "Chị ấy không thích xin nghỉ phép."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "他们可以发工资吗？",
+     "pinyin": "Tāmen kěyǐ fā gōngzī ma",
+     "vietnamese": "Họ có thể trả lương không?"
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "我们经常问奖金。",
+     "pinyin": "Wǒmen jīngcháng wèn jiǎngjīn",
+     "vietnamese": "Chúng tôi thường hỏi thưởng."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "他们经常请假。",
+     "pinyin": "Tāmen jīngcháng qǐngjià",
+     "vietnamese": "Họ thường xin nghỉ phép."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "你喜欢发工资。",
+     "pinyin": "Nǐ xǐhuan fā gōngzī",
+     "vietnamese": "Bạn thích trả lương."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 加入 (jiā rù) — trở thành thành viên 加 = gia \"thêm\" + 入 = nhập \"đi vào\" Âm Hán-Việt ghép: gia nhập — gợi nhớ rất gần nghĩa thật. 2. 加上 (jiā shàng) — cộng 加 = gia \"thêm\" + 上 = thượng \"Trên\" Âm Hán-Việt ghép: gia thượng — gợi nhớ rất gần nghĩa thật. 3. 加油 (jiā yóu) — thêm dầu 加 = gia \"thêm\" + 油 = du \"dầu\" Âm Hán-Việt ghép: gia du — gợi nhớ rất gần nghĩa thật. 4. 家具 (jiā jù) — đồ nội thất 家 = gia \"Nhà\" + 具 = cụ \"công cụ\" Âm Hán-Việt ghép: gia cụ — gợi nhớ rất gần nghĩa thật. 5. 家庭 (jiā tíng) — gia đình 家 = gia \"Nhà\" + 庭 = đình \"sảnh chính\" Âm Hán-Việt ghép: gia đình — gợi nhớ rất gần nghĩa thật. 6. 家乡 (jiā xiāng) — quê hương 家 = gia \"Nhà\" + 乡 = hương \"nông thôn\" Âm Hán-Việt ghép: gia hương — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) 假 (giả) · 价 (giá trị) · 健 (khỏe mạnh) · 低 (thấp) 2. Bộ 木 — Cây cối / Gỗ 格 (hình vuông) · 身 (bản thân) · 来 (Đến) · 例 (ví dụ) 3. Bộ 纟 — Sợi tơ / Dây dệt lụa 练 (luyện tập) · 约 (hẹn) · 结 (nút) · 经 (kinh điển) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Văn viết ≠ văn nói: sách dùng 书面语 (因此, 然而, 进行), nói dùng 口语 (所以, 不过, 做). Đừng chép nguyên câu văn viết vào hội thoại. 2. 带/戴: 带 = mang theo (带书), 戴 = đeo (戴眼镜, 戴帽子). Phân biệt bằng nghĩa vật đi kèm. 3. 得/的/地 trong câu phức: \"他跑得很快\" (得+bổ ngữ mức độ) — lỗi kinh điển của người Việt vì không có cấu trúc này. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"节假日\"?",
+     "options": [
+      "ngày nghỉ công cộng",
+      "chấp nhận (đề nghị",
+      "giả",
+      "Kinh tế"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: ngày nghỉ công cộng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"经验\"?",
+     "options": [
+      "cạnh tranh",
+      "giáo dục",
+      "căng thẳng",
+      "kinh nghiệm"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: kinh nghiệm."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"交\"?",
+     "options": [
+      "nâng",
+      "Kinh kịch",
+      "trở thành thành viên",
+      "giao nộp"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: giao nộp."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"将来\"?",
+     "options": [
+      "một cách bất ngờ",
+      "trong tương lai",
+      "gương",
+      "cảnh sát"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: trong tương lai."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"价钱\"?",
+     "options": [
+      "jìn zhǐ",
+      "jié jià rì",
+      "jià qian",
+      "jǐn zhāng"
+     ],
+     "answer": 2,
+     "explain": "价钱 = jià qian."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"假日\"?",
+     "options": [
+      "jiàng dī",
+      "jià rì",
+      "jìng rán",
+      "jiā rù"
+     ],
+     "answer": 1,
+     "explain": "假日 = jià rì."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"奖学金\"?",
+     "options": [
+      "Jīng jù",
+      "jiǎng xué jīn",
+      "jiē dào",
+      "jiāo qū"
+     ],
+     "answer": 1,
+     "explain": "奖学金 = jiǎng xué jīn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 飞机＿＿落在新山一机场。",
+     "options": [
+      "仅",
+      "降",
+      "减",
+      "举"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 飞机降落在新山一机场。 (fēi jī jiàng luò zài xīn shān yī jī chǎng 。) — Máy bay xuống sân bay Tân Sơn Nhất. · \"降\" = rơi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"亻\" (Con người (biến thể bên trái)), tổng 4 nét, âm Hán-Việt \"cận\", pinyin bắt đầu \"j\" — là chữ gì?",
+     "answer": "仅 (jǐn) — hầu như",
+     "explain": "Bộ 亻 (Con người (biến thể bên trái)) gợi nghĩa, 4 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: 下一个节＿＿正好是周日。",
+     "answer": "假日",
+     "explain": "Câu đúng: 下一个节假日正好是周日。 (xià yí gè jié jià rì zhèng hǎo shì zhōu rì 。) — Kỳ nghỉ tới rơi đúng vào ngày chủ nhật. · \"假日\" = kỳ nghỉ."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 紧张 / 了。 / 他也开始感到",
+     "answer": "他也开始感到紧张了。",
+     "explain": "Câu đúng: 他也开始感到紧张了。 (Tā yě kāishǐ gǎndào jǐnzhāng le) — Anh ấy cũng bắt đầu cảm thấy căng thẳng rồi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 135, 136, 137, 138, 139. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 135, 136, 137, 138, 139.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 140: ôn 5 ngày trước, 20 từ mẫu. 3 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   2
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

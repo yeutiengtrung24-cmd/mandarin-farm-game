@@ -1,0 +1,54 @@
+{
+  "version": "3.1.0",
+  "production": {
+    "vfx": {
+      "count": 40,
+      "unique": 40,
+      "source": "V3 batch07, semantic repairs and reduced motion",
+      "ambient": [
+        "bubble_float",
+        "cloud_puff",
+        "dream_dust",
+        "energy_aura",
+        "firefly_glow",
+        "lantern_glow",
+        "leaf_fall",
+        "petal_fall",
+        "petal_swirl",
+        "rain_splash",
+        "snow_fall",
+        "star_twinkle",
+        "sun_glow",
+        "wind_swirl",
+        "streak_flame",
+        "heart_float",
+        "loading_orbit"
+      ]
+    },
+    "festival": {
+      "count": 14,
+      "decorations": 28,
+      "kind": "original vector props and frames; pair with existing desktop and new portrait festival scenes"
+    },
+    "characters": {
+      "newPoseCount": 8,
+      "source": "V3.1 character-source; AI reference-based PNG originals, alpha QA, WebP runtime"
+    },
+    "motion": {
+      "count": 20,
+      "type": "image-layer transform Lottie presets, not hand-drawn frame sequences; CSS runtime motions"
+    },
+    "portrait": {
+      "count": 26,
+      "dimensions": [
+        1080,
+        1920
+      ]
+    }
+  },
+  "source": "UI Mandarin/Mandarin-Bloom-Asset-Kit-V3.1",
+  "runtime": "public/mandarin-bloom/MANIFEST.json",
+  "limitations": [
+    "V3 concept sheets are not production artwork. The 8 new character poses supplement existing originals; full 40 expressions/26 costumes and hand-drawn animations are not complete."
+  ]
+}

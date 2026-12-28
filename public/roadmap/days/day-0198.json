@@ -1,0 +1,1325 @@
+{
+ "meta": {
+  "day_id": 198,
+  "day_code": "0198",
+  "theme": "Hỏi đường & định hướng nâng cao — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 7 từ mới, 1 bộ thủ; nắm: 一直…走",
+  "week_topic": "Hỏi đường & định hướng nâng cao",
+  "week_global": 27,
+  "level": "HSK 3.0 · Band 4–Band 5",
+  "day_type": "new",
+  "phase": 3,
+  "month": 7,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "作用",
+   "pinyin": "zuò yòng",
+   "hanViet": "tác dụng",
+   "vietBoi": "chúa yonc",
+   "vietnamese": "tác động đến",
+   "strokes": 12,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名、（动）",
+   "band": 4,
+   "example": {
+    "hanzi": "作用",
+    "pinyin": "zuò yòng",
+    "vietnamese": "tác động đến"
+   }
+  },
+  {
+   "hanzi": "作者",
+   "pinyin": "zuò zhě",
+   "hanViet": "tác giả",
+   "vietBoi": "chúa thre",
+   "vietnamese": "tác giả",
+   "strokes": 15,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "作者",
+    "pinyin": "zuò zhě",
+    "vietnamese": "tác giả"
+   }
+  },
+  {
+   "hanzi": "座",
+   "pinyin": "zuò",
+   "hanViet": "tọa",
+   "vietBoi": "chúa",
+   "vietnamese": "chỗ ngồi",
+   "strokes": 10,
+   "tone": 4,
+   "pos": "名、量",
+   "band": 4,
+   "example": {
+    "hanzi": "咱们想让座。",
+    "pinyin": "Zánmen xiǎng ràng zuò",
+    "vietnamese": "Chúng mình muốn nhường chỗ."
+   }
+  },
+  {
+   "hanzi": "座位",
+   "pinyin": "zuò wèi",
+   "hanViet": "tọa vị",
+   "vietBoi": "chúa wei",
+   "vietnamese": "chỗ ngồi",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "我会订座位。",
+    "pinyin": "Wǒ huì dìng zuòwèi",
+    "vietnamese": "Tôi sẽ đặt bàn."
+   }
+  },
+  {
+   "hanzi": "做法",
+   "pinyin": "zuò fǎ",
+   "hanViet": "tố pháp",
+   "vietBoi": "chúa fa",
+   "vietnamese": "cách xử lý",
+   "strokes": 19,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "做法",
+    "pinyin": "zuò fǎ",
+    "vietnamese": "cách xử lý"
+   }
+  },
+  {
+   "hanzi": "做梦",
+   "pinyin": "zuò mèng",
+   "hanViet": "tố mộng",
+   "vietBoi": "chúa menc",
+   "vietnamese": "mơ",
+   "strokes": 22,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "我会做梦。",
+    "pinyin": "Wǒ huì zuò mèng",
+    "vietnamese": "Tôi sẽ mơ."
+   }
+  },
+  {
+   "hanzi": "唉",
+   "pinyin": "āi",
+   "hanViet": "ai",
+   "vietBoi": "ai",
+   "vietnamese": "thán từ hoặc tiếng ừ đồng ý hay nhận ra (ví dụ: vâng, tôi đây!)",
+   "strokes": 10,
+   "tone": 1,
+   "pos": "叹",
+   "band": 5,
+   "example": {
+    "hanzi": "唉",
+    "pinyin": "āi",
+    "vietnamese": "thán từ hoặc tiếng ừ đồng ý hay nhận ra (ví dụ: vâng, tôi đây!)"
+   }
+  },
+  {
+   "hanzi": "爱护",
+   "pinyin": "ài hù",
+   "hanViet": "ái hộ",
+   "vietBoi": "ai hu",
+   "vietnamese": "yêu quý",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "爱护",
+    "pinyin": "ài hù",
+    "vietnamese": "yêu quý"
+   }
+  },
+  {
+   "hanzi": "安",
+   "pinyin": "Ān",
+   "hanViet": "an",
+   "vietBoi": "an",
+   "vietnamese": "bình yên",
+   "strokes": 6,
+   "tone": 1,
+   "pos": "形、动",
+   "band": 5,
+   "example": {
+    "hanzi": "安",
+    "pinyin": "Ān",
+    "vietnamese": "bình yên"
+   }
+  },
+  {
+   "hanzi": "安全带",
+   "pinyin": "ān quán dài",
+   "hanViet": "an toàn đái",
+   "vietBoi": "an toàn đái",
+   "vietnamese": "dây an toàn",
+   "strokes": 21,
+   "tone": [
+    1,
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "安全带",
+    "pinyin": "ān quán dài",
+    "vietnamese": "dây an toàn"
+   }
+  },
+  {
+   "hanzi": "安慰",
+   "pinyin": "ān wèi",
+   "hanViet": "an úy",
+   "vietBoi": "an wei",
+   "vietnamese": "an ủi",
+   "strokes": 21,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动、形",
+   "band": 5,
+   "example": {
+    "hanzi": "我会安慰别人。",
+    "pinyin": "Wǒ huì ānwèi biérén",
+    "vietnamese": "Tôi sẽ an ủi người khác."
+   }
+  },
+  {
+   "hanzi": "安装",
+   "pinyin": "ān zhuāng",
+   "hanViet": "an trang",
+   "vietBoi": "an thruanc",
+   "vietnamese": "lắp đặt",
+   "strokes": 18,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "安装",
+    "pinyin": "ān zhuāng",
+    "vietnamese": "lắp đặt"
+   }
+  },
+  {
+   "hanzi": "暗",
+   "pinyin": "àn",
+   "hanViet": "ám",
+   "vietBoi": "an",
+   "vietnamese": "tối",
+   "strokes": 13,
+   "tone": 4,
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "暗",
+    "pinyin": "àn",
+    "vietnamese": "tối"
+   }
+  },
+  {
+   "hanzi": "熬夜",
+   "pinyin": "áo yè",
+   "hanViet": "ngao dạ",
+   "vietBoi": "ao ye",
+   "vietnamese": "thức khuya hoặc suốt đêm",
+   "strokes": 22,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "我们想熬夜。",
+    "pinyin": "Wǒmen xiǎng áoyè",
+    "vietnamese": "Chúng tôi muốn thức khuya."
+   }
+  },
+  {
+   "hanzi": "把握",
+   "pinyin": "bǎ wò",
+   "hanViet": "bả ác",
+   "vietBoi": "ba wo",
+   "vietnamese": "nắm bắt (cũng nghĩa bóng)",
+   "strokes": 19,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动、名",
+   "band": 5,
+   "example": {
+    "hanzi": "把握",
+    "pinyin": "bǎ wò",
+    "vietnamese": "nắm bắt (cũng nghĩa bóng)"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0198_1",
+   "title": "特殊句型 — 用双重否定表示强调",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 4 (特殊句型): 用双重否定表示强调.",
+   "example": {
+    "hanzi": "没有学生不喜欢放假。",
+    "pinyin": "mei you xue sheng bu xi huan fang jia",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "一直…走"
+ ],
+ "exercises": [
+  {
+   "id": "e_0198_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “做梦”: Các bạn muốn an ủi người khác. Các bạn có thể an ủi người khác. Tôi ít khi an ủi người khá",
+     "hanzi": "你们想安慰别人。你们能安慰别人。我很少安慰别人。咱们现在想熬夜。",
+     "speech": "你们想安慰别人。你们能安慰别人。我很少安慰别人。咱们现在想熬夜。",
+     "options": [
+      "mơ",
+      "bữa trưa",
+      "an ủi",
+      "trái phải"
+     ],
+     "answer": "mơ",
+     "hint": "“做梦” = mơ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “暗”: Các bạn muốn an ủi người khác. Các bạn có thể an ủi người khác. Tôi ít khi an ủi người khá",
+     "hanzi": "你们想安慰别人。你们能安慰别人。我很少安慰别人。咱们现在想熬夜。",
+     "speech": "你们想安慰别人。你们能安慰别人。我很少安慰别人。咱们现在想熬夜。",
+     "options": [
+      "tối",
+      "bữa trưa",
+      "dây an toàn",
+      "trái phải"
+     ],
+     "answer": "tối",
+     "hint": "“暗” = tối"
+    }
+   ]
+  },
+  {
+   "id": "e_0198_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ mơ.”",
+     "hanzi": "我会____。",
+     "pinyin": "Wǒ huì zuò mèng",
+     "speech": "我会做梦。",
+     "options": [
+      "做梦",
+      "座位",
+      "总结",
+      "约会"
+     ],
+     "answer": "做梦",
+     "hint": "Đáp án: 做梦 = mơ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng mình muốn chia sẻ cách làm.”",
+     "hanzi": "咱们想分享____。",
+     "pinyin": "Zánmen xiǎng fēnxiǎng zuòfǎ",
+     "speech": "咱们想分享做法。",
+     "options": [
+      "做法",
+      "座位",
+      "总结",
+      "约会"
+     ],
+     "answer": "做法",
+     "hint": "Đáp án: 做法 = cách xử lý"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng tôi muốn cài đặt phần mềm.”",
+     "hanzi": "我们想____软件。",
+     "pinyin": "Wǒmen xiǎng ānzhuāng ruǎnjiàn",
+     "speech": "我们想安装软件。",
+     "options": [
+      "安装",
+      "座位",
+      "总结",
+      "约会"
+     ],
+     "answer": "安装",
+     "hint": "Đáp án: 安装 = lắp đặt"
+    }
+   ]
+  },
+  {
+   "id": "e_0198_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “做梦”",
+     "hanzi": "做梦",
+     "pinyin": "zuò mèng",
+     "speech": "做梦",
+     "options": [
+      "mơ",
+      "bản thân",
+      "tác giả",
+      "chuẩn bị bài"
+     ],
+     "answer": "mơ",
+     "hint": "做梦 — zuò mèng — mơ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “安慰”",
+     "hanzi": "安慰",
+     "pinyin": "ān wèi",
+     "speech": "安慰",
+     "options": [
+      "an ủi",
+      "bản thân",
+      "tác giả",
+      "chuẩn bị bài"
+     ],
+     "answer": "an ủi",
+     "hint": "安慰 — ān wèi — an ủi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “座”",
+     "hanzi": "座",
+     "pinyin": "zuò",
+     "speech": "座",
+     "options": [
+      "chỗ ngồi",
+      "ngữ pháp",
+      "tự học",
+      "trang sức"
+     ],
+     "answer": "chỗ ngồi",
+     "hint": "座 — zuò — chỗ ngồi"
+    }
+   ]
+  },
+  {
+   "id": "e_0198_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "做梦",
+     "pinyin": "zuò mèng",
+     "speech": "做梦",
+     "options": [
+      "mơ",
+      "sân",
+      "đặc biệt",
+      "bình yên"
+     ],
+     "answer": "mơ",
+     "hint": "做梦 — zuò mèng — mơ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "座",
+     "pinyin": "zuò",
+     "speech": "座",
+     "options": [
+      "chỗ ngồi",
+      "tháng",
+      "đặc biệt",
+      "tự học"
+     ],
+     "answer": "chỗ ngồi",
+     "hint": "座 — zuò — chỗ ngồi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "把握",
+     "pinyin": "bǎ wò",
+     "speech": "把握",
+     "options": [
+      "nắm bắt (cũng nghĩa bóng)",
+      "sân",
+      "đặc biệt",
+      "yêu quý"
+     ],
+     "answer": "nắm bắt (cũng nghĩa bóng)",
+     "hint": "把握 — bǎ wò — nắm bắt (cũng nghĩa bóng)"
+    }
+   ]
+  },
+  {
+   "id": "e_0198_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “安全带”",
+     "hanzi": "安全带",
+     "pinyin": "ān quán dài",
+     "speech": "安全带",
+     "options": [
+      "dây an toàn",
+      "sau",
+      "Tuyển dụng",
+      "tăng trưởng"
+     ],
+     "answer": "dây an toàn",
+     "hint": "安全带 — ān quán dài — dây an toàn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “座位”",
+     "hanzi": "座位",
+     "pinyin": "zuò wèi",
+     "speech": "座位",
+     "options": [
+      "chỗ ngồi",
+      "xoay",
+      "anh",
+      "tác động đến"
+     ],
+     "answer": "chỗ ngồi",
+     "hint": "座位 — zuò wèi — chỗ ngồi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “安慰”",
+     "hanzi": "安慰",
+     "pinyin": "ān wèi",
+     "speech": "安慰",
+     "options": [
+      "an ủi",
+      "sau",
+      "Tuyển dụng",
+      "tăng trưởng"
+     ],
+     "answer": "an ủi",
+     "hint": "安慰 — ān wèi — an ủi"
+    }
+   ]
+  },
+  {
+   "id": "e_0198_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “暗”",
+     "hanzi": "暗",
+     "pinyin": "àn",
+     "speech": "暗",
+     "options": [
+      "tối",
+      "xoay",
+      "bản thân",
+      "kể lại (ví dụ: kết quả bầu cử)"
+     ],
+     "answer": "tối",
+     "hint": "暗 — àn — tối"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “唉”",
+     "hanzi": "唉",
+     "pinyin": "āi",
+     "speech": "唉",
+     "options": [
+      "thán từ hoặc tiếng ừ đồng ý hay nhận ra (ví dụ: vâng, tôi đây!)",
+      "xoay",
+      "bản thân",
+      "kể lại (ví dụ: kết quả bầu cử)"
+     ],
+     "answer": "thán từ hoặc tiếng ừ đồng ý hay nhận ra (ví dụ: vâng, tôi đây!)",
+     "hint": "唉 — āi — thán từ hoặc tiếng ừ đồng ý hay nhận ra (ví dụ: vâng, tôi đây!)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “座位”",
+     "hanzi": "座位",
+     "pinyin": "zuò wèi",
+     "speech": "座位",
+     "options": [
+      "chỗ ngồi",
+      "trang trọng",
+      "cẩn thận",
+      "chuẩn bị bài"
+     ],
+     "answer": "chỗ ngồi",
+     "hint": "座位 — zuò wèi — chỗ ngồi"
+    }
+   ]
+  },
+  {
+   "id": "e_0198_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "做梦",
+     "pinyin": "zuò mèng",
+     "speech": "做梦",
+     "options": [
+      "mơ",
+      "cho phép",
+      "coi trọng",
+      "cầu nguyện"
+     ],
+     "answer": "mơ",
+     "hint": "做梦 — zuò mèng — mơ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "把握",
+     "pinyin": "bǎ wò",
+     "speech": "把握",
+     "options": [
+      "nắm bắt (cũng nghĩa bóng)",
+      "cho phép",
+      "coi trọng",
+      "cầu nguyện"
+     ],
+     "answer": "nắm bắt (cũng nghĩa bóng)",
+     "hint": "把握 — bǎ wò — nắm bắt (cũng nghĩa bóng)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "熬夜",
+     "pinyin": "áo yè",
+     "speech": "熬夜",
+     "options": [
+      "thức khuya hoặc suốt đêm",
+      "cho phép",
+      "coi trọng",
+      "cầu nguyện"
+     ],
+     "answer": "thức khuya hoặc suốt đêm",
+     "hint": "熬夜 — áo yè — thức khuya hoặc suốt đêm"
+    }
+   ]
+  },
+  {
+   "id": "e_0198_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ đặt bàn.”",
+     "hanzi": "我会订____。",
+     "pinyin": "Wǒ huì dìng zuòwèi",
+     "speech": "我会订座位。",
+     "options": [
+      "座位",
+      "约会",
+      "远离",
+      "整理"
+     ],
+     "answer": "座位",
+     "hint": "Đáp án: 座位 = chỗ ngồi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng tôi muốn thức khuya.”",
+     "hanzi": "我们想____。",
+     "pinyin": "Wǒmen xiǎng áoyè",
+     "speech": "我们想熬夜。",
+     "options": [
+      "熬夜",
+      "约会",
+      "远离",
+      "整理"
+     ],
+     "answer": "熬夜",
+     "hint": "Đáp án: 熬夜 = thức khuya hoặc suốt đêm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Quỳ lạy trước Phật đài, chỉ mong cầu cho nàng một đời an khang yên bình”",
+     "hanzi": "佛前跪拜，只为求你一世____康",
+     "pinyin": "Fó qián guìbài, zhǐ wèi qiú nǐ yíshì ānkāng",
+     "speech": "佛前跪拜，只为求你一世安康",
+     "options": [
+      "安",
+      "约会",
+      "远离",
+      "整理"
+     ],
+     "answer": "安",
+     "hint": "Đáp án: 安 = bình yên"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Hỏi đường & định hướng nâng cao. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 幽默(yōu mò)、尤其(yóu qí)、由(yóu)、由于(yóu yú)、油(yóu)、游玩(yóu wán)、友好(Yǒu hǎo)、友情(yǒu qíng)、友谊(yǒu yì)、有趣(yǒu qù)、有效(yǒu xiào)、有着(yǒu zhe)、于是(yú shì)、愉快(yú kuài)、与(yú)、语法(yǔ fǎ)、预习(yù xí)、原来(yuán lái)、原谅(yuán liàng)、原因(yuán yīn)、远离(yuǎn lí)、院长(yuàn zhǎng)、院子(yuàn zi)、约(yāo)、约会(yuē huì)、月饼(yuè bǐng)、月份(yuè fèn)、阅读(yuè dú)、云(yún)、允许(yǔn xǔ)、杂志(zá zhì)、再次(zài cì)、再说(zài shuō)、暂时(zàn shí)、暂停(zàn tíng)、早餐(zǎo cān)、早晨(zǎo chén)、责任(zé rèn)、增加(zēng jiā)、增长(zēng zhǎng)、招聘(zhāo pìn)、着火(zháo huǒ)、者(zhě)、真正(zhēn zhèng)、整(zhěng)、整个(zhěng gè)、整理(zhěng lǐ)、正常(zhèng cháng)、正好(zhèng hǎo)、正确(zhèng què)、正式(zhèng shì)、证(zhèng)、证件(zhèng jiàn)、证明(zhèng míng)、之(zhī)、之后(zhī hòu)、之间(zhī jiān)、之前(zhī qián)、之中(zhī zhōng)、支持(zhī chí)、支付(zhī fù)、知识(zhī shi)、直接(zhí jiē)、职业(zhí yè)、植物(zhí wù)、只好(zhǐ hǎo)、纸巾(zhǐ jīn)、指(zhǐ)、指出(zhǐ chū)、至少(zhì shǎo)、质量(zhì liàng)、中餐(zhōng cān)、中年(zhōng nián)、重点(chóng diǎn)、重视(zhòng shì)、周围(zhōu wéi)、主意(zhǔ yi)、祝(Zhù)、祝贺(zhù hè)、著名(zhù míng)、转(zhuǎi)、转发(zhuǎn fā)、转机(zhuǎn jī)、赚(zhuàn)、装(zhuāng)、准(zhǔn)、准确(zhǔn què)、准时(zhǔn shí)、资料(zī liào)、仔细(zǐ xì)、自(zì)、自然(zì rán)、自习(zì xí)、自信(zì xìn)、自学(zì xué)、总结(zǒng jié)、租(zū)、组(Zǔ)、最终(zuì zhōng)、尊重(zūn zhòng)、左右(zuǒ yòu)、作家(zuò jiā)、作品(zuò pǐn)、作为(zuò wéi)、作文(zuò wén)、作用(zuò yòng)、作者(zuò zhě)、座(zuò)、座位(zuò wèi)、做法(zuò fǎ)、做梦(zuò mèng)、唉(āi)、爱护(ài hù)、安(Ān)、安全带(ān quán dài)、安慰(ān wèi)、安装(ān zhuāng)、暗(àn)、熬夜(áo yè)、把握(bǎ wò). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "作用",
+   "pinyin": "zuò yòng"
+  },
+  {
+   "hanzi": "作者",
+   "pinyin": "zuò zhě"
+  },
+  {
+   "hanzi": "座",
+   "pinyin": "zuò"
+  },
+  {
+   "hanzi": "座位",
+   "pinyin": "zuò wèi"
+  },
+  {
+   "hanzi": "做法",
+   "pinyin": "zuò fǎ"
+  },
+  {
+   "hanzi": "做梦",
+   "pinyin": "zuò mèng"
+  },
+  {
+   "hanzi": "唉",
+   "pinyin": "āi"
+  },
+  {
+   "hanzi": "爱护",
+   "pinyin": "ài hù"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Hỏi đường & định hướng nâng cao. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Hỏi đường & định hướng nâng cao. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 7 từ mới, 1 bộ thủ; nắm: 一直…走 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 特殊句型 — 用双重否定表示强调",
+   "body": "\"特殊句型 — 用双重否定表示强调\" thuộc nhóm điểm ngữ pháp (特殊句型). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 用双重否定表示强调. Giải thích: Điểm ngữ pháp HSK 3.0 Band 4 (特殊句型): 用双重否定表示强调. Ví dụ: 没有学生不喜欢放假。 — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (特殊句型 — 双重否定句): 用双重否定表示强调 Câu mẫu chuẩn: 没有学生不喜欢放假。 / 这么重要的内容老师不可能没讲过。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "没有学生不喜欢放假。",
+     "pinyin": "mei you xue sheng bu xi huan fang jia",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "作用",
+     "pinyin": "zuò yòng",
+     "vietnamese": "tác động đến",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tác dụng · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 12 nét · thanh 4,4 · tần suất #955"
+    },
+    {
+     "hanzi": "作者",
+     "pinyin": "zuò zhě",
+     "vietnamese": "tác giả",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tác giả · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 15 nét · thanh 4,3 · tần suất #2796"
+    },
+    {
+     "hanzi": "座",
+     "pinyin": "zuò",
+     "vietnamese": "chỗ ngồi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tọa · bộ 广 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 10 nét · thanh 4 · tần suất #751",
+     "example": {
+      "hanzi": "咱们想让座。",
+      "pinyin": "Zánmen xiǎng ràng zuò",
+      "vietnamese": "Chúng mình muốn nhường chỗ."
+     }
+    },
+    {
+     "hanzi": "座位",
+     "pinyin": "zuò wèi",
+     "vietnamese": "chỗ ngồi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tọa vị · bộ 广 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 17 nét · thanh 4,4 · tần suất #4477",
+     "example": {
+      "hanzi": "我会订座位。",
+      "pinyin": "Wǒ huì dìng zuòwèi",
+      "vietnamese": "Tôi sẽ đặt bàn."
+     }
+    },
+    {
+     "hanzi": "做法",
+     "pinyin": "zuò fǎ",
+     "vietnamese": "cách xử lý",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tố pháp · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 19 nét · thanh 4,3 · tần suất #3019"
+    },
+    {
+     "hanzi": "做梦",
+     "pinyin": "zuò mèng",
+     "vietnamese": "mơ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tố mộng · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 22 nét · thanh 4,4 · tần suất #4824",
+     "example": {
+      "hanzi": "我会做梦。",
+      "pinyin": "Wǒ huì zuò mèng",
+      "vietnamese": "Tôi sẽ mơ."
+     }
+    },
+    {
+     "hanzi": "唉",
+     "pinyin": "āi",
+     "vietnamese": "thán từ hoặc tiếng ừ đồng ý hay nhận ra (ví dụ: vâng, tôi đây!)",
+     "pos": "thán từ",
+     "note": "thán từ — Từ cảm thán — không mang nghĩa ngữ pháp. · Hán-Việt: ai · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 10 nét · thanh 1 · tần suất #2512"
+    },
+    {
+     "hanzi": "爱护",
+     "pinyin": "ài hù",
+     "vietnamese": "yêu quý",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: ái hộ · bộ 爫 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 17 nét · thanh 4,4 · tần suất #10522"
+    },
+    {
+     "hanzi": "安",
+     "pinyin": "Ān",
+     "vietnamese": "bình yên",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: an · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 6 nét · thanh 1 · tần suất #1506"
+    },
+    {
+     "hanzi": "安全带",
+     "pinyin": "ān quán dài",
+     "vietnamese": "dây an toàn",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: an toàn đái · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 21 nét · thanh 1,2,4"
+    },
+    {
+     "hanzi": "安慰",
+     "pinyin": "ān wèi",
+     "vietnamese": "an ủi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: an úy · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 21 nét · thanh 1,4 · tần suất #3563",
+     "example": {
+      "hanzi": "我会安慰别人。",
+      "pinyin": "Wǒ huì ānwèi biérén",
+      "vietnamese": "Tôi sẽ an ủi người khác."
+     }
+    },
+    {
+     "hanzi": "安装",
+     "pinyin": "ān zhuāng",
+     "vietnamese": "lắp đặt",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: an trang · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 18 nét · thanh 1,1 · tần suất #3653"
+    },
+    {
+     "hanzi": "暗",
+     "pinyin": "àn",
+     "vietnamese": "tối",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: ám · bộ 日 · bộ 日 \"Mặt trời / Ngày tháng\" — Chỉ thời gian ban ngày, ánh sáng mặt trời, lịch trình. · 13 nét · thanh 4 · tần suất #2594"
+    },
+    {
+     "hanzi": "熬夜",
+     "pinyin": "áo yè",
+     "vietnamese": "thức khuya hoặc suốt đêm",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: ngao dạ · bộ 灬 · 22 nét · thanh 2,4 · tần suất #9364",
+     "example": {
+      "hanzi": "我们想熬夜。",
+      "pinyin": "Wǒmen xiǎng áoyè",
+      "vietnamese": "Chúng tôi muốn thức khuya."
+     }
+    },
+    {
+     "hanzi": "把握",
+     "pinyin": "bǎ wò",
+     "vietnamese": "nắm bắt (cũng nghĩa bóng)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bả ác · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 19 nét · thanh 3,4 · tần suất #3068"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “安全带” theo âm Hán-Việt “an” rồi gắn nghĩa “dây an toàn” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 安全带 (ān quán dài) = dây an toàn [Hán-Việt: an]\n• 做梦 (zuò mèng) = mơ [Hán-Việt: tố]\n• 熬夜 (áo yè) = thức khuya hoặc suốt đêm [Hán-Việt: ngao]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) Chỉ người, hành động của con người, đại từ nhân xưng. Mẹo nhớ: 亻 người đứng thẳng lưng bên trái chữ. 2. Bộ 广 — Mái nhà rộng / Tòa nhà Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. Mẹo nhớ: 广 mái hiên rộng che chở bên trên. 3. Bộ 氵 — Nước / Chất lỏng (bên trái) Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. Mẹo nhớ: 氵 ba giọt nước bắn lên. 4. Bộ 木 — Cây cối / Gỗ Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. Mẹo nhớ: 木 hình cây xanh có thân thẳng, cành lá tỏa ra và rễ cắm sâu. 5. Bộ 口 — Miệng / Khẩu Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. Mẹo nhớ: 口 trông giống cái miệng đang mở vuông vắn. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 安",
+   "seed": {
+    "hanzi": "安",
+    "pinyin": "ān",
+    "meaning": "họ [An1]; (hình thức kết hợp) yên lặng; bình yên; làm cho yên",
+    "hanviet": "an",
+    "defEn": "peaceful, tranquil, quiet",
+    "radical": "宀",
+    "strokes": 6,
+    "level": 3
+   },
+   "items": [
+    {
+     "hanzi": "安慰",
+     "pinyin": "ānwèi",
+     "vietnamese": "an ủi"
+    },
+    {
+     "hanzi": "安装",
+     "pinyin": "ānzhuāng",
+     "vietnamese": "lắp đặt"
+    },
+    {
+     "hanzi": "安全带",
+     "pinyin": "ānquándài",
+     "vietnamese": "seat belt"
+    },
+    {
+     "hanzi": "一路平安",
+     "pinyin": "yī lù píng ān",
+     "vietnamese": "có chuyến đi vui vẻ"
+    },
+    {
+     "hanzi": "安全",
+     "pinyin": "ānquán",
+     "vietnamese": "An toàn"
+    },
+    {
+     "hanzi": "安静",
+     "pinyin": "ānjìng",
+     "vietnamese": "Yên tĩnh"
+    },
+    {
+     "hanzi": "安排",
+     "pinyin": "ānpái",
+     "vietnamese": "Sắp xếp"
+    },
+    {
+     "hanzi": "晚安",
+     "pinyin": "wǎn’ān",
+     "vietnamese": "Chúc ngủ ngon!"
+    },
+    {
+     "hanzi": "安检",
+     "pinyin": "ānjiǎn",
+     "vietnamese": "kiểm tra an ninh (viết tắt của 安全檢查|安全检查[an1 quan2 jian3 cha2])"
+    },
+    {
+     "hanzi": "保安",
+     "pinyin": "bǎo’ān",
+     "vietnamese": "bảo đảm an ninh công cộng"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 作用 (zuò yòng) — tác động đến 作 = tác \"công nhân\" + 用 = dụng \"sử dụng\" Âm Hán-Việt ghép: tác dụng — gợi nhớ rất gần nghĩa thật. 2. 作者 (zuò zhě) — tác giả 作 = tác \"công nhân\" + 者 = giả \"người mà \" Âm Hán-Việt ghép: tác giả — gợi nhớ rất gần nghĩa thật. 3. 座位 (zuò wèi) — chỗ ngồi 座 = tọa \"chỗ ngồi\" + 位 = vị \"vị trí\" Âm Hán-Việt ghép: tọa vị — gợi nhớ rất gần nghĩa thật. 4. 做法 (zuò fǎ) — cách xử lý 做 = tố \"Làm\" + 法 = pháp \"Pháp\" Âm Hán-Việt ghép: tố pháp — gợi nhớ rất gần nghĩa thật. 5. 做梦 (zuò mèng) — mơ 做 = tố \"Làm\" + 梦 = mộng \"giấc mơ\" Âm Hán-Việt ghép: tố mộng — gợi nhớ rất gần nghĩa thật. 6. 爱护 (ài hù) — yêu quý 爱 = ái \"Yêu\" + 护 = hộ \"bảo vệ\" Âm Hán-Việt ghép: ái hộ — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) 作 (công nhân) · 位 (vị trí) · 做 (Làm) 2. Bộ 扌 — Bàn tay (bên trái) 护 (bảo vệ) · 把 (cầm) · 握 (cầm) 3. Bộ 宀 — Mái nhà che chở 安 (bình yên) · 慰 (an ủi) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 比较/比: 比较 = tương đối (比较好), 比 = so sánh hơn (A比B大). \"我比较他高\" SAI — phải \"我比他高\" hoặc \"我比较高\". 2. 多/少 + 动词: \"多吃\" (ăn thêm) vs \"吃多\" (ăn nhiều) — vị trí thay đổi nghĩa. Người Việt hay đảo vì quen \"nhiều + động từ\". 3. Văn viết ≠ văn nói: sách dùng 书面语 (因此, 然而, 进行), nói dùng 口语 (所以, 不过, 做). Đừng chép nguyên câu văn viết vào hội thoại. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Giấc ngủ & mệt mỏi (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "他们喜欢熬夜。",
+     "pinyin": "Tāmen xǐhuan áoyè",
+     "vietnamese": "Họ thích thức khuya."
+    },
+    {
+     "hanzi": "我喜欢放松休息。",
+     "pinyin": "Wǒ xǐhuan fàngsōng xiūxi",
+     "vietnamese": "Tôi thích thư giãn nghỉ ngơi."
+    },
+    {
+     "hanzi": "我不喜欢睡觉。",
+     "pinyin": "Wǒ bù xǐhuan shuìjiào",
+     "vietnamese": "Tôi không thích ngủ."
+    },
+    {
+     "hanzi": "他不喜欢早睡早起。",
+     "pinyin": "Tā bù xǐhuan zǎo shuì zǎo qǐ",
+     "vietnamese": "Anh ấy không thích ngủ sớm dậy sớm."
+    },
+    {
+     "hanzi": "咱们不喜欢午休。",
+     "pinyin": "Zánmen bù xǐhuan wǔxiū",
+     "vietnamese": "Chúng mình không thích ngủ trưa."
+    },
+    {
+     "hanzi": "我们不喜欢做梦。",
+     "pinyin": "Wǒmen bù xǐhuan zuò mèng",
+     "vietnamese": "Chúng tôi không thích mơ."
+    },
+    {
+     "hanzi": "你不喜欢熬夜。",
+     "pinyin": "Nǐ bù xǐhuan áoyè",
+     "vietnamese": "Bạn không thích thức khuya."
+    },
+    {
+     "hanzi": "她不喜欢放松休息。",
+     "pinyin": "Tā bù xǐhuan fàngsōng xiūxi",
+     "vietnamese": "Chị ấy không thích thư giãn nghỉ ngơi."
+    },
+    {
+     "hanzi": "她经常睡觉。",
+     "pinyin": "Tā jīngcháng shuìjiào",
+     "vietnamese": "Chị ấy thường ngủ."
+    },
+    {
+     "hanzi": "你们经常早睡早起。",
+     "pinyin": "Nǐmen jīngcháng zǎo shuì zǎo qǐ",
+     "vietnamese": "Các bạn thường ngủ sớm dậy sớm."
+    },
+    {
+     "hanzi": "他经常午休。",
+     "pinyin": "Tā jīngcháng wǔxiū",
+     "vietnamese": "Anh ấy thường ngủ trưa."
+    },
+    {
+     "hanzi": "咱们经常做梦。",
+     "pinyin": "Zánmen jīngcháng zuò mèng",
+     "vietnamese": "Chúng mình thường mơ."
+    },
+    {
+     "hanzi": "我们经常熬夜。",
+     "pinyin": "Wǒmen jīngcháng áoyè",
+     "vietnamese": "Chúng tôi thường thức khuya."
+    },
+    {
+     "hanzi": "他们经常放松休息。",
+     "pinyin": "Tāmen jīngcháng fàngsōng xiūxi",
+     "vietnamese": "Họ thường thư giãn nghỉ ngơi."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Bắt Xe Taxi & Chỉ Đường Điểm Đến",
+   "lines": [
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "你好，去哪里啊？",
+     "pinyin": "Nǐ hǎo, qù nǎlǐ a?",
+     "vietnamese": "Xin chào, bạn muốn đi đâu đấy?"
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "师傅你好，我想去北京饭店，请打表。",
+     "pinyin": "Shīfu nǐ hǎo, wǒ xiǎng qù Běijīng Fàndiàn, qǐng dǎbiǎo.",
+     "vietnamese": "Bác tài ơi, tôi muốn đến khách sạn Bắc Kinh, làm ơn bấm đồng hồ tính tiền nhé."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "到了，一共三十五块钱。",
+     "pinyin": "Dào le, yígòng sānshíwǔ kuài qián.",
+     "vietnamese": "Đến nơi rồi, tổng cộng là ba mươi lăm tệ."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "我可以用微信扫码支付吗？",
+     "pinyin": "Wǒ kěyǐ yòng Wēixìn sǎomǎ zhīfù ma?",
+     "vietnamese": "Tôi có thể dùng WeChat quét mã thanh toán được không ạ?"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"暗\" (àn)",
+     "options": [
+      "chỗ ngồi",
+      "nắm bắt (cũng nghĩa bóng)",
+      "tối",
+      "yêu quý"
+     ],
+     "answer": 2,
+     "explain": "\"暗\" = tối. Ví dụ: tối"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"爱护\" (ài hù)",
+     "options": [
+      "tác động đến",
+      "cách xử lý",
+      "yêu quý",
+      "tối"
+     ],
+     "answer": 2,
+     "explain": "\"爱护\" = yêu quý. Ví dụ: yêu quý"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"作者\" (zuò zhě)",
+     "options": [
+      "chỗ ngồi",
+      "mơ",
+      "tác giả",
+      "yêu quý"
+     ],
+     "answer": 2,
+     "explain": "\"作者\" = tác giả. Ví dụ: tác giả"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"作用\"",
+     "options": [
+      "zuò yòng",
+      "zuò",
+      "bǎ wò",
+      "zuò wèi"
+     ],
+     "answer": 0,
+     "explain": "\"作用\" đọc là zuò yòng = tác động đến."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"做梦\"",
+     "options": [
+      "zuò",
+      "ān zhuāng",
+      "àn",
+      "zuò mèng"
+     ],
+     "answer": 3,
+     "explain": "\"做梦\" đọc là zuò mèng = mơ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你不喜欢熬夜。\" nghĩa là gì?",
+     "options": [
+      "Chúng tôi không thích mơ",
+      "Họ thích thức khuya",
+      "Bạn không thích thức khuya",
+      "Tôi thích thư giãn nghỉ ngơi"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Bạn không thích thức khuya."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们不喜欢做梦。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy không thích ngủ sớm dậy sớm",
+      "Họ thường thư giãn nghỉ ngơi",
+      "Chúng tôi thường thức khuya",
+      "Chúng tôi không thích mơ"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Chúng tôi không thích mơ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我会＿＿别人。” (Tôi sẽ an ủi người khác.)",
+     "answer": "安慰",
+     "explain": "Câu đúng: 我会安慰别人。 (Wǒ huì ānwèi biérén) — “安慰” = an ủi."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我们想＿＿。” (Chúng tôi muốn thức khuya.)",
+     "answer": "熬夜",
+     "explain": "Câu đúng: 我们想熬夜。 (Wǒmen xiǎng áoyè) — “熬夜” = thức khuya hoặc suốt đêm."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “咱们想让＿＿。” (Chúng mình muốn nhường chỗ.)",
+     "answer": "座",
+     "explain": "Câu đúng: 咱们想让座。 (Zánmen xiǎng ràng zuò) — “座” = chỗ ngồi."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “安全带” (dây an toàn): “安全带” đọc là “＿＿”",
+     "answer": "ān quán dài",
+     "explain": "安全带 đọc là ān quán dài = dây an toàn."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"特殊句型 — 用双重否定表示强调\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 4 (特殊句型): 用双重否定表示强调.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"着\" và \"者\" (zhě) chỉ khác thanh điệu. \"者\" nghĩa là gì?",
+     "options": [
+      "(sau động từ hoặc tính từ) người mà...",
+      "thức khuya hoặc suốt đêm",
+      "bình yên",
+      "mơ"
+     ],
+     "answer": 0,
+     "explain": "\"着\" = (cờ) nước đi · \"者\" = (sau động từ hoặc tính từ) người mà... — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"火\" (huǒ) và \"获\" (huò) chỉ khác thanh điệu. \"获\" nghĩa là gì?",
+     "options": [
+      "mơ",
+      "dây an toàn",
+      "tối",
+      "(văn học) bắt"
+     ],
+     "answer": 3,
+     "explain": "\"火\" = họ [Huo3] · \"获\" = (văn học) bắt — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 司机应该系＿＿。",
+     "options": [
+      "爱护",
+      "安全带",
+      "暗",
+      "安装"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 司机应该系安全带。 (sī jī yīng gāi xì ān quán dài 。) — Những người lái xe phải thắt dây an toàn. · \"安全带\" = dây an toàn."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 邀请 / 咱们已经接受 / 了。",
+     "answer": "咱们已经接受邀请了。",
+     "explain": "Câu đúng: 咱们已经接受邀请了。 (Zánmen yǐjīng jiēshòu yāoqǐng le) — Chúng mình đã nhận lời mời rồi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"扌\" (Bàn tay (bên trái)), tổng 12 nét, âm Hán-Việt \"ác\", pinyin bắt đầu \"w\" — là chữ gì?",
+     "answer": "握 (wò) — cầm",
+     "explain": "Bộ 扌 (Bàn tay (bên trái)) gợi nghĩa, 12 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (特殊句型 — 用双重否定表示强调). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Hỏi đường & định hướng nâng cao — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 特殊句型 — 用双重否定表示强调.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 7 từ mới, 1 bộ thủ; nắm: 一直…走"
+ ],
+ "summary": "Ngày 198: Hỏi đường & định hướng nâng cao — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (作用 作者 座 座位 做法) — ngày mai: Hỏi đường & định hướng nâng cao — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   4,
+   5
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

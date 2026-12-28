@@ -1,0 +1,834 @@
+{
+ "meta": {
+  "day_id": 14,
+  "day_code": "0014",
+  "theme": "Xả hơi: văn hóa & game nhẹ — Vận mẫu ghép & vận mẫu mũi (ai ei ao ou · an en ang eng ong), quy tắc y/w, ü, iu/ui/un",
+  "target_goals": "Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm",
+  "week_topic": "Vận mẫu ghép & vận mẫu mũi (ai ei ao ou · an en ang eng ong), quy tắc y/w, ü, iu/ui/un",
+  "week_global": 2,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "relax",
+  "phase": 1,
+  "month": 1,
+  "week": 2,
+  "total_minutes": 25,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 5,
+  "items_count": 8,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Đọc/nghe văn hóa, truyện cười, podcast ngắn (không kiểm tra)",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0014_1",
+   "type": "tone_listen",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn thanh điệu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “和”",
+     "hanzi": "和",
+     "pinyin": "hé",
+     "speech": "和",
+     "options": [
+      "Và",
+      "chia",
+      "Công ty",
+      "đọc sách"
+     ],
+     "answer": "Và",
+     "hint": "和 — hé — Và"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “好吃”",
+     "hanzi": "好吃",
+     "pinyin": "hǎo chī",
+     "speech": "好吃",
+     "options": [
+      "ngon",
+      "chia",
+      "Công ty",
+      "đọc sách"
+     ],
+     "answer": "ngon",
+     "hint": "好吃 — hǎo chī — ngon"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “房间”",
+     "hanzi": "房间",
+     "pinyin": "fáng jiān",
+     "speech": "房间",
+     "options": [
+      "phòng",
+      "Phút",
+      "Con chó",
+      "đọc sách"
+     ],
+     "answer": "phòng",
+     "hint": "房间 — fáng jiān — phòng"
+    }
+   ]
+  },
+  {
+   "id": "e_0014_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn âm tiết bạn vừa nghe.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “后”",
+     "hanzi": "后",
+     "pinyin": "Hòu",
+     "speech": "后",
+     "options": [
+      "hoàng hậu",
+      "Công ty",
+      "Cái",
+      "Xin lỗi"
+     ],
+     "answer": "hoàng hậu",
+     "hint": "后 — Hòu — hoàng hậu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “孩子”",
+     "hanzi": "孩子",
+     "pinyin": "hái zi",
+     "speech": "孩子",
+     "options": [
+      "trẻ em",
+      "Công ty",
+      "Cái",
+      "Xin lỗi"
+     ],
+     "answer": "trẻ em",
+     "hint": "孩子 — hái zi — trẻ em"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “好玩儿”",
+     "hanzi": "好玩儿",
+     "pinyin": "hǎo wán r",
+     "speech": "好玩儿",
+     "options": [
+      "vui vẻ",
+      "Công ty",
+      "Cái",
+      "Xin lỗi"
+     ],
+     "answer": "vui vẻ",
+     "hint": "好玩儿 — hǎo wán r — vui vẻ"
+    }
+   ]
+  },
+  {
+   "id": "e_0014_3",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu + thanh điệu thành âm tiết đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “到”",
+     "hanzi": "到",
+     "pinyin": "dào",
+     "speech": "到",
+     "options": [
+      "đến",
+      "Quyển",
+      "chia",
+      "gọi điện thoại"
+     ],
+     "answer": "đến",
+     "hint": "到 — dào — đến"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “的”",
+     "hanzi": "的",
+     "pinyin": "de",
+     "speech": "的",
+     "options": [
+      "Của (trợ từ sở hữu)",
+      "Quyển",
+      "chia",
+      "gọi điện thoại"
+     ],
+     "answer": "Của (trợ từ sở hữu)",
+     "hint": "的 — de — Của (trợ từ sở hữu)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “电话”",
+     "hanzi": "电话",
+     "pinyin": "diàn huà",
+     "speech": "电话",
+     "options": [
+      "điện thoại",
+      "Quyển",
+      "chia",
+      "gọi điện thoại"
+     ],
+     "answer": "điện thoại",
+     "hint": "电话 — diàn huà — điện thoại"
+    }
+   ]
+  },
+  {
+   "id": "e_0014_4",
+   "type": "stroke_trace",
+   "feature_id": 32,
+   "prompt": "Viết theo đúng thứ tự nét.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “狗”",
+     "hanzi": "狗",
+     "pinyin": "gǒu",
+     "speech": "狗",
+     "options": [
+      "Con chó",
+      "Máy tính",
+      "Món ăn",
+      "ban ngày"
+     ],
+     "answer": "Con chó",
+     "hint": "狗 — gǒu — Con chó"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “国”",
+     "hanzi": "国",
+     "pinyin": "Guó",
+     "speech": "国",
+     "options": [
+      "quốc gia",
+      "Máy tính",
+      "Món ăn",
+      "ban ngày"
+     ],
+     "answer": "quốc gia",
+     "hint": "国 — Guó — quốc gia"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “饭店”",
+     "hanzi": "饭店",
+     "pinyin": "fàn diàn",
+     "speech": "饭店",
+     "options": [
+      "nhà hàng",
+      "Máy tính",
+      "Món ăn",
+      "ban ngày"
+     ],
+     "answer": "nhà hàng",
+     "hint": "饭店 — fàn diàn — nhà hàng"
+    }
+   ]
+  },
+  {
+   "id": "e_0014_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “大学”",
+     "hanzi": "大学",
+     "pinyin": "Dà xué",
+     "speech": "大学",
+     "options": [
+      "trường đại học",
+      "quán trọ",
+      "Phút",
+      "đọc sách"
+     ],
+     "answer": "trường đại học",
+     "hint": "大学 — Dà xué — trường đại học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不要”",
+     "hanzi": "不要",
+     "pinyin": "bù yào",
+     "speech": "不要",
+     "options": [
+      "đừng!",
+      "quán trọ",
+      "Phút",
+      "đọc sách"
+     ],
+     "answer": "đừng!",
+     "hint": "不要 — bù yào — đừng!"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “吧”",
+     "hanzi": "吧",
+     "pinyin": "bā",
+     "speech": "吧",
+     "options": [
+      "quán bar (từ mượn) (phục vụ đồ uống, hoặc cung cấp truy cập Internet, v.v.)",
+      "quán trọ",
+      "Phút",
+      "đọc sách"
+     ],
+     "answer": "quán bar (từ mượn) (phục vụ đồ uống, hoặc cung cấp truy cập Internet, v.v.)",
+     "hint": "吧 — bā — quán bar (từ mượn) (phục vụ đồ uống, hoặc cung cấp truy cập Internet, v.v.)"
+    }
+   ]
+  },
+  {
+   "id": "e_0014_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “吧”",
+     "hanzi": "吧",
+     "pinyin": "bā",
+     "speech": "吧",
+     "options": [
+      "quán bar (từ mượn) (phục vụ đồ uống, hoặc cung cấp truy cập Internet, v.v.)",
+      "chữ Hán",
+      "Phim điện ảnh",
+      "Món ăn"
+     ],
+     "answer": "quán bar (từ mượn) (phục vụ đồ uống, hoặc cung cấp truy cập Internet, v.v.)",
+     "hint": "吧 — bā — quán bar (từ mượn) (phục vụ đồ uống, hoặc cung cấp truy cập Internet, v.v.)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “贵”",
+     "hanzi": "贵",
+     "pinyin": "guì",
+     "speech": "贵",
+     "options": [
+      "Đắt đỏ",
+      "chữ Hán",
+      "Tivi",
+      "đừng!"
+     ],
+     "answer": "Đắt đỏ",
+     "hint": "贵 — guì — Đắt đỏ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “给”",
+     "hanzi": "给",
+     "pinyin": "gěi",
+     "speech": "给",
+     "options": [
+      "cho",
+      "chữ Hán",
+      "Tivi",
+      "đừng!"
+     ],
+     "answer": "cho",
+     "hint": "给 — gěi — cho"
+    }
+   ]
+  },
+  {
+   "id": "e_0014_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Ghép chữ với bộ thủ tương ứng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “弟弟”",
+     "hanzi": "弟弟",
+     "pinyin": "dì di",
+     "speech": "弟弟",
+     "options": [
+      "em trai",
+      "Cốc",
+      "gầm",
+      "Quyển"
+     ],
+     "answer": "em trai",
+     "hint": "弟弟 — dì di — em trai"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “大学生”",
+     "hanzi": "大学生",
+     "pinyin": "dà xué shēng",
+     "speech": "大学生",
+     "options": [
+      "sinh viên đại học",
+      "Cốc",
+      "gầm",
+      "Quyển"
+     ],
+     "answer": "sinh viên đại học",
+     "hint": "大学生 — dà xué shēng — sinh viên đại học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “穿”",
+     "hanzi": "穿",
+     "pinyin": "chuān",
+     "speech": "穿",
+     "options": [
+      "mặc",
+      "Cốc",
+      "gầm",
+      "Quyển"
+     ],
+     "answer": "mặc",
+     "hint": "穿 — chuān — mặc"
+    }
+   ]
+  },
+  {
+   "id": "e_0014_8",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "大家",
+     "pinyin": "dà jiā",
+     "speech": "大家",
+     "options": [
+      "mọi người",
+      "Biết (kỹ năng)",
+      "gọi điện thoại",
+      "Đọc"
+     ],
+     "answer": "mọi người",
+     "hint": "大家 — dà jiā — mọi người"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "会",
+     "pinyin": "huì",
+     "speech": "会",
+     "options": [
+      "Biết (kỹ năng)",
+      "Về",
+      "gọi điện thoại",
+      "Đều"
+     ],
+     "answer": "Biết (kỹ năng)",
+     "hint": "会 — huì — Biết (kỹ năng)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "穿",
+     "pinyin": "chuān",
+     "speech": "穿",
+     "options": [
+      "mặc",
+      "Biết (kỹ năng)",
+      "mọi người",
+      "Đọc"
+     ],
+     "answer": "mặc",
+     "hint": "穿 — chuān — mặc"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_listen",
+  "minimal_pair",
+  "pinyin_builder",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Trò chuyện thoải mái, không sửa lỗi, kết thúc bằng lời hẹn ngày mai. CHỈ dùng các từ trong danh sách được phép: 爱(ài)、吧(bā)、白天(bái tiān)、百(Bǎi)、半(bàn)、包子(bāo zi)、杯子(bēi zi)、本(běn)、边(biān)、病(bìng)、不客气(bù kè qi)、不要(bù yào)、菜(cài)、唱(chàng)、超市(chāo shì)、车(Chē)、吃(chī)、出租车(chū zū chē)、穿(chuān)、打电话(dǎ diàn huà)、大家(dà jiā)、大学(Dà xué)、大学生(dà xué shēng)、到(dào)、的(de)、弟弟(dì di)、第(dì)、点(diǎn)、电话(diàn huà)、电脑(diàn nǎo)、电视(diàn shì)、电影(diàn yǐng)、电影院(diàn yǐng yuàn)、店(diàn)、东西(dōng xī)、都(Dū)、读(dòu)、读书(dú shū)、对(duì)、对不起(duì bu qǐ)、多(duō)、多少(duō shǎo)、儿子(ér zi)、二(èr)、饭(fàn)、饭店(fàn diàn)、房间(fáng jiān)、飞机(fēi jī)、非常(fēi cháng)、分(fēn)、分钟(fēn zhōng)、高兴(gāo xìng)、哥哥(gē ge)、歌(gē)、个(gě)、给(gěi)、工作(gōng zuò)、公司(gōng sī)、狗(gǒu)、贵(guì)、国(Guó)、还(Huán)、孩子(hái zi)、汉语(Hàn yǔ)、汉字(hàn zì)、好吃(hǎo chī)、好看(hǎo kàn)、好听(hǎo tīng)、好玩儿(hǎo wán r)、号(háo)、和(hé)、后(Hòu)、回(huí)、会(huì)、火车(huǒ chē). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "爱",
+   "pinyin": "ài"
+  },
+  {
+   "hanzi": "吧",
+   "pinyin": "bā"
+  },
+  {
+   "hanzi": "白天",
+   "pinyin": "bái tiān"
+  },
+  {
+   "hanzi": "百",
+   "pinyin": "Bǎi"
+  },
+  {
+   "hanzi": "半",
+   "pinyin": "bàn"
+  },
+  {
+   "hanzi": "包子",
+   "pinyin": "bāo zi"
+  },
+  {
+   "hanzi": "杯子",
+   "pinyin": "bēi zi"
+  },
+  {
+   "hanzi": "本",
+   "pinyin": "běn"
+  }
+ ],
+ "prompt_brief": "Trò chuyện thoải mái, không sửa lỗi, kết thúc bằng lời hẹn ngày mai.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "Văn hoá: thanh điệu trong đời sống người Hoa",
+   "body": "Người Việt có sẵn lợi thế vì tiếng Việt cũng có thanh điệu — nhưng người Hoa “nghiêm khắc” với thanh hơn ta tưởng. Câu chuyện kinh điển dạy trẻ con: 买 (mǎi, mua) và 卖 (mài, bán) chỉ khác nhau một nét nhưng khác hẳn thanh — mua một con ngựa (马) giá 500 đồng, bán lại giá 600 đồng, lời 100 đồng… người ta đồn ông “bỏ ngựa tìm ngựa” (买马找马)? Thực ra câu đố kinh điển: “白石粉，粉白石” (bái shí fěn, fěn bái shí) — đá trắng nghiền thành bột, bột trắng giã thành đá — cùng một âm tiết lặp lại mà nghĩa đảo ngược, chỉ thanh điệu phân biệt được. Trong đời sống: gọi món ở nhà hàng mà sai thanh, người phục vụ có thể mang nhầm món. Trẻ con Trung Quốc học pinyin cả năm đầu chỉ để chuẩn bị thanh điệu — đây là lý do app này cho bạn luyện từng thanh riêng trước khi học từ. Mẹo nhỏ: khi nói nhanh, người Hoa thường “đổi” thanh 3+3 → 2+3 (你好 nǐhǎo đọc thành níhǎo) — biến điệu này bạn sẽ gặp kỹ ở các bài sau.",
+   "examples": [
+    {
+     "hanzi": "买",
+     "pinyin": "mǎi",
+     "vietnamese": "mua (thanh 3)",
+     "note": "thanh 3 — giọng xuống rồi lên"
+    },
+    {
+     "hanzi": "卖",
+     "pinyin": "mài",
+     "vietnamese": "bán (thanh 4)",
+     "note": "thanh 4 — giọng rơi mạnh"
+    },
+    {
+     "hanzi": "马",
+     "pinyin": "mǎ",
+     "vietnamese": "con ngựa (thanh 3)",
+     "note": "mǎi + mǎ = mua ngựa"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Ôn nhẹ — 12 từ “thân quen” tuần này",
+   "items": [
+    {
+     "hanzi": "茶 · 包子 · 饭 · 菜 · 电影 · 电视 · 车 · 火车 · 飞机 · 出租车",
+     "pinyin": "chá · bāozi · fàn · cài · diànyǐng · diànshì · chē · huǒchē · fēijī · chūzūchē",
+     "vietnamese": "trà · bánh bao · cơm · món ăn · phim · tivi · xe · tàu hỏa · máy bay · taxi",
+     "example": {
+      "hanzi": "我吃饭。",
+      "pinyin": "Wǒ chī fàn.",
+      "vietnamese": "Tôi ăn cơm."
+     },
+     "note": "Hán-Việt: trà bao tử phạn thái điện ảnh điện thị xa hỏa xa phi ky xuất tô xa · bộ 艹 \"Cỏ cây / Thảo mộc\" · 73 nét · bộ 艹 \"Cỏ cây / Thảo mộc\" · bộ 艹 \"Cỏ cây / Thảo mộc\""
+    },
+    {
+     "hanzi": "高兴 · 好吃 · 好看 · 好听 · 贵 · 多 · 很 · 非常 · 的 · 会 · 给 · 和",
+     "pinyin": "gāoxìng · hǎochī · hǎokàn · hǎotīng · guì · duō · hěn · fēicháng · de · huì · gěi · hé",
+     "vietnamese": "vui · ngon · đẹp · hay · đắt · nhiều · rất · vô cùng · của · biết · cho · và",
+     "example": {
+      "hanzi": "包子好吃。",
+      "pinyin": "Bāozi hǎochī.",
+      "vietnamese": "Bánh bao ngon."
+     },
+     "note": "Hán-Việt: cao hưng hảo cật hảo khán hảo thính quý đa ngận phi thường đích hội cấp hòa · bộ 女 \"Nữ giới\" · 119 nét · bộ 女 \"Nữ giới\" · bộ 女 \"Nữ giới\""
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc chơi — Những câu “nhanh như gió”",
+   "sentences": [
+    {
+     "hanzi": "你好！",
+     "pinyin": "Nǐ hǎo!",
+     "vietnamese": "Xin chào!"
+    },
+    {
+     "hanzi": "我爱喝茶。",
+     "pinyin": "Wǒ ài hē chá.",
+     "vietnamese": "Tôi thích uống trà."
+    },
+    {
+     "hanzi": "包子好吃。",
+     "pinyin": "Bāozi hǎochī.",
+     "vietnamese": "Bánh bao ngon."
+    },
+    {
+     "hanzi": "电影好看。",
+     "pinyin": "Diànyǐng hǎokàn.",
+     "vietnamese": "Phim hay."
+    },
+    {
+     "hanzi": "歌好听。",
+     "pinyin": "Gē hǎotīng.",
+     "vietnamese": "Bài hát hay."
+    },
+    {
+     "hanzi": "我会唱歌。",
+     "pinyin": "Wǒ huì chànggē.",
+     "vietnamese": "Tôi biết hát."
+    },
+    {
+     "hanzi": "我给他茶。",
+     "pinyin": "Wǒ gěi tā chá.",
+     "vietnamese": "Tôi cho anh ấy trà."
+    },
+    {
+     "hanzi": "我很高兴。",
+     "pinyin": "Wǒ hěn gāoxìng.",
+     "vietnamese": "Tôi rất vui."
+    },
+    {
+     "hanzi": "我回家。",
+     "pinyin": "Wǒ huí jiā.",
+     "vietnamese": "Tôi về nhà."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Trò chơi nhẹ — không điểm, chỉ vui",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chơi “đoán thanh”: chữ 哪 (nǎ) thuộc thanh mấy?",
+     "options": [
+      "thanh 1 — cao ngang",
+      "thanh 2 — lên",
+      "thanh 3 — xuống-lên",
+      "thanh 4 — rơi"
+     ],
+     "answer": 2,
+     "explain": "nǎ có dấu hỏi (ˇ) = thanh 3 — giọng xuống rồi lên."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp nào KHÁC nhau chỉ vì thanh điệu?",
+     "options": [
+      "妈 mā / 马 mǎ",
+      "茶 chá / 吃 chī",
+      "车 chē / 吃 chī",
+      "你 nǐ / 我 wǒ"
+     ],
+     "answer": 0,
+     "explain": "妈 (mā, mẹ) và 马 (mǎ, ngựa) cùng phụ âm+mẫu, khác thanh 1 vs thanh 3 — ví dụ kinh điển của biến điệu."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự chơi: đọc to 5 câu trong bài đọc, ghi lại câu nào bạn đọc chưa chuẩn thanh. Mai ôn lại đúng câu đó.",
+     "answer": "Ghi chú cá nhân — không có đáp án đúng/sai.",
+     "explain": "Mẹo: thu âm bằng điện thoại rồi nghe lại — tai mình bắt lỗi tốt hơn mắt."
+    },
+    {
+     "kind": "self",
+     "prompt": "Kể cho bạn bè một câu tiếng Trung đầu tiên bạn nhớ được trong tuần này (kể cả chỉ là “你好” cũng được).",
+     "answer": "Ví dụ: “我会唱歌。” (Tôi biết hát.)",
+     "explain": "Mục tiêu ngày relax: tự tin dùng thứ đã học, không cần hoàn hảo."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Thanh 2 (hỏi) đi LÊN không phải xuống như thanh hỏi tiếng Việt. 2. Thanh 3 (hỏi) đọc NGẮN + bật hơi, không kéo thành nặng. 3. Không chia động từ: thời gian dùng 了/过/着 hoặc từ chỉ thời gian. Đây là các lỗi đặc trưng của người Việt. Mỗi ngày 3 lỗi — ôn lại trong đầu, khi nói chú ý không lặp lại. 1. 中国 (Zhōngguó) — Trung Quốc 中 = trung \"Trung Quốc\" + 国 = quốc \"quốc gia\" Âm Hán-Việt ghép: trung quốc — gợi nhớ rất gần nghĩa thật. 2. 熊猫 (xióngmāo) — gấu trúc 熊 = hùng \"gấu\" + 猫 = miêu \"Con mèo\" Âm Hán-Việt ghép: hùng miêu — gợi nhớ rất gần nghĩa thật. 3. 饺子 (jiǎozi) — sủi cảo 饺 = giáo \"Bánh sủi cảo\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: giáo tử — gợi nhớ rất gần nghĩa thật. 4. 白天 (bái tiān) — ban ngày 白 = bạch \"trắng\" + 天 = thiên \"ngày\" Âm Hán-Việt ghép: bạch thiên — gợi nhớ rất gần nghĩa thật. 5. 包子 (bāo zi) — bánh bao (bánh hấp có nhân) 包 = bao \"che phủ\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: bao tử — gợi nhớ rất gần nghĩa thật. 6. 杯子 (bēi zi) — Cốc 杯 = bôi \"cái cúp\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: bôi tử — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ. 1. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) · 吧 () · 唱 (hát) 2. Bộ 子 — Con cái / Hạt giống 子 · 学 (học) · 孩 (trẻ con) · 字 (Chữ) 3. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) 视 (khinh bỉ) · 院 (sân) · 都 (Đều) · 语 (ngôn ngữ Ả Rập) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay."
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "我很少还东西。",
+     "pinyin": "Wǒ hěn shǎo huán dōngxi",
+     "vietnamese": "Tôi ít khi trả đồ."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "我会点菜。",
+     "pinyin": "Wǒ huì diǎn cài",
+     "vietnamese": "Tôi sẽ gọi món."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "他很少点菜。",
+     "pinyin": "Tā hěn shǎo diǎn cài",
+     "vietnamese": "Anh ấy ít khi gọi món."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "我很少一起吃饭。",
+     "pinyin": "Wǒ hěn shǎo yìqǐ chīfàn",
+     "vietnamese": "Tôi ít khi cùng ăn cơm."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "他会还书。",
+     "pinyin": "Tā huì huán shū",
+     "vietnamese": "Anh ấy sẽ trả sách."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "我很少看病。",
+     "pinyin": "Wǒ hěn shǎo kàn bìng",
+     "vietnamese": "Tôi ít khi khám bệnh."
+    }
+   ]
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 电 (điện)",
+   "seed": {
+    "hanzi": "电",
+    "pinyin": "diàn",
+    "meaning": "sét; điện; dạng kết hợp của điện; bị (hoặc gây) điện giật",
+    "hanviet": "điện",
+    "defEn": "electricity; electric; lightning",
+    "radical": "曰",
+    "strokes": 5,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "电话",
+     "pinyin": "diànhuà",
+     "vietnamese": "điện thoại"
+    },
+    {
+     "hanzi": "电影",
+     "pinyin": "diànyǐng",
+     "vietnamese": "Phim điện ảnh"
+    },
+    {
+     "hanzi": "电视",
+     "pinyin": "diànshì",
+     "vietnamese": "Tivi"
+    },
+    {
+     "hanzi": "电脑",
+     "pinyin": "diànnǎo",
+     "vietnamese": "Máy tính"
+    },
+    {
+     "hanzi": "打电话",
+     "pinyin": "dǎ diànhuà",
+     "vietnamese": "gọi điện thoại"
+    },
+    {
+     "hanzi": "电影院",
+     "pinyin": "diànyǐngyuàn",
+     "vietnamese": "rạp chiếu phim"
+    },
+    {
+     "hanzi": "电视机",
+     "pinyin": "diàn shì jī",
+     "vietnamese": "máy thu hình"
+    },
+    {
+     "hanzi": "电子",
+     "pinyin": "diàn zǐ",
+     "vietnamese": "điện tử"
+    },
+    {
+     "hanzi": "电子书",
+     "pinyin": "diànzǐshū",
+     "vietnamese": "electronic book"
+    },
+    {
+     "hanzi": "家电",
+     "pinyin": "jiādiàn",
+     "vietnamese": "đồ điện gia dụng"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 中国 (Zhōngguó) — Trung Quốc 中 = trung \"Trung Quốc\" + 国 = quốc \"quốc gia\" Âm Hán-Việt ghép: trung quốc — gợi nhớ rất gần nghĩa thật. 2. 熊猫 (xióngmāo) — gấu trúc 熊 = hùng \"gấu\" + 猫 = miêu \"Con mèo\" Âm Hán-Việt ghép: hùng miêu — gợi nhớ rất gần nghĩa thật. 3. 饺子 (jiǎozi) — sủi cảo 饺 = giáo \"Bánh sủi cảo\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: giáo tử — gợi nhớ rất gần nghĩa thật. 4. 白天 (bái tiān) — ban ngày 白 = bạch \"trắng\" + 天 = thiên \"ngày\" Âm Hán-Việt ghép: bạch thiên — gợi nhớ rất gần nghĩa thật. 5. 包子 (bāo zi) — bánh bao (bánh hấp có nhân) 包 = bao \"che phủ\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: bao tử — gợi nhớ rất gần nghĩa thật. 6. 杯子 (bēi zi) — Cốc 杯 = bôi \"cái cúp\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: bôi tử — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) · 吧 () · 唱 (hát) 2. Bộ 子 — Con cái / Hạt giống 子 · 学 (học) · 孩 (trẻ con) · 字 (Chữ) 3. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) 视 (khinh bỉ) · 院 (sân) · 都 (Đều) · 语 (ngôn ngữ Ả Rập) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) · 吧 () · 唱 (hát) 2. Bộ 子 — Con cái / Hạt giống 子 · 学 (học) · 孩 (trẻ con) · 字 (Chữ) 3. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) 视 (khinh bỉ) · 院 (sân) · 都 (Đều) · 语 (ngôn ngữ Ả Rập) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) · 吧 () · 唱 (hát) 2. Bộ 子 — Con cái / Hạt giống 子 · 学 (học) · 孩 (trẻ con) · 字 (Chữ) 3. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) 视 (khinh bỉ) · 院 (sân) · 都 (Đều) · 语 (ngôn ngữ Ả Rập) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) · 吧 () · 唱 (hát) 2. Bộ 子 — Con cái / Hạt giống 子 · 学 (học) · 孩 (trẻ con) · 字 (Chữ) 3. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) 视 (khinh bỉ) · 院 (sân) · 都 (Đều) · 语 (ngôn ngữ Ả Rập) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) · 吧 () · 唱 (hát) 2. Bộ 子 — Con cái / Hạt giống 子 · 学 (học) · 孩 (trẻ con) · 字 (Chữ) 3. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) 视 (khinh bỉ) · 院 (sân) · 都 (Đều) · 语 (ngôn ngữ Ả Rập) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) · 吧 () · 唱 (hát) 2. Bộ 子 — Con cái / Hạt giống 子 · 学 (học) · 孩 (trẻ con) · 字 (Chữ) 3. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) 视 (khinh bỉ) · 院 (sân) · 都 (Đều) · 语 (ngôn ngữ Ả Rập) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) · 吧 () · 唱 (hát) 2. Bộ 子 — Con cái / Hạt giống 子 · 学 (học) · 孩 (trẻ con) · 字 (Chữ) 3. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) 视 (khinh bỉ) · 院 (sân) · 都 (Đều) · 语 (ngôn ngữ Ả Rập) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) · 吧 () · 唱 (hát) 2. Bộ 子 — Con cái / Hạt giống 子 · 学 (học) · 孩 (trẻ con) · 字 (Chữ) 3. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) 视 (khinh bỉ) · 院 (sân) · 都 (Đều) · 语 (ngôn ngữ Ả Rập) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 2. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 3. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  }
+ ],
+ "objectives": [
+  "Hiểu vì sao thanh điệu là “linh hồn” của tiếng Trung qua ví dụ đời thực.",
+  "Ôn nhẹ 15 từ trọng tâm tuần 2 qua trò chơi ngữ âm.",
+  "Nghỉ ngơi có chủ đích — ngày relax không áp lực, không kiểm tra điểm."
+ ],
+ "summary": "Ngày nghỉ có ích: bạn đã hiểu thanh điệu không chỉ là “đọc cho giống” mà là yếu tố đổi nghĩa (买/卖, 妈/马). Ôn nhẹ 22 từ quen thuộc + 9 câu đọc nhanh. Tuần 3 bắt đầu với từ vựng mới — nghỉ ngơi đủ rồi, hẹn gặp lại!",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

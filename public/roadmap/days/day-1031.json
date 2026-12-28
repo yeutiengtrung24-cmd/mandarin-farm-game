@@ -1,0 +1,1297 @@
+{
+ "meta": {
+  "day_id": 1031,
+  "day_code": "1031",
+  "theme": "Văn bản chuyên ngành — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 12 từ mới; nắm: thuật ngữ & viết tắt",
+  "week_topic": "Văn bản chuyên ngành",
+  "week_global": 138,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 35,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "葬",
+   "pinyin": "zàng",
+   "hanViet": "táng",
+   "vietBoi": "xhanc",
+   "vietnamese": "chôn cất (người chết)",
+   "strokes": 12,
+   "tone": 4,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "葬",
+    "pinyin": "zàng",
+    "vietnamese": "chôn cất (người chết)"
+   }
+  },
+  {
+   "hanzi": "葬礼",
+   "pinyin": "zàng lǐ",
+   "hanViet": "táng lễ",
+   "vietBoi": "xhanc li",
+   "vietnamese": "chôn cất",
+   "strokes": 17,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "葬礼",
+    "pinyin": "zàng lǐ",
+    "vietnamese": "chôn cất"
+   }
+  },
+  {
+   "hanzi": "遭殃",
+   "pinyin": "zāo yāng",
+   "hanViet": "tao ương",
+   "vietBoi": "xhao yanc",
+   "vietnamese": "chịu tai ương",
+   "strokes": 23,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "遭殃",
+    "pinyin": "zāo yāng",
+    "vietnamese": "chịu tai ương"
+   }
+  },
+  {
+   "hanzi": "糟粕",
+   "pinyin": "zāo pò",
+   "hanViet": "tao phách",
+   "vietBoi": "tao phách",
+   "vietnamese": "cặn bã",
+   "strokes": 28,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "糟粕",
+    "pinyin": "zāo pò",
+    "vietnamese": "cặn bã"
+   }
+  },
+  {
+   "hanzi": "糟蹋",
+   "pinyin": "zāo tà",
+   "hanViet": "tao đạp",
+   "vietBoi": "xhao tha",
+   "vietnamese": "lãng phí",
+   "strokes": 34,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "糟蹋",
+    "pinyin": "zāo tà",
+    "vietnamese": "lãng phí"
+   }
+  },
+  {
+   "hanzi": "凿",
+   "pinyin": "záo",
+   "hanViet": "tạc",
+   "vietBoi": "xhao",
+   "vietnamese": "khoan lỗ",
+   "strokes": 12,
+   "tone": 2,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "凿",
+    "pinyin": "záo",
+    "vietnamese": "khoan lỗ"
+   }
+  },
+  {
+   "hanzi": "早年",
+   "pinyin": "zǎo nián",
+   "hanViet": "tảo niên",
+   "vietBoi": "xhao nian",
+   "vietnamese": "nhiều năm trước",
+   "strokes": 12,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "早年",
+    "pinyin": "zǎo nián",
+    "vietnamese": "nhiều năm trước"
+   }
+  },
+  {
+   "hanzi": "早日",
+   "pinyin": "zǎo rì",
+   "hanViet": "tảo nhật",
+   "vietBoi": "xhao ri",
+   "vietnamese": "sớm",
+   "strokes": 10,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "副、名",
+   "band": 7,
+   "example": {
+    "hanzi": "早日",
+    "pinyin": "zǎo rì",
+    "vietnamese": "sớm"
+   }
+  },
+  {
+   "hanzi": "枣",
+   "pinyin": "zǎo",
+   "hanViet": "tảo",
+   "vietBoi": "xhao",
+   "vietnamese": "táo Trung Quốc (Zizyphus jujuba)",
+   "strokes": 8,
+   "tone": 3,
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "枣",
+    "pinyin": "zǎo",
+    "vietnamese": "táo Trung Quốc (Zizyphus jujuba)"
+   }
+  },
+  {
+   "hanzi": "灶",
+   "pinyin": "zào",
+   "hanViet": "táo",
+   "vietBoi": "táo",
+   "vietnamese": "bếp lò",
+   "strokes": 7,
+   "tone": 4,
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "灶",
+    "pinyin": "zào",
+    "vietnamese": "bếp lò"
+   }
+  },
+  {
+   "hanzi": "造福",
+   "pinyin": "zào fú",
+   "hanViet": "tạo phúc",
+   "vietBoi": "xhao fu",
+   "vietnamese": "mang lại lợi ích (ví dụ: cho người dân)",
+   "strokes": 23,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "造福",
+    "pinyin": "zào fú",
+    "vietnamese": "mang lại lợi ích (ví dụ: cho người dân)"
+   }
+  },
+  {
+   "hanzi": "造假",
+   "pinyin": "zào jiǎ",
+   "hanViet": "tạo giả",
+   "vietBoi": "xhao che",
+   "vietnamese": "làm giả",
+   "strokes": 21,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "造假",
+    "pinyin": "zào jiǎ",
+    "vietnamese": "làm giả"
+   }
+  },
+  {
+   "hanzi": "造价",
+   "pinyin": "zào jià",
+   "hanViet": "tạo giới",
+   "vietBoi": "xhao che",
+   "vietnamese": "chi phí xây dựng",
+   "strokes": 16,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "造价",
+    "pinyin": "zào jià",
+    "vietnamese": "chi phí xây dựng"
+   }
+  },
+  {
+   "hanzi": "造就",
+   "pinyin": "zào jiù",
+   "hanViet": "tạo tựu",
+   "vietBoi": "xhao xhiu",
+   "vietnamese": "nuôi dưỡng",
+   "strokes": 22,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动、名",
+   "band": 7,
+   "example": {
+    "hanzi": "造就",
+    "pinyin": "zào jiù",
+    "vietnamese": "nuôi dưỡng"
+   }
+  },
+  {
+   "hanzi": "责备",
+   "pinyin": "zé bèi",
+   "hanViet": "trách bị",
+   "vietBoi": "xhe bây",
+   "vietnamese": "khiển trách",
+   "strokes": 16,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "责备",
+    "pinyin": "zé bèi",
+    "vietnamese": "khiển trách"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_1031_1",
+   "title": "时间表示法 — 钟点表示法",
+   "rule": "Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+   "example": {
+    "hanzi": "我学了三年中文。",
+    "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+    "vietnamese": "Tôi học tiếng Trung ba năm."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "thuật ngữ & viết tắt"
+ ],
+ "exercises": [
+  {
+   "id": "e_1031_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “糟蹋”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "options": [
+      "lãng phí",
+      "dư địa",
+      "nguồn gốc",
+      "vòng thi sơ khảo"
+     ],
+     "answer": "lãng phí",
+     "hint": "“糟蹋” = lãng phí"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “造就”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "options": [
+      "nuôi dưỡng",
+      "dư địa",
+      "nguồn gốc",
+      "vòng thi sơ khảo"
+     ],
+     "answer": "nuôi dưỡng",
+     "hint": "“造就” = nuôi dưỡng"
+    }
+   ]
+  },
+  {
+   "id": "e_1031_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "今天下雪了，外面的世界白茫茫的一片。",
+     "options": [
+      "Hôm nay tuyết rơi rồi, khung cảnh bên ngoài một màu trắng xóa ngút ngàn.",
+      "ngọc",
+      "oán giận",
+      "bị quá hạn"
+     ],
+     "answer": "Hôm nay tuyết rơi rồi, khung cảnh bên ngoài một màu trắng xóa ngút ngàn.",
+     "hint": "今天下雪了，外面的世界白茫茫的一片。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "明天晚上我要去电影院看新上映的电影。",
+     "options": [
+      "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+      "ngọc",
+      "oán giận",
+      "bị quá hạn"
+     ],
+     "answer": "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+     "hint": "明天晚上我要去电影院看新上映的电影。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。",
+     "options": [
+      "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+      "ngọc",
+      "oán giận",
+      "bị quá hạn"
+     ],
+     "answer": "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。"
+    }
+   ]
+  },
+  {
+   "id": "e_1031_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.”",
+     "options": [
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "今天下雪了，外面的世界白茫茫的一片。",
+      "明天晚上我要去电影院看新上映的电影。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？"
+     ],
+     "answer": "离这里不远有一家非常正宗的中国饭馆。",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。 — Lí zhèlǐ bù yuǎn yǒu yì jiā fēicháng zhèngzhōng de Zhōngguó fànguǎn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.”",
+     "options": [
+      "明天晚上我要去电影院看新上映的电影。",
+      "今天下雪了，外面的世界白茫茫的一片。",
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？"
+     ],
+     "answer": "明天晚上我要去电影院看新上映的电影。",
+     "hint": "明天晚上我要去电影院看新上映的电影。 — Míngtiān wǎnshang wǒ yào qù diànyǐngyuàn kàn xīn shàngyìng de diànyǐng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Hôm nay tuyết rơi rồi, khung cảnh bên ngoài một màu trắng xóa ngút ngàn.”",
+     "options": [
+      "今天下雪了，外面的世界白茫茫的一片。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "明天晚上我要去电影院看新上映的电影。"
+     ],
+     "answer": "今天下雪了，外面的世界白茫茫的一片。",
+     "hint": "今天下雪了，外面的世界白茫茫的一片。 — Jīntiān xià xuě le, wàimiàn de shìjiè bái mángmáng de yí piàn."
+    }
+   ]
+  },
+  {
+   "id": "e_1031_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “枣”",
+     "hanzi": "枣",
+     "pinyin": "zǎo",
+     "speech": "枣",
+     "options": [
+      "táo Trung Quốc (Zizyphus jujuba)",
+      "ngọc",
+      "hình thành theo tập quán (thành ngữ)",
+      "thực hiện phép tính"
+     ],
+     "answer": "táo Trung Quốc (Zizyphus jujuba)",
+     "hint": "枣 — zǎo — táo Trung Quốc (Zizyphus jujuba)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “早日”",
+     "hanzi": "早日",
+     "pinyin": "zǎo rì",
+     "speech": "早日",
+     "options": [
+      "sớm",
+      "ngọc",
+      "hình thành theo tập quán (thành ngữ)",
+      "thực hiện phép tính"
+     ],
+     "answer": "sớm",
+     "hint": "早日 — zǎo rì — sớm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “早年”",
+     "hanzi": "早年",
+     "pinyin": "zǎo nián",
+     "speech": "早年",
+     "options": [
+      "nhiều năm trước",
+      "ngọc",
+      "hình thành theo tập quán (thành ngữ)",
+      "thực hiện phép tính"
+     ],
+     "answer": "nhiều năm trước",
+     "hint": "早年 — zǎo nián — nhiều năm trước"
+    }
+   ]
+  },
+  {
+   "id": "e_1031_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “造假”",
+     "hanzi": "造假",
+     "pinyin": "zào jiǎ",
+     "speech": "造假",
+     "options": [
+      "làm giả",
+      "số phận hoặc cơ hội đưa người ta đến với nhau",
+      "đọc",
+      "lời phàn nàn"
+     ],
+     "answer": "làm giả",
+     "hint": "造假 — zào jiǎ — làm giả"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “糟粕”",
+     "hanzi": "糟粕",
+     "pinyin": "zāo pò",
+     "speech": "糟粕",
+     "options": [
+      "cặn bã",
+      "số phận hoặc cơ hội đưa người ta đến với nhau",
+      "đọc",
+      "lời phàn nàn"
+     ],
+     "answer": "cặn bã",
+     "hint": "糟粕 — zāo pò — cặn bã"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “造就”",
+     "hanzi": "造就",
+     "pinyin": "zào jiù",
+     "speech": "造就",
+     "options": [
+      "nuôi dưỡng",
+      "số phận hoặc cơ hội đưa người ta đến với nhau",
+      "đọc",
+      "lời phàn nàn"
+     ],
+     "answer": "nuôi dưỡng",
+     "hint": "造就 — zào jiù — nuôi dưỡng"
+    }
+   ]
+  },
+  {
+   "id": "e_1031_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “凿”",
+     "hanzi": "凿",
+     "pinyin": "záo",
+     "speech": "凿",
+     "options": [
+      "khoan lỗ",
+      "một lần nữa",
+      "nhân vật cấp cao",
+      "đang làm việc"
+     ],
+     "answer": "khoan lỗ",
+     "hint": "凿 — záo — khoan lỗ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “造福”",
+     "hanzi": "造福",
+     "pinyin": "zào fú",
+     "speech": "造福",
+     "options": [
+      "mang lại lợi ích (ví dụ: cho người dân)",
+      "một lần nữa",
+      "nhân vật cấp cao",
+      "đang làm việc"
+     ],
+     "answer": "mang lại lợi ích (ví dụ: cho người dân)",
+     "hint": "造福 — zào fú — mang lại lợi ích (ví dụ: cho người dân)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “早年”",
+     "hanzi": "早年",
+     "pinyin": "zǎo nián",
+     "speech": "早年",
+     "options": [
+      "nhiều năm trước",
+      "một lần nữa",
+      "nhân vật cấp cao",
+      "đang làm việc"
+     ],
+     "answer": "nhiều năm trước",
+     "hint": "早年 — zǎo nián — nhiều năm trước"
+    }
+   ]
+  },
+  {
+   "id": "e_1031_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "葬",
+     "pinyin": "zàng",
+     "speech": "葬",
+     "options": [
+      "chôn cất (người chết)",
+      "lãng phí",
+      "u sầu",
+      "khen ngợi"
+     ],
+     "answer": "chôn cất (người chết)",
+     "hint": "葬 — zàng — chôn cất (người chết)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "糟粕",
+     "pinyin": "zāo pò",
+     "speech": "糟粕",
+     "options": [
+      "cặn bã",
+      "lãng phí",
+      "u sầu",
+      "khen ngợi"
+     ],
+     "answer": "cặn bã",
+     "hint": "糟粕 — zāo pò — cặn bã"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "遭殃",
+     "pinyin": "zāo yāng",
+     "speech": "遭殃",
+     "options": [
+      "chịu tai ương",
+      "lãng phí",
+      "u sầu",
+      "khen ngợi"
+     ],
+     "answer": "chịu tai ương",
+     "hint": "遭殃 — zāo yāng — chịu tai ương"
+    }
+   ]
+  },
+  {
+   "id": "e_1031_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "枣",
+     "pinyin": "zǎo",
+     "speech": "枣",
+     "options": [
+      "táo Trung Quốc (Zizyphus jujuba)",
+      "thiệt mạng",
+      "giúp đỡ",
+      "dư luận"
+     ],
+     "answer": "táo Trung Quốc (Zizyphus jujuba)",
+     "hint": "枣 — zǎo — táo Trung Quốc (Zizyphus jujuba)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "责备",
+     "pinyin": "zé bèi",
+     "speech": "责备",
+     "options": [
+      "khiển trách",
+      "thiệt mạng",
+      "giúp đỡ",
+      "dư luận"
+     ],
+     "answer": "khiển trách",
+     "hint": "责备 — zé bèi — khiển trách"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "凿",
+     "pinyin": "záo",
+     "speech": "凿",
+     "options": [
+      "khoan lỗ",
+      "thiệt mạng",
+      "giúp đỡ",
+      "dư luận"
+     ],
+     "answer": "khoan lỗ",
+     "hint": "凿 — záo — khoan lỗ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Văn bản chuyên ngành. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 余(Yú)、余地(yú dì)、渔船(yú chuán)、渔民(yú mín)、逾期(yú qī)、愉悦(yú yuè)、愚蠢(yú chǔn)、愚公移山(yú gōng yí shān)、愚昧(yú mèi)、舆论(yú lùn)、与否(yǔ fǒu)、与日俱增(yǔ rì jù zēng)、与时俱进(yǔ shí jù jìn)、与众不同(yǔ zhòng bù tóng)、予以(yǔ yǐ)、宇宙(yǔ zhòu)、玉(yù)、郁闷(yù mèn)、预备(yù bèi)、预感(yù gǎn)、预见(yù jiàn)、预警(yù jǐng)、预赛(yù sài)、预示(yù shì)、预售(yù shòu)、预算(yù suàn)、预先(yù xiān)、预言(yù yán)、预兆(yù zhào)、遇难(yù nàn)、遇险(yù xiǎn)、寓言(yù yán)、寓意(yù yì)、愈(yù)、愈合(yù hé)、愈加(yù jiā)、愈演愈烈(yù yǎn yù liè)、冤(yuān)、冤枉(yuān wang)、渊源(yuān yuán)、元老(yuán lǎo)、元首(yuán shǒu)、园区(yuán qū)、原创(yuán chuàng)、原型(yuán xíng)、原汁原味(yuán zhī yuán wèi)、原装(yuán zhuāng)、援助(yuán zhù)、缘分(yuán fèn)、缘故(yuán gù)、源泉(yuán quán)、源头(yuán tóu)、源源不断(yuán yuán bù duàn)、远见(yuǎn jiàn)、远近闻名(yuǎn jìn wén míng)、怨(yuàn)、怨恨(yuàn hèn)、怨气(yuàn qì)、怨言(yuàn yán)、院士(yuàn shì)、曰(yuē)、约定俗成(yuē dìng sú chéng)、乐队(yuè duì)、乐谱(yuè pǔ)、岳父(yuè fù)、岳母(yuè mǔ)、阅览(yuè lǎn)、阅历(yuè lì)、悦耳(yuè ěr)、越发(yuè fā)、越过(yuè guò)、陨石(yǔn shí)、孕妇(yùn fù)、孕育(yùn yù)、运河(yùn hé)、运算(yùn suàn)、运转(yùn zhuǎn)、运作(yùn zuò)、酝酿(yùn niàng)、韵味(yùn wèi)、蕴藏(yùn cáng)、蕴含(yùn hán)、熨(yù)、杂技(zá jì)、杂交(zá jiāo)、杂乱无章(zá luàn wú zhāng)、栽(zāi)、栽培(zāi péi)、栽赃(zāi zāng)、宰(zǎi)、再度(zài dù)、再接再厉(zài jiē zài lì)、再现(zài xiàn)、在所难免(zài suǒ nán miǎn)、在职(zài zhí)、载体(zài tǐ)、攒(cuán)、暂(zàn)、暂且(zàn qiě)、赞不绝口(zàn bù jué kǒu)、赞美(zàn měi)、赞叹(zàn tàn)、赞许(zàn xǔ)、赞扬(zàn yáng)、赞助(zàn zhù)、葬(zàng)、葬礼(zàng lǐ)、遭殃(zāo yāng)、糟粕(zāo pò)、糟蹋(zāo tà)、凿(záo)、早年(zǎo nián)、早日(zǎo rì)、枣(zǎo)、灶(zào)、造福(zào fú)、造假(zào jiǎ)、造价(zào jià)、造就(zào jiù)、责备(zé bèi). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "葬",
+   "pinyin": "zàng"
+  },
+  {
+   "hanzi": "葬礼",
+   "pinyin": "zàng lǐ"
+  },
+  {
+   "hanzi": "遭殃",
+   "pinyin": "zāo yāng"
+  },
+  {
+   "hanzi": "糟粕",
+   "pinyin": "zāo pò"
+  },
+  {
+   "hanzi": "糟蹋",
+   "pinyin": "zāo tà"
+  },
+  {
+   "hanzi": "凿",
+   "pinyin": "záo"
+  },
+  {
+   "hanzi": "早年",
+   "pinyin": "zǎo nián"
+  },
+  {
+   "hanzi": "早日",
+   "pinyin": "zǎo rì"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Văn bản chuyên ngành. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Văn bản chuyên ngành. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: thuật ngữ & viết tắt Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 时间表示法 — 钟点表示法",
+   "body": "\"时间表示法 — 钟点表示法\" thuộc nhóm cách diễn đạt thời gian (时间表示法). Tiếng Trung diễn đạt thời gian rất trực quan: 点 chỉ giờ, 分 chỉ phút, 半 chỉ nửa, 刻 chỉ 15 phút. Thứ tự thời gian luôn là LỚN → NHỎ: 年→月→日→点→分, giống \"2025年3月5日下午3点\" — đọc từ năm xuống phút. Ngày trong tuần: 星期一 đến 星期日; lễ: 春节, 中秋节. Mẫu câu: Thời gian lớn → nhỏ: 年 → 月 → 日 → 点 → 分. Giải thích: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu. Ví dụ: 我学了三年中文。 (Wǒ xué le sān nián Zhōngwén.) — Tôi học tiếng Trung ba năm. ⚠️ Lỗi kinh điển: đọc thời gian sai thứ tự — phải lớn → nhỏ (3月5日 chứ không 5日3月). Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我学了三年中文。",
+     "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+     "vietnamese": "Tôi học tiếng Trung ba năm.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 水调歌头 (Trích đoạn Tống Từ — Chúc đoàn viên) (《水调歌头·明月几时有》 — Tô Thức (苏轼)):\n人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。\nRén yǒu bēi huān lí hé, yuè yǒu yīn qíng yuán quē, cǐ shì gǔ nán quán. Dàn yuàn rén chángjiǔ, qiānlǐ gòng chánjuān.\nNgười có lúc buồn vui ly hợp, trăng có khi mờ tỏ tròn khuyết, chuyện ấy xưa nay khó vẹn toàn. Chỉ mong người mãi bình an trường cửu, cách ngàn dặm vẫn chung ánh trăng ngà. Thành ngữ hôm nay — 不可枚举 (bù kě méi jǔ): nhiều không đếm xuể (thành ngữ) Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "葬",
+     "pinyin": "zàng",
+     "vietnamese": "chôn cất (người chết)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: táng · bộ 艹 · bộ 艹 \"Cỏ cây / Thảo mộc\" — Chỉ các loài hoa, lá trà, rau củ quả, dược liệu thảo mộc. · 12 nét · thanh 4 · tần suất #11836"
+    },
+    {
+     "hanzi": "葬礼",
+     "pinyin": "zàng lǐ",
+     "vietnamese": "chôn cất",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: táng lễ · bộ 艹 · bộ 艹 \"Cỏ cây / Thảo mộc\" — Chỉ các loài hoa, lá trà, rau củ quả, dược liệu thảo mộc. · 17 nét · thanh 4,3 · tần suất #9283"
+    },
+    {
+     "hanzi": "遭殃",
+     "pinyin": "zāo yāng",
+     "vietnamese": "chịu tai ương",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tao ương · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 23 nét · thanh 1,1 · tần suất #21901"
+    },
+    {
+     "hanzi": "糟粕",
+     "pinyin": "zāo pò",
+     "vietnamese": "cặn bã",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tao phách · bộ 米 · bộ 米 \"Gạo / Ngũ cốc\" — Chỉ lương thực, hạt gạo, đường, tinh túy. · 28 nét · thanh 1,4"
+    },
+    {
+     "hanzi": "糟蹋",
+     "pinyin": "zāo tà",
+     "vietnamese": "lãng phí",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tao đạp · bộ 米 · bộ 米 \"Gạo / Ngũ cốc\" — Chỉ lương thực, hạt gạo, đường, tinh túy. · 34 nét · thanh 1,4 · tần suất #16341"
+    },
+    {
+     "hanzi": "凿",
+     "pinyin": "záo",
+     "vietnamese": "khoan lỗ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tạc · bộ 凵 · 12 nét · thanh 2 · tần suất #17288"
+    },
+    {
+     "hanzi": "早年",
+     "pinyin": "zǎo nián",
+     "vietnamese": "nhiều năm trước",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tảo niên · bộ 日 · bộ 日 \"Mặt trời / Ngày tháng\" — Chỉ thời gian ban ngày, ánh sáng mặt trời, lịch trình. · 12 nét · thanh 3,2 · tần suất #17977"
+    },
+    {
+     "hanzi": "早日",
+     "pinyin": "zǎo rì",
+     "vietnamese": "sớm",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: tảo nhật · bộ 日 · bộ 日 \"Mặt trời / Ngày tháng\" — Chỉ thời gian ban ngày, ánh sáng mặt trời, lịch trình. · 10 nét · thanh 3,4 · tần suất #8155"
+    },
+    {
+     "hanzi": "枣",
+     "pinyin": "zǎo",
+     "vietnamese": "táo Trung Quốc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tảo · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 8 nét · thanh 3 · tần suất #24961"
+    },
+    {
+     "hanzi": "灶",
+     "pinyin": "zào",
+     "vietnamese": "bếp lò",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: táo · bộ 火 · bộ 火 \"Lửa / Nhiệt (biến thể 灬 bốn chấm hỏa)\" — Chỉ sức nóng, nấu nướng, lửa cháy, nhiệt độ cao. · 7 nét · thanh 4"
+    },
+    {
+     "hanzi": "造福",
+     "pinyin": "zào fú",
+     "vietnamese": "mang lại lợi ích (ví dụ: cho người dân)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tạo phúc · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 23 nét · thanh 4,2 · tần suất #18627"
+    },
+    {
+     "hanzi": "造假",
+     "pinyin": "zào jiǎ",
+     "vietnamese": "làm giả",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tạo giả · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 21 nét · thanh 4,3 · tần suất #15884"
+    },
+    {
+     "hanzi": "造价",
+     "pinyin": "zào jià",
+     "vietnamese": "chi phí xây dựng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tạo giới · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 16 nét · thanh 4,4 · tần suất #25685"
+    },
+    {
+     "hanzi": "造就",
+     "pinyin": "zào jiù",
+     "vietnamese": "nuôi dưỡng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tạo tựu · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 22 nét · thanh 4,4 · tần suất #8826"
+    },
+    {
+     "hanzi": "责备",
+     "pinyin": "zé bèi",
+     "vietnamese": "khiển trách",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: trách bị · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 16 nét · thanh 2,4 · tần suất #12948"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “糟蹋” theo âm Hán-Việt “tao” rồi gắn nghĩa “lãng phí” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 糟蹋 (zāo tà) = lãng phí [Hán-Việt: tao]\n• 糟粕 (zāo pò) = cặn bã [Hán-Việt: tao]\n• 遭殃 (zāo yāng) = chịu tai ương [Hán-Việt: tao]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 造 (tạo)",
+   "seed": {
+    "hanzi": "造",
+    "pinyin": "zào",
+    "meaning": "làm; xây dựng; sản xuất; phát minh",
+    "hanviet": "tạo",
+    "defEn": "construct, build, make, begin; prepare",
+    "radical": "辶",
+    "strokes": 11,
+    "level": 5
+   },
+   "items": [
+    {
+     "hanzi": "造就",
+     "pinyin": "zàojiù",
+     "vietnamese": "nuôi dưỡng"
+    },
+    {
+     "hanzi": "造假",
+     "pinyin": "zàojiǎ",
+     "vietnamese": "làm giả"
+    },
+    {
+     "hanzi": "造福",
+     "pinyin": "zàofú",
+     "vietnamese": "mang lại lợi ích (ví dụ: cho người dân)"
+    },
+    {
+     "hanzi": "造价",
+     "pinyin": "zàojià",
+     "vietnamese": "chi phí xây dựng"
+    },
+    {
+     "hanzi": "造成",
+     "pinyin": "zàochéng",
+     "vietnamese": "gây ra"
+    },
+    {
+     "hanzi": "创造",
+     "pinyin": "chuàngzào",
+     "vietnamese": "tạo ra"
+    },
+    {
+     "hanzi": "制造",
+     "pinyin": "zhìzào",
+     "vietnamese": "sản xuất"
+    },
+    {
+     "hanzi": "建造",
+     "pinyin": "jiànzào",
+     "vietnamese": "xây dựng"
+    },
+    {
+     "hanzi": "造型",
+     "pinyin": "zàoxíng",
+     "vietnamese": "tạo mẫu"
+    },
+    {
+     "hanzi": "改造",
+     "pinyin": "gǎizào",
+     "vietnamese": "cải tạo"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 葬礼 (zàng lǐ) — chôn cất 葬 = táng \"mai táng\" + 礼 = lễ \"quà\" Âm Hán-Việt ghép: táng lễ — gợi nhớ rất gần nghĩa thật. 2. 遭殃 (zāo yāng) — chịu tai ương 遭 = tao \"bị\" + 殃 = ương \"chịu tai ương\" Âm Hán-Việt ghép: tao ương — gợi nhớ rất gần nghĩa thật. 3. 糟粕 (zāo pò) — cặn bã 糟 = tao \"bã\" + 粕 = phách \"Chữ Hán mở rộng\" Âm Hán-Việt ghép: tao phách — gợi nhớ rất gần nghĩa thật. 4. 糟蹋 (zāo tà) — lãng phí 糟 = tao \"bã\" + 蹋 = đạp \"lãng phí\" Âm Hán-Việt ghép: tao đạp — gợi nhớ rất gần nghĩa thật. 5. 早年 (zǎo nián) — nhiều năm trước 早 = tảo \"sớm\" + 年 = niên \"Năm\" Âm Hán-Việt ghép: tảo niên — gợi nhớ rất gần nghĩa thật. 6. 早日 (zǎo rì) — sớm 早 = tảo \"sớm\" + 日 = nhật \"Ngày\" Âm Hán-Việt ghép: tảo nhật — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 辶 — Bước đi / Di chuyển trên đường 遭 (bị) · 殃 (chịu tai ương) · 造 (làm) 2. Bộ 米 — Gạo / Ngũ cốc 糟 (bã) · 蹋 (lãng phí) 3. Bộ 日 — Mặt trời / Ngày tháng 早 (sớm) · 日 (Ngày) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. 2. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 3. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Bạn bè (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "他很少和好。",
+     "pinyin": "Tā hěn shǎo hé hǎo",
+     "vietnamese": "Anh ấy ít khi làm lành."
+    },
+    {
+     "hanzi": "他正在交朋友。",
+     "pinyin": "Tā zhèngzài jiāo péngyou",
+     "vietnamese": "Anh ấy đang kết bạn."
+    },
+    {
+     "hanzi": "咱们正在约朋友出去。",
+     "pinyin": "Zánmen zhèngzài yuē péngyou chūqù",
+     "vietnamese": "Chúng mình đang rủ bạn đi chơi."
+    },
+    {
+     "hanzi": "我们正在帮朋友忙。",
+     "pinyin": "Wǒmen zhèngzài bāng péngyou máng",
+     "vietnamese": "Chúng tôi đang giúp bạn."
+    },
+    {
+     "hanzi": "你正在和朋友聊天。",
+     "pinyin": "Nǐ zhèngzài hé péngyou liáotiān",
+     "vietnamese": "Bạn đang trò chuyện với bạn."
+    },
+    {
+     "hanzi": "他们这周想念老朋友。",
+     "pinyin": "Tāmen zhè zhōu xiǎngniàn lǎo péngyou",
+     "vietnamese": "Họ tuần này nhớ bạn cũ."
+    },
+    {
+     "hanzi": "她正在给朋友惊喜。",
+     "pinyin": "Tā zhèngzài gěi péngyou jīngxǐ",
+     "vietnamese": "Chị ấy đang gây bất ngờ cho bạn."
+    },
+    {
+     "hanzi": "我别再和朋友吵架了。",
+     "pinyin": "Wǒ bié zài hé péngyou chǎojià le",
+     "vietnamese": "Tôi đừng cãi nhau với bạn nữa."
+    },
+    {
+     "hanzi": "你们正在和好。",
+     "pinyin": "Nǐmen zhèngzài hé hǎo",
+     "vietnamese": "Các bạn đang làm lành."
+    },
+    {
+     "hanzi": "你们已经交朋友了。",
+     "pinyin": "Nǐmen yǐjīng jiāo péngyou le",
+     "vietnamese": "Các bạn đã kết bạn rồi."
+    },
+    {
+     "hanzi": "他已经约朋友出去了。",
+     "pinyin": "Tā yǐjīng yuē péngyou chūqù le",
+     "vietnamese": "Anh ấy đã rủ bạn đi chơi rồi."
+    },
+    {
+     "hanzi": "咱们已经帮朋友忙了。",
+     "pinyin": "Zánmen yǐjīng bāng péngyou máng le",
+     "vietnamese": "Chúng mình đã giúp bạn rồi."
+    },
+    {
+     "hanzi": "我们已经和朋友聊天了。",
+     "pinyin": "Wǒmen yǐjīng hé péngyou liáotiān le",
+     "vietnamese": "Chúng tôi đã trò chuyện với bạn rồi."
+    },
+    {
+     "hanzi": "你以后想念老朋友。",
+     "pinyin": "Nǐ yǐhòu xiǎngniàn lǎo péngyou",
+     "vietnamese": "Bạn về sau nhớ bạn cũ."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "按说明吃",
+     "pinyin": "àn shuōmíng chī",
+     "vietnamese": "uống theo hướng dẫn"
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "饭后服用",
+     "pinyin": "fàn hòu fúyòng",
+     "vietnamese": "uống sau bữa ăn"
+    },
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "问副作用",
+     "pinyin": "wèn fùzuòyòng",
+     "vietnamese": "hỏi tác dụng phụ"
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "买创可贴",
+     "pinyin": "mǎi chuāngkětiē",
+     "vietnamese": "mua băng gạc"
+    },
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "请假养病",
+     "pinyin": "qǐngjià yǎngbìng",
+     "vietnamese": "xin nghỉ dưỡng bệnh"
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "制定训练计划",
+     "pinyin": "zhìdìng xùnliàn jìhuà",
+     "vietnamese": "lập kế hoạch tập"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"造就\" (zào jiù)",
+     "options": [
+      "bếp lò",
+      "chịu tai ương",
+      "nuôi dưỡng",
+      "làm giả"
+     ],
+     "answer": 2,
+     "explain": "\"造就\" = nuôi dưỡng. Ví dụ: nuôi dưỡng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"灶\" (zào)",
+     "options": [
+      "lãng phí",
+      "táo Trung Quốc",
+      "bếp lò",
+      "khiển trách"
+     ],
+     "answer": 2,
+     "explain": "\"灶\" = bếp lò. Ví dụ: bếp lò"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"造价\" (zào jià)",
+     "options": [
+      "táo Trung Quốc",
+      "bếp lò",
+      "chi phí xây dựng",
+      "nuôi dưỡng"
+     ],
+     "answer": 2,
+     "explain": "\"造价\" = chi phí xây dựng. Ví dụ: chi phí xây dựng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"造假\"",
+     "options": [
+      "zàng",
+      "zào jiǎ",
+      "zāo pò",
+      "zào jià"
+     ],
+     "answer": 1,
+     "explain": "\"造假\" đọc là zào jiǎ = làm giả."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"造福\"",
+     "options": [
+      "zào",
+      "zào fú",
+      "zāo tà",
+      "zǎo nián"
+     ],
+     "answer": 1,
+     "explain": "\"造福\" đọc là zào fú = mang lại lợi ích (ví dụ: cho người dân)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你以后想念老朋友。\" nghĩa là gì?",
+     "options": [
+      "Bạn đang trò chuyện với bạn",
+      "Bạn về sau nhớ bạn cũ",
+      "Các bạn đang làm lành",
+      "Tôi đừng cãi nhau với bạn nữa"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Bạn về sau nhớ bạn cũ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他已经约朋友出去了。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy đang kết bạn",
+      "Họ tuần này nhớ bạn cũ",
+      "Anh ấy đã rủ bạn đi chơi rồi",
+      "Chúng tôi đang giúp bạn"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Anh ấy đã rủ bạn đi chơi rồi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我学了三年中文。\" (ví dụ 时间表示法 — 钟点表示法) nghĩa là gì?",
+     "options": [
+      "Anh ấy đang kết bạn",
+      "Chúng mình đang rủ bạn đi chơi",
+      "Anh ấy ít khi làm lành",
+      "Tôi học tiếng Trung ba năm"
+     ],
+     "answer": 3,
+     "explain": "Đây là ví dụ của 时间表示法 — 钟点表示法: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: mang lại lợi ích (ví dụ: cho người dân)",
+     "answer": "造福",
+     "explain": "Đáp án: 造福 (zào fú) = mang lại lợi ích (ví dụ: cho người dân)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: nhiều năm trước",
+     "answer": "早年",
+     "explain": "Đáp án: 早年 (zǎo nián) = nhiều năm trước."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: sớm",
+     "answer": "早日",
+     "explain": "Đáp án: 早日 (zǎo rì) = sớm."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “早日” (sớm): “早日” đọc là “＿＿”",
+     "answer": "zǎo rì",
+     "explain": "早日 đọc là zǎo rì = sớm."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"时间表示法 — 钟点表示法\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"情景\" (qíngjǐng) và \"清静\" (qīngjìng) chỉ khác thanh điệu. \"清静\" nghĩa là gì?",
+     "options": [
+      "yên tĩnh",
+      "cặn bã",
+      "chôn cất",
+      "chôn cất (người chết)"
+     ],
+     "answer": 0,
+     "explain": "\"情景\" = cảnh tượng · \"清静\" = yên tĩnh — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"细\" (xì) và \"锡\" (xī) chỉ khác thanh điệu. \"锡\" nghĩa là gì?",
+     "options": [
+      "thiếc (hóa học)",
+      "chịu tai ương",
+      "cặn bã",
+      "nuôi dưỡng"
+     ],
+     "answer": 0,
+     "explain": "\"细\" = mỏng hoặc thon · \"锡\" = thiếc (hóa học) — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 你们已经 / 赞美 / 衣服了。",
+     "answer": "你们已经赞美衣服了。",
+     "explain": "Câu đúng: 你们已经赞美衣服了。 (Nǐmen yǐjīng zànměi yīfu le) — Các bạn đã khen quần áo rồi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"日\" (Mặt trời / Ngày tháng), tổng 6 nét, âm Hán-Việt \"tảo\", pinyin bắt đầu \"z\" — là chữ gì?",
+     "answer": "早 (zǎo) — sớm",
+     "explain": "Bộ 日 (Mặt trời / Ngày tháng) gợi nghĩa, 6 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (时间表示法 — 钟点表示法). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Văn bản chuyên ngành — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 时间表示法 — 钟点表示法.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: thuật ngữ & viết tắt"
+ ],
+ "summary": "Ngày 1031: Văn bản chuyên ngành — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (葬 葬礼 遭殃 糟粕 糟蹋) — ngày mai: Văn bản chuyên ngành — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

@@ -1,0 +1,1349 @@
+{
+ "meta": {
+  "day_id": 24,
+  "day_code": "0024",
+  "theme": "Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch — Từ vựng & chữ Hán",
+  "target_goals": "Thuộc 6 từ mới, 2 bộ thủ; nắm: 我叫… / 你叫什么名字? / 我是越南人",
+  "week_topic": "Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch",
+  "week_global": 4,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "new",
+  "phase": 1,
+  "month": 1,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "太",
+   "pinyin": "tài",
+   "hanViet": "thái",
+   "vietBoi": "thài",
+   "vietnamese": "Quá",
+   "strokes": 4,
+   "tone": 4,
+   "pos": "副",
+   "band": 1,
+   "example": {
+    "hanzi": "今天太热了。",
+    "pinyin": "Jīntiān tài rè le.",
+    "vietnamese": "Hôm nay nóng quá."
+   }
+  },
+  {
+   "hanzi": "天",
+   "pinyin": "tiān",
+   "hanViet": "thiên",
+   "vietBoi": "then",
+   "vietnamese": "ngày",
+   "strokes": 4,
+   "tone": 1,
+   "pos": "名、量",
+   "band": 1,
+   "example": {
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "vietnamese": "ngày"
+   }
+  },
+  {
+   "hanzi": "天气",
+   "pinyin": "tiān qì",
+   "hanViet": "thiên khí",
+   "vietBoi": "then chi",
+   "vietnamese": "Thời tiết",
+   "strokes": 8,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "天气",
+    "pinyin": "tiān qì",
+    "vietnamese": "Thời tiết"
+   }
+  },
+  {
+   "hanzi": "听",
+   "pinyin": "yǐn",
+   "hanViet": "thính",
+   "vietBoi": "thing",
+   "vietnamese": "Nghe",
+   "strokes": 7,
+   "tone": 3,
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "听",
+    "pinyin": "yǐn",
+    "vietnamese": "Nghe"
+   }
+  },
+  {
+   "hanzi": "听见",
+   "pinyin": "tīng jiàn",
+   "hanViet": "thính kiến",
+   "vietBoi": "thinc chen",
+   "vietnamese": "nghe thấy",
+   "strokes": 11,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "听见",
+    "pinyin": "tīng jiàn",
+    "vietnamese": "nghe thấy"
+   }
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóng xué",
+   "hanViet": "đồng học",
+   "vietBoi": "thúng xuế",
+   "vietnamese": "Bạn cùng lớp",
+   "strokes": 14,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "我们是同学。",
+    "pinyin": "Wǒmen shì tóngxué.",
+    "vietnamese": "Chúng tôi là bạn học."
+   }
+  },
+  {
+   "hanzi": "外",
+   "pinyin": "wài",
+   "hanViet": "ngoại",
+   "vietBoi": "oai",
+   "vietnamese": "Bên ngoài",
+   "strokes": 5,
+   "tone": 4,
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "外",
+    "pinyin": "wài",
+    "vietnamese": "Bên ngoài"
+   }
+  },
+  {
+   "hanzi": "外边",
+   "pinyin": "wài bian",
+   "hanViet": "ngoại biên",
+   "vietBoi": "wai phian",
+   "vietnamese": "bên ngoài",
+   "strokes": 10,
+   "tone": [
+    4,
+    5
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "外边",
+    "pinyin": "wài bian",
+    "vietnamese": "bên ngoài"
+   }
+  },
+  {
+   "hanzi": "玩",
+   "pinyin": "wán",
+   "hanViet": "ngoạn",
+   "vietBoi": "oán",
+   "vietnamese": "Chơi",
+   "strokes": 8,
+   "tone": 2,
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "玩",
+    "pinyin": "wán",
+    "vietnamese": "Chơi"
+   }
+  },
+  {
+   "hanzi": "晚",
+   "pinyin": "wǎn",
+   "hanViet": "vãn",
+   "vietBoi": "wan",
+   "vietnamese": "buổi tối",
+   "strokes": 11,
+   "tone": 3,
+   "pos": "形",
+   "band": 1,
+   "example": {
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "vietnamese": "buổi tối"
+   }
+  },
+  {
+   "hanzi": "晚饭",
+   "pinyin": "wǎn fàn",
+   "hanViet": "vãn phạn",
+   "vietBoi": "wan phan",
+   "vietnamese": "bữa tối",
+   "strokes": 18,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "晚饭",
+    "pinyin": "wǎn fàn",
+    "vietnamese": "bữa tối"
+   }
+  },
+  {
+   "hanzi": "晚上",
+   "pinyin": "wǎn shang",
+   "hanViet": "vãn thượng",
+   "vietBoi": "wan sượng",
+   "vietnamese": "buổi tối",
+   "strokes": 14,
+   "tone": [
+    3,
+    5
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "晚上",
+    "pinyin": "wǎn shang",
+    "vietnamese": "buổi tối"
+   }
+  },
+  {
+   "hanzi": "喂",
+   "pinyin": "wéi",
+   "hanViet": "uy",
+   "vietBoi": "uây",
+   "vietnamese": "Alo (nghe điện thoại)",
+   "strokes": 12,
+   "tone": 2,
+   "pos": "叹",
+   "band": 1,
+   "example": {
+    "hanzi": "喂？你好，是小明吗？",
+    "pinyin": "Wéi? Nǐ hǎo, shì Xiǎomíng ma?",
+    "vietnamese": "A lô? Chào con, có phải là Tiểu Minh không?"
+   }
+  },
+  {
+   "hanzi": "问",
+   "pinyin": "wèn",
+   "hanViet": "vấn",
+   "vietBoi": "quơn",
+   "vietnamese": "Hỏi",
+   "strokes": 6,
+   "tone": 4,
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "vietnamese": "Hỏi"
+   }
+  },
+  {
+   "hanzi": "问题",
+   "pinyin": "wèn tí",
+   "hanViet": "vấn đề",
+   "vietBoi": "quơn thi",
+   "vietnamese": "câu hỏi",
+   "strokes": 21,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "你会问老师问题。",
+    "pinyin": "Nǐ huì wèn lǎoshī wèntí",
+    "vietnamese": "Bạn sẽ hỏi thầy cô."
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0024_1",
+   "title": "量词 — 借用名量词：杯",
+   "rule": "Số từ + Lượng từ + Danh từ. Danh từ tiếng Trung luôn cần lượng từ khi đếm: 两个人, 三本书.",
+   "example": {
+    "hanzi": "我买了两个苹果。",
+    "pinyin": "Wǒ mǎi le liǎng ge píngguǒ.",
+    "vietnamese": "Tôi mua hai quả táo."
+   }
+  }
+ ],
+ "focus": "Âm mới + nét viết + bộ thủ + từ vựng",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 2,
+ "grammar_points": [
+  "我叫… / 你叫什么名字? / 我是越南人"
+ ],
+ "exercises": [
+  {
+   "id": "e_0024_1",
+   "type": "tone_listen",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn thanh điệu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “晚上”",
+     "hanzi": "晚上",
+     "pinyin": "wǎn shang",
+     "speech": "晚上",
+     "options": [
+      "buổi tối",
+      "Xin mời",
+      "Chơi",
+      "Bên ngoài"
+     ],
+     "answer": "buổi tối",
+     "hint": "晚上 — wǎn shang — buổi tối"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “玩”",
+     "hanzi": "玩",
+     "pinyin": "wán",
+     "speech": "玩",
+     "options": [
+      "Chơi",
+      "Bánh mì",
+      "thuyết phục",
+      "món"
+     ],
+     "answer": "Chơi",
+     "hint": "玩 — wán — Chơi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “天气”",
+     "hanzi": "天气",
+     "pinyin": "tiān qì",
+     "speech": "天气",
+     "options": [
+      "Thời tiết",
+      "Bánh mì",
+      "thuyết phục",
+      "món"
+     ],
+     "answer": "Thời tiết",
+     "hint": "天气 — tiān qì — Thời tiết"
+    }
+   ]
+  },
+  {
+   "id": "e_0024_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn âm tiết bạn vừa nghe.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “问题”",
+     "hanzi": "问题",
+     "pinyin": "wèn tí",
+     "speech": "问题",
+     "options": [
+      "câu hỏi",
+      "Mua",
+      "Mẹ",
+      "thành viên gia đình"
+     ],
+     "answer": "câu hỏi",
+     "hint": "问题 — wèn tí — câu hỏi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “问”",
+     "hanzi": "问",
+     "pinyin": "wèn",
+     "speech": "问",
+     "options": [
+      "Hỏi",
+      "Mua",
+      "Mẹ",
+      "thành viên gia đình"
+     ],
+     "answer": "Hỏi",
+     "hint": "问 — wèn — Hỏi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “晚上”",
+     "hanzi": "晚上",
+     "pinyin": "wǎn shang",
+     "speech": "晚上",
+     "options": [
+      "buổi tối",
+      "Bạn cùng lớp",
+      "Tuổi",
+      "bạn gái"
+     ],
+     "answer": "buổi tối",
+     "hint": "晚上 — wǎn shang — buổi tối"
+    }
+   ]
+  },
+  {
+   "id": "e_0024_3",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu + thanh điệu thành âm tiết đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “天气”",
+     "hanzi": "天气",
+     "pinyin": "tiān qì",
+     "speech": "天气",
+     "options": [
+      "Thời tiết",
+      "bạn gái",
+      "Đồng (tiền tệ)",
+      "Nói chuyện"
+     ],
+     "answer": "Thời tiết",
+     "hint": "天气 — tiān qì — Thời tiết"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “晚饭”",
+     "hanzi": "晚饭",
+     "pinyin": "wǎn fàn",
+     "speech": "晚饭",
+     "options": [
+      "bữa tối",
+      "bạn gái",
+      "Đồng (tiền tệ)",
+      "Nói chuyện"
+     ],
+     "answer": "bữa tối",
+     "hint": "晚饭 — wǎn fàn — bữa tối"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “玩”",
+     "hanzi": "玩",
+     "pinyin": "wán",
+     "speech": "玩",
+     "options": [
+      "Chơi",
+      "bạn gái",
+      "Đồng (tiền tệ)",
+      "Nói chuyện"
+     ],
+     "answer": "Chơi",
+     "hint": "玩 — wán — Chơi"
+    }
+   ]
+  },
+  {
+   "id": "e_0024_4",
+   "type": "stroke_trace",
+   "feature_id": 32,
+   "prompt": "Viết theo đúng thứ tự nét.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “听”",
+     "hanzi": "听",
+     "pinyin": "yǐn",
+     "speech": "听",
+     "options": [
+      "Nghe",
+      "môn học",
+      "Nói chuyện",
+      "nghĩ rằng ..."
+     ],
+     "answer": "Nghe",
+     "hint": "听 — yǐn — Nghe"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “玩”",
+     "hanzi": "玩",
+     "pinyin": "wán",
+     "speech": "玩",
+     "options": [
+      "Chơi",
+      "môn học",
+      "Nói chuyện",
+      "nghĩ rằng ..."
+     ],
+     "answer": "Chơi",
+     "hint": "玩 — wán — Chơi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “晚饭”",
+     "hanzi": "晚饭",
+     "pinyin": "wǎn fàn",
+     "speech": "晚饭",
+     "options": [
+      "bữa tối",
+      "môn học",
+      "Nói chuyện",
+      "nghĩ rằng ..."
+     ],
+     "answer": "bữa tối",
+     "hint": "晚饭 — wǎn fàn — bữa tối"
+    }
+   ]
+  },
+  {
+   "id": "e_0024_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “听见”",
+     "hanzi": "听见",
+     "pinyin": "tīng jiàn",
+     "speech": "听见",
+     "options": [
+      "nghe thấy",
+      "Alo (nghe điện thoại)",
+      "bên ngoài",
+      "Nào"
+     ],
+     "answer": "nghe thấy",
+     "hint": "听见 — tīng jiàn — nghe thấy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “喂”",
+     "hanzi": "喂",
+     "pinyin": "wéi",
+     "speech": "喂",
+     "options": [
+      "Alo (nghe điện thoại)",
+      "buổi tối",
+      "Bên ngoài",
+      "Nào"
+     ],
+     "answer": "Alo (nghe điện thoại)",
+     "hint": "喂 — wéi — Alo (nghe điện thoại)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “问题”",
+     "hanzi": "问题",
+     "pinyin": "wèn tí",
+     "speech": "问题",
+     "options": [
+      "câu hỏi",
+      "buổi tối",
+      "Bên ngoài",
+      "Nào"
+     ],
+     "answer": "câu hỏi",
+     "hint": "问题 — wèn tí — câu hỏi"
+    }
+   ]
+  },
+  {
+   "id": "e_0024_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “太”",
+     "hanzi": "太",
+     "pinyin": "tài",
+     "speech": "太",
+     "options": [
+      "Quá",
+      "Alo (nghe điện thoại)",
+      "năm nay",
+      "Ở đâu"
+     ],
+     "answer": "Quá",
+     "hint": "太 — tài — Quá"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “听见”",
+     "hanzi": "听见",
+     "pinyin": "tīng jiàn",
+     "speech": "听见",
+     "options": [
+      "nghe thấy",
+      "Alo (nghe điện thoại)",
+      "năm nay",
+      "Ở đâu"
+     ],
+     "answer": "nghe thấy",
+     "hint": "听见 — tīng jiàn — nghe thấy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “晚”",
+     "hanzi": "晚",
+     "pinyin": "wǎn",
+     "speech": "晚",
+     "options": [
+      "buổi tối",
+      "Alo (nghe điện thoại)",
+      "nào",
+      "Chơi"
+     ],
+     "answer": "buổi tối",
+     "hint": "晚 — wǎn — buổi tối"
+    }
+   ]
+  },
+  {
+   "id": "e_0024_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Ghép chữ với bộ thủ tương ứng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “喂”",
+     "hanzi": "喂",
+     "pinyin": "wéi",
+     "speech": "喂",
+     "options": [
+      "Alo (nghe điện thoại)",
+      "Đi ngủ",
+      "Hỏi",
+      "Xinh đẹp"
+     ],
+     "answer": "Alo (nghe điện thoại)",
+     "hint": "喂 — wéi — Alo (nghe điện thoại)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “听”",
+     "hanzi": "听",
+     "pinyin": "yǐn",
+     "speech": "听",
+     "options": [
+      "Nghe",
+      "Đi ngủ",
+      "Hỏi",
+      "Xinh đẹp"
+     ],
+     "answer": "Nghe",
+     "hint": "听 — yǐn — Nghe"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “问”",
+     "hanzi": "问",
+     "pinyin": "wèn",
+     "speech": "问",
+     "options": [
+      "Hỏi",
+      "Đi ngủ",
+      "Alo (nghe điện thoại)",
+      "Xinh đẹp"
+     ],
+     "answer": "Hỏi",
+     "hint": "问 — wèn — Hỏi"
+    }
+   ]
+  },
+  {
+   "id": "e_0024_8",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "太",
+     "pinyin": "tài",
+     "speech": "太",
+     "options": [
+      "Quá",
+      "câu hỏi",
+      "Sáu (6)",
+      "đằng kia"
+     ],
+     "answer": "Quá",
+     "hint": "太 — tài — Quá"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "外",
+     "pinyin": "wài",
+     "speech": "外",
+     "options": [
+      "Bên ngoài",
+      "câu hỏi",
+      "Sáu (6)",
+      "đằng kia"
+     ],
+     "answer": "Bên ngoài",
+     "hint": "外 — wài — Bên ngoài"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "玩",
+     "pinyin": "wán",
+     "speech": "玩",
+     "options": [
+      "Chơi",
+      "câu hỏi",
+      "Sáu (6)",
+      "đằng kia"
+     ],
+     "answer": "Chơi",
+     "hint": "玩 — wán — Chơi"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_listen",
+  "minimal_pair",
+  "pinyin_builder",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch. Vai trò ngày: Từ vựng & chữ Hán. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 鸡蛋(jī dàn)、几(jī)、家人(jiā rén)、见(jiàn)、件(jiàn)、叫(jiào)、姐姐(jiě jie)、今年(jīn nián)、今天(jīn tiān)、觉得(jué de)、开(kāi)、开车(kāi chē)、看病(kàn bìng)、看见(kàn jiàn)、可以(kě yǐ)、课(kè)、口(kǒu)、块(kuài)、老师(lǎo shī)、了(le)、冷(Lěng)、里(lǐ)、两(liǎng)、零(líng)、六(liù)、妈妈(mā ma)、吗(má)、买(mǎi)、卖(mài)、忙(máng)、猫(māo)、没关系(méi guān xi)、没事(méi shì)、没有(méi yǒu)、妹妹(mèi mei)、们(men)、米饭(mǐ fàn)、面包(miàn bāo)、面条儿(miàn tiáo r)、名字(míng zi)、明年(míng nián)、明天(míng tiān)、哪(nǎ)、哪个(nǎ ge)、哪里(nǎ lǐ)、哪儿(nǎ r)、哪些(nǎ xiē)、那(Nā)、那边(nà bian)、那个(nà ge)、那里(nà li)、那儿(nà r)、那些(nà xiē)、男(nán)、男朋友(nán péng you)、呢(ne)、能(Néng)、你好(nǐ hǎo)、你们(nǐ men)、年(Nián)、您(nín)、牛奶(niú nǎi)、女(nǚ)、女儿(nǚ ér)、女朋友(nǚ péng you)、女士(nǚ shì)、朋友(péng you)、便宜(biàn yí)、漂亮(piào liang)、苹果(píng guǒ)、起床(qǐ chuáng)、千(qiān)、前(qián)、钱(Qián)、请(qǐng)、请问(qǐng wèn)、去年(qù nián)、热(rè)、认识(rèn shi)、三(Sān)、商店(shāng diàn)、上(shǎng)、上班(shàng bān)、上课(shàng kè)、上午(shàng wǔ)、上学(shàng xué)、少(shǎo)、谁(shéi)、生病(shēng bìng)、时候(shí hou)、时间(shí jiān)、事(shì)、手机(shǒu jī)、书(Shū)、书店(shū diàn)、水(Shuǐ)、水果(shuǐ guǒ)、睡(shuì)、睡觉(shuì jiào)、说(shuì)、说话(shuō huà)、岁(suì)、他们(tā men)、它(tā)、它们(tā men)、太(tài)、天(tiān)、天气(tiān qì)、听(yǐn)、听见(tīng jiàn)、同学(tóng xué)、外(wài)、外边(wài bian)、玩(wán)、晚(wǎn)、晚饭(wǎn fàn)、晚上(wǎn shang)、喂(wéi)、问(wèn)、问题(wèn tí). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "太",
+   "pinyin": "tài"
+  },
+  {
+   "hanzi": "天",
+   "pinyin": "tiān"
+  },
+  {
+   "hanzi": "天气",
+   "pinyin": "tiān qì"
+  },
+  {
+   "hanzi": "听",
+   "pinyin": "yǐn"
+  },
+  {
+   "hanzi": "听见",
+   "pinyin": "tīng jiàn"
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóng xué"
+  },
+  {
+   "hanzi": "外",
+   "pinyin": "wài"
+  },
+  {
+   "hanzi": "外边",
+   "pinyin": "wài bian"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch. Vai trò ngày: Từ vựng & chữ Hán. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 2 bộ thủ; nắm: 我叫… / 你叫什么名字? / 我是越南人 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 量词 — 借用名量词：杯",
+   "body": "\"量词 — 借用名量词：杯\" thuộc nhóm lượng từ (量词). Lượng từ là \"đơn vị đếm\" bắt buộc đứng giữa số từ và danh từ — tiếng Trung KHÔNG nói \"ba sách\" mà phải \"ba quyển sách\" (三本书). Mỗi danh từ thường có lượng từ riêng: 本 cho sách, 个 cho vật chung, 家 cho nhà/hộ, 口 cho người trong nhà, 杯 cho cốc, 条 cho vật dài, 张 cho vật phẳng… Đây là điểm khác biệt lớn nhất với tiếng Việt — phải học cặp \"số + lượng từ + danh từ\" như một cụm. Mẫu câu: Số từ + Lượng từ + Danh từ → \"[số] + [lượng từ] + [danh từ]\" (ví dụ: 三本书 = ba quyển sách). Giải thích: Số từ + Lượng từ + Danh từ. Danh từ tiếng Trung luôn cần lượng từ khi đếm: 两个人, 三本书. Ví dụ: 我买了两个苹果。 (Wǒ mǎi le liǎng ge píngguǒ.) — Tôi mua hai quả táo. Theo giáo trình HSK 3.0 (量词 — 名量词): 借用名量词：杯 Câu mẫu chuẩn: 喝杯茶吧。 ⚠️ Lỗi kinh điển: quên lượng từ — nói \"三书\" thay vì \"三本书\". Mỗi danh từ phải học kèm lượng từ của nó. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我买了两个苹果。",
+     "pinyin": "Wǒ mǎi le liǎng ge píngguǒ.",
+     "vietnamese": "Tôi mua hai quả táo.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "太",
+     "pinyin": "tài",
+     "vietnamese": "Quá",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: thái · bộ 大 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 4 nét · thanh 4 · tần suất #87",
+     "example": {
+      "hanzi": "今天太热了。",
+      "pinyin": "Jīntiān tài rè le.",
+      "vietnamese": "Hôm nay nóng quá."
+     }
+    },
+    {
+     "hanzi": "天",
+     "pinyin": "tiān",
+     "vietnamese": "ngày",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thiên · bộ 大 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 4 nét · thanh 1 · tần suất #83"
+    },
+    {
+     "hanzi": "天气",
+     "pinyin": "tiān qì",
+     "vietnamese": "Thời tiết",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thiên khí · bộ 大 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 8 nét · thanh 1,4 · tần suất #1675"
+    },
+    {
+     "hanzi": "听",
+     "pinyin": "yǐn",
+     "vietnamese": "Nghe",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thính · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 7 nét · thanh 3 · tần suất #190"
+    },
+    {
+     "hanzi": "听见",
+     "pinyin": "tīng jiàn",
+     "vietnamese": "nghe thấy",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thính kiến · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 11 nét · thanh 1,4 · tần suất #3114"
+    },
+    {
+     "hanzi": "同学",
+     "pinyin": "tóng xué",
+     "vietnamese": "Bạn cùng lớp",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: đồng học · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 14 nét · thanh 2,2 · tần suất #1828",
+     "example": {
+      "hanzi": "我们是同学。",
+      "pinyin": "Wǒmen shì tóngxué.",
+      "vietnamese": "Chúng tôi là bạn học."
+     }
+    },
+    {
+     "hanzi": "外",
+     "pinyin": "wài",
+     "vietnamese": "Bên ngoài",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: ngoại · bộ 夕 · 5 nét · thanh 4 · tần suất #489"
+    },
+    {
+     "hanzi": "外边",
+     "pinyin": "wài bian",
+     "vietnamese": "bên ngoài",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: ngoại biên · bộ 夕 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 10 nét · thanh 4,5 · tần suất #12319"
+    },
+    {
+     "hanzi": "玩",
+     "pinyin": "wán",
+     "vietnamese": "Chơi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: ngoạn · bộ 王 · bộ 王 \"Vua chúa / Đá ngọc quý\" — Chỉ ngọc quý, trang sức, sự hoàn mỹ (gốc từ chữ 玉 bỏ chấm). · 8 nét · thanh 2 · tần suất #415"
+    },
+    {
+     "hanzi": "晚",
+     "pinyin": "wǎn",
+     "vietnamese": "buổi tối",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: vãn · bộ 日 · bộ 日 \"Mặt trời / Ngày tháng\" — Chỉ thời gian ban ngày, ánh sáng mặt trời, lịch trình. · 11 nét · thanh 3 · tần suất #558"
+    },
+    {
+     "hanzi": "晚饭",
+     "pinyin": "wǎn fàn",
+     "vietnamese": "bữa tối",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: vãn phạn · bộ 日 · bộ 日 \"Mặt trời / Ngày tháng\" — Chỉ thời gian ban ngày, ánh sáng mặt trời, lịch trình. · 18 nét · thanh 3,4 · tần suất #3794"
+    },
+    {
+     "hanzi": "晚上",
+     "pinyin": "wǎn shang",
+     "vietnamese": "buổi tối",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: vãn thượng · bộ 日 · bộ 日 \"Mặt trời / Ngày tháng\" — Chỉ thời gian ban ngày, ánh sáng mặt trời, lịch trình. · 14 nét · thanh 3,5 · tần suất #502"
+    },
+    {
+     "hanzi": "喂",
+     "pinyin": "wéi",
+     "vietnamese": "Alo (nghe điện thoại)",
+     "pos": "thán từ",
+     "note": "thán từ — Từ cảm thán — không mang nghĩa ngữ pháp. · Hán-Việt: uy · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 12 nét · thanh 2 · tần suất #1301",
+     "example": {
+      "hanzi": "喂？你好，是小明吗？",
+      "pinyin": "Wéi? Nǐ hǎo, shì Xiǎomíng ma?",
+      "vietnamese": "A lô? Chào con, có phải là Tiểu Minh không?"
+     }
+    },
+    {
+     "hanzi": "问",
+     "pinyin": "wèn",
+     "vietnamese": "Hỏi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: vấn · bộ 门 · bộ 门 \"Cánh cửa / Cổng vào\" — Chỉ cửa ra vào, hỏi han, khoảng cách giữa hai cánh cửa. · 6 nét · thanh 4 · tần suất #246"
+    },
+    {
+     "hanzi": "问题",
+     "pinyin": "wèn tí",
+     "vietnamese": "câu hỏi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: vấn đề · bộ 门 · bộ 门 \"Cánh cửa / Cổng vào\" — Chỉ cửa ra vào, hỏi han, khoảng cách giữa hai cánh cửa. · 21 nét · thanh 4,2 · tần suất #109",
+     "example": {
+      "hanzi": "你会问老师问题。",
+      "pinyin": "Nǐ huì wèn lǎoshī wèntí",
+      "vietnamese": "Bạn sẽ hỏi thầy cô."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “问题” theo âm Hán-Việt “vấn” rồi gắn nghĩa “câu hỏi” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 问题 (wèn tí) = câu hỏi [Hán-Việt: vấn]\n• 晚饭 (wǎn fàn) = bữa tối [Hán-Việt: vãn]\n• 同学 (tóng xué) = Bạn cùng lớp [Hán-Việt: đồng]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 大 — To lớn / Vĩ đại Chỉ kích thước lớn, người trưởng thành dang tay dang chân. Mẹo nhớ: 大 hình người đứng dang hai tay hai chân rộng hết cỡ. 2. Bộ 口 — Miệng / Khẩu Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. Mẹo nhớ: 口 trông giống cái miệng đang mở vuông vắn. 3. Bộ 子 — Con cái / Hạt giống Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. Mẹo nhớ: 子 em bé sơ sinh đang vẫy hai cánh tay. 4. Bộ 辶 — Bước đi / Di chuyển trên đường Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. Mẹo nhớ: 辶 người sải bước chân dạo bước trên con đường dài. 5. Bộ 王 — Vua chúa / Đá ngọc quý Chỉ ngọc quý, trang sức, sự hoàn mỹ (gốc từ chữ 玉 bỏ chấm). Mẹo nhớ: 王 ba tầng Trời–Người–Đất nối liền bởi một trục dọc. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 晚 (vãn)",
+   "seed": {
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "meaning": "buổi tối; đêm; muộn",
+    "hanviet": "vãn",
+    "defEn": "night, evening; late",
+    "radical": "日",
+    "strokes": 11,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "晚上",
+     "pinyin": "wǎnshang",
+     "vietnamese": "buổi tối"
+    },
+    {
+     "hanzi": "晚饭",
+     "pinyin": "wǎnfàn",
+     "vietnamese": "bữa tối"
+    },
+    {
+     "hanzi": "晚会",
+     "pinyin": "wǎnhuì",
+     "vietnamese": "buổi dạ tiệc"
+    },
+    {
+     "hanzi": "晚点",
+     "pinyin": "wǎndiǎn",
+     "vietnamese": "(tàu xe, v.v.) trễ"
+    },
+    {
+     "hanzi": "晚间",
+     "pinyin": "wǎn jiān",
+     "vietnamese": "buổi tối"
+    },
+    {
+     "hanzi": "一天到晚",
+     "pinyin": "yī tiān dào wǎn",
+     "vietnamese": "cả ngày"
+    },
+    {
+     "hanzi": "晚年",
+     "pinyin": "wǎnnián",
+     "vietnamese": "những năm cuối đời"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 天气 (tiān qì) — Thời tiết 天 = thiên \"ngày\" + 气 = khí \"khí\" Âm Hán-Việt ghép: thiên khí — gợi nhớ rất gần nghĩa thật. 2. 听见 (tīng jiàn) — nghe thấy 听 = thính \"Nghe\" + 见 = kiến \"thấy\" Âm Hán-Việt ghép: thính kiến — gợi nhớ rất gần nghĩa thật. 3. 同学 (tóng xué) — Bạn cùng lớp 同 = đồng \"giống\" + 学 = học \"học\" Âm Hán-Việt ghép: đồng học — gợi nhớ rất gần nghĩa thật. 4. 外边 (wài bian) — bên ngoài 外 = ngoại \"Bên ngoài\" + 边 = biên \"bên\" Âm Hán-Việt ghép: ngoại biên — gợi nhớ rất gần nghĩa thật. 5. 晚饭 (wǎn fàn) — bữa tối 晚 = vãn \"buổi tối\" + 饭 = phạn \"cơm đã nấu\" Âm Hán-Việt ghép: vãn phạn — gợi nhớ rất gần nghĩa thật. 6. 晚上 (wǎn shang) — buổi tối 晚 = vãn \"buổi tối\" + 上 = thượng \"Trên\" Âm Hán-Việt ghép: vãn thượng — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 听 · 同 (giống) · 喂 (này) 2. Bộ 大 — To lớn / Vĩ đại 太 (Quá) · 天 (ngày) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 2. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 3. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Bữa sáng & bữa tối (chỉ dùng chữ đã học, đọc to theo pinyin) — kèm câu luyện tập mở rộng",
+   "sentences": [
+    {
+     "hanzi": "你会吃晚饭。",
+     "pinyin": "Nǐ huì chī wǎnfàn",
+     "vietnamese": "Bạn sẽ ăn tối."
+    },
+    {
+     "hanzi": "他们会一起吃饭。",
+     "pinyin": "Tāmen huì yìqǐ chīfàn",
+     "vietnamese": "Họ sẽ cùng ăn cơm."
+    },
+    {
+     "hanzi": "我们能吃晚饭。",
+     "pinyin": "Wǒmen néng chī wǎnfàn",
+     "vietnamese": "Chúng tôi có thể ăn tối."
+    },
+    {
+     "hanzi": "你能一起吃饭。",
+     "pinyin": "Nǐ néng yìqǐ chīfàn",
+     "vietnamese": "Bạn có thể cùng ăn cơm."
+    },
+    {
+     "hanzi": "我们可以一起吃饭吗？",
+     "pinyin": "Wǒmen kěyǐ yìqǐ chīfàn ma",
+     "vietnamese": "Chúng tôi có thể cùng ăn cơm không?"
+    },
+    {
+     "hanzi": "她很少吃晚饭。",
+     "pinyin": "Tā hěn shǎo chī wǎnfàn",
+     "vietnamese": "Chị ấy ít khi ăn tối."
+    },
+    {
+     "hanzi": "我很少一起吃饭。",
+     "pinyin": "Wǒ hěn shǎo yìqǐ chīfàn",
+     "vietnamese": "Tôi ít khi cùng ăn cơm."
+    },
+    {
+     "hanzi": "她可以问老师问题吗？",
+     "pinyin": "Tā kěyǐ wèn lǎoshī wèntí ma",
+     "vietnamese": "Chị ấy có thể hỏi thầy cô không?",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "她",
+      "可",
+      "以",
+      "问",
+      "老",
+      "师",
+      "问",
+      "题",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "哪里有问题?",
+     "pinyin": "nǎ lǐ yǒu wèn tí ?",
+     "vietnamese": "Vấn đề ở đâu?",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "哪",
+      "里",
+      "有",
+      "问",
+      "题"
+     ]
+    },
+    {
+     "hanzi": "我能问老师问题。",
+     "pinyin": "Wǒ néng wèn lǎoshī wèntí",
+     "vietnamese": "Tôi có thể hỏi thầy cô.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "能",
+      "问",
+      "老",
+      "师",
+      "问",
+      "题"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại chủ đề: Học tiếng Trung",
+   "lines": [
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "你可以说汉语吗？",
+     "pinyin": "Nǐ kěyǐ shuō hànyǔ ma",
+     "vietnamese": "Bạn có thể nói tiếng Trung không?"
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "我能问老师问题。",
+     "pinyin": "Wǒ néng wèn lǎoshī wèntí",
+     "vietnamese": "Tôi có thể hỏi thầy cô."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "她可以问老师问题吗？",
+     "pinyin": "Tā kěyǐ wèn lǎoshī wèntí ma",
+     "vietnamese": "Chị ấy có thể hỏi thầy cô không?"
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "没关系。",
+     "pinyin": "Méi guānxi.",
+     "vietnamese": "Không sao."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "她会说汉语。",
+     "pinyin": "Tā huì shuō hànyǔ",
+     "vietnamese": "Chị ấy sẽ nói tiếng Trung."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "他们能说汉语。",
+     "pinyin": "Tāmen néng shuō hànyǔ",
+     "vietnamese": "Họ có thể nói tiếng Trung."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "你们很少说汉语。",
+     "pinyin": "Nǐmen hěn shǎo shuō hànyǔ",
+     "vietnamese": "Các bạn ít khi nói tiếng Trung."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"太\" (tài)",
+     "options": [
+      "Quá",
+      "Nghe",
+      "Chơi",
+      "Alo (nghe điện thoại)"
+     ],
+     "answer": 0,
+     "explain": "\"太\" = Quá. Ví dụ: Hôm nay nóng quá."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"天\" (tiān)",
+     "options": [
+      "ngày",
+      "Nghe",
+      "Bạn cùng lớp",
+      "Quá"
+     ],
+     "answer": 0,
+     "explain": "\"天\" = ngày. Ví dụ: ngày"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"问题\" (wèn tí)",
+     "options": [
+      "Bạn cùng lớp",
+      "Thời tiết",
+      "Bên ngoài",
+      "câu hỏi"
+     ],
+     "answer": 3,
+     "explain": "\"问题\" = câu hỏi. Ví dụ: Bạn sẽ hỏi thầy cô."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"外边\"",
+     "options": [
+      "tài",
+      "yǐn",
+      "wài bian",
+      "wèn tí"
+     ],
+     "answer": 2,
+     "explain": "\"外边\" đọc là wài bian = bên ngoài."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"外\"",
+     "options": [
+      "wǎn shang",
+      "wán",
+      "wài",
+      "wèn"
+     ],
+     "answer": 2,
+     "explain": "\"外\" đọc là wài = Bên ngoài."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你能一起吃饭。\" nghĩa là gì?",
+     "options": [
+      "Vấn đề ở đâu?",
+      "Chúng tôi có thể ăn tối",
+      "Chị ấy có thể hỏi thầy cô không?",
+      "Bạn có thể cùng ăn cơm"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Bạn có thể cùng ăn cơm."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们可以一起吃饭吗？\" nghĩa là gì?",
+     "options": [
+      "Tôi có thể hỏi thầy cô",
+      "Bạn có thể cùng ăn cơm",
+      "Chúng tôi có thể cùng ăn cơm không?",
+      "Vấn đề ở đâu?"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Chúng tôi có thể cùng ăn cơm không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我买了两个苹果。\" (ví dụ 量词 — 借用名量词：杯) nghĩa là gì?",
+     "options": [
+      "Chúng tôi có thể ăn tối",
+      "Tôi mua hai quả táo",
+      "Họ sẽ cùng ăn cơm",
+      "Bạn sẽ ăn tối"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 量词 — 借用名量词：杯: Số từ + Lượng từ + Danh từ. Danh từ tiếng Trung luôn cần lượng từ khi đếm: 两个人, 三本书."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “＿＿？你好，是小明吗？” (A lô? Chào con, có phải là Tiểu Minh không?)",
+     "answer": "喂",
+     "explain": "Câu đúng: 喂？你好，是小明吗？ (Wéi? Nǐ hǎo, shì Xiǎomíng ma?) — “喂” = Alo (nghe điện thoại)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我们是＿＿。” (Chúng tôi là bạn học.)",
+     "answer": "同学",
+     "explain": "Câu đúng: 我们是同学。 (Wǒmen shì tóngxué.) — “同学” = Bạn cùng lớp."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你会问老师＿＿。” (Bạn sẽ hỏi thầy cô.)",
+     "answer": "问题",
+     "explain": "Câu đúng: 你会问老师问题。 (Nǐ huì wèn lǎoshī wèntí) — “问题” = câu hỏi."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “晚上” (buổi tối): “晚上” đọc là “＿＿”",
+     "answer": "wǎn shang",
+     "explain": "晚上 đọc là wǎn shang = buổi tối."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"量词 — 借用名量词：杯\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Số từ + Lượng từ + Danh từ. Danh từ tiếng Trung luôn cần lượng từ khi đếm: 两个人, 三本书.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"玩\" (wán) và \"晚\" (wǎn) chỉ khác thanh điệu. \"晚\" nghĩa là gì?",
+     "options": [
+      "Chơi",
+      "Thời tiết",
+      "buổi tối",
+      "bên ngoài"
+     ],
+     "answer": 2,
+     "explain": "\"玩\" = Chơi · \"晚\" = buổi tối — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"玩\" (wán) và \"晚\" (wǎn) chỉ khác thanh điệu. \"晚\" nghĩa là gì?",
+     "options": [
+      "ngày",
+      "buổi tối",
+      "Quá",
+      "Thời tiết"
+     ],
+     "answer": 1,
+     "explain": "\"玩\" = Chơi · \"晚\" = buổi tối — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 我们能吃＿＿。",
+     "options": [
+      "天气",
+      "晚上",
+      "晚饭",
+      "同学"
+     ],
+     "answer": 2,
+     "explain": "Câu đúng: 我们能吃晚饭。 (Wǒmen néng chī wǎnfàn) — Chúng tôi có thể ăn tối. · \"晚饭\" = bữa tối."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 打电话 / 电话 / 你们",
+     "answer": "你们很少打电话。",
+     "explain": "Câu đúng: 你们很少打电话。 (Nǐmen hěn shǎo dǎ diànhuà) — Các bạn ít khi gọi điện thoại."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (量词 — 借用名量词：杯). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch — Bộ thủ & nét viết — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 量词 — 借用名量词：杯.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 2 bộ thủ; nắm: 我叫… / 你叫什么名字? / 我是越南人"
+ ],
+ "summary": "Ngày 24: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch — Từ vựng & chữ Hán. 15 từ mới + 1 ngữ pháp (太 天 天气 听 听见) — ngày mai: Chữ Hán đầu tiên: bộ thủ, quy tắc bút thuận; tên & quốc tịch — Bộ thủ & nét viết; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

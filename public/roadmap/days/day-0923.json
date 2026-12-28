@@ -1,0 +1,1299 @@
+{
+ "meta": {
+  "day_id": 923,
+  "day_code": "0923",
+  "theme": "Phân tích biểu đồ & viết báo cáo — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 12 từ mới; nắm: 上升 / 下降 / 趋于稳定",
+  "week_topic": "Phân tích biểu đồ & viết báo cáo",
+  "week_global": 124,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 31,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "调剂",
+   "pinyin": "tiáo jì",
+   "hanViet": "điều tề",
+   "vietBoi": "thiao chi",
+   "vietnamese": "điều chỉnh",
+   "strokes": 18,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "调剂",
+    "pinyin": "tiáo jì",
+    "vietnamese": "điều chỉnh"
+   }
+  },
+  {
+   "hanzi": "调解",
+   "pinyin": "tiáo jiě",
+   "hanViet": "điều giải",
+   "vietBoi": "thiao xhie",
+   "vietnamese": "hoà giải",
+   "strokes": 23,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "我会找人调解。",
+    "pinyin": "Wǒ huì zhǎo rén tiáojiě",
+    "vietnamese": "Tôi sẽ nhờ người hòa giải."
+   }
+  },
+  {
+   "hanzi": "调侃",
+   "pinyin": "tiáo kǎn",
+   "hanViet": "điều khản",
+   "vietBoi": "thiao khan",
+   "vietnamese": "chế nhạo",
+   "strokes": 18,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "调侃",
+    "pinyin": "tiáo kǎn",
+    "vietnamese": "chế nhạo"
+   }
+  },
+  {
+   "hanzi": "调控",
+   "pinyin": "tiáo kòng",
+   "hanViet": "điều khống",
+   "vietBoi": "thiao khonc",
+   "vietnamese": "điều tiết",
+   "strokes": 21,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "调控",
+    "pinyin": "tiáo kòng",
+    "vietnamese": "điều tiết"
+   }
+  },
+  {
+   "hanzi": "调料",
+   "pinyin": "tiáo liào",
+   "hanViet": "điều liêu",
+   "vietBoi": "thiao liao",
+   "vietnamese": "gia vị",
+   "strokes": 20,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "调料",
+    "pinyin": "tiáo liào",
+    "vietnamese": "gia vị"
+   }
+  },
+  {
+   "hanzi": "调试",
+   "pinyin": "tiáo shì",
+   "hanViet": "điều thí",
+   "vietBoi": "thiao sư",
+   "vietnamese": "gỡ lỗi",
+   "strokes": 18,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "调试",
+    "pinyin": "tiáo shì",
+    "vietnamese": "gỡ lỗi"
+   }
+  },
+  {
+   "hanzi": "挑拨",
+   "pinyin": "tiǎo bō",
+   "hanViet": "thiêu bát",
+   "vietBoi": "thiao pho",
+   "vietnamese": "kích động gây mất hòa hợp",
+   "strokes": 17,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "挑拨",
+    "pinyin": "tiǎo bō",
+    "vietnamese": "kích động gây mất hòa hợp"
+   }
+  },
+  {
+   "hanzi": "挑衅",
+   "pinyin": "tiǎo xìn",
+   "hanViet": "thiêu hấn",
+   "vietBoi": "thiao xin",
+   "vietnamese": "khiêu khích",
+   "strokes": 20,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "挑衅",
+    "pinyin": "tiǎo xìn",
+    "vietnamese": "khiêu khích"
+   }
+  },
+  {
+   "hanzi": "眺望",
+   "pinyin": "tiào wàng",
+   "hanViet": "thiếu vọng",
+   "vietBoi": "thiếu vọng",
+   "vietnamese": "quan sát khung cảnh từ vị trí cao",
+   "strokes": 22,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "眺望",
+    "pinyin": "tiào wàng",
+    "vietnamese": "quan sát khung cảnh từ vị trí cao"
+   }
+  },
+  {
+   "hanzi": "跳槽",
+   "pinyin": "tiào cáo",
+   "hanViet": "khiêu tào",
+   "vietBoi": "thiao xao",
+   "vietnamese": "thay đổi công việc",
+   "strokes": 28,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "跳槽",
+    "pinyin": "tiào cáo",
+    "vietnamese": "thay đổi công việc"
+   }
+  },
+  {
+   "hanzi": "跳动",
+   "pinyin": "tiào dòng",
+   "hanViet": "khiêu động",
+   "vietBoi": "thiao thonc",
+   "vietnamese": "đập",
+   "strokes": 19,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "跳动",
+    "pinyin": "tiào dòng",
+    "vietnamese": "đập"
+   }
+  },
+  {
+   "hanzi": "跳伞",
+   "pinyin": "tiào sǎn",
+   "hanViet": "khiêu tản",
+   "vietBoi": "thiao san",
+   "vietnamese": "nhảy dù",
+   "strokes": 19,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "跳伞",
+    "pinyin": "tiào sǎn",
+    "vietnamese": "nhảy dù"
+   }
+  },
+  {
+   "hanzi": "跳跃",
+   "pinyin": "tiào yuè",
+   "hanViet": "khiêu dược",
+   "vietBoi": "thiao yue",
+   "vietnamese": "nhảy",
+   "strokes": 24,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "跳跃",
+    "pinyin": "tiào yuè",
+    "vietnamese": "nhảy"
+   }
+  },
+  {
+   "hanzi": "贴切",
+   "pinyin": "tiē qiè",
+   "hanViet": "thiếp thiết",
+   "vietBoi": "thie xhie",
+   "vietnamese": "sát nghĩa",
+   "strokes": 13,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "贴切",
+    "pinyin": "tiē qiè",
+    "vietnamese": "sát nghĩa"
+   }
+  },
+  {
+   "hanzi": "帖子",
+   "pinyin": "tiě zi",
+   "hanViet": "thiếp tử",
+   "vietBoi": "thie chừ",
+   "vietnamese": "thẻ",
+   "strokes": 11,
+   "tone": [
+    3,
+    5
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "帖子",
+    "pinyin": "tiě zi",
+    "vietnamese": "thẻ"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0923_1",
+   "title": "时间表示法 — 钟点表示法",
+   "rule": "Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+   "example": {
+    "hanzi": "我学了三年中文。",
+    "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+    "vietnamese": "Tôi học tiếng Trung ba năm."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "上升 / 下降 / 趋于稳定"
+ ],
+ "exercises": [
+  {
+   "id": "e_0923_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “贴切”: Các bạn muốn nhờ người hòa giải. Các bạn có thể nhờ người hòa giải. Tôi ít khi nhờ người h",
+     "hanzi": "你们想找人调解。你们能找人调解。我很少找人调解。我现在想找人调解。",
+     "speech": "你们想找人调解。你们能找人调解。我很少找人调解。我现在想找人调解。",
+     "options": [
+      "sát nghĩa",
+      "trải ra",
+      "háu ăn; phàm ăn",
+      "khiêu khích"
+     ],
+     "answer": "sát nghĩa",
+     "hint": "“贴切” = sát nghĩa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “跳伞”: Các bạn muốn nhờ người hòa giải. Các bạn có thể nhờ người hòa giải. Tôi ít khi nhờ người h",
+     "hanzi": "你们想找人调解。你们能找人调解。我很少找人调解。我现在想找人调解。",
+     "speech": "你们想找人调解。你们能找人调解。我很少找人调解。我现在想找人调解。",
+     "options": [
+      "nhảy dù",
+      "trải ra",
+      "háu ăn; phàm ăn",
+      "khiêu khích"
+     ],
+     "answer": "nhảy dù",
+     "hint": "“跳伞” = nhảy dù"
+    }
+   ]
+  },
+  {
+   "id": "e_0923_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我很少找人调解。",
+     "options": [
+      "Tôi ít khi nhờ người hòa giải.",
+      "lấp đầy",
+      "thay đổi công việc",
+      "ân cần (với nhu cầu của người khác)"
+     ],
+     "answer": "Tôi ít khi nhờ người hòa giải.",
+     "hint": "我很少找人调解。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你们能找人调解。",
+     "options": [
+      "Các bạn có thể nhờ người hòa giải.",
+      "lấp đầy",
+      "thay đổi công việc",
+      "ân cần (với nhu cầu của người khác)"
+     ],
+     "answer": "Các bạn có thể nhờ người hòa giải.",
+     "hint": "你们能找人调解。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你们想找人调解。",
+     "options": [
+      "Các bạn muốn nhờ người hòa giải.",
+      "lấp đầy",
+      "thay đổi công việc",
+      "ân cần (với nhu cầu của người khác)"
+     ],
+     "answer": "Các bạn muốn nhờ người hòa giải.",
+     "hint": "你们想找人调解。"
+    }
+   ]
+  },
+  {
+   "id": "e_0923_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Tôi ít khi nhờ người hòa giải.”",
+     "options": [
+      "我很少找人调解。",
+      "你们能找人调解。",
+      "我现在想找人调解。",
+      "你们想找人调解。"
+     ],
+     "answer": "我很少找人调解。",
+     "hint": "我很少找人调解。 — Wǒ hěn shǎo zhǎo rén tiáojiě"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Tôi bây giờ muốn nhờ người hòa giải.”",
+     "options": [
+      "我现在想找人调解。",
+      "你们能找人调解。",
+      "我很少找人调解。",
+      "你们想找人调解。"
+     ],
+     "answer": "我现在想找人调解。",
+     "hint": "我现在想找人调解。 — Wǒ xiànzài xiǎng zhǎo rén tiáojiě"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Các bạn muốn nhờ người hòa giải.”",
+     "options": [
+      "你们想找人调解。",
+      "我很少找人调解。",
+      "我现在想找人调解。",
+      "你们能找人调解。"
+     ],
+     "answer": "你们想找人调解。",
+     "hint": "你们想找人调解。 — Nǐmen xiǎng zhǎo rén tiáojiě"
+    }
+   ]
+  },
+  {
+   "id": "e_0923_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chàng nơi phương xa ngóng vọng, tiêu hao cạn kiệt ánh hoàng hôn”",
+     "hanzi": "你在远方____，耗尽所有暮光",
+     "pinyin": "Nǐ zài yuǎnfāng tiàowàng, hào jìn suǒyǒu mùguāng",
+     "speech": "你在远方眺望，耗尽所有暮光",
+     "options": [
+      "眺望",
+      "天赋",
+      "坦率",
+      "天经地义"
+     ],
+     "answer": "眺望",
+     "hint": "Đáp án: 眺望 = quan sát khung cảnh từ vị trí cao"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ nhờ người hòa giải.”",
+     "hanzi": "我会找人____。",
+     "pinyin": "Wǒ huì zhǎo rén tiáojiě",
+     "speech": "我会找人调解。",
+     "options": [
+      "调解",
+      "天赋",
+      "坦率",
+      "天经地义"
+     ],
+     "answer": "调解",
+     "hint": "Đáp án: 调解 = hoà giải"
+    }
+   ]
+  },
+  {
+   "id": "e_0923_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “挑拨”",
+     "hanzi": "挑拨",
+     "pinyin": "tiǎo bō",
+     "speech": "挑拨",
+     "options": [
+      "kích động gây mất hòa hợp",
+      "bình tĩnh",
+      "thay thế",
+      "bàn thờ"
+     ],
+     "answer": "kích động gây mất hòa hợp",
+     "hint": "挑拨 — tiǎo bō — kích động gây mất hòa hợp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “跳槽”",
+     "hanzi": "跳槽",
+     "pinyin": "tiào cáo",
+     "speech": "跳槽",
+     "options": [
+      "thay đổi công việc",
+      "bình tĩnh",
+      "thay thế",
+      "bàn thờ"
+     ],
+     "answer": "thay đổi công việc",
+     "hint": "跳槽 — tiào cáo — thay đổi công việc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “调侃”",
+     "hanzi": "调侃",
+     "pinyin": "tiáo kǎn",
+     "speech": "调侃",
+     "options": [
+      "chế nhạo",
+      "bình tĩnh",
+      "thay thế",
+      "bàn thờ"
+     ],
+     "answer": "chế nhạo",
+     "hint": "调侃 — tiáo kǎn — chế nhạo"
+    }
+   ]
+  },
+  {
+   "id": "e_0923_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “调剂”",
+     "hanzi": "调剂",
+     "pinyin": "tiáo jì",
+     "speech": "调剂",
+     "options": [
+      "điều chỉnh",
+      "trốn thoát",
+      "thay thế",
+      "tư thế"
+     ],
+     "answer": "điều chỉnh",
+     "hint": "调剂 — tiáo jì — điều chỉnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “跳动”",
+     "hanzi": "跳动",
+     "pinyin": "tiào dòng",
+     "speech": "跳动",
+     "options": [
+      "đập",
+      "trốn thoát",
+      "thay thế",
+      "tư thế"
+     ],
+     "answer": "đập",
+     "hint": "跳动 — tiào dòng — đập"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “眺望”",
+     "hanzi": "眺望",
+     "pinyin": "tiào wàng",
+     "speech": "眺望",
+     "options": [
+      "quan sát khung cảnh từ vị trí cao",
+      "trốn thoát",
+      "thay thế",
+      "tư thế"
+     ],
+     "answer": "quan sát khung cảnh từ vị trí cao",
+     "hint": "眺望 — tiào wàng — quan sát khung cảnh từ vị trí cao"
+    }
+   ]
+  },
+  {
+   "id": "e_0923_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "跳跃",
+     "pinyin": "tiào yuè",
+     "speech": "跳跃",
+     "options": [
+      "nhảy",
+      "bằng cách này",
+      "đề cử",
+      "có khao khát mãnh liệt"
+     ],
+     "answer": "nhảy",
+     "hint": "跳跃 — tiào yuè — nhảy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "眺望",
+     "pinyin": "tiào wàng",
+     "speech": "眺望",
+     "options": [
+      "quan sát khung cảnh từ vị trí cao",
+      "bằng cách này",
+      "đề cử",
+      "có khao khát mãnh liệt"
+     ],
+     "answer": "quan sát khung cảnh từ vị trí cao",
+     "hint": "眺望 — tiào wàng — quan sát khung cảnh từ vị trí cao"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "调试",
+     "pinyin": "tiáo shì",
+     "speech": "调试",
+     "options": [
+      "gỡ lỗi",
+      "bằng cách này",
+      "đề cử",
+      "có khao khát mãnh liệt"
+     ],
+     "answer": "gỡ lỗi",
+     "hint": "调试 — tiáo shì — gỡ lỗi"
+    }
+   ]
+  },
+  {
+   "id": "e_0923_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "跳伞",
+     "pinyin": "tiào sǎn",
+     "speech": "跳伞",
+     "options": [
+      "nhảy dù",
+      "hài hòa",
+      "gia vị",
+      "bằng cách này"
+     ],
+     "answer": "nhảy dù",
+     "hint": "跳伞 — tiào sǎn — nhảy dù"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "调剂",
+     "pinyin": "tiáo jì",
+     "speech": "调剂",
+     "options": [
+      "điều chỉnh",
+      "hài hòa",
+      "gỡ lỗi",
+      "bằng cách này"
+     ],
+     "answer": "điều chỉnh",
+     "hint": "调剂 — tiáo jì — điều chỉnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "帖子",
+     "pinyin": "tiě zi",
+     "speech": "帖子",
+     "options": [
+      "thẻ",
+      "hài hòa",
+      "gia vị",
+      "bằng cách này"
+     ],
+     "answer": "thẻ",
+     "hint": "帖子 — tiě zi — thẻ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Phân tích biểu đồ & viết báo cáo. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 态势(tài shì)、泰斗(tài dǒu)、贪(tān)、贪吃(tān chī)、贪婪(tān lán)、贪污(tān wū)、摊(tān)、瘫(tān)、瘫痪(tān huàn)、坛(tán)、谈及(tán jí)、痰(tán)、坦白(tǎn bái)、坦诚(tǎn chéng)、坦克(tǎn kè)、坦然(tǎn rán)、坦率(tǎn shuài)、坦言(tǎn yán)、毯子(tǎn zi)、叹气(tàn qì)、炭(tàn)、探(tàn)、探测(tàn cè)、探究(tàn jiū)、探亲(tàn qīn)、探求(tàn qiú)、探望(tàn wàng)、探险(tàn xiǎn)、堂(táng)、糖尿病(táng niào bìng)、倘若(tǎng ruò)、淌(tǎng)、掏腰包(tāo  yā obāo)、滔滔不绝(tāo tāo bù jué)、逃避(táo bì)、逃生(táo shēng)、逃亡(táo wáng)、陶瓷(táo cí)、陶冶(táo yě)、陶醉(táo zuì)、淘(táo)、讨(tǎo)、讨好(tǎo hǎo)、讨价还价(tǎo jià huán jià)、特此(tè cǐ)、特例(tè lì)、特权(tè quán)、特邀(tè yāo)、特制(tè zhì)、特质(tè zhì)、疼爱(téng ài)、腾(téng)、藤蔓(téng wàn)、剔除(tī chú)、提拔(tí bá)、提纲(tí gāng)、提及(tí jí)、提炼(tí liàn)、提名(tí míng)、提速(tí sù)、提心吊胆(tí xīn diào dǎn)、提议(tí yì)、体裁(tǐ cái)、体谅(tǐ liàng)、体面(tǐ miàn)、体能(tǐ néng)、体魄(tǐ pò)、体态(tǐ tài)、体贴(tǐ tiē)、体制(tǐ zhì)、体质(tǐ zhì)、剃(tì)、替补(tì bǔ)、替换(tì huàn)、天长地久(tiān cháng dì jiǔ)、天敌(tiān dí)、天地(tiān dì)、天鹅(tiān é)、天分(tiān fèn)、天赋(tiān fù)、天花板(tiān huā bǎn)、天经地义(tiān jīng dì yì)、天伦之乐(tiān lún zhī lè)、天平(tiān píng)、天桥(Tiān qiáo)、天生(tiān shēng)、天使(tiān shǐ)、天堂(tiān táng)、天线(tiān xiàn)、天性(tiān xìng)、添加剂(tiān jiā jì)、田间(tián jiān)、田野(tián yě)、田园(tián yuán)、甜美(tián měi)、甜蜜(tián mì)、填补(tián bǔ)、填充(tián chōng)、舔(tiǎn)、挑剔(tiāo ti)、条款(tiáo kuǎn)、条理(tiáo lǐ)、条例(tiáo lì)、条约(tiáo yuē)、调和(tiáo hé)、调剂(tiáo jì)、调解(tiáo jiě)、调侃(tiáo kǎn)、调控(tiáo kòng)、调料(tiáo liào)、调试(tiáo shì)、挑拨(tiǎo bō)、挑衅(tiǎo xìn)、眺望(tiào wàng)、跳槽(tiào cáo)、跳动(tiào dòng)、跳伞(tiào sǎn)、跳跃(tiào yuè)、贴切(tiē qiè)、帖子(tiě zi). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "调剂",
+   "pinyin": "tiáo jì"
+  },
+  {
+   "hanzi": "调解",
+   "pinyin": "tiáo jiě"
+  },
+  {
+   "hanzi": "调侃",
+   "pinyin": "tiáo kǎn"
+  },
+  {
+   "hanzi": "调控",
+   "pinyin": "tiáo kòng"
+  },
+  {
+   "hanzi": "调料",
+   "pinyin": "tiáo liào"
+  },
+  {
+   "hanzi": "调试",
+   "pinyin": "tiáo shì"
+  },
+  {
+   "hanzi": "挑拨",
+   "pinyin": "tiǎo bō"
+  },
+  {
+   "hanzi": "挑衅",
+   "pinyin": "tiǎo xìn"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Phân tích biểu đồ & viết báo cáo. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Phân tích biểu đồ & viết báo cáo. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: 上升 / 下降 / 趋于稳定 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 时间表示法 — 钟点表示法",
+   "body": "\"时间表示法 — 钟点表示法\" thuộc nhóm cách diễn đạt thời gian (时间表示法). Tiếng Trung diễn đạt thời gian rất trực quan: 点 chỉ giờ, 分 chỉ phút, 半 chỉ nửa, 刻 chỉ 15 phút. Thứ tự thời gian luôn là LỚN → NHỎ: 年→月→日→点→分, giống \"2025年3月5日下午3点\" — đọc từ năm xuống phút. Ngày trong tuần: 星期一 đến 星期日; lễ: 春节, 中秋节. Mẫu câu: Thời gian lớn → nhỏ: 年 → 月 → 日 → 点 → 分. Giải thích: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu. Ví dụ: 我学了三年中文。 (Wǒ xué le sān nián Zhōngwén.) — Tôi học tiếng Trung ba năm. ⚠️ Lỗi kinh điển: đọc thời gian sai thứ tự — phải lớn → nhỏ (3月5日 chứ không 5日3月). Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我学了三年中文。",
+     "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+     "vietnamese": "Tôi học tiếng Trung ba năm.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 水调歌头 (Trích đoạn Tống Từ — Chúc đoàn viên) (《水调歌头·明月几时有》 — Tô Thức (苏轼)):\n人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。\nRén yǒu bēi huān lí hé, yuè yǒu yīn qíng yuán quē, cǐ shì gǔ nán quán. Dàn yuàn rén chángjiǔ, qiānlǐ gòng chánjuān.\nNgười có lúc buồn vui ly hợp, trăng có khi mờ tỏ tròn khuyết, chuyện ấy xưa nay khó vẹn toàn. Chỉ mong người mãi bình an trường cửu, cách ngàn dặm vẫn chung ánh trăng ngà. Thành ngữ hôm nay — 一石二鸟 (yī shí èr niǎo): một mũi tên trúng hai đích (thành ngữ) Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "调剂",
+     "pinyin": "tiáo jì",
+     "vietnamese": "điều chỉnh",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: điều tề · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 18 nét · thanh 2,4 · tần suất #21962"
+    },
+    {
+     "hanzi": "调解",
+     "pinyin": "tiáo jiě",
+     "vietnamese": "hoà giải",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: điều giải · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 23 nét · thanh 2,3 · tần suất #10413",
+     "example": {
+      "hanzi": "我会找人调解。",
+      "pinyin": "Wǒ huì zhǎo rén tiáojiě",
+      "vietnamese": "Tôi sẽ nhờ người hòa giải."
+     }
+    },
+    {
+     "hanzi": "调侃",
+     "pinyin": "tiáo kǎn",
+     "vietnamese": "chế nhạo",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: điều khản · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 18 nét · thanh 2,3 · tần suất #19087"
+    },
+    {
+     "hanzi": "调控",
+     "pinyin": "tiáo kòng",
+     "vietnamese": "điều tiết",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: điều khống · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 21 nét · thanh 2,4 · tần suất #22584"
+    },
+    {
+     "hanzi": "调料",
+     "pinyin": "tiáo liào",
+     "vietnamese": "gia vị",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: điều liêu · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 20 nét · thanh 2,4 · tần suất #14059"
+    },
+    {
+     "hanzi": "调试",
+     "pinyin": "tiáo shì",
+     "vietnamese": "gỡ lỗi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: điều thí · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 18 nét · thanh 2,4 · tần suất #16893"
+    },
+    {
+     "hanzi": "挑拨",
+     "pinyin": "tiǎo bō",
+     "vietnamese": "kích động gây mất hòa hợp",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thiêu bát · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 17 nét · thanh 3,1 · tần suất #27120"
+    },
+    {
+     "hanzi": "挑衅",
+     "pinyin": "tiǎo xìn",
+     "vietnamese": "khiêu khích",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thiêu hấn · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 20 nét · thanh 3,4 · tần suất #9812"
+    },
+    {
+     "hanzi": "眺望",
+     "pinyin": "tiào wàng",
+     "vietnamese": "quan sát khung cảnh từ vị trí cao",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thiếu vọng · bộ 月 · bộ 月 \"Mặt trăng / Tháng / Bộ phận cơ thể (Nhục)\" — Chỉ mặt trăng ban đêm, các tháng, và các bộ phận nội tạng trên cơ thể người. · 22 nét · thanh 4,4"
+    },
+    {
+     "hanzi": "跳槽",
+     "pinyin": "tiào cáo",
+     "vietnamese": "thay đổi công việc",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khiêu tào · bộ 足 · bộ 足 \"Bàn chân / Đầy đủ (biến thể ⻊)\" — Chỉ đôi chân, chạy nhảy, bước đi, đá. · 28 nét · thanh 4,2 · tần suất #19676"
+    },
+    {
+     "hanzi": "跳动",
+     "pinyin": "tiào dòng",
+     "vietnamese": "đập",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khiêu động · bộ 足 · bộ 足 \"Bàn chân / Đầy đủ (biến thể ⻊)\" — Chỉ đôi chân, chạy nhảy, bước đi, đá. · 19 nét · thanh 4,4 · tần suất #11061"
+    },
+    {
+     "hanzi": "跳伞",
+     "pinyin": "tiào sǎn",
+     "vietnamese": "nhảy dù",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khiêu tản · bộ 足 · bộ 足 \"Bàn chân / Đầy đủ (biến thể ⻊)\" — Chỉ đôi chân, chạy nhảy, bước đi, đá. · 19 nét · thanh 4,3 · tần suất #17522"
+    },
+    {
+     "hanzi": "跳跃",
+     "pinyin": "tiào yuè",
+     "vietnamese": "nhảy",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khiêu dược · bộ 足 · bộ 足 \"Bàn chân / Đầy đủ (biến thể ⻊)\" — Chỉ đôi chân, chạy nhảy, bước đi, đá. · 24 nét · thanh 4,4 · tần suất #8646"
+    },
+    {
+     "hanzi": "贴切",
+     "pinyin": "tiē qiè",
+     "vietnamese": "sát nghĩa",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: thiếp thiết · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 13 nét · thanh 1,4 · tần suất #19402"
+    },
+    {
+     "hanzi": "帖子",
+     "pinyin": "tiě zi",
+     "vietnamese": "thẻ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thiếp tử · bộ 巾 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 11 nét · thanh 3,5 · tần suất #8341"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “跳槽” theo âm Hán-Việt “khiêu” rồi gắn nghĩa “thay đổi công việc” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 跳槽 (tiào cáo) = thay đổi công việc [Hán-Việt: khiêu]\n• 跳跃 (tiào yuè) = nhảy [Hán-Việt: khiêu]\n• 调解 (tiáo jiě) = hoà giải [Hán-Việt: điều]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 调 (điều)",
+   "seed": {
+    "hanzi": "调",
+    "pinyin": "diào",
+    "meaning": "điều chuyển; di chuyển (quân đội hoặc cán bộ); điều tra; hỏi về",
+    "hanviet": "điều",
+    "defEn": "transfer, move, change; tune",
+    "radical": "讠",
+    "strokes": 10,
+    "level": 3
+   },
+   "items": [
+    {
+     "hanzi": "调解",
+     "pinyin": "tiáojiě",
+     "vietnamese": "hoà giải"
+    },
+    {
+     "hanzi": "调料",
+     "pinyin": "tiáoliào",
+     "vietnamese": "gia vị"
+    },
+    {
+     "hanzi": "调试",
+     "pinyin": "tiáoshì",
+     "vietnamese": "gỡ lỗi"
+    },
+    {
+     "hanzi": "调侃",
+     "pinyin": "tiáokǎn",
+     "vietnamese": "chế nhạo"
+    },
+    {
+     "hanzi": "调剂",
+     "pinyin": "tiáojì",
+     "vietnamese": "điều chỉnh"
+    },
+    {
+     "hanzi": "调控",
+     "pinyin": "tiáokòng",
+     "vietnamese": "điều tiết"
+    },
+    {
+     "hanzi": "空调",
+     "pinyin": "kōngtiáo",
+     "vietnamese": "điều hòa không khí"
+    },
+    {
+     "hanzi": "调查",
+     "pinyin": "diàochá",
+     "vietnamese": "Điều tra"
+    },
+    {
+     "hanzi": "调整",
+     "pinyin": "tiáozhěng",
+     "vietnamese": "điều chỉnh"
+    },
+    {
+     "hanzi": "强调",
+     "pinyin": "qiángdiào",
+     "vietnamese": "nhấn mạnh (một tuyên bố)"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 调剂 (tiáo jì) — điều chỉnh 调 = điều \"điều chuyển\" + 剂 = tề \"\" Âm Hán-Việt ghép: điều tề — gợi nhớ rất gần nghĩa thật. 2. 调解 (tiáo jiě) — hoà giải 调 = điều \"điều chuyển\" + 解 = giải \"chia\" Âm Hán-Việt ghép: điều giải — gợi nhớ rất gần nghĩa thật. 3. 调侃 (tiáo kǎn) — chế nhạo 调 = điều \"điều chuyển\" + 侃 = khản \"\" Âm Hán-Việt ghép: điều khản — gợi nhớ rất gần nghĩa thật. 4. 调控 (tiáo kòng) — điều tiết 调 = điều \"điều chuyển\" + 控 = khống \"kiểm soát\" Âm Hán-Việt ghép: điều khống — gợi nhớ rất gần nghĩa thật. 5. 调料 (tiáo liào) — gia vị 调 = điều \"điều chuyển\" + 料 = liêu \"vật liệu\" Âm Hán-Việt ghép: điều liêu — gợi nhớ rất gần nghĩa thật. 6. 调试 (tiáo shì) — gỡ lỗi 调 = điều \"điều chuyển\" + 试 = thí \"thử\" Âm Hán-Việt ghép: điều thí — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 讠 — Lời nói / Ngôn ngữ 调 (điều chuyển) · 侃 () · 试 (thử) · 帖 (vừa khít) 2. Bộ 扌 — Bàn tay (bên trái) 控 (kiểm soát) · 挑 (chọn) · 拨 (quay số) · 衅 (khiêu khích) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. 2. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 3. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Mâu thuẫn & hòa giải (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "他们打算换位思考。",
+     "pinyin": "Tāmen dǎsuàn huànwèi sīkǎo",
+     "vietnamese": "Họ định đặt mình vào vị trí người khác."
+    },
+    {
+     "hanzi": "她打算找人调解。",
+     "pinyin": "Tā dǎsuàn zhǎo rén tiáojiě",
+     "vietnamese": "Chị ấy định nhờ người hòa giải."
+    },
+    {
+     "hanzi": "我打算接受道歉。",
+     "pinyin": "Wǒ dǎsuàn jiēshòu dàoqiàn",
+     "vietnamese": "Tôi định chấp nhận lời xin lỗi."
+    },
+    {
+     "hanzi": "你们打算重新和好。",
+     "pinyin": "Nǐmen dǎsuàn chóngxīn hé hǎo",
+     "vietnamese": "Các bạn định làm lành trở lại."
+    },
+    {
+     "hanzi": "你们会发生争执。",
+     "pinyin": "Nǐmen huì fāshēng zhēngzhí",
+     "vietnamese": "Các bạn sẽ xảy ra tranh cãi."
+    },
+    {
+     "hanzi": "他会冷静下来。",
+     "pinyin": "Tā huì lěngjìng xiàlái",
+     "vietnamese": "Anh ấy sẽ bình tĩnh lại."
+    },
+    {
+     "hanzi": "咱们会解释误会。",
+     "pinyin": "Zánmen huì jiěshì wùhuì",
+     "vietnamese": "Chúng mình sẽ giải thích hiểu lầm."
+    },
+    {
+     "hanzi": "我们会主动道歉。",
+     "pinyin": "Wǒmen huì zhǔdòng dàoqiàn",
+     "vietnamese": "Chúng tôi sẽ chủ động xin lỗi."
+    },
+    {
+     "hanzi": "你会换位思考。",
+     "pinyin": "Nǐ huì huànwèi sīkǎo",
+     "vietnamese": "Bạn sẽ đặt mình vào vị trí người khác."
+    },
+    {
+     "hanzi": "他们会找人调解。",
+     "pinyin": "Tāmen huì zhǎo rén tiáojiě",
+     "vietnamese": "Họ sẽ nhờ người hòa giải."
+    },
+    {
+     "hanzi": "她会接受道歉。",
+     "pinyin": "Tā huì jiēshòu dàoqiàn",
+     "vietnamese": "Chị ấy sẽ chấp nhận lời xin lỗi."
+    },
+    {
+     "hanzi": "我会重新和好。",
+     "pinyin": "Wǒ huì chóngxīn hé hǎo",
+     "vietnamese": "Tôi sẽ làm lành trở lại."
+    },
+    {
+     "hanzi": "我能发生争执。",
+     "pinyin": "Wǒ néng fāshēng zhēngzhí",
+     "vietnamese": "Tôi có thể xảy ra tranh cãi."
+    },
+    {
+     "hanzi": "你们能冷静下来。",
+     "pinyin": "Nǐmen néng lěngjìng xiàlái",
+     "vietnamese": "Các bạn có thể bình tĩnh lại."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "除此之外，别无办法。",
+     "pinyin": "chú cǐ zhī wài ， bié wú bàn fǎ 。",
+     "vietnamese": "Ngoài cách này ra, chả có cách nào."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "由此可见，她是很有前途的电影演员。",
+     "pinyin": "yóu cǐ kě jiàn ， tā shì hěn yǒu qián tú de diàn yǐng yǎn yuán 。",
+     "vietnamese": "Điều này cho thấy, anh ấy là một diễn viên điện ảnh rất có tiền đồ."
+    },
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "与此同时，电台也播出了这条消息。",
+     "pinyin": "yǔ cǐ tóng shí ， diàn tái yě bō chū le zhè tiáo xiāo xī 。",
+     "vietnamese": "Cùng lúc đó, đài truyền hình cũng phát sóng tin tức này."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "她已经能够结婚了，也就是说，她是有夫之妇。",
+     "pinyin": "tā yǐ jīng néng gòu jié hūn le ， yě jiù shì shuō ， tā shì yǒu fū zhī fù 。",
+     "vietnamese": "Cô ấy đã có thể kết hôn rồi, nói cách khác, cô ấy là người phụ nữ đã có chồng."
+    },
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "他没有去，换句话说，他去的这个事实无案可查。",
+     "pinyin": "tā méi yǒu qù ， huàn jù huà shuō ， tā qù de zhè ge shì shí wú àn kě chá 。",
+     "vietnamese": "Anh ấy không đi, nói cách khác, chẳng có gì chứng minh anh ấy đã đi cả."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "北京的秋天一般地说气候比较凉爽。",
+     "pinyin": "běi jīng de qiū tiān yì bān dì shuō qì hòu bǐ jiào liáng shuǎng 。",
+     "vietnamese": "Mùa thu của Bắc Kinh nói chung khí hậu tương đối mát mẻ dễ chịu."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"调解\" (tiáo jiě)",
+     "options": [
+      "khiêu khích",
+      "nhảy",
+      "đập",
+      "hoà giải"
+     ],
+     "answer": 3,
+     "explain": "\"调解\" = hoà giải. Ví dụ: Tôi sẽ nhờ người hòa giải."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"跳槽\" (tiào cáo)",
+     "options": [
+      "điều tiết",
+      "gia vị",
+      "thay đổi công việc",
+      "gỡ lỗi"
+     ],
+     "answer": 2,
+     "explain": "\"跳槽\" = thay đổi công việc. Ví dụ: thay đổi công việc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"调控\" (tiáo kòng)",
+     "options": [
+      "điều tiết",
+      "kích động gây mất hòa hợp",
+      "hoà giải",
+      "thay đổi công việc"
+     ],
+     "answer": 0,
+     "explain": "\"调控\" = điều tiết. Ví dụ: điều tiết"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"调剂\"",
+     "options": [
+      "tiáo liào",
+      "tiē qiè",
+      "tiǎo bō",
+      "tiáo jì"
+     ],
+     "answer": 3,
+     "explain": "\"调剂\" đọc là tiáo jì = điều chỉnh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"挑衅\"",
+     "options": [
+      "tiáo kǎn",
+      "tiáo kòng",
+      "tiǎo xìn",
+      "tiě zi"
+     ],
+     "answer": 2,
+     "explain": "\"挑衅\" đọc là tiǎo xìn = khiêu khích."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们会主动道歉。\" nghĩa là gì?",
+     "options": [
+      "Chúng tôi sẽ chủ động xin lỗi",
+      "Chúng mình sẽ giải thích hiểu lầm",
+      "Tôi có thể xảy ra tranh cãi",
+      "Bạn sẽ đặt mình vào vị trí người khác"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Chúng tôi sẽ chủ động xin lỗi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"咱们会解释误会。\" nghĩa là gì?",
+     "options": [
+      "Chị ấy sẽ chấp nhận lời xin lỗi",
+      "Tôi sẽ làm lành trở lại",
+      "Chúng mình sẽ giải thích hiểu lầm",
+      "Chị ấy định nhờ người hòa giải"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Chúng mình sẽ giải thích hiểu lầm."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我学了三年中文。\" (ví dụ 时间表示法 — 钟点表示法) nghĩa là gì?",
+     "options": [
+      "Tôi học tiếng Trung ba năm",
+      "Chị ấy định nhờ người hòa giải",
+      "Tôi định chấp nhận lời xin lỗi",
+      "Họ định đặt mình vào vị trí người khác"
+     ],
+     "answer": 0,
+     "explain": "Đây là ví dụ của 时间表示法 — 钟点表示法: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我会找人＿＿。” (Tôi sẽ nhờ người hòa giải.)",
+     "answer": "调解",
+     "explain": "Câu đúng: 我会找人调解。 (Wǒ huì zhǎo rén tiáojiě) — “调解” = hoà giải."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: điều tiết",
+     "answer": "调控",
+     "explain": "Đáp án: 调控 (tiáo kòng) = điều tiết."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: nhảy",
+     "answer": "跳跃",
+     "explain": "Đáp án: 跳跃 (tiào yuè) = nhảy."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “调侃” (chế nhạo): “调侃” đọc là “＿＿”",
+     "answer": "tiáo kǎn",
+     "explain": "调侃 đọc là tiáo kǎn = chế nhạo."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"时间表示法 — 钟点表示法\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"只\" (zhǐ) và \"制\" (zhì) chỉ khác thanh điệu. \"制\" nghĩa là gì?",
+     "options": [
+      "hệ thống",
+      "kích động gây mất hòa hợp",
+      "sát nghĩa",
+      "quan sát khung cảnh từ vị trí cao"
+     ],
+     "answer": 0,
+     "explain": "\"只\" = chỉ · \"制\" = hệ thống — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"因\" (yīn) và \"银\" (yín) chỉ khác thanh điệu. \"银\" nghĩa là gì?",
+     "options": [
+      "đập",
+      "quan sát khung cảnh từ vị trí cao",
+      "hoà giải",
+      "bạc"
+     ],
+     "answer": 3,
+     "explain": "\"因\" = biến thể cũ của 因[yin1] · \"银\" = bạc — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 了。 / 讨价还价 / 你们昨天",
+     "answer": "你们昨天讨价还价了。",
+     "explain": "Câu đúng: 你们昨天讨价还价了。 (Nǐmen zuótiān tǎojià huánjià le) — Các bạn hôm qua đã mặc cả."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"足\" (Bàn chân / Đầy đủ (biến thể ⻊)), tổng 13 nét, âm Hán-Việt \"khiêu\", pinyin bắt đầu \"t\" — là chữ gì?",
+     "answer": "跳 (tiào) — nhảy",
+     "explain": "Bộ 足 (Bàn chân / Đầy đủ (biến thể ⻊)) gợi nghĩa, 13 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (时间表示法 — 钟点表示法). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Phân tích biểu đồ & viết báo cáo — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 时间表示法 — 钟点表示法.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: 上升 / 下降 / 趋于稳定"
+ ],
+ "summary": "Ngày 923: Phân tích biểu đồ & viết báo cáo — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (调剂 调解 调侃 调控 调料) — ngày mai: Phân tích biểu đồ & viết báo cáo — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

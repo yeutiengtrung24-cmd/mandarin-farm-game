@@ -1,0 +1,870 @@
+{
+ "meta": {
+  "day_id": 1063,
+  "day_code": "1063",
+  "theme": "Tổng ôn tuần 142: Nghe tốc độ chuẩn + chép",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Nghe tốc độ chuẩn + chép",
+  "week_global": 142,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 6,
+  "month": 36,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_1063_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “制约”: Vâng, vài phút nữa là xong. Bệnh viện cách trường rất gần, đi bộ 5 phút là tới nơi. Cô giá",
+     "hanzi": "好的，几分钟就好。医院离学校很近，走路五分钟就到了。你的汉语老师非常漂亮。我早上八点去上班。",
+     "speech": "好的，几分钟就好。医院离学校很近，走路五分钟就到了。你的汉语老师非常漂亮。我早上八点去上班。",
+     "options": [
+      "hạn chế",
+      "chủng tộc",
+      "chân thành",
+      "tận tụy"
+     ],
+     "answer": "hạn chế",
+     "hint": "“制约” = hạn chế"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “诸如此类”: Vâng, vài phút nữa là xong. Bệnh viện cách trường rất gần, đi bộ 5 phút là tới nơi. Cô giá",
+     "hanzi": "好的，几分钟就好。医院离学校很近，走路五分钟就到了。你的汉语老师非常漂亮。我早上八点去上班。",
+     "speech": "好的，几分钟就好。医院离学校很近，走路五分钟就到了。你的汉语老师非常漂亮。我早上八点去上班。",
+     "options": [
+      "những việc như thế này (thành ngữ)",
+      "khối u",
+      "cốc không quai",
+      "ngừng"
+     ],
+     "answer": "những việc như thế này (thành ngữ)",
+     "hint": "“诸如此类” = những việc như thế này (thành ngữ)"
+    }
+   ]
+  },
+  {
+   "id": "e_1063_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我早上八点去上班。",
+     "options": [
+      "Buổi sáng tôi đi làm lúc 8 giờ.",
+      "tận tụy",
+      "kết cấu",
+      "tiểu sử"
+     ],
+     "answer": "Buổi sáng tôi đi làm lúc 8 giờ.",
+     "hint": "我早上八点去上班。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "医院离学校很近，走路五分钟就到了。",
+     "options": [
+      "Bệnh viện cách trường rất gần, đi bộ 5 phút là tới nơi.",
+      "tận tụy",
+      "kết cấu",
+      "tiểu sử"
+     ],
+     "answer": "Bệnh viện cách trường rất gần, đi bộ 5 phút là tới nơi.",
+     "hint": "医院离学校很近，走路五分钟就到了。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你的汉语老师非常漂亮。",
+     "options": [
+      "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.",
+      "tận tụy",
+      "kết cấu",
+      "tiểu sử"
+     ],
+     "answer": "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.",
+     "hint": "你的汉语老师非常漂亮。"
+    }
+   ]
+  },
+  {
+   "id": "e_1063_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.”",
+     "options": [
+      "你的汉语老师非常漂亮。",
+      "好的，几分钟就好。",
+      "医院离学校很近，走路五分钟就到了。",
+      "我早上八点去上班。"
+     ],
+     "answer": "你的汉语老师非常漂亮。",
+     "hint": "你的汉语老师非常漂亮。 — Nǐ de Hànyǔ lǎoshī fēicháng piàoliang."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Buổi sáng tôi đi làm lúc 8 giờ.”",
+     "options": [
+      "我早上八点去上班。",
+      "好的，几分钟就好。",
+      "医院离学校很近，走路五分钟就到了。",
+      "你的汉语老师非常漂亮。"
+     ],
+     "answer": "我早上八点去上班。",
+     "hint": "我早上八点去上班。 — Wǒ zǎoshang bā diǎn qù shàngbān."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Bệnh viện cách trường rất gần, đi bộ 5 phút là tới nơi.”",
+     "options": [
+      "医院离学校很近，走路五分钟就到了。",
+      "好的，几分钟就好。",
+      "你的汉语老师非常漂亮。",
+      "我早上八点去上班。"
+     ],
+     "answer": "医院离学校很近，走路五分钟就到了。",
+     "hint": "医院离学校很近，走路五分钟就到了。 — Yīyuàn lí xuéxiào hěn jìn, zǒulù wǔ fēnzhōng jiù dào le."
+    }
+   ]
+  },
+  {
+   "id": "e_1063_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Vài nét vẽ nên nét sai lệch mà đầy tinh tế”",
+     "hanzi": "几笔勾勒出错落有____",
+     "pinyin": "Jǐ bǐ gōulè chū cuòluò yǒuzhì",
+     "speech": "几笔勾勒出错落有致",
+     "options": [
+      "致",
+      "注释",
+      "中立",
+      "中途"
+     ],
+     "answer": "致",
+     "hint": "Đáp án: 致 = tinh xảo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tốc độ chuyển đổi kết quả nghiên cứu khoa học được tăng nhanh.”",
+     "hanzi": "科研成果____速度加快。",
+     "pinyin": "Kēyán chéngguǒ zhuǎnhuà sùdù jiākuài.",
+     "speech": "科研成果转化速度加快。",
+     "options": [
+      "转化",
+      "注视",
+      "稚嫩",
+      "中立"
+     ],
+     "answer": "转化",
+     "hint": "Đáp án: 转化 = thay đổi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tình trạng an ninh xã hội tốt đẹp.”",
+     "hanzi": "社会____状况良好。",
+     "pinyin": "Shèhuì zhì'ān zhuàngkuàng liánghǎo.",
+     "speech": "社会治安状况良好。",
+     "options": [
+      "治安",
+      "注释",
+      "中立",
+      "中途"
+     ],
+     "answer": "治安",
+     "hint": "Đáp án: 治安 = trị an"
+    }
+   ]
+  },
+  {
+   "id": "e_1063_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “质朴”",
+     "hanzi": "质朴",
+     "pinyin": "zhì pǔ",
+     "speech": "质朴",
+     "options": [
+      "đơn giản",
+      "đột nhiên",
+      "nặng",
+      "chú thích"
+     ],
+     "answer": "đơn giản",
+     "hint": "质朴 — zhì pǔ — đơn giản"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “质地”",
+     "hanzi": "质地",
+     "pinyin": "zhì dì",
+     "speech": "质地",
+     "options": [
+      "kết cấu",
+      "đột nhiên",
+      "nặng",
+      "chú thích"
+     ],
+     "answer": "kết cấu",
+     "hint": "质地 — zhì dì — kết cấu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “致辞”",
+     "hanzi": "致辞",
+     "pinyin": "zhì cí",
+     "speech": "致辞",
+     "options": [
+      "diễn đạt bằng lời nói hoặc viết",
+      "đột nhiên",
+      "nặng",
+      "chú thích"
+     ],
+     "answer": "diễn đạt bằng lời nói hoặc viết",
+     "hint": "致辞 — zhì cí — diễn đạt bằng lời nói hoặc viết"
+    }
+   ]
+  },
+  {
+   "id": "e_1063_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “周密”",
+     "hanzi": "周密",
+     "pinyin": "zhōu mì",
+     "speech": "周密",
+     "options": [
+      "cẩn thận",
+      "trừng phạt",
+      "giữa- (ví dụ: giữa thế kỷ)",
+      "phần chính"
+     ],
+     "answer": "cẩn thận",
+     "hint": "周密 — zhōu mì — cẩn thận"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “主编”",
+     "hanzi": "主编",
+     "pinyin": "zhǔ biān",
+     "speech": "主编",
+     "options": [
+      "tổng biên tập",
+      "trừng phạt",
+      "giữa- (ví dụ: giữa thế kỷ)",
+      "phần chính"
+     ],
+     "answer": "tổng biên tập",
+     "hint": "主编 — zhǔ biān — tổng biên tập"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “转折”",
+     "hanzi": "转折",
+     "pinyin": "zhuǎn zhé",
+     "speech": "转折",
+     "options": [
+      "chuyển biến trong xu hướng sự việc",
+      "trừng phạt",
+      "giữa- (ví dụ: giữa thế kỷ)",
+      "bài hát chủ đề"
+     ],
+     "answer": "chuyển biến trong xu hướng sự việc",
+     "hint": "转折 — zhuǎn zhé — chuyển biến trong xu hướng sự việc"
+    }
+   ]
+  },
+  {
+   "id": "e_1063_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "嘱托",
+     "pinyin": "zhǔ tuō",
+     "speech": "嘱托",
+     "options": [
+      "giao phó nhiệm vụ cho người khác",
+      "hướng dẫn",
+      "lắp đặt",
+      "trừng phạt"
+     ],
+     "answer": "giao phó nhiệm vụ cho người khác",
+     "hint": "嘱托 — zhǔ tuō — giao phó nhiệm vụ cho người khác"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "志愿",
+     "pinyin": "zhì yuàn",
+     "speech": "志愿",
+     "options": [
+      "nguyện vọng",
+      "hướng dẫn",
+      "non nớt và mềm mại",
+      "chế ngự"
+     ],
+     "answer": "nguyện vọng",
+     "hint": "志愿 — zhì yuàn — nguyện vọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "至此",
+     "pinyin": "zhì cǐ",
+     "speech": "至此",
+     "options": [
+      "cho đến nay",
+      "hướng dẫn",
+      "non nớt và mềm mại",
+      "chế ngự"
+     ],
+     "answer": "cho đến nay",
+     "hint": "至此 — zhì cǐ — cho đến nay"
+    }
+   ]
+  },
+  {
+   "id": "e_1063_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "重创",
+     "pinyin": "zhòng chuāng",
+     "speech": "重创",
+     "options": [
+      "gây tổn thất nặng nề",
+      "dấu vân tay",
+      "được định sẵn",
+      "cổ vũ"
+     ],
+     "answer": "gây tổn thất nặng nề",
+     "hint": "重创 — zhòng chuāng — gây tổn thất nặng nề"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "转播",
+     "pinyin": "zhuǎn bō",
+     "speech": "转播",
+     "options": [
+      "phát lại",
+      "dấu vân tay",
+      "tiêm",
+      "giúp đỡ; hỗ trợ"
+     ],
+     "answer": "phát lại",
+     "hint": "转播 — zhuǎn bō — phát lại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "指纹",
+     "pinyin": "zhǐ wén",
+     "speech": "指纹",
+     "options": [
+      "dấu vân tay",
+      "chỉ về",
+      "được định sẵn",
+      "cổ vũ"
+     ],
+     "answer": "dấu vân tay",
+     "hint": "指纹 — zhǐ wén — dấu vân tay"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Nghe tốc độ chuẩn + chép. CHỈ dùng các từ trong danh sách được phép: 指南(zhǐ nán)、指手画脚(zhǐ shǒu huà jiǎo)、指数(zhǐ shù)、指望(zhǐ wàng)、指纹(zhǐ wén)、指向(zhǐ xiàng)、指引(zhǐ yǐn)、至此(zhì cǐ)、志气(zhì qì)、志向(zhì xiàng)、志愿(zhì yuàn)、制裁(zhì cái)、制服(zhì fú)、制约(zhì yuē)、制止(zhì zhǐ)、质地(zhì dì)、质朴(zhì pǔ)、质问(zhì wèn)、治安(zhì ān)、治愈(zhì yù)、致(zhì)、致辞(zhì cí)、致富(zhì fù)、致敬(zhì jìng)、致力于(zhìlìyú)、致命(zhì mìng)、致使(zhì shǐ)、窒息(zhì xī)、智商(zhì shāng)、滞后(zhì hòu)、滞留(zhì liú)、置(zhì)、稚嫩(zhì nèn)、中立(zhōng lì)、中途(zhōng tú)、中性(zhōng xìng)、中叶(zhōng yè)、中庸(Zhōng yōng)、中止(zhōng zhǐ)、忠诚(zhōng chéng)、忠实(zhōng shí)、忠心(zhōng xīn)、忠于(zhōng yú)、忠贞(zhōng zhēn)、终端(zhōng duān)、终极(zhōng jí)、终结(zhōng jié)、终究(zhōng jiū)、终生(zhōng shēng)、终止(zhōng zhǐ)、钟(Zhōng)、衷心(zhōng xīn)、肿瘤(zhǒng liú)、种族(zhǒng zú)、仲裁(zhòng cái)、众志成城(zhòng zhì chéng chéng)、重创(zhòng chuāng)、重量级(zhòng liàng jí)、重任(zhòng rèn)、重型(zhòng xíng)、重用(zhòng yòng)、重中之重(zhòng zhōng zhī zhòng)、周密(zhōu mì)、周岁(zhōu suì)、周旋(zhōu xuán)、周折(zhōu zhé)、周转(zhōu zhuǎn)、昼夜(zhòu yè)、皱(zhòu)、皱纹(zhòu wén)、骤然(zhòu rán)、朱红(zhū hóng)、诸如此类(zhū rú cǐ lèi)、诸位(zhū wèi)、竹竿(zhú gān)、逐年(zhú nián)、逐一(zhú yī)、主编(zhǔ biān)、主打(zhǔ dǎ)、主力(zhǔ lì)、主权(zhǔ quán)、主人公(zhǔ rén gōng)、主题曲(zhǔ tí qǔ)、主体(zhǔ tǐ)、主页(zhǔ yè)、主义(zhǔ yì)、主宰(zhǔ zǎi)、拄(zhǔ)、嘱咐(zhǔ fù)、嘱托(zhǔ tuō)、助力(zhù lì)、助威(zhù wēi)、住处(zhù chù)、住户(zhù hù)、贮藏(zhù cáng)、注(zhù)、注定(zhù dìng)、注射(zhù shè)、注视(zhù shì)、注释(zhù shì)、注销(zhù xiāo)、驻(zhù)、驻扎(zhù zhā)、驻足(zhù zú)、柱子(zhù zi)、著称(zhù chēng)、蛀牙(zhù yá)、铸造(zhù zào)、筑(Zhù)、爪子(zhuǎ zi)、拽(yè)、转播(zhuǎn bō)、转达(zhuǎn dá)、转化(zhuǎn huà)、转型(zhuǎn xíng)、转眼(zhuǎn yǎn)、转载(zhuǎn zǎi)、转折(zhuǎn zhé)、转折点(zhuǎn zhé diǎn)、传记(zhuàn jì). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "指南",
+   "pinyin": "zhǐ nán"
+  },
+  {
+   "hanzi": "指手画脚",
+   "pinyin": "zhǐ shǒu huà jiǎo"
+  },
+  {
+   "hanzi": "指数",
+   "pinyin": "zhǐ shù"
+  },
+  {
+   "hanzi": "指望",
+   "pinyin": "zhǐ wàng"
+  },
+  {
+   "hanzi": "指纹",
+   "pinyin": "zhǐ wén"
+  },
+  {
+   "hanzi": "指向",
+   "pinyin": "zhǐ xiàng"
+  },
+  {
+   "hanzi": "指引",
+   "pinyin": "zhǐ yǐn"
+  },
+  {
+   "hanzi": "至此",
+   "pinyin": "zhì cǐ"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Nghe tốc độ chuẩn + chép.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 72 từ của 5 ngày trước (ngày 1058, 1059, 1060, 1061, 1062). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "周折",
+     "pinyin": "zhōu zhé",
+     "vietnamese": "khúc mắc",
+     "note": "Hán-Việt: chu chiết"
+    },
+    {
+     "hanzi": "驻扎",
+     "pinyin": "zhù zhā",
+     "vietnamese": "đóng quân",
+     "note": "Hán-Việt: trú trát"
+    },
+    {
+     "hanzi": "昼夜",
+     "pinyin": "zhòu yè",
+     "vietnamese": "ngày và đêm",
+     "note": "Hán-Việt: trú dạ"
+    },
+    {
+     "hanzi": "重中之重",
+     "pinyin": "zhòng zhōng zhī zhòng",
+     "vietnamese": "quan trọng nhất",
+     "note": "Hán-Việt: trọng trung chi trọng"
+    },
+    {
+     "hanzi": "著称",
+     "pinyin": "zhù chēng",
+     "vietnamese": "được biết đến rộng rãi là",
+     "note": "Hán-Việt: trứ xưng"
+    },
+    {
+     "hanzi": "逐一",
+     "pinyin": "zhú yī",
+     "vietnamese": "từng cái một",
+     "note": "Hán-Việt: trục nhất"
+    },
+    {
+     "hanzi": "转眼",
+     "pinyin": "zhuǎn yǎn",
+     "vietnamese": "trong nháy mắt",
+     "note": "Hán-Việt: chuyển nhãn"
+    },
+    {
+     "hanzi": "终生",
+     "pinyin": "zhōng shēng",
+     "vietnamese": "suốt đời",
+     "note": "Hán-Việt: chung sanh"
+    },
+    {
+     "hanzi": "助威",
+     "pinyin": "zhù wēi",
+     "vietnamese": "cổ vũ",
+     "note": "Hán-Việt: trợ uy"
+    },
+    {
+     "hanzi": "柱子",
+     "pinyin": "zhù zi",
+     "vietnamese": "cột",
+     "note": "Hán-Việt: trụ tử",
+     "example": {
+      "hanzi": "他家的墙壁上画满了龙，柱子上刻满了龙。",
+      "pinyin": "Tā jiā de qiángbì shàng huàmǎn le lóng, zhùzi shàng kèmǎn le lóng.",
+      "vietnamese": "Tường nhà chàng vẽ kín rồng, cột nhà khắc kín rồng."
+     }
+    },
+    {
+     "hanzi": "终止",
+     "pinyin": "zhōng zhǐ",
+     "vietnamese": "dừng",
+     "note": "Hán-Việt: chung chỉ"
+    },
+    {
+     "hanzi": "周旋",
+     "pinyin": "zhōu xuán",
+     "vietnamese": "hòa đồng với người khác",
+     "note": "Hán-Việt: chu toàn"
+    },
+    {
+     "hanzi": "注定",
+     "pinyin": "zhù dìng",
+     "vietnamese": "được định sẵn",
+     "note": "Hán-Việt: chú định"
+    },
+    {
+     "hanzi": "主宰",
+     "pinyin": "zhǔ zǎi",
+     "vietnamese": "thống trị",
+     "note": "Hán-Việt: chủ tể"
+    },
+    {
+     "hanzi": "爪子",
+     "pinyin": "zhuǎ zi",
+     "vietnamese": "móng vuốt (của động vật)",
+     "note": "Hán-Việt: trảo tử"
+    },
+    {
+     "hanzi": "肿瘤",
+     "pinyin": "zhǒng liú",
+     "vietnamese": "khối u",
+     "note": "Hán-Việt: thũng lựu"
+    },
+    {
+     "hanzi": "仲裁",
+     "pinyin": "zhòng cái",
+     "vietnamese": "trọng tài",
+     "note": "Hán-Việt: trọng tài"
+    },
+    {
+     "hanzi": "众志成城",
+     "pinyin": "zhòng zhì chéng chéng",
+     "vietnamese": "đoàn kết nhất trí là một thành trì không thể công phá (thành ngữ)",
+     "note": "Hán-Việt: chúng chí thành thành"
+    },
+    {
+     "hanzi": "主题曲",
+     "pinyin": "zhǔ tí qǔ",
+     "vietnamese": "bài hát chủ đề",
+     "note": "Hán-Việt: chủ đề khúc"
+    },
+    {
+     "hanzi": "竹竿",
+     "pinyin": "zhú gān",
+     "vietnamese": "cây tre",
+     "note": "Hán-Việt: trúc can"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “众志成城” theo âm Hán-Việt “chúng” rồi gắn nghĩa “đoàn kết nhất trí là một thành trì không thể công phá (thành ngữ)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 众志成城 (zhòng zhì chéng chéng) = đoàn kết nhất trí là một thành trì không thể công phá (thành ngữ) [Hán-Việt: chúng]\n• 重中之重 (zhòng zhōng zhī zhòng) = quan trọng nhất [Hán-Việt: trọng]\n• 主题曲 (zhǔ tí qǔ) = bài hát chủ đề [Hán-Việt: chủ]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 时间表示法 — 钟点表示法 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Quản lý thời gian",
+   "sentences": [
+    {
+     "hanzi": "他喜欢早起。",
+     "pinyin": "Tā xǐhuan zǎoqǐ",
+     "vietnamese": "Anh ấy thích dậy sớm."
+    },
+    {
+     "hanzi": "咱们喜欢做计划。",
+     "pinyin": "Zánmen xǐhuan zuò jìhuà",
+     "vietnamese": "Chúng mình thích lập kế hoạch."
+    },
+    {
+     "hanzi": "我们喜欢列清单。",
+     "pinyin": "Wǒmen xǐhuan liè qīngdān",
+     "vietnamese": "Chúng tôi thích lập danh sách."
+    },
+    {
+     "hanzi": "你喜欢分清轻重。",
+     "pinyin": "Nǐ xǐhuan fēnqīng qīngzhòng",
+     "vietnamese": "Bạn thích phân biệt ưu tiên."
+    },
+    {
+     "hanzi": "他们喜欢避免拖延。",
+     "pinyin": "Tāmen xǐhuan bìmiǎn tuōyán",
+     "vietnamese": "Họ thích tránh trì hoãn."
+    },
+    {
+     "hanzi": "她喜欢集中注意力。",
+     "pinyin": "Tā xǐhuan jízhōng zhùyìlì",
+     "vietnamese": "Chị ấy thích tập trung."
+    },
+    {
+     "hanzi": "我喜欢留出休息时间。",
+     "pinyin": "Wǒ xǐhuan liúchū xiūxi shíjiān",
+     "vietnamese": "Tôi thích dành thời gian nghỉ."
+    },
+    {
+     "hanzi": "你们喜欢按计划执行。",
+     "pinyin": "Nǐmen xǐhuan àn jìhuà zhíxíng",
+     "vietnamese": "Các bạn thích làm theo kế hoạch."
+    },
+    {
+     "hanzi": "你们不喜欢早起。",
+     "pinyin": "Nǐmen bù xǐhuan zǎoqǐ",
+     "vietnamese": "Các bạn không thích dậy sớm."
+    },
+    {
+     "hanzi": "他不喜欢做计划。",
+     "pinyin": "Tā bù xǐhuan zuò jìhuà",
+     "vietnamese": "Anh ấy không thích lập kế hoạch."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Linh",
+     "side": "a",
+     "hanzi": "你们能做记录。",
+     "pinyin": "Nǐmen néng zuò jìlù",
+     "vietnamese": "Các bạn có thể ghi biên bản."
+    },
+    {
+     "speaker": "Phúc",
+     "side": "b",
+     "hanzi": "他能提问题。",
+     "pinyin": "Tā néng tí wèntí",
+     "vietnamese": "Anh ấy có thể đặt câu hỏi."
+    },
+    {
+     "speaker": "Linh",
+     "side": "a",
+     "hanzi": "咱们能总结要点。",
+     "pinyin": "Zánmen néng zǒngjié yàodiǎn",
+     "vietnamese": "Chúng mình có thể tóm tắt ý chính."
+    },
+    {
+     "speaker": "Phúc",
+     "side": "b",
+     "hanzi": "我们真的会后跟进。",
+     "pinyin": "Wǒmen zhēn de huìhòu gēnjìn",
+     "vietnamese": "Chúng tôi thật sự theo dõi sau cuộc họp."
+    },
+    {
+     "speaker": "Linh",
+     "side": "a",
+     "hanzi": "我们可以开会吗？",
+     "pinyin": "Wǒmen kěyǐ kāi huì ma",
+     "vietnamese": "Chúng tôi có thể họp không?"
+    },
+    {
+     "speaker": "Phúc",
+     "side": "b",
+     "hanzi": "你一直准备材料。",
+     "pinyin": "Nǐ yìzhí zhǔnbèi cáiliào",
+     "vietnamese": "Bạn luôn chuẩn bị tài liệu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 终生 (zhōng shēng) — suốt đời 终 = chung \"cuối năm\" + 生 = sanh \"được sinh\" Âm Hán-Việt ghép: chung sanh — gợi nhớ rất gần nghĩa thật. 2. 终止 (zhōng zhǐ) — dừng 终 = chung \"cuối năm\" + 止 = chỉ \"dừng\" Âm Hán-Việt ghép: chung chỉ — gợi nhớ rất gần nghĩa thật. 3. 衷心 (zhōng xīn) — chân thành 衷 = trung \"ý định ban đầu\" + 心 = tâm \"tim\" Âm Hán-Việt ghép: trung tâm — gợi nhớ rất gần nghĩa thật. 4. 肿瘤 (zhǒng liú) — khối u 肿 = thũng \"bị sưng\" + 瘤 = lựu \"khối u\" Âm Hán-Việt ghép: thũng lựu — gợi nhớ rất gần nghĩa thật. 5. 种族 (zhǒng zú) — chủng tộc 种 = chủng \"hạt\" + 族 = tộc \"chủng tộc\" Âm Hán-Việt ghép: chủng tộc — gợi nhớ rất gần nghĩa thật. 6. 仲裁 (zhòng cái) — trọng tài 仲 = trọng \"\" + 裁 = tài \"cắt\" Âm Hán-Việt ghép: trọng tài — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) 仲 () · 任 (bổ nhiệm) · 位 (vị trí) · 住 (Sống) 2. Bộ 木 — Cây cối / Gỗ 志 (khát vọng) · 朱 (màu chu sa) · 权 (quyền lực) · 威 (quyền lực) 3. Bộ 口 — Miệng / Khẩu 周 (đi một vòng) · 嘱 (dặn dò) · 咐 () · 著 () Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 2. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 3. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"仲裁\"?",
+     "options": [
+      "dừng",
+      "từng cái một",
+      "trọng tài",
+      "hộ gia đình"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: trọng tài."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"重中之重\"?",
+     "options": [
+      "quan trọng nhất",
+      "tiêm",
+      "suốt đời"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: quan trọng nhất."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"主宰\"?",
+     "options": [
+      "nhăn",
+      "thống trị",
+      "nặng",
+      "chân thành"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: thống trị."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"主题曲\"?",
+     "options": [
+      "cổ vũ",
+      "bài hát chủ đề",
+      "trong nháy mắt",
+      "chủ quyền"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: bài hát chủ đề."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"逐一\"?",
+     "options": [
+      "zhòng liàng jí",
+      "zhú yī",
+      "zhōu xuán",
+      "zhōng shēng"
+     ],
+     "answer": 1,
+     "explain": "逐一 = zhú yī."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"终生\"?",
+     "options": [
+      "zhòng rèn",
+      "zhōng zhǐ",
+      "zhǔ",
+      "zhōng shēng"
+     ],
+     "answer": 3,
+     "explain": "终生 = zhōng shēng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"驻扎\"?",
+     "options": [
+      "zhōu mì",
+      "zhòng liàng jí",
+      "zhuǎn xíng",
+      "zhù zhā"
+     ],
+     "answer": 3,
+     "explain": "驻扎 = zhù zhā."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"车\" (Xe cộ), tổng 8 nét, âm Hán-Việt \"chuyển\", pinyin bắt đầu \"z\" — là chữ gì?",
+     "answer": "转 (zhuǎn) — xoay",
+     "explain": "Bộ 车 (Xe cộ) gợi nghĩa, 8 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: đoàn kết nhất trí là một thành trì không thể công phá (thành ngữ)",
+     "answer": "众志成城",
+     "explain": "Đáp án: 众志成城 (zhòng zhì chéng chéng) = đoàn kết nhất trí là một thành trì không thể công phá (thành ngữ)."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 科研成果 / 速度加快。 / 转化",
+     "answer": "科研成果转化速度加快。",
+     "explain": "Câu đúng: 科研成果转化速度加快。 (Kēyán chéngguǒ zhuǎnhuà sùdù jiākuài.) — Tốc độ chuyển đổi kết quả nghiên cứu khoa học được tăng nhanh."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 1058, 1059, 1060, 1061, 1062. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 1058, 1059, 1060, 1061, 1062.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 1063: ôn 5 ngày trước, 20 từ mẫu. 1 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   6,
+   "7-9"
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

@@ -1,0 +1,1360 @@
+{
+ "meta": {
+  "day_id": 461,
+  "day_code": "0461",
+  "theme": "Đồng ý – phản đối lịch sự — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 9 từ mới; nắm: 虽然…但是…",
+  "week_topic": "Đồng ý – phản đối lịch sự",
+  "week_global": 62,
+  "level": "HSK 3.0 · Band 6",
+  "day_type": "new",
+  "phase": 4,
+  "month": 16,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "人家",
+   "pinyin": "rén jiā",
+   "hanViet": "nhân gia",
+   "vietBoi": "ren che",
+   "vietnamese": "hộ gia đình",
+   "strokes": 12,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "代",
+   "band": 6,
+   "example": {
+    "hanzi": "人家",
+    "pinyin": "rén jiā",
+    "vietnamese": "hộ gia đình"
+   }
+  },
+  {
+   "hanzi": "人均",
+   "pinyin": "rén jūn",
+   "hanViet": "nhân quân",
+   "vietBoi": "ren xhun",
+   "vietnamese": "bình quân đầu người",
+   "strokes": 9,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "人均",
+    "pinyin": "rén jūn",
+    "vietnamese": "bình quân đầu người"
+   }
+  },
+  {
+   "hanzi": "人士",
+   "pinyin": "rén shì",
+   "hanViet": "nhân sĩ",
+   "vietBoi": "ren sư",
+   "vietnamese": "người",
+   "strokes": 5,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "人士",
+    "pinyin": "rén shì",
+    "vietnamese": "người"
+   }
+  },
+  {
+   "hanzi": "人事",
+   "pinyin": "rén shì",
+   "hanViet": "nhân sự",
+   "vietBoi": "ren sư",
+   "vietnamese": "nhân sự",
+   "strokes": 10,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "人事",
+    "pinyin": "rén shì",
+    "vietnamese": "nhân sự"
+   }
+  },
+  {
+   "hanzi": "人为",
+   "pinyin": "rén wéi",
+   "hanViet": "nhân vi",
+   "vietBoi": "ren wei",
+   "vietnamese": "nhân tạo",
+   "strokes": 6,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "形",
+   "band": 6,
+   "example": {
+    "hanzi": "多少人为生命在努力勇敢的走下去",
+    "pinyin": "Duōshǎo rén wèi shēngmìng zài nǔlì yǒnggǎn de zǒu xiàqù",
+    "vietnamese": "Bao nhiêu người vì sự sống mà nỗ lực dũng cảm bước tiếp"
+   }
+  },
+  {
+   "hanzi": "人行道",
+   "pinyin": "rén xíng dào",
+   "hanViet": "nhân hành đạo",
+   "vietBoi": "ren xinc tao",
+   "vietnamese": "vỉa hè",
+   "strokes": 20,
+   "tone": [
+    2,
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "人行道",
+    "pinyin": "rén xíng dào",
+    "vietnamese": "vỉa hè"
+   }
+  },
+  {
+   "hanzi": "忍受",
+   "pinyin": "rěn shòu",
+   "hanViet": "nhẫn thụ",
+   "vietBoi": "ren sou",
+   "vietnamese": "chịu đựng",
+   "strokes": 15,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "忍受",
+    "pinyin": "rěn shòu",
+    "vietnamese": "chịu đựng"
+   }
+  },
+  {
+   "hanzi": "认错",
+   "pinyin": "rèn cuò",
+   "hanViet": "nhận thác",
+   "vietBoi": "ren xuo",
+   "vietnamese": "thừa nhận sai lầm",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "认错",
+    "pinyin": "rèn cuò",
+    "vietnamese": "thừa nhận sai lầm"
+   }
+  },
+  {
+   "hanzi": "认定",
+   "pinyin": "rèn dìng",
+   "hanViet": "nhận định",
+   "vietBoi": "ren thinc",
+   "vietnamese": "cho rằng (điều gì đó là đúng)",
+   "strokes": 12,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "认定",
+    "pinyin": "rèn dìng",
+    "vietnamese": "cho rằng (điều gì đó là đúng)"
+   }
+  },
+  {
+   "hanzi": "认可",
+   "pinyin": "rèn kě",
+   "hanViet": "nhận khả",
+   "vietBoi": "ren khựa",
+   "vietnamese": "phê duyệt",
+   "strokes": 9,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "认可",
+    "pinyin": "rèn kě",
+    "vietnamese": "phê duyệt"
+   }
+  },
+  {
+   "hanzi": "认同",
+   "pinyin": "rèn tóng",
+   "hanViet": "nhận đồng",
+   "vietBoi": "ren thonc",
+   "vietnamese": "tán thành",
+   "strokes": 10,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "认同",
+    "pinyin": "rèn tóng",
+    "vietnamese": "tán thành"
+   }
+  },
+  {
+   "hanzi": "认知",
+   "pinyin": "rèn zhī",
+   "hanViet": "nhận tri",
+   "vietBoi": "ren thri",
+   "vietnamese": "nhận thức",
+   "strokes": 12,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "认知",
+    "pinyin": "rèn zhī",
+    "vietnamese": "nhận thức"
+   }
+  },
+  {
+   "hanzi": "仍旧",
+   "pinyin": "réng jiù",
+   "hanViet": "nhưng cựu",
+   "vietBoi": "renc xhiu",
+   "vietnamese": "vẫn (giữ nguyên)",
+   "strokes": 9,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "副",
+   "band": 6,
+   "example": {
+    "hanzi": "仍旧",
+    "pinyin": "réng jiù",
+    "vietnamese": "vẫn (giữ nguyên)"
+   }
+  },
+  {
+   "hanzi": "日后",
+   "pinyin": "rì hòu",
+   "hanViet": "nhật hậu",
+   "vietBoi": "ri hâu",
+   "vietnamese": "một lúc nào đó",
+   "strokes": 10,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "日后",
+    "pinyin": "rì hòu",
+    "vietnamese": "một lúc nào đó"
+   }
+  },
+  {
+   "hanzi": "日前",
+   "pinyin": "rì qián",
+   "hanViet": "nhật tiền",
+   "vietBoi": "ri chén",
+   "vietnamese": "hôm nọ",
+   "strokes": 13,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "日前",
+    "pinyin": "rì qián",
+    "vietnamese": "hôm nọ"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0461_1",
+   "title": "固定短语 — 半A半B",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 7–9 (固定短语): 半A半B.",
+   "example": {
+    "hanzi": "我这两天工作压力比较大，晚上一直半睡半醒，第二天精神很差。",
+    "pinyin": "wo zhe liang tian gong zuo ya li bi jiao da wan shang yi zhi ban shui ban xing di er tian jing shen hen cha",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Ngữ pháp phức & từ đồng nghĩa",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "虽然…但是…"
+ ],
+ "exercises": [
+  {
+   "id": "e_0461_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “人士”: Bao nhiêu người vì sự sống mà nỗ lực dũng cảm bước tiếp Uống cà phê không chỉ giúp tỉnh tá",
+     "hanzi": "多少人为生命在努力勇敢的走下去喝咖啡不仅能提神，还能让人心情变好。请问去火车站坐几号线地铁最快？这家超市的环境非常干净，而且商品价格很实惠。",
+     "speech": "多少人为生命在努力勇敢的走下去喝咖啡不仅能提神，还能让人心情变好。请问去火车站坐几号线地铁最快？这家超市的环境非常干净，而且商品价格很实惠。",
+     "options": [
+      "người",
+      "quyền lực",
+      "trái phiếu (đặc biệt là tài liệu chia làm hai, mỗi bên giữ một nửa)",
+      "nhiên liệu"
+     ],
+     "answer": "người",
+     "hint": "“人士” = người"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “人行道”: Bao nhiêu người vì sự sống mà nỗ lực dũng cảm bước tiếp Uống cà phê không chỉ giúp tỉnh tá",
+     "hanzi": "多少人为生命在努力勇敢的走下去喝咖啡不仅能提神，还能让人心情变好。请问去火车站坐几号线地铁最快？这家超市的环境非常干净，而且商品价格很实惠。",
+     "speech": "多少人为生命在努力勇敢的走下去喝咖啡不仅能提神，还能让人心情变好。请问去火车站坐几号线地铁最快？这家超市的环境非常干净，而且商品价格很实惠。",
+     "options": [
+      "vỉa hè",
+      "quyền lực",
+      "trái phiếu (đặc biệt là tài liệu chia làm hai, mỗi bên giữ một nửa)",
+      "nhiên liệu"
+     ],
+     "answer": "vỉa hè",
+     "hint": "“人行道” = vỉa hè"
+    }
+   ]
+  },
+  {
+   "id": "e_0461_2",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "人为",
+     "pinyin": "rén wéi",
+     "speech": "人为",
+     "options": [
+      "nhân tạo",
+      "bình đẳng",
+      "thảo luận sôi nổi",
+      "mọi gia đình (thành ngữ)"
+     ],
+     "answer": "nhân tạo",
+     "hint": "人为 — rén wéi — nhân tạo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "人事",
+     "pinyin": "rén shì",
+     "speech": "人事",
+     "options": [
+      "nhân sự",
+      "bình đẳng",
+      "thảo luận sôi nổi",
+      "mọi gia đình (thành ngữ)"
+     ],
+     "answer": "nhân sự",
+     "hint": "人事 — rén shì — nhân sự"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "人家",
+     "pinyin": "rén jiā",
+     "speech": "人家",
+     "options": [
+      "hộ gia đình",
+      "bình đẳng",
+      "thảo luận sôi nổi",
+      "mọi gia đình (thành ngữ)"
+     ],
+     "answer": "hộ gia đình",
+     "hint": "人家 — rén jiā — hộ gia đình"
+    }
+   ]
+  },
+  {
+   "id": "e_0461_3",
+   "type": "synonym_choice",
+   "feature_id": 25,
+   "prompt": "Chọn từ đồng nghĩa.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “日后”",
+     "hanzi": "日后",
+     "pinyin": "rì hòu",
+     "speech": "日后",
+     "options": [
+      "một lúc nào đó",
+      "vuông (như trong: foot vuông, dặm vuông, căn bậc hai)",
+      "nhận thức",
+      "bình thường"
+     ],
+     "answer": "một lúc nào đó",
+     "hint": "日后 — rì hòu — một lúc nào đó"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “人为”",
+     "hanzi": "人为",
+     "pinyin": "rén wéi",
+     "speech": "人为",
+     "options": [
+      "nhân tạo",
+      "vuông (như trong: foot vuông, dặm vuông, căn bậc hai)",
+      "vẫn (giữ nguyên)",
+      "bình thường"
+     ],
+     "answer": "nhân tạo",
+     "hint": "人为 — rén wéi — nhân tạo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “人行道”",
+     "hanzi": "人行道",
+     "pinyin": "rén xíng dào",
+     "speech": "人行道",
+     "options": [
+      "vỉa hè",
+      "vuông (như trong: foot vuông, dặm vuông, căn bậc hai)",
+      "vẫn (giữ nguyên)",
+      "bình thường"
+     ],
+     "answer": "vỉa hè",
+     "hint": "人行道 — rén xíng dào — vỉa hè"
+    }
+   ]
+  },
+  {
+   "id": "e_0461_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ngày xưa có một người, thấy cổng nhà người ta treo một cái chuông rất đẹp.”",
+     "hanzi": "从前有个人，看见____大门上挂着一个漂亮的铃铛。",
+     "pinyin": "Cóngqián yǒu gè rén, kànjiàn rénjiia dàmén shàng guà zhe yí gè piàoliang de língdang.",
+     "speech": "从前有个人，看见人家大门上挂着一个漂亮的铃铛。",
+     "options": [
+      "人家",
+      "气体",
+      "认错",
+      "前景"
+     ],
+     "answer": "人家",
+     "hint": "Đáp án: 人家 = hộ gia đình"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bao nhiêu người vì sự sống mà nỗ lực dũng cảm bước tiếp”",
+     "hanzi": "多少____生命在努力勇敢的走下去",
+     "pinyin": "Duōshǎo rén wèi shēngmìng zài nǔlì yǒnggǎn de zǒu xiàqù",
+     "speech": "多少人为生命在努力勇敢的走下去",
+     "options": [
+      "人为",
+      "气体",
+      "认错",
+      "前景"
+     ],
+     "answer": "人为",
+     "hint": "Đáp án: 人为 = nhân tạo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ô, ở đây có nhiều người nước ngoài ghê nhỉ.”",
+     "hanzi": "哇，这里有很多外籍____呢。",
+     "pinyin": "Wā, zhèlǐ yǒu hěn duō wàijí rénshì ne.",
+     "speech": "哇，这里有很多外籍人士呢。",
+     "options": [
+      "人士",
+      "气体",
+      "认错",
+      "前景"
+     ],
+     "answer": "人士",
+     "hint": "Đáp án: 人士 = người"
+    }
+   ]
+  },
+  {
+   "id": "e_0461_5",
+   "type": "sentence_order",
+   "feature_id": 25,
+   "prompt": "Sắp xếp các câu thành đoạn mạch lạc.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “日后”",
+     "hanzi": "日后",
+     "pinyin": "rì hòu",
+     "speech": "日后",
+     "options": [
+      "một lúc nào đó",
+      "vỉa hè",
+      "thích hợp",
+      "sạch"
+     ],
+     "answer": "một lúc nào đó",
+     "hint": "日后 — rì hòu — một lúc nào đó"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “人为”",
+     "hanzi": "人为",
+     "pinyin": "rén wéi",
+     "speech": "人为",
+     "options": [
+      "nhân tạo",
+      "chịu đựng",
+      "thích hợp",
+      "sạch"
+     ],
+     "answer": "nhân tạo",
+     "hint": "人为 — rén wéi — nhân tạo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “仍旧”",
+     "hanzi": "仍旧",
+     "pinyin": "réng jiù",
+     "speech": "仍旧",
+     "options": [
+      "vẫn (giữ nguyên)",
+      "vỉa hè",
+      "thích hợp",
+      "sạch"
+     ],
+     "answer": "vẫn (giữ nguyên)",
+     "hint": "仍旧 — réng jiù — vẫn (giữ nguyên)"
+    }
+   ]
+  },
+  {
+   "id": "e_0461_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “仍旧”",
+     "hanzi": "仍旧",
+     "pinyin": "réng jiù",
+     "speech": "仍旧",
+     "options": [
+      "vẫn (giữ nguyên)",
+      "nổi",
+      "rõ ràng",
+      "cửa hàng"
+     ],
+     "answer": "vẫn (giữ nguyên)",
+     "hint": "仍旧 — réng jiù — vẫn (giữ nguyên)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “认同”",
+     "hanzi": "认同",
+     "pinyin": "rèn tóng",
+     "speech": "认同",
+     "options": [
+      "tán thành",
+      "nổi",
+      "rõ ràng",
+      "cửa hàng"
+     ],
+     "answer": "tán thành",
+     "hint": "认同 — rèn tóng — tán thành"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “认知”",
+     "hanzi": "认知",
+     "pinyin": "rèn zhī",
+     "speech": "认知",
+     "options": [
+      "nhận thức",
+      "nổi",
+      "rõ ràng",
+      "cửa hàng"
+     ],
+     "answer": "nhận thức",
+     "hint": "认知 — rèn zhī — nhận thức"
+    }
+   ]
+  },
+  {
+   "id": "e_0461_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "人士",
+     "pinyin": "rén shì",
+     "speech": "人士",
+     "options": [
+      "người",
+      "nhìn",
+      "vui",
+      "khéo léo"
+     ],
+     "answer": "người",
+     "hint": "人士 — rén shì — người"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "人行道",
+     "pinyin": "rén xíng dào",
+     "speech": "人行道",
+     "options": [
+      "vỉa hè",
+      "nhìn",
+      "vui",
+      "khéo léo"
+     ],
+     "answer": "vỉa hè",
+     "hint": "人行道 — rén xíng dào — vỉa hè"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "认错",
+     "pinyin": "rèn cuò",
+     "speech": "认错",
+     "options": [
+      "thừa nhận sai lầm",
+      "nhìn",
+      "vui",
+      "khéo léo"
+     ],
+     "answer": "thừa nhận sai lầm",
+     "hint": "认错 — rèn cuò — thừa nhận sai lầm"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "dictation",
+  "synonym_choice",
+  "cloze",
+  "sentence_order",
+  "meaning_choice",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Đồng ý – phản đối lịch sự. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 疲劳(pí láo)、片刻(piàn kè)、片面(piàn miàn)、骗子(piàn zi)、漂(piāo)、飘(piāo)、贫困(pín kùn)、频道(pín dào)、频繁(pín fán)、频率(pín lǜ)、品尝(pǐn cháng)、平等(píng děng)、平凡(píng fán)、平方(píng fāng)、平方米(píng fāng mǐ)、评估(píng gū)、评论(píng lùn)、评选(píng xuǎn)、坡(pō)、泼(pō)、迫切(pò qiè)、破产(pò chǎn)、扑(pū)、扑灭(pū miè)、铺(pù)、朴素(pǔ sù)、期望(qī wàng)、期限(qī xiàn)、欺骗(qī piàn)、齐全(qí quán)、其间(qí jiān)、棋子(qí zǐ)、起初(qǐ chū)、起点(qǐ diǎn)、起源(qǐ yuán)、气氛(qì fēn)、气体(qì tǐ)、气味(qì wèi)、气质(qì zhì)、恰当(qià dàng)、恰好(qià hǎo)、恰恰(qià qià)、千家万户(qiān jiā wàn hù)、牵(qiān)、谦虚(qiān xū)、前景(qián jǐng)、前期(qián qī)、前提(qián tí)、前者(qián zhě)、潜力(qián lì)、枪(Qiāng)、强化(qiáng huà)、强壮(qiáng zhuàng)、墙壁(qiáng bì)、强迫(qiǎng pò)、桥梁(qiáo liáng)、瞧(qiáo)、巧妙(qiǎo miào)、切实(qiè shí)、亲密(qīn mì)、亲属(qīn shǔ)、勤劳(qín láo)、青春(qīng chūn)、青春期(qīng chūn qī)、倾听(qīng tīng)、倾向(qīng xiàng)、清(Qīng)、清晨(qīng chén)、清淡(qīng dàn)、清洁(qīng jié)、清理(qīng lǐ)、清扫(qīng sǎo)、清晰(qīng xī)、清洗(qīng xǐ)、清醒(qīng xǐng)、情节(qíng jié)、情形(qíng xing)、晴朗(qíng lǎng)、求(qiú)、求婚(qiú hūn)、求救(qiú jiù)、求职(qiú zhí)、求助(qiú zhù)、区分(qū fēn)、渠道(qú dào)、曲(Qū)、取代(qǔ dài)、娶(qǔ)、趣味(qù wèi)、圈(juān)、权力(quán lì)、全程(quán chéng)、券(quàn)、缺陷(quē xiàn)、确立(què lì)、群众(qún zhòng)、燃料(rán liào)、染(rǎn)、热点(rè diǎn)、热度(rè dù)、热门(rè mén)、热水器(rè shuǐ qì)、热线(rè xiàn)、热议(rè yì)、人工智能(rén gōng zhì néng)、人家(rén jiā)、人均(rén jūn)、人士(rén shì)、人事(rén shì)、人为(rén wéi)、人行道(rén xíng dào)、忍受(rěn shòu)、认错(rèn cuò)、认定(rèn dìng)、认可(rèn kě)、认同(rèn tóng)、认知(rèn zhī)、仍旧(réng jiù)、日后(rì hòu)、日前(rì qián). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "人家",
+   "pinyin": "rén jiā"
+  },
+  {
+   "hanzi": "人均",
+   "pinyin": "rén jūn"
+  },
+  {
+   "hanzi": "人士",
+   "pinyin": "rén shì"
+  },
+  {
+   "hanzi": "人事",
+   "pinyin": "rén shì"
+  },
+  {
+   "hanzi": "人为",
+   "pinyin": "rén wéi"
+  },
+  {
+   "hanzi": "人行道",
+   "pinyin": "rén xíng dào"
+  },
+  {
+   "hanzi": "忍受",
+   "pinyin": "rěn shòu"
+  },
+  {
+   "hanzi": "认错",
+   "pinyin": "rèn cuò"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Đồng ý – phản đối lịch sự. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Đồng ý – phản đối lịch sự. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 9 từ mới; nắm: 虽然…但是… Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 固定短语 — 半A半B",
+   "body": "\"固定短语 — 半A半B\" thuộc nhóm điểm ngữ pháp (固定短语). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 半A半B. Giải thích: Điểm ngữ pháp HSK 3.0 Band 7–9 (固定短语): 半A半B. Ví dụ: 我这两天工作压力比较大，晚上一直半睡半醒，第二天精神很差。 (wo zhe liang tian gong zuo ya li bi jiao da wan shang yi zhi ban shui ban xing di er tian jing shen hen cha) — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (固定短语 — 四字格): A这A那 Câu mẫu chuẩn: 小孩子总是喜欢拉着父母问这问那。 / 既然决定了就大胆去做吧，不要总是想这想那。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我这两天工作压力比较大，晚上一直半睡半醒，第二天精神很差。",
+     "pinyin": "wo zhe liang tian gong zuo ya li bi jiao da wan shang yi zhi ban shui ban xing di er tian jing shen hen cha",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "人家",
+     "pinyin": "rén jiā",
+     "vietnamese": "hộ gia đình",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: nhân gia · bộ 人 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 12 nét · thanh 2,1 · tần suất #1850"
+    },
+    {
+     "hanzi": "人均",
+     "pinyin": "rén jūn",
+     "vietnamese": "bình quân đầu người",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: nhân quân · bộ 人 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 9 nét · thanh 2,1 · tần suất #20794"
+    },
+    {
+     "hanzi": "人士",
+     "pinyin": "rén shì",
+     "vietnamese": "người",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nhân sĩ · bộ 人 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 5 nét · thanh 2,4 · tần suất #2129"
+    },
+    {
+     "hanzi": "人事",
+     "pinyin": "rén shì",
+     "vietnamese": "nhân sự",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nhân sự · bộ 人 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 10 nét · thanh 2,4 · tần suất #7842"
+    },
+    {
+     "hanzi": "人为",
+     "pinyin": "rén wéi",
+     "vietnamese": "nhân tạo",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: nhân vi · bộ 人 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 6 nét · thanh 2,2 · tần suất #9224",
+     "example": {
+      "hanzi": "多少人为生命在努力勇敢的走下去",
+      "pinyin": "Duōshǎo rén wèi shēngmìng zài nǔlì yǒnggǎn de zǒu xiàqù",
+      "vietnamese": "Bao nhiêu người vì sự sống mà nỗ lực dũng cảm bước tiếp"
+     }
+    },
+    {
+     "hanzi": "人行道",
+     "pinyin": "rén xíng dào",
+     "vietnamese": "vỉa hè",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nhân hành đạo · bộ 人 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 20 nét · thanh 2,2,4 · tần suất #10935"
+    },
+    {
+     "hanzi": "忍受",
+     "pinyin": "rěn shòu",
+     "vietnamese": "chịu đựng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: nhẫn thụ · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 15 nét · thanh 3,4 · tần suất #4498"
+    },
+    {
+     "hanzi": "认错",
+     "pinyin": "rèn cuò",
+     "vietnamese": "thừa nhận sai lầm",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: nhận thác · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 17 nét · thanh 4,4 · tần suất #11871"
+    },
+    {
+     "hanzi": "认定",
+     "pinyin": "rèn dìng",
+     "vietnamese": "cho rằng (điều gì đó là đúng)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: nhận định · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 12 nét · thanh 4,4 · tần suất #4272"
+    },
+    {
+     "hanzi": "认可",
+     "pinyin": "rèn kě",
+     "vietnamese": "phê duyệt",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: nhận khả · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 9 nét · thanh 4,3 · tần suất #5077"
+    },
+    {
+     "hanzi": "认同",
+     "pinyin": "rèn tóng",
+     "vietnamese": "tán thành",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: nhận đồng · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 10 nét · thanh 4,2 · tần suất #5855"
+    },
+    {
+     "hanzi": "认知",
+     "pinyin": "rèn zhī",
+     "vietnamese": "nhận thức",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: nhận tri · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 12 nét · thanh 4,1 · tần suất #8061"
+    },
+    {
+     "hanzi": "仍旧",
+     "pinyin": "réng jiù",
+     "vietnamese": "vẫn (giữ nguyên)",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: nhưng cựu · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 9 nét · thanh 2,4 · tần suất #7743"
+    },
+    {
+     "hanzi": "日后",
+     "pinyin": "rì hòu",
+     "vietnamese": "một lúc nào đó",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nhật hậu · bộ 日 · bộ 日 \"Mặt trời / Ngày tháng\" — Chỉ thời gian ban ngày, ánh sáng mặt trời, lịch trình. · 10 nét · thanh 4,4 · tần suất #12451"
+    },
+    {
+     "hanzi": "日前",
+     "pinyin": "rì qián",
+     "vietnamese": "hôm nọ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nhật tiền · bộ 日 · bộ 日 \"Mặt trời / Ngày tháng\" — Chỉ thời gian ban ngày, ánh sáng mặt trời, lịch trình. · 13 nét · thanh 4,2 · tần suất #22586"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “人行道” theo âm Hán-Việt “nhân” rồi gắn nghĩa “vỉa hè” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 人行道 (rén xíng dào) = vỉa hè [Hán-Việt: nhân]\n• 认错 (rèn cuò) = thừa nhận sai lầm [Hán-Việt: nhận]\n• 忍受 (rěn shòu) = chịu đựng [Hán-Việt: nhẫn]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 人 (nhân)",
+   "seed": {
+    "hanzi": "人",
+    "pinyin": "rén",
+    "meaning": "Người; người; mọi người",
+    "hanviet": "nhân",
+    "defEn": "man; people; mankind; someone else",
+    "radical": "人",
+    "strokes": 2,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "人家",
+     "pinyin": "rénjia",
+     "vietnamese": "hộ gia đình"
+    },
+    {
+     "hanzi": "人士",
+     "pinyin": "rénshì",
+     "vietnamese": "người"
+    },
+    {
+     "hanzi": "人事",
+     "pinyin": "rénshì",
+     "vietnamese": "nhân sự"
+    },
+    {
+     "hanzi": "人为",
+     "pinyin": "rénwéi",
+     "vietnamese": "nhân tạo"
+    },
+    {
+     "hanzi": "人行道",
+     "pinyin": "rénxíngdào",
+     "vietnamese": "vỉa hè"
+    },
+    {
+     "hanzi": "人均",
+     "pinyin": "rénjūn",
+     "vietnamese": "bình quân đầu người"
+    },
+    {
+     "hanzi": "家人",
+     "pinyin": "jiārén",
+     "vietnamese": "thành viên gia đình"
+    },
+    {
+     "hanzi": "有人",
+     "pinyin": "yǒu rén",
+     "vietnamese": "ai đó"
+    },
+    {
+     "hanzi": "人们",
+     "pinyin": "rén men",
+     "vietnamese": "mọi người"
+    },
+    {
+     "hanzi": "好人",
+     "pinyin": "hǎo rén",
+     "vietnamese": "người tốt"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 人家 (rén jiā) — hộ gia đình 人 = nhân \"Người\" + 家 = gia \"Nhà\" Âm Hán-Việt ghép: nhân gia — gợi nhớ rất gần nghĩa thật. 2. 人均 (rén jūn) — bình quân đầu người 人 = nhân \"Người\" + 均 = quân \"bằng\" Âm Hán-Việt ghép: nhân quân — gợi nhớ rất gần nghĩa thật. 3. 人士 (rén shì) — người 人 = nhân \"Người\" + 士 = sĩ \"\" Âm Hán-Việt ghép: nhân sĩ — gợi nhớ rất gần nghĩa thật. 4. 人事 (rén shì) — nhân sự 人 = nhân \"Người\" + 事 = sự \"sự việc\" Âm Hán-Việt ghép: nhân sự — gợi nhớ rất gần nghĩa thật. 5. 人为 (rén wéi) — nhân tạo 人 = nhân \"Người\" + 为 = vi \"xem cái gì như\" Âm Hán-Việt ghép: nhân vi — gợi nhớ rất gần nghĩa thật. 6. 忍受 (rěn shòu) — chịu đựng 忍 = nhẫn \"chịu đựng\" + 受 = thụ \"nhận\" Âm Hán-Việt ghép: nhẫn thụ — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 可 (có thể) · 同 (giống) · 后 (hoàng hậu) 2. Bộ 宀 — Mái nhà che chở 家 (Nhà) · 定 (cố định) 3. Bộ 日 — Mặt trời / Ngày tháng 旧 (Cũ) · 日 (Ngày) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi dịch từng chữ (翻译腔): \"我非常喜欢这个颜色\" dịch sát sẽ gượng — tiếng Trung thành ngữ/cụm từ phải học nguyên cụm. 2. Phân biệt 面子/里子, 关系/感情: từ trừu tượng xã hội không có từ Việt tương đương — học qua ngữ cảnh câu, đừng dịch từng chữ. 3. 成语 đọc sai biến thành từ khác: \"一见钟情\" (yī jiàn zhōng qíng) — người Việt đọc \"chung tình\" sai thành \"trung tình\". Học pinyin trước khi học chữ. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Bài báo: 中国能源结构优化 (chỉ dùng chữ đã học, đọc to theo pinyin) — kèm câu luyện tập mở rộng",
+   "sentences": [
+    {
+     "hanzi": "中国能源结构持续优化。",
+     "pinyin": "Zhōngguó néngyuán jiégòu chíxù yōuhuà.",
+     "vietnamese": "Cấu trúc năng lượng Trung Quốc không ngừng được tối ưu hóa."
+    },
+    {
+     "hanzi": "清洁能源比重不断增加。",
+     "pinyin": "Qīngjié néngyuán bǐzhòng búduàn zēngjiā.",
+     "vietnamese": "Tỷ trọng năng lượng sạch không ngừng tăng lên."
+    },
+    {
+     "hanzi": "传统能源利用效率提高。",
+     "pinyin": "Chuántǒng néngyuán lìyòng xiàolǜ tígāo.",
+     "vietnamese": "Hiệu quả sử dụng năng lượng truyền thống được nâng cao."
+    },
+    {
+     "hanzi": "能源安全保障能力增强。",
+     "pinyin": "Néngyuán ānquán bǎozhàng nénglì zēngqiáng.",
+     "vietnamese": "Năng lực bảo đảm an toàn năng lượng được tăng cường."
+    },
+    {
+     "hanzi": "我们应该同事好好合作，不要老师给人家出难题。",
+     "pinyin": "wǒ men yīng gāi tóng shì hǎo hǎo hé zuò ， bú yào lǎo shī gěi rén jiā chū nán tí 。",
+     "vietnamese": "Chúng ta nên hợp tác tốt với đồng nghiệp, đừng suốt ngày làm khó người ta.",
+     "lvl": 3,
+     "src": "tatoeba",
+     "chars": [
+      "我",
+      "们",
+      "应",
+      "该",
+      "同",
+      "事",
+      "好",
+      "好",
+      "合",
+      "作",
+      "不",
+      "要",
+      "老",
+      "师",
+      "给",
+      "人",
+      "家",
+      "出",
+      "难",
+      "题"
+     ]
+    },
+    {
+     "hanzi": "多少人为生命在努力勇敢的走下去",
+     "pinyin": "Duōshǎo rén wèi shēngmìng zài nǔlì yǒnggǎn de zǒu xiàqù",
+     "vietnamese": "Bao nhiêu người vì sự sống mà nỗ lực dũng cảm bước tiếp",
+     "lvl": 6,
+     "src": "song",
+     "chars": [
+      "多",
+      "少",
+      "人",
+      "为",
+      "生",
+      "命",
+      "在",
+      "努",
+      "力",
+      "勇",
+      "敢",
+      "的",
+      "走",
+      "下",
+      "去"
+     ]
+    },
+    {
+     "hanzi": "我很少点外卖。",
+     "pinyin": "Wǒ hěn shǎo diǎn wàimài",
+     "vietnamese": "Tôi ít khi đặt đồ ăn giao.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "很",
+      "少",
+      "点",
+      "外",
+      "卖"
+     ]
+    },
+    {
+     "hanzi": "他昨天太贵了了。",
+     "pinyin": "Tā zuótiān tài guì le le",
+     "vietnamese": "Anh ấy hôm qua đã đắt quá.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "他",
+      "昨",
+      "天",
+      "太",
+      "贵",
+      "了",
+      "了"
+     ]
+    },
+    {
+     "hanzi": "你不喜欢看电子书。",
+     "pinyin": "Nǐ bù xǐhuan kàn diànzǐ shū",
+     "vietnamese": "Bạn không thích đọc sách điện tử.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "你",
+      "不",
+      "喜",
+      "欢",
+      "看",
+      "电",
+      "子",
+      "书"
+     ]
+    },
+    {
+     "hanzi": "我喜欢回电话。",
+     "pinyin": "Wǒ xǐhuan huí diànhuà",
+     "vietnamese": "Tôi thích gọi lại.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "喜",
+      "欢",
+      "回",
+      "电",
+      "话"
+     ]
+    },
+    {
+     "hanzi": "他们正在关机。",
+     "pinyin": "Tāmen zhèngzài guān jī",
+     "vietnamese": "Họ đang tắt máy.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "他",
+      "们",
+      "正",
+      "在",
+      "关",
+      "机"
+     ]
+    },
+    {
+     "hanzi": "我很少买包。",
+     "pinyin": "Wǒ hěn shǎo mǎi bāo",
+     "vietnamese": "Tôi ít khi mua túi.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "很",
+      "少",
+      "买",
+      "包"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "你想叫维修工。",
+     "pinyin": "Nǐ xiǎng jiào wéixiū gōng",
+     "vietnamese": "Bạn muốn gọi thợ sửa."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "他们想预约上门。",
+     "pinyin": "Tāmen xiǎng yùyuē shàngmén",
+     "vietnamese": "Họ muốn đặt lịch đến nhà."
+    },
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "她想问报价。",
+     "pinyin": "Tā xiǎng wèn bàojià",
+     "vietnamese": "Chị ấy muốn hỏi báo giá."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "我想换零件。",
+     "pinyin": "Wǒ xiǎng huàn língjiàn",
+     "vietnamese": "Tôi muốn thay linh kiện."
+    },
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "你们想检查电路。",
+     "pinyin": "Nǐmen xiǎng jiǎnchá diànlù",
+     "vietnamese": "Các bạn muốn kiểm tra điện."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "他想感谢帮忙。",
+     "pinyin": "Tā xiǎng gǎnxiè bāngmáng",
+     "vietnamese": "Anh ấy muốn cảm ơn giúp đỡ."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"认同\" (rèn tóng)",
+     "options": [
+      "tán thành",
+      "chịu đựng",
+      "bình quân đầu người",
+      "nhân sự"
+     ],
+     "answer": 0,
+     "explain": "\"认同\" = tán thành. Ví dụ: tán thành"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"日前\" (rì qián)",
+     "options": [
+      "nhân tạo",
+      "hộ gia đình",
+      "tán thành",
+      "hôm nọ"
+     ],
+     "answer": 3,
+     "explain": "\"日前\" = hôm nọ. Ví dụ: hôm nọ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"人行道\" (rén xíng dào)",
+     "options": [
+      "nhân tạo",
+      "phê duyệt",
+      "vỉa hè",
+      "thừa nhận sai lầm"
+     ],
+     "answer": 2,
+     "explain": "\"人行道\" = vỉa hè. Ví dụ: vỉa hè"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"仍旧\"",
+     "options": [
+      "rèn cuò",
+      "rèn zhī",
+      "rén jiā",
+      "réng jiù"
+     ],
+     "answer": 3,
+     "explain": "\"仍旧\" đọc là réng jiù = vẫn (giữ nguyên)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"人士\"",
+     "options": [
+      "rèn zhī",
+      "rén shì",
+      "rì hòu",
+      "rěn shòu"
+     ],
+     "answer": 1,
+     "explain": "\"人士\" đọc là rén shì = người."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我很少点外卖。\" nghĩa là gì?",
+     "options": [
+      "Tôi thích gọi lại",
+      "Năng lực bảo đảm an toàn năng lượng được tăng cường",
+      "Tôi ít khi đặt đồ ăn giao",
+      "Cấu trúc năng lượng Trung Quốc không ngừng được tối ưu hóa"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Tôi ít khi đặt đồ ăn giao."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你不喜欢看电子书。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy hôm qua đã đắt quá",
+      "Tôi thích gọi lại",
+      "Năng lực bảo đảm an toàn năng lượng được tăng cường",
+      "Bạn không thích đọc sách điện tử"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Bạn không thích đọc sách điện tử."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “多少＿＿生命在努力勇敢的走下去” (Bao nhiêu người vì sự sống mà nỗ lực dũng cảm bước tiếp)",
+     "answer": "人为",
+     "explain": "Câu đúng: 多少人为生命在努力勇敢的走下去 (Duōshǎo rén wèi shēngmìng zài nǔlì yǒnggǎn de zǒu xiàqù) — “人为” = nhân tạo."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: vẫn (giữ nguyên)",
+     "answer": "仍旧",
+     "explain": "Đáp án: 仍旧 (réng jiù) = vẫn (giữ nguyên)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: vỉa hè",
+     "answer": "人行道",
+     "explain": "Đáp án: 人行道 (rén xíng dào) = vỉa hè."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “日前” (hôm nọ): “日前” đọc là “＿＿”",
+     "answer": "rì qián",
+     "explain": "日前 đọc là rì qián = hôm nọ."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"固定短语 — 半A半B\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 7–9 (固定短语): 半A半B.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"支撑\" (zhīchēng) và \"制成\" (zhì chéng) chỉ khác thanh điệu. \"制成\" nghĩa là gì?",
+     "options": [
+      "nhân tạo",
+      "vẫn (giữ nguyên)",
+      "chịu đựng",
+      "sản xuất"
+     ],
+     "answer": 3,
+     "explain": "\"支撑\" = chống đỡ · \"制成\" = sản xuất — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"做\" (zuò) và \"左\" (zuǒ) chỉ khác thanh điệu. \"左\" nghĩa là gì?",
+     "options": [
+      "thừa nhận sai lầm",
+      "nhận thức",
+      "họ [Zuo3]",
+      "vỉa hè"
+     ],
+     "answer": 2,
+     "explain": "\"做\" = Làm · \"左\" = họ [Zuo3] — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 咱们现在想 / 倾听 / 烦恼。",
+     "answer": "咱们现在想倾听烦恼。",
+     "explain": "Câu đúng: 咱们现在想倾听烦恼。 (Zánmen xiànzài xiǎng qīngtīng fánnǎo) — Chúng mình bây giờ muốn lắng nghe phiền muộn."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"宀\" (Mái nhà che chở), tổng 8 nét, âm Hán-Việt \"định\", pinyin bắt đầu \"d\" — là chữ gì?",
+     "answer": "定 (dìng) — cố định",
+     "explain": "Bộ 宀 (Mái nhà che chở) gợi nghĩa, 8 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ghi âm lại giọng mình đọc 3 câu ví dụ bất kỳ, so sánh với audio mẫu — chú ý thanh điệu và bật hơi.",
+     "answer": "Tự đánh giá: thanh điệu đúng ≥ 80% là đạt.",
+     "explain": "Phát âm đúng sớm quan trọng hơn thuộc nhiều từ — sai âm phải sửa lại rất tốn thời gian."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (固定短语 — 半A半B). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Đồng ý – phản đối lịch sự — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 固定短语 — 半A半B.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 9 từ mới; nắm: 虽然…但是…"
+ ],
+ "summary": "Ngày 461: Đồng ý – phản đối lịch sự — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (人家 人均 人士 人事 人为) — ngày mai: Đồng ý – phản đối lịch sự — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   6
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

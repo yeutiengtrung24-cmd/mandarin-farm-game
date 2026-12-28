@@ -1,0 +1,1283 @@
+{
+ "meta": {
+  "day_id": 581,
+  "day_code": "0581",
+  "theme": "Khởi nghiệp & doanh nghiệp — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 13 từ mới, 2 thành ngữ; nắm: 从而",
+  "week_topic": "Khởi nghiệp & doanh nghiệp",
+  "week_global": 78,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 5,
+  "month": 20,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "重申",
+   "pinyin": "chóng shēn",
+   "hanViet": "trọng thân",
+   "vietBoi": "xhonc sen",
+   "vietnamese": "tái khẳng định",
+   "strokes": 14,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "重申",
+    "pinyin": "chóng shēn",
+    "vietnamese": "tái khẳng định"
+   }
+  },
+  {
+   "hanzi": "重现",
+   "pinyin": "chóng xiàn",
+   "hanViet": "trọng hiện",
+   "vietBoi": "xhonc xian",
+   "vietnamese": "tái xuất hiện",
+   "strokes": 17,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "重现",
+    "pinyin": "chóng xiàn",
+    "vietnamese": "tái xuất hiện"
+   }
+  },
+  {
+   "hanzi": "重组",
+   "pinyin": "chóng zǔ",
+   "hanViet": "trọng tổ",
+   "vietBoi": "xhonc xhu",
+   "vietnamese": "tái tổ chức",
+   "strokes": 17,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "重组",
+    "pinyin": "chóng zǔ",
+    "vietnamese": "tái tổ chức"
+   }
+  },
+  {
+   "hanzi": "崇高",
+   "pinyin": "chóng gāo",
+   "hanViet": "sùng cao",
+   "vietBoi": "xhonc cao",
+   "vietnamese": "tráng lệ",
+   "strokes": 21,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "崇高",
+    "pinyin": "chóng gāo",
+    "vietnamese": "tráng lệ"
+   }
+  },
+  {
+   "hanzi": "崇敬",
+   "pinyin": "chóng jìng",
+   "hanViet": "sùng kính",
+   "vietBoi": "xhonc ching",
+   "vietnamese": "tôn kính",
+   "strokes": 23,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "崇敬",
+    "pinyin": "chóng jìng",
+    "vietnamese": "tôn kính"
+   }
+  },
+  {
+   "hanzi": "崇尚",
+   "pinyin": "chóng shàng",
+   "hanViet": "sùng chuộng",
+   "vietBoi": "xhonc sượng",
+   "vietnamese": "coi là hình mẫu",
+   "strokes": 19,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "崇尚",
+    "pinyin": "chóng shàng",
+    "vietnamese": "coi là hình mẫu"
+   }
+  },
+  {
+   "hanzi": "宠",
+   "pinyin": "chǒng",
+   "hanViet": "sủng",
+   "vietBoi": "xhonc",
+   "vietnamese": "yêu thương",
+   "strokes": 8,
+   "tone": 3,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "你想喂宠物。",
+    "pinyin": "Nǐ xiǎng wèi chǒngwù",
+    "vietnamese": "Bạn muốn cho thú cưng ăn."
+   }
+  },
+  {
+   "hanzi": "宠爱",
+   "pinyin": "chǒng ài",
+   "hanViet": "sủng ái",
+   "vietBoi": "xhonc ai",
+   "vietnamese": "cưng chiều ai đó",
+   "strokes": 18,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "宠爱",
+    "pinyin": "chǒng ài",
+    "vietnamese": "cưng chiều ai đó"
+   }
+  },
+  {
+   "hanzi": "抽查",
+   "pinyin": "chōu chá",
+   "hanViet": "trừu tra",
+   "vietBoi": "trừu tra",
+   "vietnamese": "kiểm tra ngẫu nhiên",
+   "strokes": 17,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "抽查",
+    "pinyin": "chōu chá",
+    "vietnamese": "kiểm tra ngẫu nhiên"
+   }
+  },
+  {
+   "hanzi": "抽签",
+   "pinyin": "chōu qiān",
+   "hanViet": "trừu thiêm",
+   "vietBoi": "xhou chén",
+   "vietnamese": "xem bói bằng que",
+   "strokes": 21,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "抽签",
+    "pinyin": "chōu qiān",
+    "vietnamese": "xem bói bằng que"
+   }
+  },
+  {
+   "hanzi": "抽屉",
+   "pinyin": "chōu ti",
+   "hanViet": "trừu thế",
+   "vietBoi": "xhou thi",
+   "vietnamese": "ngăn kéo",
+   "strokes": 16,
+   "tone": [
+    1,
+    5
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "抽屉",
+    "pinyin": "chōu ti",
+    "vietnamese": "ngăn kéo"
+   }
+  },
+  {
+   "hanzi": "抽样",
+   "pinyin": "chōu yàng",
+   "hanViet": "trừu dạng",
+   "vietBoi": "trừu dạng",
+   "vietnamese": "mẫu; lấy mẫu",
+   "strokes": 18,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "抽样",
+    "pinyin": "chōu yàng",
+    "vietnamese": "mẫu; lấy mẫu"
+   }
+  },
+  {
+   "hanzi": "仇",
+   "pinyin": "Qiú",
+   "hanViet": "cừu",
+   "vietBoi": "xhiu",
+   "vietnamese": "hận",
+   "strokes": 4,
+   "tone": 2,
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "仇",
+    "pinyin": "Qiú",
+    "vietnamese": "hận"
+   }
+  },
+  {
+   "hanzi": "仇恨",
+   "pinyin": "chóu hèn",
+   "hanViet": "cừu hận",
+   "vietBoi": "xhou hẩn",
+   "vietnamese": "ghét",
+   "strokes": 13,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动、名",
+   "band": 7,
+   "example": {
+    "hanzi": "仇恨",
+    "pinyin": "chóu hèn",
+    "vietnamese": "ghét"
+   }
+  },
+  {
+   "hanzi": "仇人",
+   "pinyin": "chóu rén",
+   "hanViet": "cừu nhân",
+   "vietBoi": "xhou ren",
+   "vietnamese": "kẻ thù",
+   "strokes": 6,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "仇人",
+    "pinyin": "chóu rén",
+    "vietnamese": "kẻ thù"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0581_1",
+   "title": "简单复句 — 虽说……，但/可……",
+   "rule": "虽然 + A, 可是 + B. Biến thể khẩu ngữ của 虽然……但是, 可是 nhẹ và tự nhiên hơn.",
+   "example": {
+    "hanzi": "虽然很远，可是我们还是走路去了。",
+    "pinyin": "Suīrán hěn yuǎn, kěshì wǒmen háishi zǒulù qù le.",
+    "vietnamese": "Tuy xa nhưng chúng tôi vẫn đi bộ đến."
+   }
+  }
+ ],
+ "focus": "Đọc bài báo/truyện ngắn (~500 chữ) + từ mới",
+ "vocab_quota": 15,
+ "idiom_quota": 2,
+ "radical_quota": 0,
+ "grammar_points": [
+  "从而"
+ ],
+ "exercises": [
+  {
+   "id": "e_0581_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “宠”: Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt. Phục vụ ơi, thanh toán! Xin hỏi ",
+     "hanzi": "明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。入乡随俗是了解一个国家文化与民俗的最佳途径。",
+     "speech": "明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。入乡随俗是了解一个国家文化与民俗的最佳途径。",
+     "options": [
+      "yêu thương",
+      "coi là hình mẫu",
+      "sớm muộn gì",
+      "cả đêm"
+     ],
+     "answer": "yêu thương",
+     "hint": "“宠” = yêu thương"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “崇高”: Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt. Phục vụ ơi, thanh toán! Xin hỏi ",
+     "hanzi": "明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。入乡随俗是了解一个国家文化与民俗的最佳途径。",
+     "speech": "明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。入乡随俗是了解一个国家文化与民俗的最佳途径。",
+     "options": [
+      "tráng lệ",
+      "yêu thương",
+      "sớm muộn gì",
+      "cả đêm"
+     ],
+     "answer": "tráng lệ",
+     "hint": "“崇高” = tráng lệ"
+    }
+   ]
+  },
+  {
+   "id": "e_0581_2",
+   "type": "chengyu_fill",
+   "feature_id": 25,
+   "prompt": "Điền thành ngữ vào câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “抽查”",
+     "hanzi": "抽查",
+     "pinyin": "chōu chá",
+     "speech": "抽查",
+     "options": [
+      "kiểm tra ngẫu nhiên",
+      "tái tổ chức",
+      "vững vàng",
+      "mẫu; lấy mẫu"
+     ],
+     "answer": "kiểm tra ngẫu nhiên",
+     "hint": "抽查 — chōu chá — kiểm tra ngẫu nhiên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “崇敬”",
+     "hanzi": "崇敬",
+     "pinyin": "chóng jìng",
+     "speech": "崇敬",
+     "options": [
+      "tôn kính",
+      "tái tổ chức",
+      "vững vàng",
+      "mẫu; lấy mẫu"
+     ],
+     "answer": "tôn kính",
+     "hint": "崇敬 — chóng jìng — tôn kính"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “重组”",
+     "hanzi": "重组",
+     "pinyin": "chóng zǔ",
+     "speech": "重组",
+     "options": [
+      "tái tổ chức",
+      "tráng lệ",
+      "vững vàng",
+      "mẫu; lấy mẫu"
+     ],
+     "answer": "tái tổ chức",
+     "hint": "重组 — chóng zǔ — tái tổ chức"
+    }
+   ]
+  },
+  {
+   "id": "e_0581_3",
+   "type": "word_analysis",
+   "feature_id": 25,
+   "prompt": "Phân tích cấu tạo từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “抽签”",
+     "hanzi": "抽签",
+     "pinyin": "chōu qiān",
+     "speech": "抽签",
+     "options": [
+      "xem bói bằng que",
+      "chồng chéo",
+      "tiền giấy",
+      "chế giễu"
+     ],
+     "answer": "xem bói bằng que",
+     "hint": "抽签 — chōu qiān — xem bói bằng que"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “宠爱”",
+     "hanzi": "宠爱",
+     "pinyin": "chǒng ài",
+     "speech": "宠爱",
+     "options": [
+      "cưng chiều ai đó",
+      "chồng chéo",
+      "tiền giấy",
+      "chế giễu"
+     ],
+     "answer": "cưng chiều ai đó",
+     "hint": "宠爱 — chǒng ài — cưng chiều ai đó"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “仇人”",
+     "hanzi": "仇人",
+     "pinyin": "chóu rén",
+     "speech": "仇人",
+     "options": [
+      "kẻ thù",
+      "chồng chéo",
+      "tiền giấy",
+      "chế giễu"
+     ],
+     "answer": "kẻ thù",
+     "hint": "仇人 — chóu rén — kẻ thù"
+    }
+   ]
+  },
+  {
+   "id": "e_0581_4",
+   "type": "error_correction",
+   "feature_id": 25,
+   "prompt": "Tìm và sửa lỗi sai trong câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “崇高”",
+     "hanzi": "崇高",
+     "pinyin": "chóng gāo",
+     "speech": "崇高",
+     "options": [
+      "tráng lệ",
+      "chịu khổ",
+      "lẽ thường",
+      "ngủ say"
+     ],
+     "answer": "tráng lệ",
+     "hint": "崇高 — chóng gāo — tráng lệ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “抽屉”",
+     "hanzi": "抽屉",
+     "pinyin": "chōu ti",
+     "speech": "抽屉",
+     "options": [
+      "ngăn kéo",
+      "chịu khổ",
+      "lẽ thường",
+      "ngủ say"
+     ],
+     "answer": "ngăn kéo",
+     "hint": "抽屉 — chōu ti — ngăn kéo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “抽样”",
+     "hanzi": "抽样",
+     "pinyin": "chōu yàng",
+     "speech": "抽样",
+     "options": [
+      "mẫu; lấy mẫu",
+      "chịu khổ",
+      "lẽ thường",
+      "ngủ say"
+     ],
+     "answer": "mẫu; lấy mẫu",
+     "hint": "抽样 — chōu yàng — mẫu; lấy mẫu"
+    }
+   ]
+  },
+  {
+   "id": "e_0581_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “崇敬”",
+     "hanzi": "崇敬",
+     "pinyin": "chóng jìng",
+     "speech": "崇敬",
+     "options": [
+      "tôn kính",
+      "si mê",
+      "trùng khớp",
+      "chịu tải"
+     ],
+     "answer": "tôn kính",
+     "hint": "崇敬 — chóng jìng — tôn kính"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “仇人”",
+     "hanzi": "仇人",
+     "pinyin": "chóu rén",
+     "speech": "仇人",
+     "options": [
+      "kẻ thù",
+      "si mê",
+      "trùng khớp",
+      "chịu tải"
+     ],
+     "answer": "kẻ thù",
+     "hint": "仇人 — chóu rén — kẻ thù"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “崇尚”",
+     "hanzi": "崇尚",
+     "pinyin": "chóng shàng",
+     "speech": "崇尚",
+     "options": [
+      "coi là hình mẫu",
+      "si mê",
+      "trùng khớp",
+      "chịu tải"
+     ],
+     "answer": "coi là hình mẫu",
+     "hint": "崇尚 — chóng shàng — coi là hình mẫu"
+    }
+   ]
+  },
+  {
+   "id": "e_0581_6",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "崇敬",
+     "pinyin": "chóng jìng",
+     "speech": "崇敬",
+     "options": [
+      "tôn kính",
+      "đáng kể (tiến bộ, cải thiện, mở rộng, v.v.)",
+      "ao",
+      "Vạn lý Trường chinh (cuộc rút lui của Hồng Quân 1934-1935)"
+     ],
+     "answer": "tôn kính",
+     "hint": "崇敬 — chóng jìng — tôn kính"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "仇人",
+     "pinyin": "chóu rén",
+     "speech": "仇人",
+     "options": [
+      "kẻ thù",
+      "đáng kể (tiến bộ, cải thiện, mở rộng, v.v.)",
+      "ao",
+      "Vạn lý Trường chinh (cuộc rút lui của Hồng Quân 1934-1935)"
+     ],
+     "answer": "kẻ thù",
+     "hint": "仇人 — chóu rén — kẻ thù"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "仇恨",
+     "pinyin": "chóu hèn",
+     "speech": "仇恨",
+     "options": [
+      "ghét",
+      "đáng kể (tiến bộ, cải thiện, mở rộng, v.v.)",
+      "ao",
+      "Vạn lý Trường chinh (cuộc rút lui của Hồng Quân 1934-1935)"
+     ],
+     "answer": "ghét",
+     "hint": "仇恨 — chóu hèn — ghét"
+    }
+   ]
+  },
+  {
+   "id": "e_0581_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "仇恨",
+     "pinyin": "chóu hèn",
+     "speech": "仇恨",
+     "options": [
+      "ghét",
+      "ngột ngạt (về thời tiết)",
+      "vững vàng",
+      "đóng vai"
+     ],
+     "answer": "ghét",
+     "hint": "仇恨 — chóu hèn — ghét"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "抽屉",
+     "pinyin": "chōu ti",
+     "speech": "抽屉",
+     "options": [
+      "ngăn kéo",
+      "ngột ngạt (về thời tiết)",
+      "vững vàng",
+      "đóng vai"
+     ],
+     "answer": "ngăn kéo",
+     "hint": "抽屉 — chōu ti — ngăn kéo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "重申",
+     "pinyin": "chóng shēn",
+     "speech": "重申",
+     "options": [
+      "tái khẳng định",
+      "ngột ngạt (về thời tiết)",
+      "vững vàng",
+      "đóng vai"
+     ],
+     "answer": "tái khẳng định",
+     "hint": "重申 — chóng shēn — tái khẳng định"
+    }
+   ]
+  },
+  {
+   "id": "e_0581_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn cho thú cưng ăn.”",
+     "hanzi": "你想喂____物。",
+     "pinyin": "Nǐ xiǎng wèi chǒngwù",
+     "speech": "你想喂宠物。",
+     "options": [
+      "宠",
+      "赤字",
+      "巢穴",
+      "吃亏"
+     ],
+     "answer": "宠",
+     "hint": "Đáp án: 宠 = yêu thương"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "chengyu_fill",
+  "word_analysis",
+  "error_correction",
+  "meaning_choice",
+  "listen_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Khởi nghiệp & doanh nghiệp. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 铲(chǎn)、阐释(chǎn shì)、阐述(chǎn shù)、颤抖(chàn dǒu)、昌盛(chāng shèng)、猖狂(chāng kuáng)、长期以来(cháng qī yǐ lái)、长效(cháng xiào)、长征(Cháng zhēng)、长足(cháng zú)、常理(cháng lǐ)、常人(cháng rén)、常态(cháng tài)、偿还(cháng huán)、敞开(chǎng kāi)、畅谈(chàng tán)、倡导(chàng dǎo)、倡议(chàng yì)、唱片(chàng piàn)、抄袭(chāo xí)、钞票(chāo piào)、超标(chāo biāo)、超前(chāo qián)、巢穴(cháo xué)、嘲弄(cháo nòng)、潮(cháo)、潮水(cháo shuǐ)、炒作(chǎo zuò)、车间(chē jiān)、扯(chě)、彻夜(chè yè)、撤(chè)、撤离(chè lí)、撤退(chè tuì)、沉甸甸(chén diàn diàn)、沉淀(chén diàn)、沉浸(chén jìn)、沉闷(chén mèn)、沉迷(chén mí)、沉睡(chén shuì)、沉思(chén sī)、沉稳(chén wěn)、沉着(chén zhuó)、陈旧(chén jiù)、陈列(chén liè)、陈述(chén shù)、衬托(chèn tuō)、称心如意(chèn xīn rú yì)、趁机(chèn jī)、趁早(chèn zǎo)、成才(chéng cái)、成家(chéng jiā)、成品(chéng pǐn)、成全(chéng quán)、成群结队(chéng qún jié duì)、成天(chéng tiān)、成心(chéng xīn)、成型(chéng xíng)、呈(chéng)、诚恳(chéng kěn)、诚意(chéng yì)、诚挚(chéng zhì)、承包(chéng bāo)、承接(chéng jiē)、承载(chéng zài)、城墙(chéng qiáng)、澄清(chéng qīng)、逞强(chěng qiáng)、秤(chēng)、吃喝玩乐(chī hē wán lè)、吃苦(chī kǔ)、吃亏(chī kuī)、吃力(chī lì)、痴呆(chī dāi)、痴迷(chī mí)、痴心(chī xīn)、池塘(chí táng)、驰名(chí míng)、迟迟(chí chí)、迟钝(chí dùn)、迟缓(chí huǎn)、迟疑(chí yí)、迟早(chí zǎo)、持(chí)、持平(chí píng)、持之以恒(chí zhī yǐ héng)、尺度(chǐ dù)、耻辱(chǐ rǔ)、耻笑(chǐ xiào)、赤道(chì dào)、赤字(chì zì)、冲刺(chōng cì)、冲浪(chōng làng)、冲洗(chōng xǐ)、冲撞(chōng zhuàng)、充(chōng)、充斥(chōng chì)、充当(chōng dāng)、充沛(chōng pèi)、充裕(chōng yù)、憧憬(chōng jǐng)、重重(chóng chóng)、重叠(chóng dié)、重返(chóng fǎn)、重合(chóng hé)、重申(chóng shēn)、重现(chóng xiàn)、重组(chóng zǔ)、崇高(chóng gāo)、崇敬(chóng jìng)、崇尚(chóng shàng)、宠(chǒng)、宠爱(chǒng ài)、抽查(chōu chá)、抽签(chōu qiān)、抽屉(chōu ti)、抽样(chōu yàng)、仇(Qiú)、仇恨(chóu hèn)、仇人(chóu rén). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "重申",
+   "pinyin": "chóng shēn"
+  },
+  {
+   "hanzi": "重现",
+   "pinyin": "chóng xiàn"
+  },
+  {
+   "hanzi": "重组",
+   "pinyin": "chóng zǔ"
+  },
+  {
+   "hanzi": "崇高",
+   "pinyin": "chóng gāo"
+  },
+  {
+   "hanzi": "崇敬",
+   "pinyin": "chóng jìng"
+  },
+  {
+   "hanzi": "崇尚",
+   "pinyin": "chóng shàng"
+  },
+  {
+   "hanzi": "宠",
+   "pinyin": "chǒng"
+  },
+  {
+   "hanzi": "宠爱",
+   "pinyin": "chǒng ài"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Khởi nghiệp & doanh nghiệp. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Khởi nghiệp & doanh nghiệp. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 13 từ mới, 2 thành ngữ; nắm: 从而 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 简单复句 — 虽说……，但/可……",
+   "body": "\"简单复句 — 虽说……，但/可……\" thuộc nhóm điểm ngữ pháp (简单复句). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 虽说……，但/可……. Giải thích: 虽然 + A, 可是 + B. Biến thể khẩu ngữ của 虽然……但是, 可是 nhẹ và tự nhiên hơn. Ví dụ: 虽然很远，可是我们还是走路去了。 (Suīrán hěn yuǎn, kěshì wǒmen háishi zǒulù qù le.) — Tuy xa nhưng chúng tôi vẫn đi bộ đến. Theo giáo trình HSK 3.0 (简单复句 — 转折复句): 虽说……，但/可…… Câu mẫu chuẩn: 虽说我的身体不好，但我并不会放弃一直以来的理想。 / 虽说这位著名画家的一幅画就可赚上百万，可仍然架不住儿子这样挥霍。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "虽然很远，可是我们还是走路去了。",
+     "pinyin": "Suīrán hěn yuǎn, kěshì wǒmen háishi zǒulù qù le.",
+     "vietnamese": "Tuy xa nhưng chúng tôi vẫn đi bộ đến.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 静夜思 (Tĩnh Dạ Tứ — Cảm nghĩ đêm thanh tĩnh) (《静夜思》 — Lý Bạch (李白)):\n床前明月光，疑是地上霜。举头望明月，低头思故乡。\nChuáng qián míngyuè guāng, yí shì dìshàng shuāng. Jǔ tóu wàng míngyuè, dī tóu sī gùxiāng.\nÁnh trăng sáng rọi đầu giường, ngỡ là sương muối phủ mặt đất. Ngẩng đầu ngắm vầng trăng sáng, cúi đầu nhớ quê hương. Thành ngữ hôm nay — 一哄而散 (yī hōng ér sàn): giải tán trong hỗn loạn (thành ngữ) Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "重申",
+     "pinyin": "chóng shēn",
+     "vietnamese": "tái khẳng định",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: trọng thân · bộ 里 · bộ 田 \"Ruộng đồng\" — Chỉ ruộng đất, nông nghiệp, ranh giới phân lô. · 14 nét · thanh 2,1 · tần suất #10173"
+    },
+    {
+     "hanzi": "重现",
+     "pinyin": "chóng xiàn",
+     "vietnamese": "tái xuất hiện",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: trọng hiện · bộ 里 · bộ 衣 \"Quần áo / Trang phục\" — Chỉ quần áo, váy áo, may mặc, che phủ (lưu ý: 衤 có 2 chấm, khác 礻 có 1 chấm). · 17 nét · thanh 2,4 · tần suất #10802"
+    },
+    {
+     "hanzi": "重组",
+     "pinyin": "chóng zǔ",
+     "vietnamese": "tái tổ chức",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: trọng tổ · bộ 里 · bộ 纟 \"Sợi tơ / Dây dệt lụa\" — Chỉ sợi vải, sự gắn kết, dệt may, màu sắc may mặc. · 17 nét · thanh 2,3 · tần suất #5805"
+    },
+    {
+     "hanzi": "崇高",
+     "pinyin": "chóng gāo",
+     "vietnamese": "tráng lệ",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: sùng cao · bộ 山 · bộ 山 \"Núi non / Đồi núi\" — Chỉ địa hình núi non, hang động, đảo. · 21 nét · thanh 2,1 · tần suất #9754"
+    },
+    {
+     "hanzi": "崇敬",
+     "pinyin": "chóng jìng",
+     "vietnamese": "tôn kính",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: sùng kính · bộ 山 · bộ 山 \"Núi non / Đồi núi\" — Chỉ địa hình núi non, hang động, đảo. · 23 nét · thanh 2,4 · tần suất #21423"
+    },
+    {
+     "hanzi": "崇尚",
+     "pinyin": "chóng shàng",
+     "vietnamese": "coi là hình mẫu",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: sùng chuộng · bộ 山 · bộ 山 \"Núi non / Đồi núi\" — Chỉ địa hình núi non, hang động, đảo. · 19 nét · thanh 2,4 · tần suất #14607"
+    },
+    {
+     "hanzi": "宠",
+     "pinyin": "chǒng",
+     "vietnamese": "yêu thương",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: sủng · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 8 nét · thanh 3 · tần suất #8378",
+     "example": {
+      "hanzi": "你想喂宠物。",
+      "pinyin": "Nǐ xiǎng wèi chǒngwù",
+      "vietnamese": "Bạn muốn cho thú cưng ăn."
+     }
+    },
+    {
+     "hanzi": "宠爱",
+     "pinyin": "chǒng ài",
+     "vietnamese": "cưng chiều ai đó",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: sủng ái · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 18 nét · thanh 3,4 · tần suất #13556"
+    },
+    {
+     "hanzi": "抽查",
+     "pinyin": "chōu chá",
+     "vietnamese": "kiểm tra ngẫu nhiên",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: trừu tra · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 17 nét · thanh 1,2"
+    },
+    {
+     "hanzi": "抽签",
+     "pinyin": "chōu qiān",
+     "vietnamese": "xem bói bằng que",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: trừu thiêm · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 21 nét · thanh 1,1 · tần suất #11841"
+    },
+    {
+     "hanzi": "抽屉",
+     "pinyin": "chōu ti",
+     "vietnamese": "ngăn kéo",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: trừu thế · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 16 nét · thanh 1,5 · tần suất #9913"
+    },
+    {
+     "hanzi": "抽样",
+     "pinyin": "chōu yàng",
+     "vietnamese": "mẫu; lấy mẫu",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: trừu dạng · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 18 nét · thanh 1,4"
+    },
+    {
+     "hanzi": "仇",
+     "pinyin": "Qiú",
+     "vietnamese": "hận",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cừu · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 4 nét · thanh 2 · tần suất #7742"
+    },
+    {
+     "hanzi": "仇恨",
+     "pinyin": "chóu hèn",
+     "vietnamese": "ghét",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cừu hận · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 13 nét · thanh 2,4 · tần suất #7685"
+    },
+    {
+     "hanzi": "仇人",
+     "pinyin": "chóu rén",
+     "vietnamese": "kẻ thù",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cừu nhân · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 6 nét · thanh 2,2 · tần suất #17149"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “崇敬” theo âm Hán-Việt “sùng” rồi gắn nghĩa “tôn kính” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 崇敬 (chóng jìng) = tôn kính [Hán-Việt: sùng]\n• 崇高 (chóng gāo) = tráng lệ [Hán-Việt: sùng]\n• 抽签 (chōu qiān) = xem bói bằng que [Hán-Việt: trừu]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 抽 (trừu)",
+   "seed": {
+    "hanzi": "抽",
+    "pinyin": "chōu",
+    "meaning": "rút ra; kéo ra từ giữa; gỡ bỏ một phần của toàn bộ; (một số loại cây) nảy mầm hoặc đâm chồi",
+    "hanviet": "trừu",
+    "defEn": "draw out, pull out; sprout",
+    "radical": "扌",
+    "strokes": 8,
+    "level": 5
+   },
+   "items": [
+    {
+     "hanzi": "抽屉",
+     "pinyin": "chōuti",
+     "vietnamese": "ngăn kéo"
+    },
+    {
+     "hanzi": "抽签",
+     "pinyin": "chōuqiān",
+     "vietnamese": "xem bói bằng que"
+    },
+    {
+     "hanzi": "抽查",
+     "pinyin": "chōuchá",
+     "vietnamese": "random inspection"
+    },
+    {
+     "hanzi": "抽样",
+     "pinyin": "chōuyàng",
+     "vietnamese": "sample; sampling"
+    },
+    {
+     "hanzi": "抽烟",
+     "pinyin": "chōu yān",
+     "vietnamese": "hút thuốc (thuốc lá, thuốc lào)"
+    },
+    {
+     "hanzi": "抽奖",
+     "pinyin": "chōujiǎng",
+     "vietnamese": "rút thăm trúng thưởng"
+    },
+    {
+     "hanzi": "抽象",
+     "pinyin": "chōuxiàng",
+     "vietnamese": "trừu tượng"
+    },
+    {
+     "hanzi": "抽空",
+     "pinyin": "chōu kòng",
+     "vietnamese": "dành thời gian để làm gì đó"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 重申 (chóng shēn) — tái khẳng định 重 = trọng \"lặp lại\" + 申 = thân \"nộp đơn xin\" Âm Hán-Việt ghép: trọng thân — gợi nhớ rất gần nghĩa thật. 2. 重现 (chóng xiàn) — tái xuất hiện 重 = trọng \"lặp lại\" + 现 = hiện \"thể hiện\" Âm Hán-Việt ghép: trọng hiện — gợi nhớ rất gần nghĩa thật. 3. 重组 (chóng zǔ) — tái tổ chức 重 = trọng \"lặp lại\" + 组 = tổ \"hình thành\" Âm Hán-Việt ghép: trọng tổ — gợi nhớ rất gần nghĩa thật. 4. 崇高 (chóng gāo) — tráng lệ 崇 = sùng \"\" + 高 = cao \"cao\" Âm Hán-Việt ghép: sùng cao — gợi nhớ rất gần nghĩa thật. 5. 崇敬 (chóng jìng) — tôn kính 崇 = sùng \"\" + 敬 = kính \"kính trọng\" Âm Hán-Việt ghép: sùng kính — gợi nhớ rất gần nghĩa thật. 6. 宠爱 (chǒng ài) — cưng chiều ai đó 宠 = sủng \"yêu thương\" + 爱 = ái \"Yêu\" Âm Hán-Việt ghép: sủng ái — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 扌 — Bàn tay (bên trái) 抽 (rút ra) · 屉 (ngăn kéo) 2. Bộ 木 — Cây cối / Gỗ 查 (nghiên cứu) · 样 (cách) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. 2. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 3. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Chụp ảnh & chỉnh sửa (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "你可以发照片吗？",
+     "pinyin": "Nǐ kěyǐ fā zhàopiàn ma",
+     "vietnamese": "Bạn có thể gửi ảnh không?"
+    },
+    {
+     "hanzi": "他们可以打印照片吗？",
+     "pinyin": "Tāmen kěyǐ dǎyìn zhàopiàn ma",
+     "vietnamese": "Họ có thể in ảnh không?"
+    },
+    {
+     "hanzi": "她可以做相册吗？",
+     "pinyin": "Tā kěyǐ zuò xiàngcè ma",
+     "vietnamese": "Chị ấy có thể tạo album không?"
+    },
+    {
+     "hanzi": "她喜欢拍照。",
+     "pinyin": "Tā xǐhuan pāi zhào",
+     "vietnamese": "Chị ấy thích chụp ảnh."
+    },
+    {
+     "hanzi": "我喜欢自拍。",
+     "pinyin": "Wǒ xǐhuan zìpāi",
+     "vietnamese": "Tôi thích tựa."
+    },
+    {
+     "hanzi": "你们喜欢修图。",
+     "pinyin": "Nǐmen xǐhuan xiū tú",
+     "vietnamese": "Các bạn thích chỉnh ảnh."
+    },
+    {
+     "hanzi": "咱们喜欢调亮度。",
+     "pinyin": "Zánmen xǐhuan tiáo liàngdù",
+     "vietnamese": "Chúng mình thích chỉnh độ sáng."
+    },
+    {
+     "hanzi": "我们喜欢发照片。",
+     "pinyin": "Wǒmen xǐhuan fā zhàopiàn",
+     "vietnamese": "Chúng tôi thích gửi ảnh."
+    },
+    {
+     "hanzi": "你喜欢打印照片。",
+     "pinyin": "Nǐ xǐhuan dǎyìn zhàopiàn",
+     "vietnamese": "Bạn thích in ảnh."
+    },
+    {
+     "hanzi": "他们喜欢做相册。",
+     "pinyin": "Tāmen xǐhuan zuò xiàngcè",
+     "vietnamese": "Họ thích tạo album."
+    },
+    {
+     "hanzi": "他们不喜欢拍照。",
+     "pinyin": "Tāmen bù xǐhuan pāi zhào",
+     "vietnamese": "Họ không thích chụp ảnh."
+    },
+    {
+     "hanzi": "她不喜欢自拍。",
+     "pinyin": "Tā bù xǐhuan zìpāi",
+     "vietnamese": "Chị ấy không thích tựa."
+    },
+    {
+     "hanzi": "我不喜欢修图。",
+     "pinyin": "Wǒ bù xǐhuan xiū tú",
+     "vietnamese": "Tôi không thích chỉnh ảnh."
+    },
+    {
+     "hanzi": "他不喜欢调亮度。",
+     "pinyin": "Tā bù xǐhuan tiáo liàngdù",
+     "vietnamese": "Anh ấy không thích chỉnh độ sáng."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Linh",
+     "side": "a",
+     "hanzi": "咱们想买菜。",
+     "pinyin": "Zánmen xiǎng mǎi cài",
+     "vietnamese": "Chúng mình muốn mua rau."
+    },
+    {
+     "speaker": "Phúc",
+     "side": "b",
+     "hanzi": "我们想问价格。",
+     "pinyin": "Wǒmen xiǎng wèn jiàgé",
+     "vietnamese": "Chúng tôi muốn hỏi giá."
+    },
+    {
+     "speaker": "Linh",
+     "side": "a",
+     "hanzi": "你想讨价还价。",
+     "pinyin": "Nǐ xiǎng tǎojià huánjià",
+     "vietnamese": "Bạn muốn mặc cả."
+    },
+    {
+     "speaker": "Phúc",
+     "side": "b",
+     "hanzi": "他们想挑水果。",
+     "pinyin": "Tāmen xiǎng tiāo shuǐguǒ",
+     "vietnamese": "Họ muốn chọn trái cây."
+    },
+    {
+     "speaker": "Linh",
+     "side": "a",
+     "hanzi": "她想称重。",
+     "pinyin": "Tā xiǎng chēng zhòng",
+     "vietnamese": "Chị ấy muốn cân."
+    },
+    {
+     "speaker": "Phúc",
+     "side": "b",
+     "hanzi": "我想用塑料袋。",
+     "pinyin": "Wǒ xiǎng yòng sùliào dài",
+     "vietnamese": "Tôi muốn dùng túi nhựa."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"重现\" (chóng xiàn)",
+     "options": [
+      "tái tổ chức",
+      "tái xuất hiện",
+      "coi là hình mẫu",
+      "hận"
+     ],
+     "answer": 1,
+     "explain": "\"重现\" = tái xuất hiện. Ví dụ: tái xuất hiện"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"重申\" (chóng shēn)",
+     "options": [
+      "tái khẳng định",
+      "kẻ thù",
+      "coi là hình mẫu",
+      "kiểm tra ngẫu nhiên"
+     ],
+     "answer": 0,
+     "explain": "\"重申\" = tái khẳng định. Ví dụ: tái khẳng định"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"仇恨\" (chóu hèn)",
+     "options": [
+      "yêu thương",
+      "kẻ thù",
+      "ngăn kéo",
+      "ghét"
+     ],
+     "answer": 3,
+     "explain": "\"仇恨\" = ghét. Ví dụ: ghét"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"重现\"",
+     "options": [
+      "chōu yàng",
+      "chóng zǔ",
+      "chóu rén",
+      "chóng xiàn"
+     ],
+     "answer": 3,
+     "explain": "\"重现\" đọc là chóng xiàn = tái xuất hiện."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"重组\"",
+     "options": [
+      "chóng shēn",
+      "Qiú",
+      "chōu qiān",
+      "chóng zǔ"
+     ],
+     "answer": 3,
+     "explain": "\"重组\" đọc là chóng zǔ = tái tổ chức."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们不喜欢拍照。\" nghĩa là gì?",
+     "options": [
+      "Chị ấy không thích tựa",
+      "Chị ấy thích chụp ảnh",
+      "Họ không thích chụp ảnh",
+      "Chúng tôi thích gửi ảnh"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Họ không thích chụp ảnh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他不喜欢调亮度。\" nghĩa là gì?",
+     "options": [
+      "Chị ấy có thể tạo album không?",
+      "Anh ấy không thích chỉnh độ sáng",
+      "Tôi không thích chỉnh ảnh",
+      "Họ thích tạo album"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Anh ấy không thích chỉnh độ sáng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"虽然很远，可是我们还是走路去了。\" (ví dụ 简单复句 — 虽说……，但/可……) nghĩa là gì?",
+     "options": [
+      "Họ có thể in ảnh không?",
+      "Tuy xa nhưng chúng tôi vẫn đi bộ đến",
+      "Chị ấy có thể tạo album không?",
+      "Bạn có thể gửi ảnh không?"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 简单复句 — 虽说……，但/可……: 虽然 + A, 可是 + B. Biến thể khẩu ngữ của 虽然……但是, 可是 nhẹ và tự nhiên hơn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你想喂＿＿物。” (Bạn muốn cho thú cưng ăn.)",
+     "answer": "宠",
+     "explain": "Câu đúng: 你想喂宠物。 (Nǐ xiǎng wèi chǒngwù) — “宠” = yêu thương."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: tái tổ chức",
+     "answer": "重组",
+     "explain": "Đáp án: 重组 (chóng zǔ) = tái tổ chức."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: ngăn kéo",
+     "answer": "抽屉",
+     "explain": "Đáp án: 抽屉 (chōu ti) = ngăn kéo."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “抽签” (xem bói bằng que): “抽签” đọc là “＿＿”",
+     "answer": "chōu qiān",
+     "explain": "抽签 đọc là chōu qiān = xem bói bằng que."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"简单复句 — 虽说……，但/可……\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: 虽然 + A, 可是 + B. Biến thể khẩu ngữ của 虽然……但是, 可是 nhẹ và tự nhiên hơn.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"见\" (jiàn) và \"兼\" (jiān) chỉ khác thanh điệu. \"兼\" nghĩa là gì?",
+     "options": [
+      "kép",
+      "tái xuất hiện",
+      "yêu thương",
+      "mẫu"
+     ],
+     "answer": 0,
+     "explain": "\"见\" = thấy · \"兼\" = kép — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"陪\" (péi) và \"配\" (pèi) chỉ khác thanh điệu. \"配\" nghĩa là gì?",
+     "options": [
+      "kẻ thù",
+      "hận",
+      "tái xuất hiện",
+      "kết hợp"
+     ],
+     "answer": 3,
+     "explain": "\"陪\" = đi cùng · \"配\" = kết hợp — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 他们也开始保 / 持平 / 静了。",
+     "answer": "他们也开始保持平静了。",
+     "explain": "Câu đúng: 他们也开始保持平静了。 (Tāmen yě kāishǐ bǎochí píngjìng le) — Họ cũng bắt đầu giữ bình tĩnh rồi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"木\" (Cây cối / Gỗ), tổng 9 nét, âm Hán-Việt \"tra\", pinyin bắt đầu \"c\" — là chữ gì?",
+     "answer": "查 (chá) — nghiên cứu",
+     "explain": "Bộ 木 (Cây cối / Gỗ) gợi nghĩa, 9 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (简单复句 — 虽说……，但/可……). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Khởi nghiệp & doanh nghiệp — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 简单复句 — 虽说……，但/可…….",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 13 từ mới, 2 thành ngữ; nắm: 从而"
+ ],
+ "summary": "Ngày 581: Khởi nghiệp & doanh nghiệp — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (重申 重现 重组 崇高 崇敬) — ngày mai: Khởi nghiệp & doanh nghiệp — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

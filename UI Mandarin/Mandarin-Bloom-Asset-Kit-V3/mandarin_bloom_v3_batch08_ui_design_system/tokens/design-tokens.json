@@ -1,0 +1,44 @@
+{
+  "brand": "Mandarin Bloom",
+  "version": "3.0.0",
+  "colors": {
+    "primary": "#F77A59",
+    "secondary": "#FFC857",
+    "accent": "#6BBF6B",
+    "sky": "#7DB9FF",
+    "cream": "#FFF8ED",
+    "surface": "#FFFFFF",
+    "text": "#3B2F2A",
+    "muted": "#9B8F88",
+    "border": "#EADBCB",
+    "success": "#65A86B",
+    "error": "#E56D62",
+    "info": "#6A9ED8"
+  },
+  "typography": {
+    "display": "Baloo 2",
+    "heading": "Nunito",
+    "body": "Inter",
+    "fallback": "Be Vietnam Pro, sans-serif"
+  },
+  "radii": {
+    "sm": "10px",
+    "md": "16px",
+    "lg": "24px",
+    "pill": "999px"
+  },
+  "spacing": {
+    "1": "4px",
+    "2": "8px",
+    "3": "12px",
+    "4": "16px",
+    "5": "24px",
+    "6": "32px",
+    "7": "48px"
+  },
+  "breakpoints": {
+    "mobile": "0-767px",
+    "tablet": "768-1023px",
+    "desktop": "1024px+"
+  }
+}

@@ -1,0 +1,863 @@
+{
+ "meta": {
+  "day_id": 5,
+  "day_code": "0005",
+  "theme": "Âm lưỡi cong zh ch sh r, lưỡi phẳng z c s & câu có 是",
+  "target_goals": "Phân biệt lưỡi cong (zh ch sh r) với lưỡi phẳng (z c s); áp dụng biến điệu 不 → bú trước thanh 4; thuộc 6 từ mới; nói được 我是中国人 / 他是我哥哥",
+  "week_topic": "Thanh điệu & thanh mẫu: 4 thanh, 6 vận mẫu đơn, b p m f · d t n l · g k h · j q x · zh ch sh r · z c s",
+  "week_global": 1,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "new",
+  "phase": 1,
+  "month": 1,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "是",
+   "pinyin": "shì",
+   "hanViet": "thị",
+   "vietBoi": "sư",
+   "vietnamese": "là",
+   "strokes": 9,
+   "tone": 4,
+   "example": {
+    "hanzi": "是",
+    "pinyin": "shì",
+    "vietnamese": "là"
+   }
+  },
+  {
+   "hanzi": "四",
+   "pinyin": "sì",
+   "hanViet": "tứ",
+   "vietBoi": "sư",
+   "vietnamese": "bốn (số 4)",
+   "strokes": 5,
+   "tone": 4,
+   "example": {
+    "hanzi": "四",
+    "pinyin": "sì",
+    "vietnamese": "bốn (số 4)"
+   }
+  },
+  {
+   "hanzi": "十",
+   "pinyin": "shí",
+   "hanViet": "thập",
+   "vietBoi": "sứ",
+   "vietnamese": "mười (số 10)",
+   "strokes": 2,
+   "tone": 2,
+   "example": {
+    "hanzi": "十",
+    "pinyin": "shí",
+    "vietnamese": "mười (số 10)"
+   }
+  },
+  {
+   "hanzi": "中",
+   "pinyin": "zhōng",
+   "hanViet": "trung",
+   "vietBoi": "trung",
+   "vietnamese": "giữa, trung (中国: Trung Quốc)",
+   "strokes": 4,
+   "tone": 1,
+   "example": {
+    "hanzi": "中",
+    "pinyin": "zhōng",
+    "vietnamese": "giữa, trung (中国: Trung Quốc)"
+   }
+  },
+  {
+   "hanzi": "茶",
+   "pinyin": "chá",
+   "hanViet": "trà",
+   "vietBoi": "tra",
+   "vietnamese": "trà",
+   "strokes": 9,
+   "tone": 2,
+   "example": {
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "vietnamese": "trà"
+   }
+  },
+  {
+   "hanzi": "日",
+   "pinyin": "rì",
+   "hanViet": "nhật",
+   "vietBoi": "rư",
+   "vietnamese": "ngày, mặt trời",
+   "strokes": 4,
+   "tone": 4,
+   "example": {
+    "hanzi": "日",
+    "pinyin": "rì",
+    "vietnamese": "ngày, mặt trời"
+   }
+  }
+ ],
+ "pinyin_focus": {
+  "initials": [
+   {
+    "initial": "zh",
+    "viet_hint": "cuốn đầu lưỡi lên ngạc, gần 'tr' nặng, KHÔNG bật hơi"
+   },
+   {
+    "initial": "ch",
+    "viet_hint": "cuốn lưỡi, bật hơi, gần 'tr' + thổi"
+   },
+   {
+    "initial": "sh",
+    "viet_hint": "cuốn lưỡi, gần 's' nặng (như 'sh' tiếng Anh)"
+   },
+   {
+    "initial": "r",
+    "viet_hint": "cuốn lưỡi, giữa 'r' và 'zh' nhẹ (gần 'rr' Pháp nhẹ)"
+   },
+   {
+    "initial": "z",
+    "viet_hint": "lưỡi phẳng, gần 'tz', KHÔNG bật hơi"
+   },
+   {
+    "initial": "c",
+    "viet_hint": "lưỡi phẳng, bật hơi, gần 'ts'"
+   },
+   {
+    "initial": "s",
+    "viet_hint": "lưỡi phẳng, như 's' tiếng Việt nhẹ"
+   }
+  ]
+ },
+ "strokes": [
+  {
+   "char": "日",
+   "order": [
+    "竖",
+    "横折",
+    "横",
+    "横"
+   ]
+  },
+  {
+   "char": "十",
+   "order": [
+    "横",
+    "竖"
+   ]
+  },
+  {
+   "char": "中",
+   "order": [
+    "竖",
+    "横折",
+    "横",
+    "竖"
+   ]
+  }
+ ],
+ "radicals": [
+  {
+   "radical": "艹",
+   "pinyin": "cǎo",
+   "hanViet": "thảo",
+   "meaning": "cỏ, cây",
+   "appears_in": [
+    "茶"
+   ]
+  },
+  {
+   "radical": "日",
+   "pinyin": "rì",
+   "hanViet": "nhật",
+   "meaning": "mặt trời, ngày",
+   "appears_in": [
+    "日"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g_0005_1",
+   "title": "Biến điệu của 不",
+   "rule": "不 (bù) đọc thành bú khi đứng trước thanh 4; trước các thanh khác giữ bù.",
+   "example": {
+    "hanzi": "不是",
+    "pinyin": "bù shì → bú shì",
+    "vietnamese": "không phải là"
+   }
+  },
+  {
+   "id": "g_0005_2",
+   "title": "Câu danh từ: A 是 B",
+   "rule": "是 nối hai danh từ (A là B). Phủ định: A 不是 B.",
+   "example": {
+    "hanzi": "他是我哥哥。",
+    "pinyin": "Tā shì wǒ gēge.",
+    "vietnamese": "Anh ấy là anh trai tôi."
+   }
+  }
+ ],
+ "focus": "Nền tảng: thanh điệu, vận mẫu, nét viết",
+ "vocab_quota": 6,
+ "idiom_quota": 0,
+ "radical_quota": 2,
+ "grammar_points": [
+  "Biến điệu của 不",
+  "Câu danh từ: A 是 B"
+ ],
+ "exercises": [
+  {
+   "id": "e_0005_1",
+   "type": "tone_sandhi",
+   "feature_id": 6,
+   "prompt": "Chọn cách đọc đúng của 不.",
+   "items": [
+    {
+     "written": "bù shì",
+     "choices": [
+      "bú shì",
+      "bù shì"
+     ],
+     "answer": "bú shì"
+    },
+    {
+     "written": "bù dà",
+     "choices": [
+      "bú dà",
+      "bù dà"
+     ],
+     "answer": "bú dà"
+    },
+    {
+     "written": "bù hǎo",
+     "choices": [
+      "bú hǎo",
+      "bù hǎo"
+     ],
+     "answer": "bù hǎo"
+    },
+    {
+     "written": "bù lái",
+     "choices": [
+      "bú lái",
+      "bù lái"
+     ],
+     "answer": "bù lái"
+    }
+   ]
+  },
+  {
+   "id": "e_0005_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn: lưỡi cong hay lưỡi phẳng?",
+   "items": [
+    {
+     "audio_text": "shì",
+     "choices": [
+      "shì",
+      "sì"
+     ],
+     "answer": "shì",
+     "audio_hanzi": "市"
+    },
+    {
+     "audio_text": "sì",
+     "choices": [
+      "shì",
+      "sì"
+     ],
+     "answer": "sì",
+     "audio_hanzi": "四"
+    },
+    {
+     "audio_text": "zhōng",
+     "choices": [
+      "zhōng",
+      "zōng"
+     ],
+     "answer": "zhōng",
+     "audio_hanzi": "中"
+    },
+    {
+     "audio_text": "chá",
+     "choices": [
+      "chá",
+      "cá"
+     ],
+     "answer": "chá",
+     "audio_hanzi": "茶"
+    }
+   ]
+  },
+  {
+   "id": "e_0005_3",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu.",
+   "items": [
+    {
+     "parts": [
+      "zh",
+      "ong"
+     ],
+     "answer": "zhong"
+    },
+    {
+     "parts": [
+      "ch",
+      "a"
+     ],
+     "answer": "cha"
+    },
+    {
+     "parts": [
+      "sh",
+      "i"
+     ],
+     "answer": "shi"
+    },
+    {
+     "parts": [
+      "r",
+      "i"
+     ],
+     "answer": "ri"
+    },
+    {
+     "parts": [
+      "s",
+      "i"
+     ],
+     "answer": "si"
+    }
+   ]
+  },
+  {
+   "id": "e_0005_4",
+   "type": "stroke_trace",
+   "feature_id": 32,
+   "prompt": "Viết đúng thứ tự nét: 日, 十, 中.",
+   "items": [
+    {
+     "hanzi": "日",
+     "strokes": 4
+    },
+    {
+     "hanzi": "十",
+     "strokes": 2
+    },
+    {
+     "hanzi": "中",
+     "strokes": 4
+    }
+   ]
+  },
+  {
+   "id": "e_0005_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng.",
+   "items": [
+    {
+     "hanzi": "是",
+     "choices": [
+      "là",
+      "không",
+      "rất",
+      "đi"
+     ],
+     "answer": "là"
+    },
+    {
+     "hanzi": "四",
+     "choices": [
+      "bốn (số 4)",
+      "tám (số 8)",
+      "bảy (số 7)",
+      "mười (số 10)"
+     ],
+     "answer": "bốn (số 4)"
+    },
+    {
+     "hanzi": "十",
+     "choices": [
+      "chín (số 9)",
+      "mười (số 10)",
+      "bốn (số 4)",
+      "bảy (số 7)"
+     ],
+     "answer": "mười (số 10)"
+    },
+    {
+     "hanzi": "茶",
+     "choices": [
+      "trà",
+      "nhà",
+      "người",
+      "bố"
+     ],
+     "answer": "trà"
+    }
+   ]
+  },
+  {
+   "id": "e_0005_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp thành câu đúng.",
+   "items": [
+    {
+     "tokens": [
+      "他",
+      "是",
+      "我",
+      "哥哥"
+     ],
+     "answer": "他是我哥哥"
+    },
+    {
+     "tokens": [
+      "我",
+      "是",
+      "中国人"
+     ],
+     "answer": "我是中国人"
+    },
+    {
+     "tokens": [
+      "喝",
+      "茶",
+      "我"
+     ],
+     "answer": "我喝茶"
+    }
+   ]
+  },
+  {
+   "id": "e_0005_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Nối bộ thủ với chữ chứa nó.",
+   "items": [
+    {
+     "radical": "艹",
+     "answers": [
+      "茶"
+     ]
+    },
+    {
+     "radical": "日",
+     "answers": [
+      "日"
+     ]
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_sandhi",
+  "minimal_pair",
+  "pinyin_builder",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match"
+ ],
+ "dialogue_ai_prompt": "Bạn là 小明, gặp người học lần đầu. Người học mới học 5 ngày. CHỈ dùng chữ đã học (妈 人 马 爸 八 好 你 他 她 不 大 来 我 哥 喝 看 很 高 九 七 小 谢 家 去 是 四 十 中 茶 日) và chunk 吗, 个, 国, 哥哥. Câu tối đa 6 chữ, luôn kèm pinyin. Kịch bản: 你好！→ 你是中国人吗？→ (我不是中国人 / nhắc đọc bú shì) → 喝茶吗？→ (我喝 / 我不喝) → 谢谢！ Sửa lỗi NGẮN bằng tiếng Việt, ưu tiên: zh/ch/sh và biến điệu bú shì.",
+ "speaking_targets": [
+  {
+   "hanzi": "是",
+   "pinyin": "shì"
+  },
+  {
+   "hanzi": "我不是",
+   "pinyin": "wǒ bú shì"
+  },
+  {
+   "hanzi": "喝茶",
+   "pinyin": "hē chá"
+  }
+ ],
+ "prompt_brief": "Ôn 6 từ nền tảng và các điểm ngữ pháp của ngày.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Hai nhóm cuối: lưỡi cong zh ch sh r vs lưỡi phẳng z c s",
+   "body": "Hai nhóm này là “ác mộng” của người học pinyin vì tiếng Việt không có âm tương đương — phải TẬP LƯỠI, không đoán theo chữ cái: LƯỠI CONG (retroflex — đầu lưỡi cuộn lên chạm ngạc cứng):\nzh — gần “tr” nặng, không bật hơi: zhōng (giữa).\nch — cuộn lưỡi + bật hơi: chá (trà), chī.\nsh — cuộn lưỡi + âm xát, gần “s” nặng: shì (là).\nr — cuộn lưỡi nhẹ, giữa “r” và “zh”: rén (người), rì (ngày). LƯỠI PHẲNG (alveolar — đầu lưỡi chạm chân răng cửa):\nz — gần “tz”, không hơi: zài, zi.\nc — “tz” bật hơi: cài (món ăn).\ns — như “s” nhẹ: sì (bốn), sī. Mẹo thực hành: đặt tay lên má — khi đọc zh/ch/sh/r bạn sẽ CẢM THẤY lưỡi cuộn trong miệng; z/c/s thì lưỡi nằm phẳng. Cặp tối thiểu kinh điển: shì (là) vs sì (bốn), zhōng vs zōng.",
+   "examples": [
+    {
+     "hanzi": "是",
+     "pinyin": "shì",
+     "vietnamese": "là — sh lưỡi cong",
+     "note": "sh + i + thanh 4"
+    },
+    {
+     "hanzi": "四",
+     "pinyin": "sì",
+     "vietnamese": "bốn — s lưỡi phẳng",
+     "note": "s + i + thanh 4 — cặp với shì"
+    },
+    {
+     "hanzi": "中",
+     "pinyin": "zhōng",
+     "vietnamese": "giữa, Trung Quốc — zh lưỡi cong",
+     "note": "zh + ong + thanh 1"
+    },
+    {
+     "hanzi": "茶",
+     "pinyin": "chá",
+     "vietnamese": "trà — ch lưỡi cong bật hơi",
+     "note": "ch + a + thanh 2"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "2. Bảng thanh mẫu HOÀN CHỈNH — bạn đã thuộc 21/21",
+   "body": "Sau hôm nay, toàn bộ hệ thống thanh mẫu khép kín: b p m f — môi (ngày 2) d t n l — đầu lưỡi (ngày 2) g k h — gốc lưỡi (ngày 3) j q x — mặt lưỡi, chỉ i/ü (ngày 4) zh ch sh r — lưỡi cong (hôm nay) z c s — lưỡi phẳng (hôm nay) Quy tắc kết hợp với vận mẫu (cực quan trọng để đoán cách đọc):\n- j q x → chỉ i, ü\n- zh ch sh r → i, a, e, u, ai, ei, ao, ou, an, en, ang, eng, ong (KHÔNG đi với ia/iêu…)\n- z c s → i, a, e, u… tương tự\n- Các nhóm còn lại → gần như đi được với mọi vận mẫu Từ ngày mai bạn gặp âm tiết mới, chỉ cần tách: thanh mẫu nào + vận mẫu nào + thanh mấy → đọc được ngay.",
+   "examples": [
+    {
+     "hanzi": "日",
+     "pinyin": "rì",
+     "vietnamese": "ngày, mặt trời — r lưỡi cong",
+     "note": "r + i + thanh 4"
+    },
+    {
+     "hanzi": "十",
+     "pinyin": "shí",
+     "vietnamese": "mười — sh lưỡi cong",
+     "note": "sh + i + thanh 2"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Biến điệu của 不: bù → bú trước thanh 4",
+   "body": "不 (bù = không) có một biến điệu duy nhất nhưng cực hay gặp: 不 + thanh 4 → đọc bú (thanh 2) 不 + thanh 1/2/3 → giữ bù Ví dụ: 是 shì (thanh 4) → 不是 bú shì (không phải là) 好 hǎo (thanh 3) → 不好 bù hǎo (không khỏe) 来 lái (thanh 2) → 不来 bù lái (không đến) 大 dà (thanh 4) → 不大 bú dà (không lớn) Lý do giống biến điệu 3+3: tránh hai thanh 4/khó chịu liên tiếp. Quy tắc này áp dụng cho MỌI âm tiết theo sau 不 — kể cả thanh nhẹ? Không: trước thanh nhẹ vẫn đọc bù (不客气 bú kè qi — ở đây kè là thanh 4 nên thành bú). Câu danh tính A 是 B: 他是我哥哥。 = Tā shì wǒ gēge. = Anh ấy là anh trai tôi. Phủ định: 他不是我哥哥。 = không phải anh trai tôi.\n是 (shì) chỉ nối hai DANH TỪ — không dùng 是 với tính từ (说 “他是高” là sai, phải “他很高”).",
+   "examples": [
+    {
+     "hanzi": "不是",
+     "pinyin": "bú shì",
+     "vietnamese": "không phải là",
+     "note": "bù + thanh 4 → bú"
+    },
+    {
+     "hanzi": "不好",
+     "pinyin": "bù hǎo",
+     "vietnamese": "không khỏe",
+     "note": "trước thanh 3 giữ bù"
+    },
+    {
+     "hanzi": "他是我哥哥。",
+     "pinyin": "Tā shì wǒ gēge.",
+     "vietnamese": "Anh ấy là anh trai tôi.",
+     "note": "A 是 B — nối danh từ"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Sáu từ mới — hoàn tất bộ số 1–10",
+   "items": [
+    {
+     "hanzi": "是",
+     "pinyin": "shì",
+     "vietnamese": "là (nối danh từ)",
+     "note": "thanh 4 · sh lưỡi cong · Hán-Việt: thị · bộ 日 \"Mặt trời / Ngày tháng\" · 9 nét · tần suất #4 · bộ 日 \"Mặt trời / Ngày tháng\" · bộ 日 \"Mặt trời / Ngày tháng\"",
+     "example": {
+      "hanzi": "他是我哥哥。",
+      "pinyin": "Tā shì wǒ gēge.",
+      "vietnamese": "Anh ấy là anh trai tôi."
+     }
+    },
+    {
+     "hanzi": "四",
+     "pinyin": "sì",
+     "vietnamese": "bốn (số 4)",
+     "note": "thanh 4 · s lưỡi phẳng — cặp shì/sì · Hán-Việt: tứ · bộ 囗 \"Bao vây / Bức tường thành\" · 5 nét · tần suất #481 · bộ 囗 \"Bao vây / Bức tường thành\" · bộ 囗 \"Bao vây / Bức tường thành\"",
+     "example": {
+      "hanzi": "四个",
+      "pinyin": "sì ge",
+      "vietnamese": "bốn cái"
+     }
+    },
+    {
+     "hanzi": "十",
+     "pinyin": "shí",
+     "vietnamese": "mười (số 10)",
+     "note": "thanh 2 · sh + i · Hán-Việt: thập · 2 nét · tần suất #865",
+     "example": {
+      "hanzi": "十个",
+      "pinyin": "shí ge",
+      "vietnamese": "mười cái"
+     }
+    },
+    {
+     "hanzi": "中",
+     "pinyin": "zhōng",
+     "vietnamese": "giữa, trung (中国 = Trung Quốc)",
+     "note": "thanh 1 · zh lưỡi cong + ong · Hán-Việt: trung · tần suất #71 · 4 nét",
+     "example": {
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "vietnamese": "Trung Quốc"
+     }
+    },
+    {
+     "hanzi": "茶",
+     "pinyin": "chá",
+     "vietnamese": "trà",
+     "note": "thanh 2 · ch lưỡi cong bật hơi · Hán-Việt: trà · bộ 艹 \"Cỏ cây / Thảo mộc\" · 9 nét · tần suất #1910 · bộ 艹 \"Cỏ cây / Thảo mộc\" · bộ 艹 \"Cỏ cây / Thảo mộc\"",
+     "example": {
+      "hanzi": "喝茶",
+      "pinyin": "hē chá",
+      "vietnamese": "uống trà"
+     }
+    },
+    {
+     "hanzi": "日",
+     "pinyin": "rì",
+     "vietnamese": "ngày, mặt trời",
+     "note": "thanh 4 · r lưỡi cong · Hán-Việt: nhật · bộ 日 \"Mặt trời / Ngày tháng\" · 4 nét · tần suất #395 · bộ 日 \"Mặt trời / Ngày tháng\" · bộ 日 \"Mặt trời / Ngày tháng\"",
+     "example": {
+      "hanzi": "日子",
+      "pinyin": "rìzi",
+      "vietnamese": "ngày tháng, cuộc sống"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Câu đầu tiên có “là”",
+   "sentences": [
+    {
+     "hanzi": "你好。",
+     "pinyin": "Nǐ hǎo. → ní hǎo",
+     "vietnamese": "Xin chào."
+    },
+    {
+     "hanzi": "他是我哥哥。",
+     "pinyin": "Tā shì wǒ gēge.",
+     "vietnamese": "Anh ấy là anh trai tôi."
+    },
+    {
+     "hanzi": "他不是我哥哥。",
+     "pinyin": "Tā bú shì wǒ gēge.",
+     "vietnamese": "Anh ấy không phải anh trai tôi. (bú — biến điệu)"
+    },
+    {
+     "hanzi": "我是中国人。",
+     "pinyin": "Wǒ shì Zhōngguó rén. → wó shì…",
+     "vietnamese": "Tôi là người Trung Quốc. (中国/人 học ngay — từ thưởng)"
+    },
+    {
+     "hanzi": "我喝茶。",
+     "pinyin": "Wǒ hē chá. → wó hē chá",
+     "vietnamese": "Tôi uống trà."
+    },
+    {
+     "hanzi": "他不喝茶。",
+     "pinyin": "Tā bù hē chá.",
+     "vietnamese": "Anh ấy không uống trà. (hē là thanh 1 → 不 giữ bù)"
+    },
+    {
+     "hanzi": "茶很好。",
+     "pinyin": "Chá hěn hǎo. → chá hén hǎo",
+     "vietnamese": "Trà rất ngon."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — lưỡi cong/phẳng & biến điệu 不",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Cặp nào CÙNG là lưỡi cong?",
+     "options": [
+      "z / c",
+      "zh / ch",
+      "s / sh",
+      "j / q"
+     ],
+     "answer": 1,
+     "explain": "zh ch sh r là lưỡi cong; z c s là lưỡi phẳng; j q x là mặt lưỡi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "“不是” đọc là?",
+     "options": [
+      "bù shì",
+      "bú shì",
+      "bù sí",
+      "bú sí"
+     ],
+     "answer": 1,
+     "explain": "不 + thanh 4 (shì) → biến thành bú."
+    },
+    {
+     "kind": "choice",
+     "prompt": "“他是我哥哥。” nghĩa là?",
+     "options": [
+      "Anh ấy khỏe.",
+      "Anh ấy là anh trai tôi.",
+      "Anh ấy không đến.",
+      "Anh trai tôi là anh ấy."
+     ],
+     "answer": 1,
+     "explain": "A 是 B: 他 (anh ấy) + 是 (là) + 我哥哥 (anh trai tôi)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Âm nào phát âm bằng lưỡi PHẲNG?",
+     "options": [
+      "sh",
+      "zh",
+      "s",
+      "r"
+     ],
+     "answer": 2,
+     "explain": "s là lưỡi phẳng; sh/zh/r đều cuộn lưỡi lên ngạc cứng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền chữ Hán: “là” = shì (dùng trong A 是 B).",
+     "answer": "是",
+     "explain": "是 = shì — chỉ nối danh từ, không dùng với tính từ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin đọc đúng: “他不是我哥哥。” → 他 ___ shì wǒ gēge.",
+     "answer": "bú",
+     "explain": "不 trước 是 (thanh 4) đọc thành bú."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp thành câu: 是 / 他 / 我 / 哥哥",
+     "answer": "他是我哥哥。",
+     "explain": "Chủ ngữ + 是 + danh từ: “Anh ấy là anh trai tôi.”"
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự đọc cặp shì/sì và zhōng/zōng 5 lần, ghi lại âm nào bạn hay nhầm. Sau đó viết 1 câu phủ định dùng 不是.",
+     "answer": "Ví dụ: 他不是我朋友。 (Anh ấy không phải bạn tôi — 朋友 học sau.)",
+     "explain": "sh/zh: lưỡi cuộn; s/z: lưỡi phẳng. 不是 = bú shì luôn đọc liền."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Không chia động từ: thời gian dùng 了/过/着 hoặc từ chỉ thời gian. 2. Phụ âm zh/ch/sh: lưỡi cuộn về ngạc cứng — đừng đọc thành d/gi. 3. j/q/x + ü: sau j/q/x đọc \"ü\" không tròn môi — \"jū\" không phải \"ju\". Đây là các lỗi đặc trưng của người Việt. Mỗi ngày 3 lỗi — ôn lại trong đầu, khi nói chú ý không lặp lại. 1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 日 — Mặt trời / Ngày tháng 是 (Là) · 日 (Ngày) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay."
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "谢谢你。",
+     "pinyin": "Xièxie nǐ.",
+     "vietnamese": "Cảm ơn bạn."
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "你去不去？",
+     "pinyin": "Nǐ qù bú qù?",
+     "vietnamese": "Bạn có đi không?"
+    },
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "我很好。",
+     "pinyin": "Wǒ hěn hǎo.",
+     "vietnamese": "Mình khỏe."
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "他很高。",
+     "pinyin": "Tā hěn gāo.",
+     "vietnamese": "Anh ấy cao."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “是” theo âm Hán-Việt “thị” rồi gắn nghĩa “là” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 是 (shì) = là [Hán-Việt: thị]\n• 茶 (chá) = trà [Hán-Việt: trà]\n• 四 (sì) = bốn (số 4) [Hán-Việt: tứ]"
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 日 — Mặt trời / Ngày tháng 是 (Là) · 日 (Ngày) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). 2. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 3. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 日 — Mặt trời / Ngày tháng 是 (Là) · 日 (Ngày) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). 2. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 3. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 日 — Mặt trời / Ngày tháng 是 (Là) · 日 (Ngày) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). 2. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 3. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 日 — Mặt trời / Ngày tháng 是 (Là) · 日 (Ngày) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). 2. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 3. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 日 — Mặt trời / Ngày tháng 是 (Là) · 日 (Ngày) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). 2. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 3. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 日 — Mặt trời / Ngày tháng 是 (Là) · 日 (Ngày) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). 2. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 3. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 日 — Mặt trời / Ngày tháng 是 (Là) · 日 (Ngày) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). 2. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 3. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 日 — Mặt trời / Ngày tháng 是 (Là) · 日 (Ngày) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). 2. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 3. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  }
+ ],
+ "objectives": [
+  "Phát âm đúng 7 thanh mẫu cuối: zh ch sh r · z c s — hoàn tất 21 thanh mẫu.",
+  "Phân biệt lưỡi cong và lưỡi phẳng.",
+  "Áp dụng biến điệu của 不: bù → bú trước thanh 4.",
+  "Dùng câu danh tính A 是 B: 他是我哥哥."
+ ],
+ "summary": "Hôm nay HOÀN TẤT bảng 21 thanh mẫu: zh ch sh r (lưỡi cong) + z c s (lưỡi phẳng) — phân biệt bằng cách đặt tay lên má cảm nhận lưỡi cuộn. Biến điệu 不: trước thanh 4 đọc bú (不是 = bú shì), trước thanh khác giữ bù. Câu danh tính A 是 B ra đời (他是我哥哥). Về số: đã có 七 qī (7), 八 bā (8), 九 jiǔ (9), 四 sì (4), 十 shí (10) — các số còn lại sẽ đến trong các tuần tới. 6 từ mới: 是 shì (là), 四 sì (4), 十 shí (10), 中 zhōng (giữa/Trung), 茶 chá (trà), 日 rì (ngày). Ngày mai ôn tập tuần 1 — bạn đã có toàn bộ nền pinyin!",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

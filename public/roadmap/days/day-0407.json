@@ -1,0 +1,1397 @@
+{
+ "meta": {
+  "day_id": 407,
+  "day_code": "0407",
+  "theme": "Đàm phán & thương lượng đơn giản — Ngữ pháp trọng tâm 2 & nghe–nói",
+  "target_goals": "Thuộc 8 từ mới; nắm: 只要…就",
+  "week_topic": "Đàm phán & thương lượng đơn giản",
+  "week_global": 55,
+  "level": "HSK 3.0 · Band 6",
+  "day_type": "new",
+  "phase": 4,
+  "month": 14,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "和平",
+   "pinyin": "Hé píng",
+   "hanViet": "hòa bình",
+   "vietBoi": "hưa phính",
+   "vietnamese": "hòa bình",
+   "strokes": 13,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "和平",
+    "pinyin": "Hé píng",
+    "vietnamese": "hòa bình"
+   }
+  },
+  {
+   "hanzi": "和谐",
+   "pinyin": "hé xié",
+   "hanViet": "hòa hài",
+   "vietBoi": "hưa xia",
+   "vietnamese": "hài hòa",
+   "strokes": 19,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "形",
+   "band": 6,
+   "example": {
+    "hanzi": "中国社会和谐发展取得显著成效。",
+    "pinyin": "Zhōngguó shèhuì héxié fāzhǎn qǔdé xiǎnzhù chéngxiào.",
+    "vietnamese": "Phát triển hài hòa xã hội Trung Quốc đạt được hiệu quả đáng kể."
+   }
+  },
+  {
+   "hanzi": "核心",
+   "pinyin": "hé xīn",
+   "hanViet": "hạch tâm",
+   "vietBoi": "hưa xin",
+   "vietnamese": "lõi",
+   "strokes": 14,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "针对刚才那位同学提出的模型，你认为其核心局限性体现在哪些方面？",
+    "pinyin": "Zhēnduì gāngcái nà wèi tóngxué tíchū de móxíng, nǐ rènwéi qí héxīn júxiànxìng tǐxiàn zài nǎxiē fāngmiàn?",
+    "vietnamese": "Đối với mô hình mà bạn học vừa nêu, bạn cho rằng hạn chế cốt lõi của nó thể hiện ở những phương diện nào?"
+   }
+  },
+  {
+   "hanzi": "黑暗",
+   "pinyin": "hēi àn",
+   "hanViet": "hắc ám",
+   "vietBoi": "hei an",
+   "vietnamese": "tối",
+   "strokes": 25,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "形",
+   "band": 6,
+   "example": {
+    "hanzi": "黑暗",
+    "pinyin": "hēi àn",
+    "vietnamese": "tối"
+   }
+  },
+  {
+   "hanzi": "痕迹",
+   "pinyin": "hén jì",
+   "hanViet": "ngân tích",
+   "vietBoi": "hẩn chi",
+   "vietnamese": "dấu vết",
+   "strokes": 20,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "这一路上走走停停，顺着少年漂流的痕迹",
+    "pinyin": "Zhè yí lù shang zǒuzou tíngtíng, shùnzhe shàonián piāoliú de hénjì",
+    "vietnamese": "Trên suốt chặng đường bước đi rồi dừng lại, lần theo dấu vết bôn ba thuở thiếu niên"
+   }
+  },
+  {
+   "hanzi": "狠",
+   "pinyin": "hěn",
+   "hanViet": "ngoan",
+   "vietBoi": "hẩn",
+   "vietnamese": "tàn nhẫn",
+   "strokes": 9,
+   "tone": 3,
+   "pos": "形、动、副",
+   "band": 6,
+   "example": {
+    "hanzi": "狠",
+    "pinyin": "hěn",
+    "vietnamese": "tàn nhẫn"
+   }
+  },
+  {
+   "hanzi": "恨",
+   "pinyin": "hèn",
+   "hanViet": "hận",
+   "vietBoi": "hẩn",
+   "vietnamese": "ghét",
+   "strokes": 9,
+   "tone": 4,
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "恨",
+    "pinyin": "hèn",
+    "vietnamese": "ghét"
+   }
+  },
+  {
+   "hanzi": "横",
+   "pinyin": "héng",
+   "hanViet": "hoành",
+   "vietBoi": "henc",
+   "vietnamese": "ngang",
+   "strokes": 15,
+   "tone": 2,
+   "pos": "形、动、名",
+   "band": 6,
+   "example": {
+    "hanzi": "一点一横长",
+    "pinyin": "Yì diǎn yī héng cháng",
+    "vietnamese": "Một chấm một ngang dài"
+   }
+  },
+  {
+   "hanzi": "衡量",
+   "pinyin": "héng liáng",
+   "hanViet": "hành lượng",
+   "vietBoi": "henc lianc",
+   "vietnamese": "cân nhắc",
+   "strokes": 28,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "衡量",
+    "pinyin": "héng liáng",
+    "vietnamese": "cân nhắc"
+   }
+  },
+  {
+   "hanzi": "宏大",
+   "pinyin": "hóng dà",
+   "hanViet": "hoành đại",
+   "vietBoi": "honc ta",
+   "vietnamese": "vĩ đại",
+   "strokes": 10,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形",
+   "band": 6,
+   "example": {
+    "hanzi": "宏大",
+    "pinyin": "hóng dà",
+    "vietnamese": "vĩ đại"
+   }
+  },
+  {
+   "hanzi": "洪水",
+   "pinyin": "hóng shuǐ",
+   "hanViet": "hồng thủy",
+   "vietBoi": "honc suẩy",
+   "vietnamese": "trận lụt",
+   "strokes": 13,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "洪水",
+    "pinyin": "hóng shuǐ",
+    "vietnamese": "trận lụt"
+   }
+  },
+  {
+   "hanzi": "后代",
+   "pinyin": "hòu dài",
+   "hanViet": "hậu đại (5 n)",
+   "vietBoi": "hâu thai",
+   "vietnamese": "hậu duệ",
+   "strokes": 11,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "后代",
+    "pinyin": "hòu dài",
+    "vietnamese": "hậu duệ"
+   }
+  },
+  {
+   "hanzi": "后期",
+   "pinyin": "hòu qī",
+   "hanViet": "hậu kỳ",
+   "vietBoi": "hâu chi",
+   "vietnamese": "giai đoạn sau",
+   "strokes": 18,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "我以后期待明天。",
+    "pinyin": "Wǒ yǐhòu qīdài míngtiān",
+    "vietnamese": "Tôi về sau mong đợi ngày mai."
+   }
+  },
+  {
+   "hanzi": "后人",
+   "pinyin": "hòu rén",
+   "hanViet": "hậu nhân",
+   "vietBoi": "hâu ren",
+   "vietnamese": "thế hệ sau",
+   "strokes": 8,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "后人",
+    "pinyin": "hòu rén",
+    "vietnamese": "thế hệ sau"
+   }
+  },
+  {
+   "hanzi": "后退",
+   "pinyin": "hòu tuì",
+   "hanViet": "hậu thối",
+   "vietBoi": "hâu thui",
+   "vietnamese": "lùi lại",
+   "strokes": 15,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "后退",
+    "pinyin": "hòu tuì",
+    "vietnamese": "lùi lại"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0407_1",
+   "title": "固定格式 — 看你X的/瞧他X的",
+   "rule": "Người sở hữu + 的 + Danh từ. 的 nối người sở hữu với vật được sở hữu.",
+   "example": {
+    "hanzi": "这是我的手机。",
+    "pinyin": "Zhè shì wǒ de shǒujī.",
+    "vietnamese": "Đây là điện thoại của tôi."
+   }
+  }
+ ],
+ "focus": "Ngữ pháp phức & từ đồng nghĩa",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "只要…就"
+ ],
+ "exercises": [
+  {
+   "id": "e_0407_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “后退”: Phát triển hài hòa xã hội Trung Quốc đạt được hiệu quả đáng kể. Đối với mô hình mà bạn học",
+     "hanzi": "中国社会和谐发展取得显著成效。针对刚才那位同学提出的模型，你认为其核心局限性体现在哪些方面？我以后期待明天。精卫痛恨大海夺去了自己年轻的生命。",
+     "speech": "中国社会和谐发展取得显著成效。针对刚才那位同学提出的模型，你认为其核心局限性体现在哪些方面？我以后期待明天。精卫痛恨大海夺去了自己年轻的生命。",
+     "options": [
+      "lùi lại",
+      "cao cấp",
+      "chất rắn",
+      "milimét"
+     ],
+     "answer": "lùi lại",
+     "hint": "“后退” = lùi lại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “核心”: Phát triển hài hòa xã hội Trung Quốc đạt được hiệu quả đáng kể. Đối với mô hình mà bạn học",
+     "hanzi": "中国社会和谐发展取得显著成效。针对刚才那位同学提出的模型，你认为其核心局限性体现在哪些方面？我以后期待明天。精卫痛恨大海夺去了自己年轻的生命。",
+     "speech": "中国社会和谐发展取得显著成效。针对刚才那位同学提出的模型，你认为其核心局限性体现在哪些方面？我以后期待明天。精卫痛恨大海夺去了自己年轻的生命。",
+     "options": [
+      "lõi",
+      "cao cấp",
+      "chất rắn",
+      "milimét"
+     ],
+     "answer": "lõi",
+     "hint": "“核心” = lõi"
+    }
+   ]
+  },
+  {
+   "id": "e_0407_2",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "后期",
+     "pinyin": "hòu qī",
+     "speech": "后期",
+     "options": [
+      "giai đoạn sau",
+      "hài hòa",
+      "quốc ca",
+      "cấu trúc"
+     ],
+     "answer": "giai đoạn sau",
+     "hint": "后期 — hòu qī — giai đoạn sau"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "黑暗",
+     "pinyin": "hēi àn",
+     "speech": "黑暗",
+     "options": [
+      "tối",
+      "hài hòa",
+      "quốc ca",
+      "cấu trúc"
+     ],
+     "answer": "tối",
+     "hint": "黑暗 — hēi àn — tối"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "宏大",
+     "pinyin": "hóng dà",
+     "speech": "宏大",
+     "options": [
+      "vĩ đại",
+      "hài hòa",
+      "quốc ca",
+      "cấu trúc"
+     ],
+     "answer": "vĩ đại",
+     "hint": "宏大 — hóng dà — vĩ đại"
+    }
+   ]
+  },
+  {
+   "id": "e_0407_3",
+   "type": "synonym_choice",
+   "feature_id": 25,
+   "prompt": "Chọn từ đồng nghĩa.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “横”",
+     "hanzi": "横",
+     "pinyin": "héng",
+     "speech": "横",
+     "options": [
+      "ngang",
+      "cao cấp",
+      "mở",
+      "ý nghĩa (hàm chứa trong một cụm từ)"
+     ],
+     "answer": "ngang",
+     "hint": "横 — héng — ngang"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “洪水”",
+     "hanzi": "洪水",
+     "pinyin": "hóng shuǐ",
+     "speech": "洪水",
+     "options": [
+      "trận lụt",
+      "cao cấp",
+      "mở",
+      "ý nghĩa (hàm chứa trong một cụm từ)"
+     ],
+     "answer": "trận lụt",
+     "hint": "洪水 — hóng shuǐ — trận lụt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “核心”",
+     "hanzi": "核心",
+     "pinyin": "hé xīn",
+     "speech": "核心",
+     "options": [
+      "lõi",
+      "cao cấp",
+      "mở",
+      "ý nghĩa (hàm chứa trong một cụm từ)"
+     ],
+     "answer": "lõi",
+     "hint": "核心 — hé xīn — lõi"
+    }
+   ]
+  },
+  {
+   "id": "e_0407_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Trên suốt chặng đường bước đi rồi dừng lại, lần theo dấu vết bôn ba thuở thiếu niên”",
+     "hanzi": "这一路上走走停停，顺着少年漂流的____",
+     "pinyin": "Zhè yí lù shang zǒuzou tíngtíng, shùnzhe shàonián piāoliú de hénjì",
+     "speech": "这一路上走走停停，顺着少年漂流的痕迹",
+     "options": [
+      "痕迹",
+      "古迹",
+      "海域",
+      "宫"
+     ],
+     "answer": "痕迹",
+     "hint": "Đáp án: 痕迹 = dấu vết"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Hận tình không dài lâu, mãi giam cầm trong biển khổ”",
+     "hanzi": "____情不寿，总于苦海囚",
+     "pinyin": "Hèn qíng bú shòu, zǒng yú kǔhǎi qiú",
+     "speech": "恨情不寿，总于苦海囚",
+     "options": [
+      "恨",
+      "古迹",
+      "海域",
+      "宫"
+     ],
+     "answer": "恨",
+     "hint": "Đáp án: 恨 = ghét"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đối với mô hình mà bạn học vừa nêu, bạn cho rằng hạn chế cốt lõi của nó thể hiện ở những phương diện nào?”",
+     "hanzi": "针对刚才那位同学提出的模型，你认为其____局限性体现在哪些方面？",
+     "pinyin": "Zhēnduì gāngcái nà wèi tóngxué tíchū de móxíng, nǐ rènwéi qí héxīn júxiànxìng tǐxiàn zài nǎxiē fāngmiàn?",
+     "speech": "针对刚才那位同学提出的模型，你认为其核心局限性体现在哪些方面？",
+     "options": [
+      "核心",
+      "古迹",
+      "海域",
+      "宫"
+     ],
+     "answer": "核心",
+     "hint": "Đáp án: 核心 = lõi"
+    }
+   ]
+  },
+  {
+   "id": "e_0407_5",
+   "type": "sentence_order",
+   "feature_id": 25,
+   "prompt": "Sắp xếp các câu thành đoạn mạch lạc.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “后人”",
+     "hanzi": "后人",
+     "pinyin": "hòu rén",
+     "speech": "后人",
+     "options": [
+      "thế hệ sau",
+      "được công nhận (là)",
+      "lợi ích công cộng",
+      "dễ học"
+     ],
+     "answer": "thế hệ sau",
+     "hint": "后人 — hòu rén — thế hệ sau"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “宏大”",
+     "hanzi": "宏大",
+     "pinyin": "hóng dà",
+     "speech": "宏大",
+     "options": [
+      "vĩ đại",
+      "được công nhận (là)",
+      "lợi ích công cộng",
+      "dễ học"
+     ],
+     "answer": "vĩ đại",
+     "hint": "宏大 — hóng dà — vĩ đại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “黑暗”",
+     "hanzi": "黑暗",
+     "pinyin": "hēi àn",
+     "speech": "黑暗",
+     "options": [
+      "tối",
+      "được công nhận (là)",
+      "lợi ích công cộng",
+      "dễ học"
+     ],
+     "answer": "tối",
+     "hint": "黑暗 — hēi àn — tối"
+    }
+   ]
+  },
+  {
+   "id": "e_0407_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “狠”",
+     "hanzi": "狠",
+     "pinyin": "hěn",
+     "speech": "狠",
+     "options": [
+      "tàn nhẫn",
+      "Công Nguyên",
+      "cấp cao",
+      "gặp khó khăn (thuyết phục ai đó, từ bỏ điều gì đó, v.v.)"
+     ],
+     "answer": "tàn nhẫn",
+     "hint": "狠 — hěn — tàn nhẫn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “洪水”",
+     "hanzi": "洪水",
+     "pinyin": "hóng shuǐ",
+     "speech": "洪水",
+     "options": [
+      "trận lụt",
+      "Công Nguyên",
+      "cấp cao",
+      "gặp khó khăn (thuyết phục ai đó, từ bỏ điều gì đó, v.v.)"
+     ],
+     "answer": "trận lụt",
+     "hint": "洪水 — hóng shuǐ — trận lụt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “衡量”",
+     "hanzi": "衡量",
+     "pinyin": "héng liáng",
+     "speech": "衡量",
+     "options": [
+      "cân nhắc",
+      "Công Nguyên",
+      "cấp cao",
+      "gặp khó khăn (thuyết phục ai đó, từ bỏ điều gì đó, v.v.)"
+     ],
+     "answer": "cân nhắc",
+     "hint": "衡量 — héng liáng — cân nhắc"
+    }
+   ]
+  },
+  {
+   "id": "e_0407_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "后退",
+     "pinyin": "hòu tuì",
+     "speech": "后退",
+     "options": [
+      "lùi lại",
+      "chất rắn",
+      "gây hại cho",
+      "cắt"
+     ],
+     "answer": "lùi lại",
+     "hint": "后退 — hòu tuì — lùi lại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "衡量",
+     "pinyin": "héng liáng",
+     "speech": "衡量",
+     "options": [
+      "cân nhắc",
+      "chất rắn",
+      "gây hại cho",
+      "cắt"
+     ],
+     "answer": "cân nhắc",
+     "hint": "衡量 — héng liáng — cân nhắc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "宏大",
+     "pinyin": "hóng dà",
+     "speech": "宏大",
+     "options": [
+      "vĩ đại",
+      "chất rắn",
+      "gây hại cho",
+      "cắt"
+     ],
+     "answer": "vĩ đại",
+     "hint": "宏大 — hóng dà — vĩ đại"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "dictation",
+  "synonym_choice",
+  "cloze",
+  "sentence_order",
+  "meaning_choice",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Đàm phán & thương lượng đơn giản. Vai trò ngày: Ngữ pháp trọng tâm 2 & nghe–nói. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 高层(gāo céng)、高超(gāo chāo)、高等(gāo děng)、高端(gāo duān)、高尚(gāo shàng)、高手(gāo shǒu)、高新技术(gāo xīn jì shù)、高原(gāo yuán)、稿件(gǎo jiàn)、稿子(gǎo zi)、割(gē)、歌唱(gē chàng)、革命(gé mìng)、隔壁(gé bì)、个体(gè tǐ)、跟前(gēn qián)、跟随(gēn suí)、跟踪(gēn zōng)、工地(gōng dì)、工夫(gōng fū)、工序(gōng xù)、公(gōng)、公安(gōng ān)、公开(gōng kāi)、公民(gōng mín)、公认(gōng rèn)、公益(gōng yì)、公元(gōng yuán)、公正(gōng zhèng)、公众(gōng zhòng)、公主(gōng zhǔ)、功效(gōng xiào)、攻击(gōng jī)、供给(gōng jǐ)、供应(gōng yìng)、宫(Gōng)、巩固(gǒng gù)、共计(gòng jì)、沟(gōu)、构造(gòu zào)、孤独(gū dú)、姑姑(gū gu)、古典(gǔ diǎn)、古迹(gǔ jì)、古人(gǔ rén)、股票(gǔ piào)、股市(gǔ shì)、骨头(gǔ tou)、鼓舞(gǔ wǔ)、固体(gù tǐ)、故障(gù zhàng)、顾(Gù)、顾问(gù wèn)、拐(guǎi)、关爱(guān ài)、关怀(guān huái)、关联(guān lián)、观光(guān guāng)、官(Guān)、官方(guān fāng)、官员(guān yuán)、管道(guǎn dào)、罐(guàn)、广阔(guǎng kuò)、归(Guī)、归还(guī huán)、规范(guī fàn)、规划(guī huà)、规矩(guī ju)、轨道(guǐ dào)、贵重(guì zhòng)、跪(guì)、棍(gùn)、国宝(guó bǎo)、国产(guó chǎn)、国歌(guó gē)、国旗(guó qí)、国情(guó qíng)、国王(guó wáng)、过渡(guò dù)、过后(guò hòu)、过时(guò shí)、海岸(hǎi àn)、海拔(hǎi bá)、海面(hǎi miàn)、海内外(hǎi nèi wài)、海域(hǎi yù)、害(hài)、含义(hán yì)、寒冬(hán dōng)、罕见(hǎn jiàn)、旱灾(hàn zāi)、航空(háng kōng)、毫不(háo bù)、毫米(háo mǐ)、毫升(háo shēng)、毫无(háo wú)、好不(hǎo bù)、好感(hǎo gǎn)、好容易(hǎo róng yì)、号召(hào zhào)、好客(hào kè)、好学(hǎo xué)、合并(hé bìng)、合成(hé chéng)、和平(Hé píng)、和谐(hé xié)、核心(hé xīn)、黑暗(hēi àn)、痕迹(hén jì)、狠(hěn)、恨(hèn)、横(héng)、衡量(héng liáng)、宏大(hóng dà)、洪水(hóng shuǐ)、后代(hòu dài)、后期(hòu qī)、后人(hòu rén)、后退(hòu tuì). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "和平",
+   "pinyin": "Hé píng"
+  },
+  {
+   "hanzi": "和谐",
+   "pinyin": "hé xié"
+  },
+  {
+   "hanzi": "核心",
+   "pinyin": "hé xīn"
+  },
+  {
+   "hanzi": "黑暗",
+   "pinyin": "hēi àn"
+  },
+  {
+   "hanzi": "痕迹",
+   "pinyin": "hén jì"
+  },
+  {
+   "hanzi": "狠",
+   "pinyin": "hěn"
+  },
+  {
+   "hanzi": "恨",
+   "pinyin": "hèn"
+  },
+  {
+   "hanzi": "横",
+   "pinyin": "héng"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Đàm phán & thương lượng đơn giản. Vai trò ngày: Ngữ pháp trọng tâm 2 & nghe–nói. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Đàm phán & thương lượng đơn giản. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 8 từ mới; nắm: 只要…就 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 固定格式 — 看你X的/瞧他X的",
+   "body": "\"固定格式 — 看你X的/瞧他X的\" thuộc nhóm cấu trúc cố định (固定格式). Cấu trúc cố định là mẫu câu \"đóng khung\" — phải học nguyên cụm, không suy luận được từ quy tắc: 放着X不Y (thà…còn hơn), 不是…就是… (không phải…chính là…), 又A又B (vừa…vừa…), 一会儿…一会儿… (lúc…lúc…). Mẫu câu: Học nguyên mẫu — không suy luận được, phải nhớ cụm. Giải thích: Người sở hữu + 的 + Danh từ. 的 nối người sở hữu với vật được sở hữu. Ví dụ: 这是我的手机。 (Zhè shì wǒ de shǒujī.) — Đây là điện thoại của tôi. Theo giáo trình HSK 3.0 (固定格式): 看你X的/瞧他X的 Câu mẫu chuẩn: 我跟你开玩笑呢！看你吓的！ / 不就是得了奖学金吗？瞧他得意的！ Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "这是我的手机。",
+     "pinyin": "Zhè shì wǒ de shǒujī.",
+     "vietnamese": "Đây là điện thoại của tôi.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "和平",
+     "pinyin": "Hé píng",
+     "vietnamese": "hòa bình",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hòa bình · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 13 nét · thanh 2,2 · tần suất #1750"
+    },
+    {
+     "hanzi": "和谐",
+     "pinyin": "hé xié",
+     "vietnamese": "hài hòa",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: hòa hài · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 19 nét · thanh 2,2 · tần suất #3883",
+     "example": {
+      "hanzi": "中国社会和谐发展取得显著成效。",
+      "pinyin": "Zhōngguó shèhuì héxié fāzhǎn qǔdé xiǎnzhù chéngxiào.",
+      "vietnamese": "Phát triển hài hòa xã hội Trung Quốc đạt được hiệu quả đáng kể."
+     }
+    },
+    {
+     "hanzi": "核心",
+     "pinyin": "hé xīn",
+     "vietnamese": "lõi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hạch tâm · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 14 nét · thanh 2,1 · tần suất #3481",
+     "example": {
+      "hanzi": "针对刚才那位同学提出的模型，你认为其核心局限性体现在哪些方面？",
+      "pinyin": "Zhēnduì gāngcái nà wèi tóngxué tíchū de móxíng, nǐ rènwéi qí héxīn júxiànxìng tǐxiàn zài nǎxiē fāngmiàn?",
+      "vietnamese": "Đối với mô hình mà bạn học vừa nêu, bạn cho rằng hạn chế cốt lõi của nó thể hiện ở những phương diện nào?"
+     }
+    },
+    {
+     "hanzi": "黑暗",
+     "pinyin": "hēi àn",
+     "vietnamese": "tối",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: hắc ám · bộ 黑 · bộ 日 \"Mặt trời / Ngày tháng\" — Chỉ thời gian ban ngày, ánh sáng mặt trời, lịch trình. · 25 nét · thanh 1,4 · tần suất #3217"
+    },
+    {
+     "hanzi": "痕迹",
+     "pinyin": "hén jì",
+     "vietnamese": "dấu vết",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: ngân tích · bộ 疒 · bộ 疒 \"Bệnh tật / Đau ốm\" — Hễ thấy mái che có hai chấm bên trái này đều liên quan đến bệnh tật, chữa trị. · 20 nét · thanh 2,4 · tần suất #4154",
+     "example": {
+      "hanzi": "这一路上走走停停，顺着少年漂流的痕迹",
+      "pinyin": "Zhè yí lù shang zǒuzou tíngtíng, shùnzhe shàonián piāoliú de hénjì",
+      "vietnamese": "Trên suốt chặng đường bước đi rồi dừng lại, lần theo dấu vết bôn ba thuở thiếu niên"
+     }
+    },
+    {
+     "hanzi": "狠",
+     "pinyin": "hěn",
+     "vietnamese": "tàn nhẫn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: ngoan · bộ 犭 · 9 nét · thanh 3 · tần suất #3832"
+    },
+    {
+     "hanzi": "恨",
+     "pinyin": "hèn",
+     "vietnamese": "ghét",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: hận · bộ 忄 · bộ 忄 \"Tâm trạng / Cảm xúc (bên trái)\" — Chỉ cảm xúc, tâm lý, tính tình, thói quen. · 9 nét · thanh 4 · tần suất #1715"
+    },
+    {
+     "hanzi": "横",
+     "pinyin": "héng",
+     "vietnamese": "ngang",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: hoành · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 15 nét · thanh 2 · tần suất #5014",
+     "example": {
+      "hanzi": "一点一横长",
+      "pinyin": "Yì diǎn yī héng cháng",
+      "vietnamese": "Một chấm một ngang dài"
+     }
+    },
+    {
+     "hanzi": "衡量",
+     "pinyin": "héng liáng",
+     "vietnamese": "cân nhắc",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: hành lượng · bộ 行 · 28 nét · thanh 2,2 · tần suất #7561"
+    },
+    {
+     "hanzi": "宏大",
+     "pinyin": "hóng dà",
+     "vietnamese": "vĩ đại",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: hoành đại · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 10 nét · thanh 2,4 · tần suất #19357"
+    },
+    {
+     "hanzi": "洪水",
+     "pinyin": "hóng shuǐ",
+     "vietnamese": "trận lụt",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hồng thủy · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 13 nét · thanh 2,3 · tần suất #7906"
+    },
+    {
+     "hanzi": "后代",
+     "pinyin": "hòu dài",
+     "vietnamese": "hậu duệ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hậu đại (5 n) · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 11 nét · thanh 4,4 · tần suất #8721"
+    },
+    {
+     "hanzi": "后期",
+     "pinyin": "hòu qī",
+     "vietnamese": "giai đoạn sau",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hậu kỳ · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 18 nét · thanh 4,1 · tần suất #9597",
+     "example": {
+      "hanzi": "我以后期待明天。",
+      "pinyin": "Wǒ yǐhòu qīdài míngtiān",
+      "vietnamese": "Tôi về sau mong đợi ngày mai."
+     }
+    },
+    {
+     "hanzi": "后人",
+     "pinyin": "hòu rén",
+     "vietnamese": "thế hệ sau",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hậu nhân · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 8 nét · thanh 4,2 · tần suất #14853"
+    },
+    {
+     "hanzi": "后退",
+     "pinyin": "hòu tuì",
+     "vietnamese": "lùi lại",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: hậu thối · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 15 nét · thanh 4,4 · tần suất #7469"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “衡量” theo âm Hán-Việt “hành” rồi gắn nghĩa “cân nhắc” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 衡量 (héng liáng) = cân nhắc [Hán-Việt: hành]\n• 黑暗 (hēi àn) = tối [Hán-Việt: hắc]\n• 痕迹 (hén jì) = dấu vết [Hán-Việt: ngân]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 后 (hậu)",
+   "seed": {
+    "hanzi": "后",
+    "pinyin": "hòu",
+    "meaning": "họ [Hou4]; hoàng hậu; nữ hoàng; (cổ đại) quân vương",
+    "hanviet": "hậu",
+    "defEn": "queen, empress, sovereign; (simp. for 後) behind, rear, after",
+    "radical": "口",
+    "strokes": 6,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "后退",
+     "pinyin": "hòutuì",
+     "vietnamese": "lùi lại"
+    },
+    {
+     "hanzi": "后代",
+     "pinyin": "hòudài",
+     "vietnamese": "hậu duệ"
+    },
+    {
+     "hanzi": "后期",
+     "pinyin": "hòuqī",
+     "vietnamese": "giai đoạn sau"
+    },
+    {
+     "hanzi": "后人",
+     "pinyin": "hòurén",
+     "vietnamese": "thế hệ sau"
+    },
+    {
+     "hanzi": "后边",
+     "pinyin": "hòu bian",
+     "vietnamese": "phía sau"
+    },
+    {
+     "hanzi": "后面",
+     "pinyin": "hòumiàn",
+     "vietnamese": "Phía sau"
+    },
+    {
+     "hanzi": "最后",
+     "pinyin": "zuìhòu",
+     "vietnamese": "cuối cùng"
+    },
+    {
+     "hanzi": "然后",
+     "pinyin": "ránhòu",
+     "vietnamese": "sau đó"
+    },
+    {
+     "hanzi": "以后",
+     "pinyin": "yǐhòu",
+     "vietnamese": "sau"
+    },
+    {
+     "hanzi": "后来",
+     "pinyin": "hòulái",
+     "vietnamese": "sau này"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 和平 (Hé píng) — hòa bình 和 = hòa \"Và\" + 平 = bình \"phẳng\" Âm Hán-Việt ghép: hòa bình — gợi nhớ rất gần nghĩa thật. 2. 和谐 (hé xié) — hài hòa 和 = hòa \"Và\" + 谐 = hài \"hài hòa\" Âm Hán-Việt ghép: hòa hài — gợi nhớ rất gần nghĩa thật. 3. 核心 (hé xīn) — lõi 核 = hạch \"hạt nhân\" + 心 = tâm \"tim\" Âm Hán-Việt ghép: hạch tâm — gợi nhớ rất gần nghĩa thật. 4. 黑暗 (hēi àn) — tối 黑 = hắc \"Màu đen\" + 暗 = ám \"tối\" Âm Hán-Việt ghép: hắc ám — gợi nhớ rất gần nghĩa thật. 5. 痕迹 (hén jì) — dấu vết 痕 = ngân \"dấu vết\" + 迹 = tích \"di tích lịch sử\" Âm Hán-Việt ghép: ngân tích — gợi nhớ rất gần nghĩa thật. 6. 衡量 (héng liáng) — cân nhắc 衡 = hành \"cân nhắc\" + 量 = lượng \"đo lường\" Âm Hán-Việt ghép: hành lượng — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 和 (Và) · 谐 (hài hòa) · 迹 (di tích lịch sử) · 后 (hoàng hậu) 2. Bộ 木 — Cây cối / Gỗ 核 (hạt nhân) · 横 Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi dịch từng chữ (翻译腔): \"我非常喜欢这个颜色\" dịch sát sẽ gượng — tiếng Trung thành ngữ/cụm từ phải học nguyên cụm. 2. Phân biệt 面子/里子, 关系/感情: từ trừu tượng xã hội không có từ Việt tương đương — học qua ngữ cảnh câu, đừng dịch từng chữ. 3. 成语 đọc sai biến thành từ khác: \"一见钟情\" (yī jiàn zhōng qíng) — người Việt đọc \"chung tình\" sai thành \"trung tình\". Học pinyin trước khi học chữ. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Bài báo: 中国社会和谐发展 (chỉ dùng chữ đã học, đọc to theo pinyin) — kèm câu luyện tập mở rộng",
+   "sentences": [
+    {
+     "hanzi": "中国社会和谐发展取得显著成效。",
+     "pinyin": "Zhōngguó shèhuì héxié fāzhǎn qǔdé xiǎnzhù chéngxiào.",
+     "vietnamese": "Phát triển hài hòa xã hội Trung Quốc đạt được hiệu quả đáng kể."
+    },
+    {
+     "hanzi": "民生保障水平不断提高。",
+     "pinyin": "Mínshēng bǎozhàng shuǐpíng búduàn tígāo.",
+     "vietnamese": "Mức độ bảo đảm sinh kế không ngừng được nâng cao."
+    },
+    {
+     "hanzi": "社会治安状况良好。",
+     "pinyin": "Shèhuì zhì'ān zhuàngkuàng liánghǎo.",
+     "vietnamese": "Tình trạng an ninh xã hội tốt đẹp."
+    },
+    {
+     "hanzi": "人民群众幸福感增强。",
+     "pinyin": "Rénmín qúnzhòng xìngfúgǎn zēngqiáng.",
+     "vietnamese": "Cảm giác hạnh phúc của quần chúng nhân dân được tăng cường."
+    },
+    {
+     "hanzi": "针对刚才那位同学提出的模型，你认为其核心局限性体现在哪些方面？",
+     "pinyin": "Zhēnduì gāngcái nà wèi tóngxué tíchū de móxíng, nǐ rènwéi qí héxīn júxiànxìng tǐxiàn zài nǎxiē fāngmiàn?",
+     "vietnamese": "Đối với mô hình mà bạn học vừa nêu, bạn cho rằng hạn chế cốt lõi của nó thể hiện ở những phương diện nào?",
+     "lvl": 6,
+     "src": "dialogue",
+     "chars": [
+      "针",
+      "对",
+      "刚",
+      "才",
+      "那",
+      "位",
+      "同",
+      "学",
+      "提",
+      "出",
+      "的",
+      "模",
+      "型",
+      "你",
+      "认",
+      "为",
+      "其",
+      "核",
+      "心",
+      "局",
+      "限",
+      "性",
+      "体",
+      "现",
+      "在",
+      "哪",
+      "些",
+      "方",
+      "面"
+     ]
+    },
+    {
+     "hanzi": "我以后期待明天。",
+     "pinyin": "Wǒ yǐhòu qīdài míngtiān",
+     "vietnamese": "Tôi về sau mong đợi ngày mai.",
+     "lvl": 4,
+     "src": "conv",
+     "chars": [
+      "我",
+      "以",
+      "后",
+      "期",
+      "待",
+      "明",
+      "天"
+     ]
+    },
+    {
+     "hanzi": "我们的眼睛需要时间来适应黑暗。",
+     "pinyin": "wǒ men de yǎn jīng xū yào shí jiān lái shì yìng hēi àn 。",
+     "vietnamese": "Mắt của chúng ta cần thời gian để điều chỉnh với bóng tối.",
+     "lvl": 5,
+     "src": "tatoeba",
+     "chars": [
+      "我",
+      "们",
+      "的",
+      "眼",
+      "睛",
+      "需",
+      "要",
+      "时",
+      "间",
+      "来",
+      "适",
+      "应",
+      "黑",
+      "暗"
+     ]
+    },
+    {
+     "hanzi": "这一路上走走停停，顺着少年漂流的痕迹",
+     "pinyin": "Zhè yí lù shang zǒuzou tíngtíng, shùnzhe shàonián piāoliú de hénjì",
+     "vietnamese": "Trên suốt chặng đường bước đi rồi dừng lại, lần theo dấu vết bôn ba thuở thiếu niên",
+     "lvl": 6,
+     "src": "song",
+     "chars": [
+      "这",
+      "一",
+      "路",
+      "上",
+      "走",
+      "走",
+      "停",
+      "停",
+      "顺",
+      "着",
+      "少",
+      "年",
+      "漂",
+      "流",
+      "的",
+      "痕",
+      "迹"
+     ]
+    },
+    {
+     "hanzi": "在现代社会中，终身学习已经成为每个人必备的核心素养。",
+     "pinyin": "Zài xiàndài shèhuì zhōng, zhōngshēn xuéxí yǐjīng chéngwéi měi ge rén bìbèi de héxīn sùyǎng.",
+     "vietnamese": "Trong xã hội hiện đại, học tập suốt đời đã trở thành tố chất cốt lõi tất yếu của mỗi người.",
+     "lvl": 6,
+     "src": "fallback",
+     "chars": [
+      "在",
+      "现",
+      "代",
+      "社",
+      "会",
+      "中",
+      "终",
+      "身",
+      "学",
+      "习",
+      "已",
+      "经",
+      "成",
+      "为",
+      "每",
+      "个",
+      "人",
+      "必",
+      "备",
+      "的",
+      "核",
+      "心",
+      "素",
+      "养"
+     ]
+    },
+    {
+     "hanzi": "我们正在回电话。",
+     "pinyin": "Wǒmen zhèngzài huí diànhuà",
+     "vietnamese": "Chúng tôi đang gọi lại.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "们",
+      "正",
+      "在",
+      "回",
+      "电",
+      "话"
+     ]
+    },
+    {
+     "hanzi": "跑步以后，我吃早饭，喝一杯温水。",
+     "pinyin": "Pǎobù yǐhòu, wǒ chī zǎofàn, hē yì bēi wēn shuǐ.",
+     "vietnamese": "Chạy xong, tôi ăn sáng, uống một cốc nước ấm.",
+     "lvl": 3,
+     "src": "story",
+     "chars": [
+      "跑",
+      "步",
+      "以",
+      "后",
+      "我",
+      "吃",
+      "早",
+      "饭",
+      "喝",
+      "一",
+      "杯",
+      "温",
+      "水"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hỏi Đường & Tìm Ga Tàu",
+   "lines": [
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "您好，请问最近的地铁站在哪里？",
+     "pinyin": "Nín hǎo, qǐngwèn zuì jìn de dìtiězhàn zài nǎlǐ?",
+     "vietnamese": "Chào bác, xin hỏi ga tàu điện ngầm gần nhất ở đâu ạ?"
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "你一直往前走，在前面的十字路口向右拐。",
+     "pinyin": "Nǐ yìzhí wǎng qián zǒu, zài qiánmian de shízìlùkǒu xiàng yòu guǎi.",
+     "vietnamese": "Cháu cứ đi thẳng về phía trước, tới ngã tư phía trước thì rẽ phải."
+    },
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "请问从这里走路过去大概需要多长时间？",
+     "pinyin": "Qǐngwèn cóng zhèlǐ zǒulù guòqu dàgài xūyào duō cháng shíjiān?",
+     "vietnamese": "Xin hỏi đi bộ từ đây sang đó mất khoảng bao lâu thời gian ạ?"
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "不远，大概走五分钟就能看到地铁A出口了。",
+     "pinyin": "Bù yuǎn, dàgài zǒu wǔ fēnzhōng jiù néng kàndào dìtiě A chūkǒu le.",
+     "vietnamese": "Không xa đâu, đi bộ tầm 5 phút là thấy cửa ra A của ga tàu rồi cháu nhé."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"和平\" (Hé píng)",
+     "options": [
+      "hòa bình",
+      "ngang",
+      "thế hệ sau",
+      "hậu duệ"
+     ],
+     "answer": 0,
+     "explain": "\"和平\" = hòa bình. Ví dụ: hòa bình"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"核心\" (hé xīn)",
+     "options": [
+      "ghét",
+      "lõi",
+      "giai đoạn sau",
+      "hòa bình"
+     ],
+     "answer": 1,
+     "explain": "\"核心\" = lõi. Ví dụ: Đối với mô hình mà bạn học vừa nêu, bạn cho rằng hạn chế cốt lõi của nó thể hiện ở những phương diện nào?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"横\" (héng)",
+     "options": [
+      "tàn nhẫn",
+      "ngang",
+      "thế hệ sau",
+      "lõi"
+     ],
+     "answer": 1,
+     "explain": "\"横\" = ngang. Ví dụ: Một chấm một ngang dài"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"衡量\"",
+     "options": [
+      "hòu dài",
+      "hé xīn",
+      "héng",
+      "héng liáng"
+     ],
+     "answer": 3,
+     "explain": "\"衡量\" đọc là héng liáng = cân nhắc."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"狠\"",
+     "options": [
+      "hēi àn",
+      "hěn",
+      "hóng shuǐ",
+      "hòu qī"
+     ],
+     "answer": 1,
+     "explain": "\"狠\" đọc là hěn = tàn nhẫn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"社会治安状况良好。\" nghĩa là gì?",
+     "options": [
+      "Trên suốt chặng đường bước đi rồi dừng lại, lần theo dấu vết bôn ba thuở thiếu niên",
+      "Mắt của chúng ta cần thời gian để điều chỉnh với bóng tối",
+      "Tình trạng an ninh xã hội tốt đẹp",
+      "Cảm giác hạnh phúc của quần chúng nhân dân được tăng cường"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Tình trạng an ninh xã hội tốt đẹp."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"跑步以后，我吃早饭，喝一杯温水。\" nghĩa là gì?",
+     "options": [
+      "Cảm giác hạnh phúc của quần chúng nhân dân được tăng cường",
+      "Mức độ bảo đảm sinh kế không ngừng được nâng cao",
+      "Chạy xong, tôi ăn sáng, uống một cốc nước ấm",
+      "Đối với mô hình mà bạn học vừa nêu, bạn cho rằng hạn chế cốt lõi của nó thể hiện ở những phương diện nào?"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Chạy xong, tôi ăn sáng, uống một cốc nước ấm."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"这是我的手机。\" (ví dụ 固定格式 — 看你X的/瞧他X的) nghĩa là gì?",
+     "options": [
+      "Phát triển hài hòa xã hội Trung Quốc đạt được hiệu quả đáng kể",
+      "Đây là điện thoại của tôi",
+      "Mức độ bảo đảm sinh kế không ngừng được nâng cao",
+      "Tình trạng an ninh xã hội tốt đẹp"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 固定格式 — 看你X的/瞧他X的: Người sở hữu + 的 + Danh từ. 的 nối người sở hữu với vật được sở hữu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “一点一＿＿长” (Một chấm một ngang dài)",
+     "answer": "横",
+     "explain": "Câu đúng: 一点一横长 (Yì diǎn yī héng cháng) — “横” = ngang."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “中国社会＿＿发展取得显著成效。” (Phát triển hài hòa xã hội Trung Quốc đạt được hiệu quả đáng kể.)",
+     "answer": "和谐",
+     "explain": "Câu đúng: 中国社会和谐发展取得显著成效。 (Zhōngguó shèhuì héxié fāzhǎn qǔdé xiǎnzhù chéngxiào.) — “和谐” = hài hòa."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “针对刚才那位同学提出的模型，你认为其＿＿局限性体现在哪些方面？” (Đối với mô hình mà bạn học vừa nêu, bạn cho rằng hạn chế cốt lõi của nó thể hiện ở những phương diện nào?)",
+     "answer": "核心",
+     "explain": "Câu đúng: 针对刚才那位同学提出的模型，你认为其核心局限性体现在哪些方面？ (Zhēnduì gāngcái nà wèi tóngxué tíchū de móxíng, nǐ rènwéi qí héxīn júxiànxìng tǐxiàn zài nǎxiē fāngmiàn?) — “核心” = lõi."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “恨” (ghét): “恨” đọc là “＿＿”",
+     "answer": "hèn",
+     "explain": "恨 đọc là hèn = ghét."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"固定格式 — 看你X的/瞧他X的\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Người sở hữu + 的 + Danh từ. 的 nối người sở hữu với vật được sở hữu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"求\" (qiú) và \"秋\" (Qiū) chỉ khác thanh điệu. \"秋\" nghĩa là gì?",
+     "options": [
+      "vĩ đại",
+      "hậu duệ",
+      "họ [Qiu1]",
+      "dấu vết"
+     ],
+     "answer": 2,
+     "explain": "\"求\" = tìm kiếm · \"秋\" = họ [Qiu1] — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"鲜\" (xiān) và \"闲\" (xián) chỉ khác thanh điệu. \"闲\" nghĩa là gì?",
+     "options": [
+      "tối",
+      "dấu vết",
+      "đóng kín",
+      "hậu duệ"
+     ],
+     "answer": 2,
+     "explain": "\"鲜\" = biến thể của 鮮|鲜[xian3] · \"闲\" = đóng kín — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 我以＿＿待明天。",
+     "options": [
+      "黑暗",
+      "和谐",
+      "洪水",
+      "后期"
+     ],
+     "answer": 3,
+     "explain": "Câu đúng: 我以后期待明天。 (Wǒ yǐhòu qīdài míngtiān) — Tôi về sau mong đợi ngày mai. · \"后期\" = giai đoạn sau."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 规划 / 职业吗？ / 我们可以",
+     "answer": "我们可以规划职业吗？",
+     "explain": "Câu đúng: 我们可以规划职业吗？ (Wǒmen kěyǐ guīhuà zhíyè ma) — Chúng tôi có thể hoạch định nghề nghiệp không?"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (固定格式 — 看你X的/瞧他X的). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Đàm phán & thương lượng đơn giản — Đọc / viết ứng dụng — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 固定格式 — 看你X的/瞧他X的.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 8 từ mới; nắm: 只要…就"
+ ],
+ "summary": "Ngày 407: Đàm phán & thương lượng đơn giản — Ngữ pháp trọng tâm 2 & nghe–nói. 15 từ mới + 1 ngữ pháp (和平 和谐 核心 黑暗 痕迹) — ngày mai: Đàm phán & thương lượng đơn giản — Đọc / viết ứng dụng; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   6
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

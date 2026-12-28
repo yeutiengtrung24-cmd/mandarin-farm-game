@@ -1,0 +1,75 @@
+/* Mandarin Bloom theme tokens. Apply data-theme to html, body, or app root.
+   Example: <div data-theme="lavender-dusk">...</div> */
+:root, [data-theme="spring-garden"] {
+ --mb-bg:#FFF8EF; --mb-surface:#F4E3D8; --mb-primary:#E9857F; --mb-accent:#E8B44E;
+ --mb-secondary:#789B72; --mb-ink:#4B342D; --mb-muted:#8C7A70; --mb-border:#E9D8C9;
+ --mb-shadow:rgba(91,65,48,.12); --mb-radius-sm:12px; --mb-radius-md:20px; --mb-radius-lg:30px;
+ --mb-font-display:Georgia,serif; --mb-font-body:ui-rounded,system-ui,sans-serif;
+}
+[data-theme="spring-garden"] {
+ --mb-bg:#FFF8EF; --mb-surface:#F4E3D8; --mb-primary:#E9857F; --mb-accent:#E8B44E;
+ --mb-secondary:#789B72; --mb-ink:#4B342D; --mb-muted:color-mix(in srgb, #4B342D 58%, #FFF8EF);
+ --mb-border:color-mix(in srgb, #4B342D 14%, #FFF8EF); --mb-shadow:color-mix(in srgb, #4B342D 12%, transparent);
+}
+[data-theme="peach-tea"] {
+ --mb-bg:#FFF7F0; --mb-surface:#F7DCCB; --mb-primary:#E99A78; --mb-accent:#D7A85D;
+ --mb-secondary:#8B9A78; --mb-ink:#594237; --mb-muted:color-mix(in srgb, #594237 58%, #FFF7F0);
+ --mb-border:color-mix(in srgb, #594237 14%, #FFF7F0); --mb-shadow:color-mix(in srgb, #594237 12%, transparent);
+}
+[data-theme="sky-library"] {
+ --mb-bg:#F4FAFF; --mb-surface:#DCECF8; --mb-primary:#79B8D5; --mb-accent:#F0C56B;
+ --mb-secondary:#7FA78A; --mb-ink:#31465A; --mb-muted:color-mix(in srgb, #31465A 58%, #F4FAFF);
+ --mb-border:color-mix(in srgb, #31465A 14%, #F4FAFF); --mb-shadow:color-mix(in srgb, #31465A 12%, transparent);
+}
+[data-theme="matcha-study"] {
+ --mb-bg:#F7F8ED; --mb-surface:#E5E9D0; --mb-primary:#9DAF75; --mb-accent:#D6B56D;
+ --mb-secondary:#63866A; --mb-ink:#3D4937; --mb-muted:color-mix(in srgb, #3D4937 58%, #F7F8ED);
+ --mb-border:color-mix(in srgb, #3D4937 14%, #F7F8ED); --mb-shadow:color-mix(in srgb, #3D4937 12%, transparent);
+}
+[data-theme="lavender-dusk"] {
+ --mb-bg:#FAF7FF; --mb-surface:#E9E0F5; --mb-primary:#B59BCF; --mb-accent:#E5B5A5;
+ --mb-secondary:#8296B8; --mb-ink:#493C59; --mb-muted:color-mix(in srgb, #493C59 58%, #FAF7FF);
+ --mb-border:color-mix(in srgb, #493C59 14%, #FAF7FF); --mb-shadow:color-mix(in srgb, #493C59 12%, transparent);
+}
+[data-theme="ink-and-paper"] {
+ --mb-bg:#F7F4EC; --mb-surface:#E7E0D2; --mb-primary:#9C6A58; --mb-accent:#C9A45B;
+ --mb-secondary:#74816D; --mb-ink:#302B28; --mb-muted:color-mix(in srgb, #302B28 58%, #F7F4EC);
+ --mb-border:color-mix(in srgb, #302B28 14%, #F7F4EC); --mb-shadow:color-mix(in srgb, #302B28 12%, transparent);
+}
+[data-theme="lantern-festival"] {
+ --mb-bg:#FFF7EB; --mb-surface:#F4E1C4; --mb-primary:#D95F4E; --mb-accent:#E9B64F;
+ --mb-secondary:#477B72; --mb-ink:#3A2934; --mb-muted:color-mix(in srgb, #3A2934 58%, #FFF7EB);
+ --mb-border:color-mix(in srgb, #3A2934 14%, #FFF7EB); --mb-shadow:color-mix(in srgb, #3A2934 12%, transparent);
+}
+[data-theme="moon-mid-autumn"] {
+ --mb-bg:#F5F5FA; --mb-surface:#E1E2EF; --mb-primary:#7888B8; --mb-accent:#E7C477;
+ --mb-secondary:#7EAA9A; --mb-ink:#30344F; --mb-muted:color-mix(in srgb, #30344F 58%, #F5F5FA);
+ --mb-border:color-mix(in srgb, #30344F 14%, #F5F5FA); --mb-shadow:color-mix(in srgb, #30344F 12%, transparent);
+}
+[data-theme="winter-cocoa"] {
+ --mb-bg:#FBF6EF; --mb-surface:#EADFD2; --mb-primary:#B77C68; --mb-accent:#D7AE63;
+ --mb-secondary:#66836A; --mb-ink:#49372F; --mb-muted:color-mix(in srgb, #49372F 58%, #FBF6EF);
+ --mb-border:color-mix(in srgb, #49372F 14%, #FBF6EF); --mb-shadow:color-mix(in srgb, #49372F 12%, transparent);
+}
+[data-theme="summer-citrus"] {
+ --mb-bg:#FFFBEF; --mb-surface:#F8EABF; --mb-primary:#ECA64E; --mb-accent:#E77F69;
+ --mb-secondary:#69AFA4; --mb-ink:#4B4130; --mb-muted:color-mix(in srgb, #4B4130 58%, #FFFBEF);
+ --mb-border:color-mix(in srgb, #4B4130 14%, #FFFBEF); --mb-shadow:color-mix(in srgb, #4B4130 12%, transparent);
+}
+[data-theme="rose-valentine"] {
+ --mb-bg:#FFF6F7; --mb-surface:#F3DDE3; --mb-primary:#D97991; --mb-accent:#E8B65E;
+ --mb-secondary:#8FA58B; --mb-ink:#513743; --mb-muted:color-mix(in srgb, #513743 58%, #FFF6F7);
+ --mb-border:color-mix(in srgb, #513743 14%, #FFF6F7); --mb-shadow:color-mix(in srgb, #513743 12%, transparent);
+}
+[data-theme="midnight-focus"] {
+ --mb-bg:#20252D; --mb-surface:#303844; --mb-primary:#E99A86; --mb-accent:#E8C36B;
+ --mb-secondary:#8FB69A; --mb-ink:#F7F0E7; --mb-muted:color-mix(in srgb, #F7F0E7 58%, #20252D);
+ --mb-border:color-mix(in srgb, #F7F0E7 14%, #20252D); --mb-shadow:color-mix(in srgb, #F7F0E7 12%, transparent);
+}
+
+.mb-themed { color:var(--mb-ink); background:var(--mb-bg); font-family:var(--mb-font-body); }
+.mb-surface { background:var(--mb-surface); border:1px solid var(--mb-border); border-radius:var(--mb-radius-md); box-shadow:0 8px 24px var(--mb-shadow); }
+.mb-primary-button { color:#fff; background:var(--mb-primary); border:0; border-radius:999px; padding:.8rem 1.25rem; font-weight:700; }
+.mb-accent-chip { color:var(--mb-ink); background:var(--mb-accent); border-radius:999px; padding:.3rem .7rem; }
+.mb-muted { color:var(--mb-muted); }
+.mb-theme-transition { transition:background-color .25s ease,color .25s ease,border-color .25s ease; }

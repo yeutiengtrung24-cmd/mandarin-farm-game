@@ -1,0 +1,74 @@
+[
+  {
+    "id": "mb-motion-mascot-idle",
+    "kind": "animation-blueprint",
+    "duration_ms": 3200,
+    "loop": true,
+    "sequence": [
+      "gentle-bob",
+      "blink",
+      "tiny-leaf-sway"
+    ],
+    "reduced_motion": "static pose"
+  },
+  {
+    "id": "mb-motion-correct-answer",
+    "kind": "animation-blueprint",
+    "duration_ms": 650,
+    "loop": false,
+    "sequence": [
+      "soft-pop",
+      "golden-rays",
+      "settle"
+    ],
+    "reduced_motion": "color and icon state only"
+  },
+  {
+    "id": "mb-motion-level-up",
+    "kind": "animation-blueprint",
+    "duration_ms": 1400,
+    "loop": false,
+    "sequence": [
+      "badge-rise",
+      "star-burst",
+      "sparkle-fade"
+    ],
+    "reduced_motion": "badge appears without movement"
+  },
+  {
+    "id": "mb-motion-petal-background",
+    "kind": "animation-blueprint",
+    "duration_ms": 7000,
+    "loop": true,
+    "sequence": [
+      "petal-enter",
+      "slow-drift",
+      "fade-out"
+    ],
+    "reduced_motion": "single static petal decoration"
+  },
+  {
+    "id": "mb-motion-streak",
+    "kind": "animation-blueprint",
+    "duration_ms": 900,
+    "loop": false,
+    "sequence": [
+      "flame-pop",
+      "warm-glow",
+      "small-particle-fade"
+    ],
+    "reduced_motion": "streak icon state change"
+  },
+  {
+    "id": "mb-motion-festival-firework",
+    "kind": "animation-blueprint",
+    "duration_ms": 1800,
+    "loop": false,
+    "sequence": [
+      "spark-rise",
+      "radial-bloom",
+      "particle-dissolve"
+    ],
+    "reduced_motion": "static festival ornament"
+  }
+]

@@ -1,0 +1,33 @@
+# Netlify deploy of the static client (public/). The game itself is serverless:
+# /api/* is proxied to the Firebase function (URL written by
+# tools/deploy-netlify.mjs into public/_redirects — that file wins over these
+# rules when present, so keep them in sync or just use _redirects).
+[build]
+  publish = "public"
+  command = ""
+
+[[redirects]]
+  from = "/api/*"
+  to = "https://YOUR_FUNCTION_URL_PLACEHOLDER/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/f/*"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy.html"
+  status = 200
+
+# The multi-farm front door (the Node server's GET / serves landing.html too)
+[[redirects]]
+  from = "/"
+  to = "/landing.html"
+  status = 200
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301

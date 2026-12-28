@@ -1,0 +1,881 @@
+{
+ "meta": {
+  "day_id": 957,
+  "day_code": "0957",
+  "theme": "Tổng ôn tuần 128: Viết sáng tạo 300–400 chữ",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Viết sáng tạo 300–400 chữ",
+  "week_global": 128,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 6,
+  "month": 32,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0957_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “诬陷”: Tiếng Trung của anh ấy rất giỏi. Tôi học tiếng Trung ba năm. Chúng tôi hôm qua đã nhảy. An",
+     "hanzi": "他的中文非常好。我学了三年中文。我们昨天跳舞了。他从去年开始学中文。",
+     "speech": "他的中文非常好。我学了三年中文。我们昨天跳舞了。他从去年开始学中文。",
+     "options": [
+      "gài bẫy",
+      "nhà kính",
+      "cười đùa",
+      "phù hợp tốt"
+     ],
+     "answer": "gài bẫy",
+     "hint": "“诬陷” = gài bẫy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “武装”: Tiếng Trung của anh ấy rất giỏi. Tôi học tiếng Trung ba năm. Chúng tôi hôm qua đã nhảy. An",
+     "hanzi": "他的中文非常好。我学了三年中文。我们昨天跳舞了。他从去年开始学中文。",
+     "speech": "他的中文非常好。我学了三年中文。我们昨天跳舞了。他从去年开始学中文。",
+     "options": [
+      "vũ khí",
+      "nhà kính",
+      "cười đùa",
+      "phù hợp tốt"
+     ],
+     "answer": "vũ khí",
+     "hint": "“武装” = vũ khí"
+    }
+   ]
+  },
+  {
+   "id": "e_0957_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我们昨天跳舞了。",
+     "options": [
+      "Chúng tôi hôm qua đã nhảy.",
+      "vô điều kiện",
+      "theo mọi cách có thể (thành ngữ)",
+      "nụ hôn"
+     ],
+     "answer": "Chúng tôi hôm qua đã nhảy.",
+     "hint": "我们昨天跳舞了。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我学了三年中文。",
+     "options": [
+      "Tôi học tiếng Trung ba năm.",
+      "vô điều kiện",
+      "theo mọi cách có thể (thành ngữ)",
+      "nụ hôn"
+     ],
+     "answer": "Tôi học tiếng Trung ba năm.",
+     "hint": "我学了三年中文。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他的中文非常好。",
+     "options": [
+      "Tiếng Trung của anh ấy rất giỏi.",
+      "vô điều kiện",
+      "theo mọi cách có thể (thành ngữ)",
+      "nụ hôn"
+     ],
+     "answer": "Tiếng Trung của anh ấy rất giỏi.",
+     "hint": "他的中文非常好。"
+    }
+   ]
+  },
+  {
+   "id": "e_0957_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Chúng tôi hôm qua đã nhảy.”",
+     "options": [
+      "我们昨天跳舞了。",
+      "他的中文非常好。",
+      "他从去年开始学中文。",
+      "我学了三年中文。"
+     ],
+     "answer": "我们昨天跳舞了。",
+     "hint": "我们昨天跳舞了。 — Wǒmen zuótiān tiàowǔ le"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Tôi học tiếng Trung ba năm.”",
+     "options": [
+      "我学了三年中文。",
+      "他的中文非常好。",
+      "他从去年开始学中文。",
+      "我们昨天跳舞了。"
+     ],
+     "answer": "我学了三年中文。",
+     "hint": "我学了三年中文。 — Wǒ xué le sān nián Zhōngwén."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Anh ấy bắt đầu học tiếng Trung từ năm ngoái.”",
+     "options": [
+      "他从去年开始学中文。",
+      "他的中文非常好。",
+      "我们昨天跳舞了。",
+      "我学了三年中文。"
+     ],
+     "answer": "他从去年开始学中文。",
+     "hint": "他从去年开始学中文。 — Tā cóng qùnián kāishǐ xué Zhōngwén."
+    }
+   ]
+  },
+  {
+   "id": "e_0957_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Một hôm, con ngựa ấy không rõ lý do chạy ra ngoài ải, mất tích.”",
+     "hanzi": "有一天，那匹马____无故地跑到塞外，丢掉了。",
+     "pinyin": "Yǒu yì tiān, nà pǐ mǎ wúyuán wúgù de pǎo dào sàiwài, diū diào le.",
+     "speech": "有一天，那匹马无缘无故地跑到塞外，丢掉了。",
+     "options": [
+      "无缘",
+      "五官",
+      "舞",
+      "昔日"
+     ],
+     "answer": "无缘",
+     "hint": "Đáp án: 无缘 = không có cơ hội"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Một hôm, con ngựa ấy không rõ lý do chạy ra ngoài ải, mất tích.”",
+     "hanzi": "有一天，那匹马无缘____地跑到塞外，丢掉了。",
+     "pinyin": "Yǒu yì tiān, nà pǐ mǎ wúyuán wúgù de pǎo dào sàiwài, diū diào le.",
+     "speech": "有一天，那匹马无缘无故地跑到塞外，丢掉了。",
+     "options": [
+      "无故",
+      "五官",
+      "舞",
+      "昔日"
+     ],
+     "answer": "无故",
+     "hint": "Đáp án: 无故 = không có nguyên nhân hay lý do"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Khuế Phụ sức mạnh vô tận, chạy nhanh như gió.”",
+     "hanzi": "夸父力大____，跑起来像风一样快。",
+     "pinyin": "Kuāfù lì dà wúqióng, pǎo qǐlái xiàng fēng yíyàng kuài.",
+     "speech": "夸父力大无穷，跑起来像风一样快。",
+     "options": [
+      "无穷",
+      "五官",
+      "舞",
+      "昔日"
+     ],
+     "answer": "无穷",
+     "hint": "Đáp án: 无穷 = vô tận"
+    }
+   ]
+  },
+  {
+   "id": "e_0957_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “稀少”",
+     "hanzi": "稀少",
+     "pinyin": "xī shǎo",
+     "speech": "稀少",
+     "options": [
+      "thưa thớt",
+      "vui mừng ngoài mong đợi (thành ngữ)",
+      "không có nguyên nhân hay lý do",
+      "giấy thiếc"
+     ],
+     "answer": "thưa thớt",
+     "hint": "稀少 — xī shǎo — thưa thớt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “呜咽”",
+     "hanzi": "呜咽",
+     "pinyin": "wū yè",
+     "speech": "呜咽",
+     "options": [
+      "thổn thức",
+      "vui mừng ngoài mong đợi (thành ngữ)",
+      "không quan trọng",
+      "giấy thiếc"
+     ],
+     "answer": "thổn thức",
+     "hint": "呜咽 — wū yè — thổn thức"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “无话可说”",
+     "hanzi": "无话可说",
+     "pinyin": "wú huà kě shuō",
+     "speech": "无话可说",
+     "options": [
+      "không có gì để nói (thành ngữ)",
+      "vui mừng ngoài mong đợi (thành ngữ)",
+      "không có nguyên nhân hay lý do",
+      "giấy thiếc"
+     ],
+     "answer": "không có gì để nói (thành ngữ)",
+     "hint": "无话可说 — wú huà kě shuō — không có gì để nói (thành ngữ)"
+    }
+   ]
+  },
+  {
+   "id": "e_0957_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “喜好”",
+     "hanzi": "喜好",
+     "pinyin": "xǐ hào",
+     "speech": "喜好",
+     "options": [
+      "thích",
+      "được xuất bản",
+      "vô gia cư",
+      "giấy thiếc"
+     ],
+     "answer": "thích",
+     "hint": "喜好 — xǐ hào — thích"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “无意”",
+     "hanzi": "无意",
+     "pinyin": "wú yì",
+     "speech": "无意",
+     "options": [
+      "không cố ý",
+      "được xuất bản",
+      "vô gia cư",
+      "con suối"
+     ],
+     "answer": "không cố ý",
+     "hint": "无意 — wú yì — không cố ý"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “武力”",
+     "hanzi": "武力",
+     "pinyin": "wǔ lì",
+     "speech": "武力",
+     "options": [
+      "lực lượng quân sự",
+      "được xuất bản",
+      "vô gia cư",
+      "con suối"
+     ],
+     "answer": "lực lượng quân sự",
+     "hint": "武力 — wǔ lì — lực lượng quân sự"
+    }
+   ]
+  },
+  {
+   "id": "e_0957_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "嬉笑",
+     "pinyin": "xī xiào",
+     "speech": "嬉笑",
+     "options": [
+      "cười đùa",
+      "màn chống muỗi",
+      "không có tác dụng",
+      "chỗ ngồi (trong rạp hát, sân vận động, v.v.)"
+     ],
+     "answer": "cười đùa",
+     "hint": "嬉笑 — xī xiào — cười đùa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "夕阳",
+     "pinyin": "xī yáng",
+     "speech": "夕阳",
+     "options": [
+      "hoàng hôn",
+      "màn chống muỗi",
+      "không có tác dụng",
+      "chỗ ngồi (trong rạp hát, sân vận động, v.v.)"
+     ],
+     "answer": "hoàng hôn",
+     "hint": "夕阳 — xī yáng — hoàng hôn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "喜怒哀乐",
+     "pinyin": "xǐ nù āi lè",
+     "speech": "喜怒哀乐",
+     "options": [
+      "bốn loại cảm xúc của con người, cụ thể là: hạnh phúc 歡喜|欢喜, tức giận 憤怒|愤怒, buồn bã 悲哀 và vui vẻ 快樂|快乐",
+      "màn chống muỗi",
+      "không có tác dụng",
+      "chiếu dệt"
+     ],
+     "answer": "bốn loại cảm xúc của con người, cụ thể là: hạnh phúc 歡喜|欢喜, tức giận 憤怒|愤怒, buồn bã 悲哀 và vui vẻ 快樂|快乐",
+     "hint": "喜怒哀乐 — xǐ nù āi lè — bốn loại cảm xúc của con người, cụ thể là: hạnh phúc 歡喜|欢喜, tức giận 憤怒|愤怒, buồn bã 悲哀 và vui vẻ 快樂|快乐"
+    }
+   ]
+  },
+  {
+   "id": "e_0957_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "吸纳",
+     "pinyin": "xī nà",
+     "speech": "吸纳",
+     "options": [
+      "tiếp nhận",
+      "miễn phí",
+      "chán nản và ủ rũ (thành ngữ)",
+      "tàn nhẫn"
+     ],
+     "answer": "tiếp nhận",
+     "hint": "吸纳 — xī nà — tiếp nhận"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "喜好",
+     "pinyin": "xǐ hào",
+     "speech": "喜好",
+     "options": [
+      "thích",
+      "miễn phí",
+      "chán nản và ủ rũ (thành ngữ)",
+      "tàn nhẫn"
+     ],
+     "answer": "thích",
+     "hint": "喜好 — xǐ hào — thích"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "牺牲",
+     "pinyin": "xī shēng",
+     "speech": "牺牲",
+     "options": [
+      "hy sinh tính mạng",
+      "miễn phí",
+      "chán nản và ủ rũ (thành ngữ)",
+      "tàn nhẫn"
+     ],
+     "answer": "hy sinh tính mạng",
+     "hint": "牺牲 — xī shēng — hy sinh tính mạng"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Viết sáng tạo 300–400 chữ. CHỈ dùng các từ trong danh sách được phép: 温泉(Wēn quán)、温室(wēn shì)、温习(wēn xí)、温馨(wēn xīn)、瘟疫(wēn yì)、文(Wén)、文盲(wén máng)、文凭(wén píng)、文人(wén rén)、文雅(wén yǎ)、蚊帐(wén zhàng)、蚊子(wén zi)、吻(wěn)、吻合(wěn hé)、紊乱(wěn luàn)、稳(wěn)、稳固(wěn gù)、稳健(wěn jiàn)、稳妥(wěn tuǒ)、稳重(wěn zhòng)、问候(wèn hòu)、问世(wèn shì)、窝(wō)、卧(wò)、卧铺(wò pù)、乌云(wū yún)、污秽(wū huì)、污蔑(wū miè)、呜咽(wū yè)、诬陷(wū xiàn)、屋檐(wū yán)、无比(wú bǐ)、无不(wú bù)、无偿(wú cháng)、无耻(wú chǐ)、无从(wú cóng)、无敌(wú dí)、无动于衷(wú dòng yú zhōng)、无非(wú fēi)、无辜(wú gū)、无故(wú gù)、无关紧要(wú guān jǐn yào)、无话可说(wú huà kě shuō)、无济于事(wú jì yú shì)、无家可归(wú jiā kě guī)、无价之宝(wú jià zhī bǎo)、无精打采(wú jīng dǎ cǎi)、无可厚非(wú kě hòu fēi)、无可奈何(wú kě nài hé)、无赖(wú lài)、无理(wú lǐ)、无力(wú lì)、无论如何(wú lùn rú hé)、无能(wú néng)、无能为力(wú néng wéi lì)、无情(wú qíng)、无穷(wú qióng)、无私(wú sī)、无所事事(wú suǒ shì shì)、无所作为(wú suǒ zuò wéi)、无条件(wú tiáo jiàn)、无微不至(wú wēi bù zhì)、无线(wú xiàn)、无形(wú xíng)、无须(wú xū)、无意(wú yì)、无忧无虑(wú yōu wú lǜ)、无缘(wú yuán)、无知(wú zhī)、五官(wǔ guān)、五花八门(wǔ huā bā mén)、武力(wǔ lì)、武侠(wǔ xiá)、武装(wǔ zhuāng)、侮辱(wǔ rǔ)、舞(wǔ)、勿(wù)、务必(wù bì)、务工(wù gōng)、务实(wù shí)、物力(wù lì)、物流(wù liú)、物美价廉(wù měi jià lián)、物色(wù sè)、物证(wù zhèng)、物种(wù zhǒng)、物资(wù zī)、误差(wù chā)、误导(wù dǎo)、误区(wù qū)、夕阳(xī yáng)、吸毒(xī dú)、吸纳(xī nà)、昔日(xī rì)、牺牲(xī shēng)、息息相关(xī xī xiāng guān)、奚落(xī luò)、稀(xī)、稀罕(xī han)、稀奇(xī qí)、稀少(xī shǎo)、稀有(xī yǒu)、犀利(xī lì)、锡纸(xī zhǐ)、溪(xī)、熙熙攘攘(xī xī rǎng rǎng)、熄火(xī huǒ)、熄灭(xī miè)、膝盖(xī gài)、嬉笑(xī xiào)、席(Xí)、席位(xí wèi)、袭击(xí jī)、洗涤(xǐ dí)、洗礼(xǐ lǐ)、喜出望外(xǐ chū wàng wài)、喜好(xǐ hào)、喜酒(xǐ jiǔ)、喜怒哀乐(xǐ nù āi lè)、喜庆(xǐ qìng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "温泉",
+   "pinyin": "Wēn quán"
+  },
+  {
+   "hanzi": "温室",
+   "pinyin": "wēn shì"
+  },
+  {
+   "hanzi": "温习",
+   "pinyin": "wēn xí"
+  },
+  {
+   "hanzi": "温馨",
+   "pinyin": "wēn xīn"
+  },
+  {
+   "hanzi": "瘟疫",
+   "pinyin": "wēn yì"
+  },
+  {
+   "hanzi": "文",
+   "pinyin": "Wén"
+  },
+  {
+   "hanzi": "文盲",
+   "pinyin": "wén máng"
+  },
+  {
+   "hanzi": "文凭",
+   "pinyin": "wén píng"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Viết sáng tạo 300–400 chữ.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 72 từ của 5 ngày trước (ngày 952, 953, 954, 955, 956). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "熙熙攘攘",
+     "pinyin": "xī xī rǎng rǎng",
+     "vietnamese": "náo nhiệt (thành ngữ)",
+     "note": "Hán-Việt: hây hây nhương nhương"
+    },
+    {
+     "hanzi": "无情",
+     "pinyin": "wú qíng",
+     "vietnamese": "tàn nhẫn",
+     "note": "Hán-Việt: vô tình",
+     "example": {
+      "hanzi": "落花有意，流水无情",
+      "pinyin": "Luòhuā yǒuyì, liúshuǐ wúqíng",
+      "vietnamese": "Hoa rơi hữu ý, nước chảy vô tình"
+     }
+    },
+    {
+     "hanzi": "无能为力",
+     "pinyin": "wú néng wéi lì",
+     "vietnamese": "bất lực (thành ngữ)",
+     "note": "Hán-Việt: vô năng vi lực"
+    },
+    {
+     "hanzi": "牺牲",
+     "pinyin": "xī shēng",
+     "vietnamese": "hy sinh tính mạng",
+     "note": "Hán-Việt: hy sinh"
+    },
+    {
+     "hanzi": "无缘",
+     "pinyin": "wú yuán",
+     "vietnamese": "không có cơ hội",
+     "note": "Hán-Việt: vô duyến",
+     "example": {
+      "hanzi": "有一天，那匹马无缘无故地跑到塞外，丢掉了。",
+      "pinyin": "Yǒu yì tiān, nà pǐ mǎ wúyuán wúgù de pǎo dào sàiwài, diū diào le.",
+      "vietnamese": "Một hôm, con ngựa ấy không rõ lý do chạy ra ngoài ải, mất tích."
+     }
+    },
+    {
+     "hanzi": "无知",
+     "pinyin": "wú zhī",
+     "vietnamese": "ngu dốt",
+     "note": "Hán-Việt: vô tri"
+    },
+    {
+     "hanzi": "无能",
+     "pinyin": "wú néng",
+     "vietnamese": "bất tài",
+     "note": "Hán-Việt: vô năng"
+    },
+    {
+     "hanzi": "喜酒",
+     "pinyin": "xǐ jiǔ",
+     "vietnamese": "tiệc cưới",
+     "note": "Hán-Việt: hỉ tửu"
+    },
+    {
+     "hanzi": "无忧无虑",
+     "pinyin": "wú yōu wú lǜ",
+     "vietnamese": "vô tư vô lo (thành ngữ)",
+     "note": "Hán-Việt: vô ưu vô lự"
+    },
+    {
+     "hanzi": "无意",
+     "pinyin": "wú yì",
+     "vietnamese": "không cố ý",
+     "note": "Hán-Việt: vô ý"
+    },
+    {
+     "hanzi": "无穷",
+     "pinyin": "wú qióng",
+     "vietnamese": "vô tận",
+     "note": "Hán-Việt: vô cùng",
+     "example": {
+      "hanzi": "夸父力大无穷，跑起来像风一样快。",
+      "pinyin": "Kuāfù lì dà wúqióng, pǎo qǐlái xiàng fēng yíyàng kuài.",
+      "vietnamese": "Khuế Phụ sức mạnh vô tận, chạy nhanh như gió."
+     }
+    },
+    {
+     "hanzi": "武力",
+     "pinyin": "wǔ lì",
+     "vietnamese": "lực lượng quân sự",
+     "note": "Hán-Việt: vũ lực"
+    },
+    {
+     "hanzi": "熄灭",
+     "pinyin": "xī miè",
+     "vietnamese": "ngừng cháy",
+     "note": "Hán-Việt: tức diệt"
+    },
+    {
+     "hanzi": "喜怒哀乐",
+     "pinyin": "xǐ nù āi lè",
+     "vietnamese": "bốn loại cảm xúc của con người",
+     "note": "Hán-Việt: hỉ nộ ai nhạc"
+    },
+    {
+     "hanzi": "无条件",
+     "pinyin": "wú tiáo jiàn",
+     "vietnamese": "vô điều kiện",
+     "note": "Hán-Việt: vô điêu kiện"
+    },
+    {
+     "hanzi": "物色",
+     "pinyin": "wù sè",
+     "vietnamese": "tìm kiếm",
+     "note": "Hán-Việt: vật sắc"
+    },
+    {
+     "hanzi": "无线",
+     "pinyin": "wú xiàn",
+     "vietnamese": "không dây",
+     "note": "Hán-Việt: vô tuyến"
+    },
+    {
+     "hanzi": "嬉笑",
+     "pinyin": "xī xiào",
+     "vietnamese": "cười đùa",
+     "note": "Hán-Việt: hi tiếu"
+    },
+    {
+     "hanzi": "无微不至",
+     "pinyin": "wú wēi bù zhì",
+     "vietnamese": "theo mọi cách có thể (thành ngữ)",
+     "note": "Hán-Việt: vô vi bất chí"
+    },
+    {
+     "hanzi": "物证",
+     "pinyin": "wù zhèng",
+     "vietnamese": "bằng chứng vật chất",
+     "note": "Hán-Việt: vật chứng"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “熙熙攘攘” theo âm Hán-Việt “hây” rồi gắn nghĩa “náo nhiệt (thành ngữ)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 熙熙攘攘 (xī xī rǎng rǎng) = náo nhiệt (thành ngữ) [Hán-Việt: hây]\n• 喜怒哀乐 (xǐ nù āi lè) = bốn loại cảm xúc của con người [Hán-Việt: hỉ]\n• 无微不至 (wú wēi bù zhì) = theo mọi cách có thể (thành ngữ) [Hán-Việt: vô]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 时间表示法 — 钟点表示法 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Mua sắm online",
+   "sentences": [
+    {
+     "hanzi": "我想给差评。",
+     "pinyin": "Wǒ xiǎng gěi chāpíng",
+     "vietnamese": "Tôi muốn đánh giá xấu."
+    },
+    {
+     "hanzi": "我现在想下单。",
+     "pinyin": "Wǒ xiànzài xiǎng xià dān",
+     "vietnamese": "Tôi bây giờ muốn đặt hàng."
+    },
+    {
+     "hanzi": "你们现在想看评价。",
+     "pinyin": "Nǐmen xiànzài xiǎng kàn píngjià",
+     "vietnamese": "Các bạn bây giờ muốn xem đánh giá."
+    },
+    {
+     "hanzi": "他现在想加入购物车。",
+     "pinyin": "Tā xiànzài xiǎng jiārù gòuwùchē",
+     "vietnamese": "Anh ấy bây giờ muốn thêm vào giỏ."
+    },
+    {
+     "hanzi": "咱们现在想用优惠券。",
+     "pinyin": "Zánmen xiànzài xiǎng yòng yōuhuìquàn",
+     "vietnamese": "Chúng mình bây giờ muốn dùng mã giảm giá."
+    },
+    {
+     "hanzi": "我们现在想查物流。",
+     "pinyin": "Wǒmen xiànzài xiǎng chá wùliú",
+     "vietnamese": "Chúng tôi bây giờ muốn kiểm tra vận chuyển."
+    },
+    {
+     "hanzi": "你现在想收货。",
+     "pinyin": "Nǐ xiànzài xiǎng shōu huò",
+     "vietnamese": "Bạn bây giờ muốn nhận hàng."
+    },
+    {
+     "hanzi": "他们现在想退货。",
+     "pinyin": "Tāmen xiànzài xiǎng tuì huò",
+     "vietnamese": "Họ bây giờ muốn trả hàng."
+    },
+    {
+     "hanzi": "她现在想给差评。",
+     "pinyin": "Tā xiànzài xiǎng gěi chāpíng",
+     "vietnamese": "Chị ấy bây giờ muốn đánh giá xấu."
+    },
+    {
+     "hanzi": "她打算下单。",
+     "pinyin": "Tā dǎsuàn xià dān",
+     "vietnamese": "Chị ấy định đặt hàng."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "你喜欢炒青菜。",
+     "pinyin": "Nǐ xǐhuan chǎo qīngcài",
+     "vietnamese": "Bạn thích xào rau."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "他们喜欢喝粥。",
+     "pinyin": "Tāmen xǐhuan hē zhōu",
+     "vietnamese": "Họ thích uống cháo."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "她喜欢打包剩菜。",
+     "pinyin": "Tā xǐhuan dǎbāo shèngcài",
+     "vietnamese": "Chị ấy thích đóng gói đồ thừa."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "她不喜欢吃火锅。",
+     "pinyin": "Tā bù xǐhuan chī huǒguō",
+     "vietnamese": "Chị ấy không thích ăn lẩu."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "我不喜欢吃饺子。",
+     "pinyin": "Wǒ bù xǐhuan chī jiǎozi",
+     "vietnamese": "Tôi không thích ăn bánh bao."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "你们不喜欢点北京烤鸭。",
+     "pinyin": "Nǐmen bù xǐhuan diǎn Běijīng kǎoyā",
+     "vietnamese": "Các bạn không thích gọi vịt quay Bắc Kinh."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 无赖 (wú lài) — du côn 无 = vô \"không có\" + 赖 = lại \"dựa vào\" Âm Hán-Việt ghép: vô lại — gợi nhớ rất gần nghĩa thật. 2. 无理 (wú lǐ) — không hợp lý 无 = vô \"không có\" + 理 = lý \"kết cấu\" Âm Hán-Việt ghép: vô lý — gợi nhớ rất gần nghĩa thật. 3. 无力 (wú lì) — bất lực 无 = vô \"không có\" + 力 = lực \"sức mạnh\" Âm Hán-Việt ghép: vô lực — gợi nhớ rất gần nghĩa thật. 4. 无能 (wú néng) — bất tài 无 = vô \"không có\" + 能 = năng \"có thể\" Âm Hán-Việt ghép: vô năng — gợi nhớ rất gần nghĩa thật. 5. 无情 (wú qíng) — tàn nhẫn 无 = vô \"không có\" + 情 = tình \"tình cảm\" Âm Hán-Việt ghép: vô tình — gợi nhớ rất gần nghĩa thật. 6. 无穷 (wú qióng) — vô tận 无 = vô \"không có\" + 穷 = cùng \"nghèo\" Âm Hán-Việt ghép: vô cùng — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) 何 () · 作 (công nhân) · 件 (món) · 侮 (lăng mạ) 2. Bộ 氵 — Nước / Chất lỏng (bên trái) 流 (chảy) · 溪 (con suối) · 洗 (rửa) · 涤 (chất tẩy rửa) 3. Bộ 口 — Miệng / Khẩu 可 (có thể) · 吸 (thở) · 哀 () Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 2. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. 3. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"熙熙攘攘\"?",
+     "options": [
+      "náo nhiệt (thành ngữ)",
+      "chế nhạo",
+      "muôn hình vạn trạng",
+      "hiếm"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: náo nhiệt (thành ngữ)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"物证\"?",
+     "options": [
+      "bằng chứng vật chất",
+      "loài",
+      "vô điều kiện",
+      "đừng"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: bằng chứng vật chất."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"牺牲\"?",
+     "options": [
+      "muôn hình vạn trạng",
+      "hy sinh tính mạng",
+      "đừng",
+      "bất tài"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: hy sinh tính mạng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"无穷\"?",
+     "options": [
+      "ý tưởng sai lầm",
+      "vũ khí",
+      "bất lực (thành ngữ)",
+      "vô tận"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: vô tận."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"无忧无虑\"?",
+     "options": [
+      "xī",
+      "xī zhǐ",
+      "wú yōu wú lǜ",
+      "xī rì"
+     ],
+     "answer": 2,
+     "explain": "无忧无虑 = wú yōu wú lǜ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"无线\"?",
+     "options": [
+      "xī shēng",
+      "wú xiàn",
+      "xī dú",
+      "xǐ jiǔ"
+     ],
+     "answer": 1,
+     "explain": "无线 = wú xiàn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"无情\"?",
+     "options": [
+      "wú néng wéi lì",
+      "xī yǒu",
+      "wú qíng",
+      "wú wēi bù zhì"
+     ],
+     "answer": 2,
+     "explain": "无情 = wú qíng."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"无\" (Vô), tổng 4 nét, âm Hán-Việt \"vô\", pinyin bắt đầu \"w\" — là chữ gì?",
+     "answer": "无 (wú) — không có",
+     "explain": "Bộ 无 (Vô) gợi nghĩa, 4 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: hy sinh tính mạng",
+     "answer": "牺牲",
+     "explain": "Đáp án: 牺牲 (xī shēng) = hy sinh tính mạng."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 稀罕 / 珍珠。 / 原来他只喜欢那个漂亮的盒子，根本不",
+     "answer": "原来他只喜欢那个漂亮的盒子，根本不稀罕珍珠。",
+     "explain": "Câu đúng: 原来他只喜欢那个漂亮的盒子，根本不稀罕珍珠。 (Yuánlái tā zhǐ xǐhuān nàge piàoliang de hézi, gēnběn bù xīhan zhēnzhū.) — Hóa ra chàng ta chỉ thích cái hộp đẹp, còn viên ngọc trai thì chẳng màng gì cả."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 952, 953, 954, 955, 956. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 952, 953, 954, 955, 956.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 957: ôn 5 ngày trước, 20 từ mẫu. 1 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   6,
+   "7-9"
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

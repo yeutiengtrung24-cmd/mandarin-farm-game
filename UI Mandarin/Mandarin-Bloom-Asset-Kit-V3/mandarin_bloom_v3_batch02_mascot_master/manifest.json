@@ -1,0 +1,90 @@
+{
+  "character_id": "m_cloud",
+  "brand": "Mandarin Bloom",
+  "style": "Chinese Storybook x Modern Anime x Cozy Fantasy",
+  "identity_lock": {
+    "head": "cream flower head with rounded petals; keep petal count and silhouette stable",
+    "face": "warm golden face rim, dark brown eyes, peach blush, small coral mouth",
+    "sprout": "two fresh green leaves emerging from crown",
+    "side_leaves": "paired green leaves behind lower head/body",
+    "body": "small rounded cream body, short arms and feet",
+    "outline": "warm dark brown, consistent medium weight",
+    "shading": "soft warm cel shading; restrained highlights"
+  },
+  "proportion_guide": {
+    "total_height_units": 100,
+    "head_and_petals": 67,
+    "body": 25,
+    "feet": 8,
+    "face_centerline": "centered horizontally; eyes aligned around upper-middle of face",
+    "sprout_height": "approximately 18 units above petal crown",
+    "side_leaf_span": "approximately 105 units relative to body width 100"
+  },
+  "palette": {
+    "petal_cream": "#FFF0D8",
+    "face_warm": "#FFE6B8",
+    "gold_outline": "#E9A83F",
+    "blush": "#F5A58F",
+    "mouth_coral": "#E97863",
+    "leaf_light": "#8CCB63",
+    "leaf_dark": "#4F914A",
+    "line_brown": "#513322",
+    "shadow_warm": "#E9C39A"
+  },
+  "production_rules": [
+    "Do not alter petal silhouette, sprout leaf count, face rim, blush placement, or body proportions between assets.",
+    "Keep full mascot visible; never crop leaves, petals, hands, or feet.",
+    "Use consistent camera scale and baseline across views.",
+    "Deliver final cutouts as PNG RGBA with genuine alpha, not checkerboard or cream background.",
+    "Do not bake text, watermark, UI, or decorative backgrounds into mascot assets."
+  ],
+  "qa_status": {
+    "turnaround_views": 4,
+    "view_names": [
+      "front",
+      "three_quarter",
+      "side",
+      "back"
+    ],
+    "proportion_guide": "included",
+    "palette": "included",
+    "true_transparency": "not_yet_passed",
+    "silhouette_review": "required",
+    "production_ready": false
+  },
+  "assets": [
+    {
+      "file": "mascot_master/turnaround/m_cloud_master_front.png",
+      "view": "front",
+      "format": "PNG",
+      "alpha": "opaque_cream_background",
+      "status": "concept_turnaround_not_final_cutout"
+    },
+    {
+      "file": "mascot_master/turnaround/m_cloud_master_three_quarter.png",
+      "view": "three_quarter",
+      "format": "PNG",
+      "alpha": "opaque_cream_background",
+      "status": "concept_turnaround_not_final_cutout"
+    },
+    {
+      "file": "mascot_master/turnaround/m_cloud_master_side.png",
+      "view": "side",
+      "format": "PNG",
+      "alpha": "opaque_cream_background",
+      "status": "concept_turnaround_not_final_cutout"
+    },
+    {
+      "file": "mascot_master/turnaround/m_cloud_master_back.png",
+      "view": "back",
+      "format": "PNG",
+      "alpha": "opaque_cream_background",
+      "status": "concept_turnaround_not_final_cutout"
+    },
+    {
+      "file": "mascot_master/m_cloud_turnaround_reference.png",
+      "format": "PNG",
+      "status": "master_reference"
+    }
+  ]
+}

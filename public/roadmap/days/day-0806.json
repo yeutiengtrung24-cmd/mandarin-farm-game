@@ -1,0 +1,1289 @@
+{
+ "meta": {
+  "day_id": 806,
+  "day_code": "0806",
+  "theme": "Họp & thuyết trình thương mại 5 phút — Tình huống tổng hợp",
+  "target_goals": "Thuộc 12 từ mới; nắm: Q&A với AI",
+  "week_topic": "Họp & thuyết trình thương mại 5 phút",
+  "week_global": 108,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 27,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "牡丹",
+   "pinyin": "Mǔ dan",
+   "hanViet": "mẫu đan",
+   "vietBoi": "mu than",
+   "vietnamese": "mẫu đơn cây (Paeonia suffruticosa)",
+   "strokes": 11,
+   "tone": [
+    3,
+    5
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "瓶身描绘的牡丹一如你初妆",
+    "pinyin": "Píng shēn miáohuì de mǔdan yīrú nǐ chū zhuāng",
+    "vietnamese": "Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng"
+   }
+  },
+  {
+   "hanzi": "亩",
+   "pinyin": "mǔ",
+   "hanViet": "mẫu",
+   "vietBoi": "mu",
+   "vietnamese": "đơn vị diện tích bằng một phần mười lăm hecta",
+   "strokes": 7,
+   "tone": 3,
+   "pos": "量",
+   "band": 7,
+   "example": {
+    "hanzi": "亩",
+    "pinyin": "mǔ",
+    "vietnamese": "đơn vị diện tích bằng một phần mười lăm hecta"
+   }
+  },
+  {
+   "hanzi": "拇指",
+   "pinyin": "mǔ zhǐ",
+   "hanViet": "mẫu chỉ",
+   "vietBoi": "mẫu chỉ",
+   "vietnamese": "ngón cái",
+   "strokes": 17,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "拇指",
+    "pinyin": "mǔ zhǐ",
+    "vietnamese": "ngón cái"
+   }
+  },
+  {
+   "hanzi": "木匠",
+   "pinyin": "mù jiàng",
+   "hanViet": "mộc tượng",
+   "vietBoi": "mu xhianc",
+   "vietnamese": "thợ mộc",
+   "strokes": 10,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "木匠",
+    "pinyin": "mù jiàng",
+    "vietnamese": "thợ mộc"
+   }
+  },
+  {
+   "hanzi": "木偶",
+   "pinyin": "mù ǒu",
+   "hanViet": "mộc ngẫu",
+   "vietBoi": "mu ou",
+   "vietnamese": "con rối",
+   "strokes": 15,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "木偶",
+    "pinyin": "mù ǒu",
+    "vietnamese": "con rối"
+   }
+  },
+  {
+   "hanzi": "目不转睛",
+   "pinyin": "mù bù zhuǎn jīng",
+   "hanViet": "mục bất chuyển tình",
+   "vietBoi": "mu bú thruan ching",
+   "vietnamese": "không thể rời mắt (thành ngữ)",
+   "strokes": 30,
+   "tone": [
+    4,
+    4,
+    3,
+    1
+   ],
+   "pos": "Thành ngữ / Cụm từ cố định",
+   "band": 7,
+   "example": {
+    "hanzi": "目不转睛",
+    "pinyin": "mù bù zhuǎn jīng",
+    "vietnamese": "không thể rời mắt (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "目瞪口呆",
+   "pinyin": "mù dèng kǒu dāi",
+   "hanViet": "mục trừng khẩu ngốc",
+   "vietBoi": "mu thenc khou thai",
+   "vietnamese": "chết lặng (thành ngữ)",
+   "strokes": 32,
+   "tone": [
+    4,
+    4,
+    3,
+    1
+   ],
+   "pos": "Thành ngữ / Cụm từ cố định",
+   "band": 7,
+   "example": {
+    "hanzi": "目瞪口呆",
+    "pinyin": "mù dèng kǒu dāi",
+    "vietnamese": "chết lặng (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "目睹",
+   "pinyin": "mù dǔ",
+   "hanViet": "mục đổ",
+   "vietBoi": "mu thu",
+   "vietnamese": "chứng kiến",
+   "strokes": 18,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "目睹",
+    "pinyin": "mù dǔ",
+    "vietnamese": "chứng kiến"
+   }
+  },
+  {
+   "hanzi": "目中无人",
+   "pinyin": "mù zhōng wú rén",
+   "hanViet": "mục trung vô nhân",
+   "vietBoi": "mu trung wu ren",
+   "vietnamese": "coi thường người khác (thành ngữ)",
+   "strokes": 15,
+   "tone": [
+    4,
+    1,
+    2,
+    2
+   ],
+   "pos": "Động từ",
+   "band": 7,
+   "example": {
+    "hanzi": "目中无人",
+    "pinyin": "mù zhōng wú rén",
+    "vietnamese": "coi thường người khác (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "沐浴",
+   "pinyin": "mù yù",
+   "hanViet": "mộc dục",
+   "vietBoi": "mu yu",
+   "vietnamese": "tắm",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "沐浴",
+    "pinyin": "mù yù",
+    "vietnamese": "tắm"
+   }
+  },
+  {
+   "hanzi": "牧场",
+   "pinyin": "mù chǎng",
+   "hanViet": "mục tràng",
+   "vietBoi": "mu trảng",
+   "vietnamese": "đồng cỏ",
+   "strokes": 14,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "牧场",
+    "pinyin": "mù chǎng",
+    "vietnamese": "đồng cỏ"
+   }
+  },
+  {
+   "hanzi": "牧民",
+   "pinyin": "mù mín",
+   "hanViet": "mục dân",
+   "vietBoi": "mu min",
+   "vietnamese": "người chăn nuôi",
+   "strokes": 13,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "从前有个牧民，养了一群又肥又壮的羊。",
+    "pinyin": "Cóngqián yǒu gè mùmín, yǎng le yì qún yòu féi yòu zhuàng de yáng.",
+    "vietnamese": "Ngày xưa có một người chăn nuôi, nuôi một đàn cừu vừa béo vừa khỏe."
+   }
+  },
+  {
+   "hanzi": "募捐",
+   "pinyin": "mù juān",
+   "hanViet": "mộ quyên",
+   "vietBoi": "mu xhuan",
+   "vietnamese": "kêu gọi quyên góp",
+   "strokes": 22,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "募捐",
+    "pinyin": "mù juān",
+    "vietnamese": "kêu gọi quyên góp"
+   }
+  },
+  {
+   "hanzi": "墓",
+   "pinyin": "mù",
+   "hanViet": "mộ",
+   "vietBoi": "mu",
+   "vietnamese": "mộ",
+   "strokes": 13,
+   "tone": 4,
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "墓",
+    "pinyin": "mù",
+    "vietnamese": "mộ"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0806_1",
+   "title": "补语 — 形容词+数量补语",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 2 (补语): 形容词+数量补语.",
+   "example": {
+    "hanzi": "坐地铁比坐公交车快一些。",
+    "pinyin": "zuo di tie bi zuo gong jiao che kuai yi xie",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 14,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "Q&A với AI"
+ ],
+ "exercises": [
+  {
+   "id": "e_0806_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “沐浴”: Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng Ngày xưa có một ngư",
+     "hanzi": "瓶身描绘的牡丹一如你初妆从前有个牧民，养了一群又肥又壮的羊。第二天早上，牧民发现少了一只羊，伤心极了。",
+     "speech": "瓶身描绘的牡丹一如你初妆从前有个牧民，养了一群又肥又壮的羊。第二天早上，牧民发现少了一只羊，伤心极了。",
+     "options": [
+      "tắm",
+      "ma sát",
+      "lan tỏa",
+      "xử lý mọi việc"
+     ],
+     "answer": "tắm",
+     "hint": "“沐浴” = tắm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “亩”: Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng Ngày xưa có một ngư",
+     "hanzi": "瓶身描绘的牡丹一如你初妆从前有个牧民，养了一群又肥又壮的羊。第二天早上，牧民发现少了一只羊，伤心极了。",
+     "speech": "瓶身描绘的牡丹一如你初妆从前有个牧民，养了一群又肥又壮的羊。第二天早上，牧民发现少了一只羊，伤心极了。",
+     "options": [
+      "đơn vị diện tích bằng một phần mười lăm hecta",
+      "ma sát",
+      "lan tỏa",
+      "xử lý mọi việc"
+     ],
+     "answer": "đơn vị diện tích bằng một phần mười lăm hecta",
+     "hint": "“亩” = đơn vị diện tích bằng một phần mười lăm hecta"
+    }
+   ]
+  },
+  {
+   "id": "e_0806_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "第二天早上，牧民发现少了一只羊，伤心极了。",
+     "options": [
+      "Sáng hôm sau, người chăn nuôi thấy thiếu một con cừu, đau lòng vô cùng.",
+      "giấc mơ",
+      "tắm",
+      "lễ hội chùa"
+     ],
+     "answer": "Sáng hôm sau, người chăn nuôi thấy thiếu một con cừu, đau lòng vô cùng.",
+     "hint": "第二天早上，牧民发现少了一只羊，伤心极了。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "瓶身描绘的牡丹一如你初妆",
+     "options": [
+      "Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng",
+      "giấc mơ",
+      "tắm",
+      "lễ hội chùa"
+     ],
+     "answer": "Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng",
+     "hint": "瓶身描绘的牡丹一如你初妆"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "从前有个牧民，养了一群又肥又壮的羊。",
+     "options": [
+      "Ngày xưa có một người chăn nuôi, nuôi một đàn cừu vừa béo vừa khỏe.",
+      "giấc mơ",
+      "tắm",
+      "lễ hội chùa"
+     ],
+     "answer": "Ngày xưa có một người chăn nuôi, nuôi một đàn cừu vừa béo vừa khỏe.",
+     "hint": "从前有个牧民，养了一群又肥又壮的羊。"
+    }
+   ]
+  },
+  {
+   "id": "e_0806_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng”",
+     "options": [
+      "瓶身描绘的牡丹一如你初妆",
+      "第二天早上，牧民发现少了一只羊，伤心极了。",
+      "从前有个牧民，养了一群又肥又壮的羊。"
+     ],
+     "answer": "瓶身描绘的牡丹一如你初妆",
+     "hint": "瓶身描绘的牡丹一如你初妆 — Píng shēn miáohuì de mǔdan yīrú nǐ chū zhuāng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Sáng hôm sau, người chăn nuôi thấy thiếu một con cừu, đau lòng vô cùng.”",
+     "options": [
+      "第二天早上，牧民发现少了一只羊，伤心极了。",
+      "从前有个牧民，养了一群又肥又壮的羊。",
+      "瓶身描绘的牡丹一如你初妆"
+     ],
+     "answer": "第二天早上，牧民发现少了一只羊，伤心极了。",
+     "hint": "第二天早上，牧民发现少了一只羊，伤心极了。 — Dì èr tiān zǎoshang, mùmín fāxiàn shǎo le yì zhī yáng, shāngxīn jí le."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Ngày xưa có một người chăn nuôi, nuôi một đàn cừu vừa béo vừa khỏe.”",
+     "options": [
+      "从前有个牧民，养了一群又肥又壮的羊。",
+      "第二天早上，牧民发现少了一只羊，伤心极了。",
+      "瓶身描绘的牡丹一如你初妆"
+     ],
+     "answer": "从前有个牧民，养了一群又肥又壮的羊。",
+     "hint": "从前有个牧民，养了一群又肥又壮的羊。 — Cóngqián yǒu gè mùmín, yǎng le yì qún yòu féi yòu zhuàng de yáng."
+    }
+   ]
+  },
+  {
+   "id": "e_0806_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ngày xưa có một người chăn nuôi, nuôi một đàn cừu vừa béo vừa khỏe.”",
+     "hanzi": "从前有个____，养了一群又肥又壮的羊。",
+     "pinyin": "Cóngqián yǒu gè mùmín, yǎng le yì qún yòu féi yòu zhuàng de yáng.",
+     "speech": "从前有个牧民，养了一群又肥又壮的羊。",
+     "options": [
+      "牧民",
+      "迷失",
+      "名著",
+      "民办"
+     ],
+     "answer": "牧民",
+     "hint": "Đáp án: 牧民 = người chăn nuôi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Con ếch nghe xong sững sờ, lúc này mới biết thế giới vốn lớn đến vậy.”",
+     "hanzi": "青蛙听了____，这才知道世界原来这么大。",
+     "pinyin": "Qīngwā tīng le mùdèngkǒudāi, zhè cái zhīdào shìjiè yuánlái zhème dà.",
+     "speech": "青蛙听了目瞪口呆，这才知道世界原来这么大。",
+     "options": [
+      "目瞪口呆",
+      "迷失",
+      "名著",
+      "民办"
+     ],
+     "answer": "目瞪口呆",
+     "hint": "Đáp án: 目瞪口呆 = chết lặng (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng”",
+     "hanzi": "瓶身描绘的____一如你初妆",
+     "pinyin": "Píng shēn miáohuì de mǔdan yīrú nǐ chū zhuāng",
+     "speech": "瓶身描绘的牡丹一如你初妆",
+     "options": [
+      "牡丹",
+      "迷失",
+      "名著",
+      "民办"
+     ],
+     "answer": "牡丹",
+     "hint": "Đáp án: 牡丹 = mẫu đơn cây (Paeonia suffruticosa)"
+    }
+   ]
+  },
+  {
+   "id": "e_0806_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “目中无人”",
+     "hanzi": "目中无人",
+     "pinyin": "mù zhōng wú rén",
+     "speech": "目中无人",
+     "options": [
+      "coi thường người khác (thành ngữ)",
+      "ma sát",
+      "hình mẫu",
+      "chết lặng (thành ngữ)"
+     ],
+     "answer": "coi thường người khác (thành ngữ)",
+     "hint": "目中无人 — mù zhōng wú rén — coi thường người khác (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “木偶”",
+     "hanzi": "木偶",
+     "pinyin": "mù ǒu",
+     "speech": "木偶",
+     "options": [
+      "con rối",
+      "ma sát",
+      "hình mẫu",
+      "chứng kiến"
+     ],
+     "answer": "con rối",
+     "hint": "木偶 — mù ǒu — con rối"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “牧场”",
+     "hanzi": "牧场",
+     "pinyin": "mù chǎng",
+     "speech": "牧场",
+     "options": [
+      "đồng cỏ",
+      "ma sát",
+      "hình mẫu",
+      "chết lặng (thành ngữ)"
+     ],
+     "answer": "đồng cỏ",
+     "hint": "牧场 — mù chǎng — đồng cỏ"
+    }
+   ]
+  },
+  {
+   "id": "e_0806_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “牧民”",
+     "hanzi": "牧民",
+     "pinyin": "mù mín",
+     "speech": "牧民",
+     "options": [
+      "người chăn nuôi",
+      "ảo thuật",
+      "dò dẫm",
+      "ngăn chặn"
+     ],
+     "answer": "người chăn nuôi",
+     "hint": "牧民 — mù mín — người chăn nuôi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “牧场”",
+     "hanzi": "牧场",
+     "pinyin": "mù chǎng",
+     "speech": "牧场",
+     "options": [
+      "đồng cỏ",
+      "ảo thuật",
+      "dò dẫm",
+      "ngăn chặn"
+     ],
+     "answer": "đồng cỏ",
+     "hint": "牧场 — mù chǎng — đồng cỏ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “木匠”",
+     "hanzi": "木匠",
+     "pinyin": "mù jiàng",
+     "speech": "木匠",
+     "options": [
+      "thợ mộc",
+      "ảo thuật",
+      "dò dẫm",
+      "ngăn chặn"
+     ],
+     "answer": "thợ mộc",
+     "hint": "木匠 — mù jiàng — thợ mộc"
+    }
+   ]
+  },
+  {
+   "id": "e_0806_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "目中无人",
+     "pinyin": "mù zhōng wú rén",
+     "speech": "目中无人",
+     "options": [
+      "coi thường người khác (thành ngữ)",
+      "làm bối rối",
+      "có lý trí",
+      "xử lý mọi việc"
+     ],
+     "answer": "coi thường người khác (thành ngữ)",
+     "hint": "目中无人 — mù zhōng wú rén — coi thường người khác (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "墓",
+     "pinyin": "mù",
+     "speech": "墓",
+     "options": [
+      "mộ",
+      "làm bối rối",
+      "có lý trí",
+      "xử lý mọi việc"
+     ],
+     "answer": "mộ",
+     "hint": "墓 — mù — mộ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "募捐",
+     "pinyin": "mù juān",
+     "speech": "募捐",
+     "options": [
+      "kêu gọi quyên góp",
+      "làm bối rối",
+      "có lý trí",
+      "xử lý mọi việc"
+     ],
+     "answer": "kêu gọi quyên góp",
+     "hint": "募捐 — mù juān — kêu gọi quyên góp"
+    }
+   ]
+  },
+  {
+   "id": "e_0806_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "募捐",
+     "pinyin": "mù juān",
+     "speech": "募捐",
+     "options": [
+      "kêu gọi quyên góp",
+      "tắm",
+      "Ngày phán xét (trong cánh chung học Cơ đốc)",
+      "làm mù (như bởi bụi)"
+     ],
+     "answer": "kêu gọi quyên góp",
+     "hint": "募捐 — mù juān — kêu gọi quyên góp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "目睹",
+     "pinyin": "mù dǔ",
+     "speech": "目睹",
+     "options": [
+      "chứng kiến",
+      "đồng cỏ",
+      "Ngày phán xét (trong cánh chung học Cơ đốc)",
+      "làm mù (như bởi bụi)"
+     ],
+     "answer": "chứng kiến",
+     "hint": "目睹 — mù dǔ — chứng kiến"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "亩",
+     "pinyin": "mǔ",
+     "speech": "亩",
+     "options": [
+      "đơn vị diện tích bằng một phần mười lăm hecta",
+      "đồng cỏ",
+      "Ngày phán xét (trong cánh chung học Cơ đốc)",
+      "làm mù (như bởi bụi)"
+     ],
+     "answer": "đơn vị diện tích bằng một phần mười lăm hecta",
+     "hint": "亩 — mǔ — đơn vị diện tích bằng một phần mười lăm hecta"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Họp & thuyết trình thương mại 5 phút. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 闷热(mēn rè)、门槛(mén kǎn)、门路(mén lù)、蒙(méng)、萌发(méng fā)、萌芽(méng yá)、盟友(méng yǒu)、朦胧(méng lóng)、猛(měng)、猛烈(měng liè)、猛然(měng rán)、梦幻(mèng huàn)、梦寐以求(mèng mèi yǐ qiú)、眯(mí)、弥漫(mí màn)、迷惑(mí huo)、迷恋(mí liàn)、迷失(mí shī)、迷信(mí xìn)、谜(mèi)、谜底(mí dǐ)、谜团(mí tuán)、谜语(mí yǔ)、秘方(mì fāng)、秘诀(mì jué)、密布(mì bù)、密封(mì fēng)、蜜月(mì yuè)、棉花(mián hua)、免不了(miǎn bù liǎo)、免除(miǎn chú)、免得(miǎn de)、免职(miǎn zhí)、勉励(miǎn lì)、缅怀(miǎn huái)、面红耳赤(miàn hóng ěr chì)、面孔(miàn kǒng)、面貌(miàn mào)、面面俱到(miàn miàn jù dào)、面目全非(miàn mù quán fēi)、苗(Miáo)、苗条(miáo tiao)、苗头(miáo tou)、瞄准(miáo zhǔn)、渺小(miǎo xiǎo)、藐视(miǎo shì)、庙(miào)、庙会(miào huì)、灭绝(miè jué)、灭亡(miè wáng)、蔑视(miè shì)、民办(mín bàn)、民居(mín jū)、民生(mín shēng)、民事(mín shì)、民意(mín yì)、民营(mín yíng)、民用(mín yòng)、敏捷(mǐn jié)、名次(míng cì)、名副其实(míng fù qí shí)、名贵(míng guì)、名利(míng lì)、名声(míng shēng)、名言(míng yán)、名义(míng yì)、名誉(míng yù)、名著(míng zhù)、明朗(míng lǎng)、明媚(míng mèi)、明智(míng zhì)、鸣(míng)、铭记(míng jì)、摸索(mō suo)、模范(mó fàn)、膜(mó)、摩擦(mó cā)、磨(mó)、磨合(mó hé)、磨炼(mó liàn)、磨难(mó nàn)、磨损(mó sǔn)、蘑菇(mó gu)、魔法(mó fǎ)、魔鬼(mó guǐ)、魔力(mó lì)、魔术(mó shù)、抹(mā)、抹杀(mǒ shā)、末日(Mò rì)、没落(mò luò)、没收(mò shōu)、茉莉(mò lì)、莫大(mò dà)、莫非(mò fēi)、莫名其妙(mò míng qí miào)、漠然(mò rán)、墨(Mò)、墨水(mò shuǐ)、默默无闻(mò mò wú wén)、默契(mò qì)、谋害(móu hài)、谋划(móu huà)、谋求(móu qiú)、谋取(móu qǔ)、谋生(móu shēng)、牡丹(Mǔ dan)、亩(mǔ)、拇指(mǔ zhǐ)、木匠(mù jiàng)、木偶(mù ǒu)、目不转睛(mù bù zhuǎn jīng)、目瞪口呆(mù dèng kǒu dāi)、目睹(mù dǔ)、目中无人(mù zhōng wú rén)、沐浴(mù yù)、牧场(mù chǎng)、牧民(mù mín)、募捐(mù juān)、墓(mù). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "牡丹",
+   "pinyin": "Mǔ dan"
+  },
+  {
+   "hanzi": "亩",
+   "pinyin": "mǔ"
+  },
+  {
+   "hanzi": "拇指",
+   "pinyin": "mǔ zhǐ"
+  },
+  {
+   "hanzi": "木匠",
+   "pinyin": "mù jiàng"
+  },
+  {
+   "hanzi": "木偶",
+   "pinyin": "mù ǒu"
+  },
+  {
+   "hanzi": "目不转睛",
+   "pinyin": "mù bù zhuǎn jīng"
+  },
+  {
+   "hanzi": "目瞪口呆",
+   "pinyin": "mù dèng kǒu dāi"
+  },
+  {
+   "hanzi": "目睹",
+   "pinyin": "mù dǔ"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Họp & thuyết trình thương mại 5 phút. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Họp & thuyết trình thương mại 5 phút. Hôm nay bạn sẽ học 14 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: Q&A với AI Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 补语 — 形容词+数量补语",
+   "body": "\"补语 — 形容词+数量补语\" thuộc nhóm bổ ngữ (补语). Bổ ngữ bổ sung ý nghĩa cho động từ/tính từ đứng TRƯỚC nó — trả lời \"như thế nào\", \"bao nhiêu\", \"ở đâu\". Ba loại chính: bổ ngữ mức độ (V + 得 + adj: 跑得很快), bổ ngữ kết quả (V + 到/完/懂: 看懂), bổ ngữ khả năng (V + 得/不 + complement: 看得懂/看不懂). Mẫu câu: Động từ/Tính từ + Bổ ngữ → \"[V/Adj] + 得/到/完 + [bổ ngữ]\". Giải thích: Điểm ngữ pháp HSK 3.0 Band 2 (补语): 形容词+数量补语. Ví dụ: 坐地铁比坐公交车快一些。 — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (固定格式): 别提（有）多+形容词+了 Câu mẫu chuẩn: 她这次考试没考好，整整哭了一天，别提多伤心了。 / 我和爸爸昨天第一次坐了过山车，那种体验，别提有多奇妙了。 ⚠️ Lỗi kinh điển: quên 得 — \"他跑很快\" sai, phải \"他跑得很快\". Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "坐地铁比坐公交车快一些。",
+     "pinyin": "zuo di tie bi zuo gong jiao che kuai yi xie",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 精卫填海 (Tinh Vệ lấp biển — Ngụ ngôn Cổ văn) (《山海经·北山经》 (Sơn Hải Kinh)):\n炎帝之少女，名曰女娃。女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。\nYándì zhī shàonǚ, míng yuē Nǚwá. Nǚwá yóu yú Dōnghǎi, nì ér bù fǎn, gù wéi Jīngwèi, cháng xián Xīshān zhī mùshí, yǐ yīn yú Dōnghǎi.\nCon gái út của Viêm Đế tên là Nữ Oa. Nàng đi chơi ở biển Đông bị chìm mà không trở về, hóa thành chim Tinh Vệ, thường ngậm cành cây và đá ở núi Tây để lấp biển Đông. Thành ngữ hôm nay — 不见天日 (bù jiàn tiān rì): đen tối mịt mù (thành ngữ); thế giới không có công lý Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "牡丹",
+     "pinyin": "Mǔ dan",
+     "vietnamese": "mẫu đơn cây",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mẫu đan · bộ 牛 · 11 nét · thanh 3,5 · tần suất #19467",
+     "example": {
+      "hanzi": "瓶身描绘的牡丹一如你初妆",
+      "pinyin": "Píng shēn miáohuì de mǔdan yīrú nǐ chū zhuāng",
+      "vietnamese": "Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng"
+     }
+    },
+    {
+     "hanzi": "亩",
+     "pinyin": "mǔ",
+     "vietnamese": "đơn vị diện tích bằng một phần mười lăm hecta",
+     "pos": "lượng từ",
+     "note": "lượng từ — Đơn vị đếm — đứng giữa số từ và danh từ: 三本书. · Hán-Việt: mẫu · bộ 亠 · 7 nét · thanh 3 · tần suất #9626"
+    },
+    {
+     "hanzi": "拇指",
+     "pinyin": "mǔ zhǐ",
+     "vietnamese": "ngón cái",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mẫu chỉ · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 17 nét · thanh 3,3"
+    },
+    {
+     "hanzi": "木匠",
+     "pinyin": "mù jiàng",
+     "vietnamese": "thợ mộc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mộc tượng · bộ 木 · 10 nét · thanh 4,4 · tần suất #21260"
+    },
+    {
+     "hanzi": "木偶",
+     "pinyin": "mù ǒu",
+     "vietnamese": "con rối",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mộc ngẫu · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 15 nét · thanh 4,3 · tần suất #13694"
+    },
+    {
+     "hanzi": "目不转睛",
+     "pinyin": "mù bù zhuǎn jīng",
+     "vietnamese": "không thể rời mắt (thành ngữ)",
+     "pos": "thành ngữ/cụm cố định",
+     "note": "thành ngữ/cụm cố định — Học nguyên cụm — không tách rời từng chữ. · Hán-Việt: mục bất chuyển tình · bộ 目 · bộ 车 \"Xe cộ\" — Chỉ xe cộ, vận chuyển, bánh xe, giao thông. · 30 nét · thanh 4,4,3,1 · tần suất #27819"
+    },
+    {
+     "hanzi": "目瞪口呆",
+     "pinyin": "mù dèng kǒu dāi",
+     "vietnamese": "chết lặng (thành ngữ)",
+     "pos": "thành ngữ/cụm cố định",
+     "note": "thành ngữ/cụm cố định — Học nguyên cụm — không tách rời từng chữ. · Hán-Việt: mục trừng khẩu ngốc · bộ 目 · bộ 目 \"Đôi mắt / Mục tiêu\" — Chỉ mắt, tầm nhìn, quan sát, giấc ngủ. · 32 nét · thanh 4,4,3,1 · tần suất #19310"
+    },
+    {
+     "hanzi": "目睹",
+     "pinyin": "mù dǔ",
+     "vietnamese": "chứng kiến",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: mục đổ · bộ 目 · bộ 耳 \"Tai / Thính giác\" — Chỉ tai, nghe ngóng, âm thanh, nghề nghiệp/chức vụ. · 18 nét · thanh 4,3 · tần suất #7713"
+    },
+    {
+     "hanzi": "目中无人",
+     "pinyin": "mù zhōng wú rén",
+     "vietnamese": "coi thường người khác (thành ngữ)",
+     "note": "Hán-Việt: mục trung vô nhân · bộ 目 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 15 nét · thanh 4,1,2,2 · tần suất #32144"
+    },
+    {
+     "hanzi": "沐浴",
+     "pinyin": "mù yù",
+     "vietnamese": "tắm",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: mộc dục · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 17 nét · thanh 4,4 · tần suất #10793"
+    },
+    {
+     "hanzi": "牧场",
+     "pinyin": "mù chǎng",
+     "vietnamese": "đồng cỏ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mục tràng · bộ 牛 · bộ 田 \"Ruộng đồng\" — Chỉ ruộng đất, nông nghiệp, ranh giới phân lô. · 14 nét · thanh 4,3 · tần suất #13472"
+    },
+    {
+     "hanzi": "牧民",
+     "pinyin": "mù mín",
+     "vietnamese": "người chăn nuôi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mục dân · bộ 牛 · bộ 田 \"Ruộng đồng\" — Chỉ ruộng đất, nông nghiệp, ranh giới phân lô. · 13 nét · thanh 4,2 · tần suất #29102",
+     "example": {
+      "hanzi": "从前有个牧民，养了一群又肥又壮的羊。",
+      "pinyin": "Cóngqián yǒu gè mùmín, yǎng le yì qún yòu féi yòu zhuàng de yáng.",
+      "vietnamese": "Ngày xưa có một người chăn nuôi, nuôi một đàn cừu vừa béo vừa khỏe."
+     }
+    },
+    {
+     "hanzi": "募捐",
+     "pinyin": "mù juān",
+     "vietnamese": "kêu gọi quyên góp",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: mộ quyên · bộ 力 · bộ 力 \"Sức lực / Nỗ lực\" — Chỉ sức mạnh, cố gắng, lao động, giúp đỡ. · 22 nét · thanh 4,1 · tần suất #11761"
+    },
+    {
+     "hanzi": "墓",
+     "pinyin": "mù",
+     "vietnamese": "mộ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mộ · bộ 土 · bộ 土 \"Đất đai / Thổ nhưỡng\" — Chỉ mặt đất, vị trí địa lý, bờ thành, tường đất. · 13 nét · thanh 4 · tần suất #6465"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “目瞪口呆” theo âm Hán-Việt “mục” rồi gắn nghĩa “chết lặng (thành ngữ)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 目瞪口呆 (mù dèng kǒu dāi) = chết lặng (thành ngữ) [Hán-Việt: mục]\n• 目不转睛 (mù bù zhuǎn jīng) = không thể rời mắt (thành ngữ) [Hán-Việt: mục]\n• 募捐 (mù juān) = kêu gọi quyên góp [Hán-Việt: mộ]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 目 (mục)",
+   "seed": {
+    "hanzi": "目",
+    "pinyin": "mù",
+    "meaning": "nghĩa đen: chấn động mắt, kinh ngạc tim (thành ngữ); sốc; kinh khủng khi thấy; cảnh tượng kinh hoàng",
+    "hanviet": "mục",
+    "defEn": "eye; look, see; division, topic; Kangxi radical 109",
+    "radical": "角",
+    "strokes": 5,
+    "level": 3
+   },
+   "items": [
+    {
+     "hanzi": "目睹",
+     "pinyin": "mùdǔ",
+     "vietnamese": "chứng kiến"
+    },
+    {
+     "hanzi": "目瞪口呆",
+     "pinyin": "mùdèng-kǒudāi",
+     "vietnamese": "chết lặng (thành ngữ)"
+    },
+    {
+     "hanzi": "目不转睛",
+     "pinyin": "mùbùzhuǎnjīng",
+     "vietnamese": "không thể rời mắt (thành ngữ)"
+    },
+    {
+     "hanzi": "目中无人",
+     "pinyin": "mùzhōng-wúrén",
+     "vietnamese": "coi thường người khác (thành ngữ)"
+    },
+    {
+     "hanzi": "节目",
+     "pinyin": "jiémù",
+     "vietnamese": "Tiết mục"
+    },
+    {
+     "hanzi": "目前",
+     "pinyin": "mùqián",
+     "vietnamese": "hiện tại"
+    },
+    {
+     "hanzi": "目标",
+     "pinyin": "mùbiāo",
+     "vietnamese": "mục tiêu"
+    },
+    {
+     "hanzi": "目的",
+     "pinyin": "mùdì",
+     "vietnamese": "mục đích"
+    },
+    {
+     "hanzi": "目的地",
+     "pinyin": "mùdìdì",
+     "vietnamese": "điểm đến (địa điểm)"
+    },
+    {
+     "hanzi": "项目",
+     "pinyin": "xiàngmù",
+     "vietnamese": "mục"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 牡丹 (Mǔ dan) — mẫu đơn cây 牡 = mẫu \"\" + 丹 = đan \"đỏ\" Âm Hán-Việt ghép: mẫu đan — gợi nhớ rất gần nghĩa thật. 2. 拇指 (mǔ zhǐ) — ngón cái 拇 = mẫu \"Chữ Hán mở rộng\" + 指 = chỉ \"ngón tay\" Âm Hán-Việt ghép: mẫu chỉ — gợi nhớ rất gần nghĩa thật. 3. 木匠 (mù jiàng) — thợ mộc 木 = mộc \"tê liệt\" + 匠 = tượng \"thợ thủ công\" Âm Hán-Việt ghép: mộc tượng — gợi nhớ rất gần nghĩa thật. 4. 木偶 (mù ǒu) — con rối 木 = mộc \"tê liệt\" + 偶 = ngẫu \"tình cờ\" Âm Hán-Việt ghép: mộc ngẫu — gợi nhớ rất gần nghĩa thật. 5. 目睹 (mù dǔ) — chứng kiến 目 = mục \"sốc\" + 睹 = đổ \"\" Âm Hán-Việt ghép: mục đổ — gợi nhớ rất gần nghĩa thật. 6. 沐浴 (mù yù) — tắm 沐 = mộc \"tắm\" + 浴 = dục \"tắm\" Âm Hán-Việt ghép: mộc dục — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 牛 — Ngưu 牡 () · 丹 (đỏ) 2. Bộ 扌 — Bàn tay (bên trái) 指 (ngón tay) · 捐 (từ bỏ) 3. Bộ 田 — Ruộng đồng 睛 () · 牧 () Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 2. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 3. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Đám cưới & tình thân (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "咱们会敬茶。",
+     "pinyin": "Zánmen huì jìng chá",
+     "vietnamese": "Chúng mình sẽ mời trà."
+    },
+    {
+     "hanzi": "我们会送红包。",
+     "pinyin": "Wǒmen huì sòng hóngbāo",
+     "vietnamese": "Chúng tôi sẽ tặng bao lì xì."
+    },
+    {
+     "hanzi": "你会见亲戚。",
+     "pinyin": "Nǐ huì jiàn qīnqi",
+     "vietnamese": "Bạn sẽ gặp người thân."
+    },
+    {
+     "hanzi": "他们会问候长辈。",
+     "pinyin": "Tāmen huì wènhòu zhǎngbèi",
+     "vietnamese": "Họ sẽ chào hỏi người lớn tuổi."
+    },
+    {
+     "hanzi": "他们能参加婚礼。",
+     "pinyin": "Tāmen néng cānjiā hūnlǐ",
+     "vietnamese": "Họ có thể dự đám cưới."
+    },
+    {
+     "hanzi": "她能祝福新人。",
+     "pinyin": "Tā néng zhùfú xīnrén",
+     "vietnamese": "Chị ấy có thể chúc phúc tân nhân."
+    },
+    {
+     "hanzi": "我能当伴郎。",
+     "pinyin": "Wǒ néng dāng bànláng",
+     "vietnamese": "Tôi có thể làm phù rể."
+    },
+    {
+     "hanzi": "你们能拍合影。",
+     "pinyin": "Nǐmen néng pāi héyǐng",
+     "vietnamese": "Các bạn có thể chụp ảnh chung."
+    },
+    {
+     "hanzi": "他能敬茶。",
+     "pinyin": "Tā néng jìng chá",
+     "vietnamese": "Anh ấy có thể mời trà."
+    },
+    {
+     "hanzi": "咱们能送红包。",
+     "pinyin": "Zánmen néng sòng hóngbāo",
+     "vietnamese": "Chúng mình có thể tặng bao lì xì."
+    },
+    {
+     "hanzi": "我们能见亲戚。",
+     "pinyin": "Wǒmen néng jiàn qīnqi",
+     "vietnamese": "Chúng tôi có thể gặp người thân."
+    },
+    {
+     "hanzi": "你能问候长辈。",
+     "pinyin": "Nǐ néng wènhòu zhǎngbèi",
+     "vietnamese": "Bạn có thể chào hỏi người lớn tuổi."
+    },
+    {
+     "hanzi": "你可以参加婚礼吗？",
+     "pinyin": "Nǐ kěyǐ cānjiā hūnlǐ ma",
+     "vietnamese": "Bạn có thể dự đám cưới không?"
+    },
+    {
+     "hanzi": "他们可以祝福新人吗？",
+     "pinyin": "Tāmen kěyǐ zhùfú xīnrén ma",
+     "vietnamese": "Họ có thể chúc phúc tân nhân không?"
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "她是我家最早起床的人。",
+     "pinyin": "tā shì wǒ jiā zuì zǎo qǐ chuáng de rén 。",
+     "vietnamese": "Cô ấy là người dậy sớm nhất trong gia đình tôi."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "Tom能说法文吗？",
+     "pinyin": "Tom néng shuō fǎ wén ma ？",
+     "vietnamese": "Tom biết nói tiếng Pháp không?"
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "继续工作！",
+     "pinyin": "jì xù gōng zuò ！",
+     "vietnamese": "Hãy làm việc tiếp đi."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "你喜欢唱歌吗？",
+     "pinyin": "nǐ xǐ huān chàng gē ma ？",
+     "vietnamese": "Bạn thích hát không?"
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "他们不得不整天呆在家里。",
+     "pinyin": "tā men bù dé bù zhěng tiān dāi zài jiā lǐ 。",
+     "vietnamese": "Họ đã phải ở trong nhà suốt cả ngày."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "我听到电话响了。",
+     "pinyin": "wǒ tīng dào diàn huà xiǎng le 。",
+     "vietnamese": "Tôi có nghe thấy tiếng chuông điện thoại reo."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"目睹\" (mù dǔ)",
+     "options": [
+      "đồng cỏ",
+      "chứng kiến",
+      "không thể rời mắt (thành ngữ)",
+      "người chăn nuôi"
+     ],
+     "answer": 1,
+     "explain": "\"目睹\" = chứng kiến. Ví dụ: chứng kiến"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"拇指\" (mǔ zhǐ)",
+     "options": [
+      "người chăn nuôi",
+      "ngón cái",
+      "con rối",
+      "mộ"
+     ],
+     "answer": 1,
+     "explain": "\"拇指\" = ngón cái. Ví dụ: ngón cái"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"目瞪口呆\" (mù dèng kǒu dāi)",
+     "options": [
+      "thợ mộc",
+      "đơn vị diện tích bằng một phần mười lăm hecta",
+      "người chăn nuôi",
+      "chết lặng (thành ngữ)"
+     ],
+     "answer": 3,
+     "explain": "\"目瞪口呆\" = chết lặng (thành ngữ). Ví dụ: chết lặng (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"牧场\"",
+     "options": [
+      "mù chǎng",
+      "mù",
+      "mǔ",
+      "mù ǒu"
+     ],
+     "answer": 0,
+     "explain": "\"牧场\" đọc là mù chǎng = đồng cỏ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"拇指\"",
+     "options": [
+      "mù chǎng",
+      "mù dèng kǒu dāi",
+      "mù juān",
+      "mǔ zhǐ"
+     ],
+     "answer": 3,
+     "explain": "\"拇指\" đọc là mǔ zhǐ = ngón cái."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你可以参加婚礼吗？\" nghĩa là gì?",
+     "options": [
+      "Tôi có thể làm phù rể",
+      "Chúng tôi có thể gặp người thân",
+      "Bạn có thể chào hỏi người lớn tuổi",
+      "Bạn có thể dự đám cưới không?"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Bạn có thể dự đám cưới không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们能参加婚礼。\" nghĩa là gì?",
+     "options": [
+      "Chúng tôi có thể gặp người thân",
+      "Chị ấy có thể chúc phúc tân nhân",
+      "Họ có thể dự đám cưới",
+      "Chúng mình sẽ mời trà"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Họ có thể dự đám cưới."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “从前有个＿＿，养了一群又肥又壮的羊。” (Ngày xưa có một người chăn nuôi, nuôi một đàn cừu vừa béo vừa khỏe.)",
+     "answer": "牧民",
+     "explain": "Câu đúng: 从前有个牧民，养了一群又肥又壮的羊。 (Cóngqián yǒu gè mùmín, yǎng le yì qún yòu féi yòu zhuàng de yáng.) — “牧民” = người chăn nuôi."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “瓶身描绘的＿＿一如你初妆” (Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng)",
+     "answer": "牡丹",
+     "explain": "Câu đúng: 瓶身描绘的牡丹一如你初妆 (Píng shēn miáohuì de mǔdan yīrú nǐ chū zhuāng) — “牡丹” = mẫu đơn cây."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: mộ",
+     "answer": "墓",
+     "explain": "Đáp án: 墓 (mù) = mộ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “墓” (mộ): “墓” đọc là “＿＿”",
+     "answer": "mù",
+     "explain": "墓 đọc là mù = mộ."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"补语 — 形容词+数量补语\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 2 (补语): 形容词+数量补语.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"一\" (yī) và \"姨\" (yí) chỉ khác thanh điệu. \"姨\" nghĩa là gì?",
+     "options": [
+      "coi thường người khác (thành ngữ)",
+      "đồng cỏ",
+      "chị em của mẹ",
+      "chứng kiến"
+     ],
+     "answer": 2,
+     "explain": "\"一\" = Một (1) · \"姨\" = chị em của mẹ — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"接触\" (jiēchù) và \"解除\" (jiěchú) chỉ khác thanh điệu. \"解除\" nghĩa là gì?",
+     "options": [
+      "coi thường người khác (thành ngữ)",
+      "mẫu đơn cây",
+      "loại bỏ",
+      "con rối"
+     ],
+     "answer": 2,
+     "explain": "\"接触\" = chạm · \"解除\" = loại bỏ — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 瓶身描绘的＿＿一如你初妆",
+     "options": [
+      "牧民",
+      "牧场",
+      "牡丹",
+      "募捐"
+     ],
+     "answer": 2,
+     "explain": "Câu đúng: 瓶身描绘的牡丹一如你初妆 (Píng shēn miáohuì de mǔdan yīrú nǐ chū zhuāng) — Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng · \"牡丹\" = mẫu đơn cây."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 从前有个人要坐车到南边的楚国去， / 很远。 / 路途",
+     "answer": "从前有个人要坐车到南边的楚国去，路途很远。",
+     "explain": "Câu đúng: 从前有个人要坐车到南边的楚国去，路途很远。 (Cóngqián yǒu gè rén yào zuòchē dào nánbiān de Chǔguó qù, lùtú hěn yuǎn.) — Ngày xưa có người muốn ngồi xe đến nước Sở ở phương nam, đường xa vạn dặm."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"木\" (Cây cối / Gỗ), tổng 11 nét, âm Hán-Việt \"ngẫu\", pinyin bắt đầu \"ǒ\" — là chữ gì?",
+     "answer": "偶 (ǒu) — tình cờ",
+     "explain": "Bộ 木 (Cây cối / Gỗ) gợi nghĩa, 11 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 14 từ mới, 1 điểm ngữ pháp (补语 — 形容词+数量补语). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 14 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Tổng ôn tuần 108: Họp & thuyết trình thương mại 5 phút — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 14 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 补语 — 形容词+数量补语.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: Q&A với AI"
+ ],
+ "summary": "Ngày 806: Họp & thuyết trình thương mại 5 phút — Tình huống tổng hợp. 14 từ mới + 1 ngữ pháp (牡丹 亩 拇指 木匠 木偶) — ngày mai: Tổng ôn tuần 108: Họp & thuyết trình thương mại 5 phút; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

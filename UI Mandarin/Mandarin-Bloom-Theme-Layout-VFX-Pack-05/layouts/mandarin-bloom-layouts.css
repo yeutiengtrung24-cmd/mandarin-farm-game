@@ -1,0 +1,45 @@
+/* Layout recipes: semantic class names, responsive and content-first. */
+.mb-page { width:min(1180px, calc(100% - 2rem)); margin-inline:auto; padding-block:clamp(1rem,3vw,2.5rem); }
+.mb-grid { display:grid; gap:1rem; }
+.mb-card { min-width:0; padding:clamp(1rem,2vw,1.5rem); border:1px solid var(--mb-border); border-radius:var(--mb-radius-md); background:var(--mb-bg); box-shadow:0 8px 24px var(--mb-shadow); }
+.mb-layout-hero { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(220px,.8fr); align-items:center; gap:clamp(1rem,3vw,2.5rem); }
+.mb-layout-dashboard { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(260px,.85fr); gap:1rem; }
+.mb-layout-reader { display:grid; grid-template-columns:minmax(0, min(720px,1fr)) minmax(220px,280px); justify-content:center; gap:1.5rem; }
+.mb-layout-focus { width:min(760px,100%); margin-inline:auto; min-height:70vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+.mb-layout-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:1rem; }
+.mb-layout-calendar { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(250px,.8fr); gap:1rem; }
+.mb-layout-story { display:grid; grid-template-columns:1fr; width:min(900px,100%); margin-inline:auto; }
+.mb-layout-profile { display:grid; grid-template-columns:minmax(0,1fr) minmax(240px,.7fr); gap:1rem; }
+.mb-layout-journey { display:grid; grid-template-columns:1fr; gap:1.25rem; }
+.mb-layout-journey [data-node] { position:relative; width:min(520px,90%); }
+.mb-layout-journey [data-node]:nth-child(even) { margin-left:auto; }
+.mb-layout-quiz { width:min(820px,100%); margin-inline:auto; display:grid; gap:1.25rem; }
+.mb-layout-writing { display:grid; grid-template-columns:minmax(0,1fr) minmax(220px,.65fr); gap:1rem; }
+.mb-layout-speaking { display:grid; grid-template-columns:1fr; justify-items:center; text-align:center; gap:1.5rem; }
+.mb-layout-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:.8rem; }
+.mb-layout-festival { display:grid; gap:1.25rem; }
+.mb-section-heading { display:flex; align-items:end; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+.mb-sticky-actions { position:sticky; bottom:0; z-index:10; padding: .8rem; background:color-mix(in srgb,var(--mb-bg) 88%,transparent); backdrop-filter:blur(12px); border-top:1px solid var(--mb-border); }
+@media(max-width:760px) {
+ .mb-layout-hero,.mb-layout-dashboard,.mb-layout-reader,.mb-layout-calendar,.mb-layout-profile,.mb-layout-writing { grid-template-columns:1fr; }
+ .mb-page { width:min(100% - 1.25rem, 680px); }
+ .mb-layout-focus { min-height:60vh; }
+}
+@media(prefers-reduced-motion:reduce) { .mb-theme-transition { transition:none; } }
+
+/* dashboard: Two-column dashboard with welcome hero, daily goal, continue-learning card, streak and weekly calendar. */
+/* lesson-reader: Reading-first lesson with narrow content column, vocabulary rail and sticky lesson progress. */
+/* lesson-focus: Distraction-light full-screen lesson with centered prompt, audio controls and step navigation. */
+/* flashcard-study: Large centered flip card, swipe/action row, spaced-repetition status and compact session meter. */
+/* quiz-arena: Question stage with answer tiles, progress track, feedback area and optional mascot reaction slot. */
+/* speaking-studio: Waveform/audio stage, pronunciation prompt, record control and replay/compare panel. */
+/* writing-practice: Grid-paper writing canvas, stroke hints, character breakdown and submit feedback. */
+/* vocabulary-garden: Responsive vocabulary card grid with filters, topic chips and detail drawer slot. */
+/* calendar-planner: Month/week calendar with study-day markers, lesson checklist and upcoming milestones. */
+/* journey-map: Scrollable learning path with milestone nodes, chapter islands and locked/completed states. */
+/* achievement-gallery: Badge wall with featured achievement, rarity filters and progress-to-next reward. */
+/* progress-report: Progress overview with KPI cards, skill radar placeholder, activity chart and insight panel. */
+/* course-catalog: Course discovery grid with level filters, course hero and enrollment/continue actions. */
+/* story-chapter: Illustrated story canvas with dialogue bubbles, vocabulary notes and next-scene controls. */
+/* profile-studio: Profile header, learner stats, preferences and character/mascot companion panel. */
+/* festival-home: Seasonal landing page with themed hero, event quest cards, limited decorations and rewards. */

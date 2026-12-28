@@ -1,0 +1,912 @@
+{
+ "meta": {
+  "day_id": 650,
+  "day_code": "0650",
+  "theme": "Tổng ôn tuần 87: Giáo dục & việc làm thế hệ trẻ",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Giáo dục & việc làm thế hệ trẻ",
+  "week_global": 87,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 5,
+  "month": 22,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0650_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “丰硕”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "dồi dào",
+      "hương vị đặc trưng",
+      "mật ong",
+      "nghĩa đen: ăn gió ngủ sương (thành ngữ)"
+     ],
+     "answer": "dồi dào",
+     "hint": "“丰硕” = dồi dào"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “奋勇”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "không nao núng",
+      "hương vị đặc trưng",
+      "mật ong",
+      "nghĩa đen: ăn gió ngủ sương (thành ngữ)"
+     ],
+     "answer": "không nao núng",
+     "hint": "“奋勇” = không nao núng"
+    }
+   ]
+  },
+  {
+   "id": "e_0650_2",
+   "type": "chengyu_fill",
+   "feature_id": 25,
+   "prompt": "Điền thành ngữ vào câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “丰硕”",
+     "hanzi": "丰硕",
+     "pinyin": "fēng shuò",
+     "speech": "丰硕",
+     "options": [
+      "dồi dào",
+      "(nghĩa đen và bóng) mang gánh nặng",
+      "phong thủy",
+      "trang phục"
+     ],
+     "answer": "dồi dào",
+     "hint": "丰硕 — fēng shuò — dồi dào"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “粉丝”",
+     "hanzi": "粉丝",
+     "pinyin": "fěn sī",
+     "speech": "粉丝",
+     "options": [
+      "bún tàu",
+      "(nghĩa đen và bóng) mang gánh nặng",
+      "phong thủy",
+      "trang phục"
+     ],
+     "answer": "bún tàu",
+     "hint": "粉丝 — fěn sī — bún tàu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “腐败”",
+     "hanzi": "腐败",
+     "pinyin": "fǔ bài",
+     "speech": "腐败",
+     "options": [
+      "tham nhũng",
+      "(nghĩa đen và bóng) mang gánh nặng",
+      "phong tục hiện tại",
+      "bị thuyết phục"
+     ],
+     "answer": "tham nhũng",
+     "hint": "腐败 — fǔ bài — tham nhũng"
+    }
+   ]
+  },
+  {
+   "id": "e_0650_3",
+   "type": "word_analysis",
+   "feature_id": 25,
+   "prompt": "Phân tích cấu tạo từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “风情”",
+     "hanzi": "风情",
+     "pinyin": "fēng qíng",
+     "speech": "风情",
+     "options": [
+      "dung mạo",
+      "phong tục hiện tại",
+      "mộ",
+      "bị thuyết phục"
+     ],
+     "answer": "dung mạo",
+     "hint": "风情 — fēng qíng — dung mạo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “坟”",
+     "hanzi": "坟",
+     "pinyin": "fén",
+     "speech": "坟",
+     "options": [
+      "mộ",
+      "bị thuyết phục",
+      "thay đổi",
+      "khâu"
+     ],
+     "answer": "mộ",
+     "hint": "坟 — fén — mộ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “复原”",
+     "hanzi": "复原",
+     "pinyin": "fù yuán",
+     "speech": "复原",
+     "options": [
+      "khôi phục (cái gì) về trạng thái ban đầu",
+      "cát bị gió cuốn",
+      "mộ",
+      "giúp đỡ"
+     ],
+     "answer": "khôi phục (cái gì) về trạng thái ban đầu",
+     "hint": "复原 — fù yuán — khôi phục (cái gì) về trạng thái ban đầu"
+    }
+   ]
+  },
+  {
+   "id": "e_0650_4",
+   "type": "error_correction",
+   "feature_id": 25,
+   "prompt": "Tìm và sửa lỗi sai trong câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “孵化”",
+     "hanzi": "孵化",
+     "pinyin": "fū huà",
+     "speech": "孵化",
+     "options": [
+      "sinh sản",
+      "mộ",
+      "công ty con",
+      "bản sao"
+     ],
+     "answer": "sinh sản",
+     "hint": "孵化 — fū huà — sinh sản"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “佛”",
+     "hanzi": "佛",
+     "pinyin": "Fó",
+     "speech": "佛",
+     "options": [
+      "Phật",
+      "mộ",
+      "công ty con",
+      "bản sao"
+     ],
+     "answer": "Phật",
+     "hint": "佛 — Fó — Phật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “风浪”",
+     "hanzi": "风浪",
+     "pinyin": "fēng làng",
+     "speech": "风浪",
+     "options": [
+      "gió và sóng",
+      "mộ",
+      "công ty con",
+      "bản sao"
+     ],
+     "answer": "gió và sóng",
+     "hint": "风浪 — fēng làng — gió và sóng"
+    }
+   ]
+  },
+  {
+   "id": "e_0650_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “抚养”",
+     "hanzi": "抚养",
+     "pinyin": "fǔ yǎng",
+     "speech": "抚养",
+     "options": [
+      "nuôi dưỡng",
+      "bổ sung",
+      "cát bị gió cuốn",
+      "thon thả"
+     ],
+     "answer": "nuôi dưỡng",
+     "hint": "抚养 — fǔ yǎng — nuôi dưỡng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “腹”",
+     "hanzi": "腹",
+     "pinyin": "fù",
+     "speech": "腹",
+     "options": [
+      "bụng",
+      "đồng ý",
+      "cát bị gió cuốn",
+      "thon thả"
+     ],
+     "answer": "bụng",
+     "hint": "腹 — fù — bụng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “风餐露宿”",
+     "hanzi": "风餐露宿",
+     "pinyin": "fēng cān lù sù",
+     "speech": "风餐露宿",
+     "options": [
+      "nghĩa đen: ăn gió ngủ sương (thành ngữ)",
+      "bổ sung",
+      "phong tục hiện tại",
+      "thon thả"
+     ],
+     "answer": "nghĩa đen: ăn gió ngủ sương (thành ngữ)",
+     "hint": "风餐露宿 — fēng cān lù sù — nghĩa đen: ăn gió ngủ sương (thành ngữ)"
+    }
+   ]
+  },
+  {
+   "id": "e_0650_6",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "附属",
+     "pinyin": "fù shǔ",
+     "speech": "附属",
+     "options": [
+      "công ty con",
+      "thay đổi diện mạo",
+      "phong cách",
+      "sự ăn mòn"
+     ],
+     "answer": "công ty con",
+     "hint": "附属 — fù shǔ — công ty con"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "风情",
+     "pinyin": "fēng qíng",
+     "speech": "风情",
+     "options": [
+      "dung mạo",
+      "thay đổi diện mạo",
+      "phong cách",
+      "mục nát"
+     ],
+     "answer": "dung mạo",
+     "hint": "风情 — fēng qíng — dung mạo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "封锁",
+     "pinyin": "fēng suǒ",
+     "speech": "封锁",
+     "options": [
+      "phong tỏa",
+      "thay đổi diện mạo",
+      "phong cách",
+      "mục nát"
+     ],
+     "answer": "phong tỏa",
+     "hint": "封锁 — fēng suǒ — phong tỏa"
+    }
+   ]
+  },
+  {
+   "id": "e_0650_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "蜂蜜",
+     "pinyin": "fēng mì",
+     "speech": "蜂蜜",
+     "options": [
+      "mật ong",
+      "mộ",
+      "phức hợp",
+      "phong tỏa"
+     ],
+     "answer": "mật ong",
+     "hint": "蜂蜜 — fēng mì — mật ong"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "副作用",
+     "pinyin": "fù zuò yòng",
+     "speech": "副作用",
+     "options": [
+      "tác dụng phụ",
+      "mộ",
+      "tái phát (bệnh)",
+      "phong tỏa"
+     ],
+     "answer": "tác dụng phụ",
+     "hint": "副作用 — fù zuò yòng — tác dụng phụ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "俯首",
+     "pinyin": "fǔ shǒu",
+     "speech": "俯首",
+     "options": [
+      "cúi đầu",
+      "mộ",
+      "phức hợp",
+      "phong tỏa"
+     ],
+     "answer": "cúi đầu",
+     "hint": "俯首 — fǔ shǒu — cúi đầu"
+    }
+   ]
+  },
+  {
+   "id": "e_0650_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Quỳ lạy trước Phật đài, chỉ mong cầu cho nàng một đời an khang yên bình”",
+     "hanzi": "____前跪拜，只为求你一世安康",
+     "pinyin": "Fó qián guìbài, zhǐ wèi qiú nǐ yíshì ānkāng",
+     "speech": "佛前跪拜，只为求你一世安康",
+     "options": [
+      "佛",
+      "复兴",
+      "丰硕",
+      "丰厚"
+     ],
+     "answer": "佛",
+     "hint": "Đáp án: 佛 = Phật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Xin hỏi đi bộ từ đây sang đó mất khoảng bao lâu thời gian ạ?”",
+     "hanzi": "请问从这里走路过去大____需要多长时间？",
+     "pinyin": "Qǐngwèn cóng zhèlǐ zǒulù guòqu dàgài xūyào duō cháng shíjiān?",
+     "speech": "请问从这里走路过去大概需要多长时间？",
+     "options": [
+      "概",
+      "复苏",
+      "丰硕",
+      "丰厚"
+     ],
+     "answer": "概",
+     "hint": "Đáp án: 概 = chung"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Diệp Công gặp ai cũng nói mình thích rồng nhất, trong nhà đâu đâu cũng thấy rồng.”",
+     "hanzi": "叶公____人就说他最喜欢龙，家里到处都是龙。",
+     "pinyin": "Yè gōng féng rén jiù shuō tā zuì xǐhuān lóng, jiālǐ dàochù dōu shì lóng.",
+     "speech": "叶公逢人就说他最喜欢龙，家里到处都是龙。",
+     "options": [
+      "逢",
+      "复兴",
+      "丰硕",
+      "丰厚"
+     ],
+     "answer": "逢",
+     "hint": "Đáp án: 逢 = gặp tình cờ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "chengyu_fill",
+  "word_analysis",
+  "error_correction",
+  "meaning_choice",
+  "listen_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Giáo dục & việc làm thế hệ trẻ. CHỈ dùng các từ trong danh sách được phép: 分裂(fēn liè)、分泌(fēn mì)、分明(fēn míng)、分歧(fēn qí)、分支(fēn zhī)、芬芳(fēn fāng)、吩咐(fēn fù)、坟(fén)、坟墓(fén mù)、焚烧(fén shāo)、粉末(fěn mò)、粉丝(fěn sī)、粉碎(fěn suì)、分量(fēn liàng)、分外(fèn wài)、份额(fèn é)、奋力(fèn lì)、奋勇(fèn yǒng)、粪(fèn)、粪便(fèn biàn)、丰厚(fēng hòu)、丰满(Fēng mǎn)、丰盛(fēng shèng)、丰硕(fēng shuò)、风暴(fēng bào)、风波(fēng bō)、风采(fēng cǎi)、风餐露宿(fēng cān lù sù)、风度(fēng dù)、风范(fēng fàn)、风和日丽(fēng hé rì lì)、风景线(fēng jǐng xiàn)、风浪(fēng làng)、风流(fēng liú)、风貌(fēng mào)、风气(fēng qì)、风情(fēng qíng)、风趣(fēng qù)、风沙(fēng shā)、风尚(fēng shàng)、风水(fēng shuǐ)、风土人情(fēng tǔ rén qíng)、风味(fēng wèi)、风云(fēng yún)、风筝(fēng zhēng)、封顶(fēng dǐng)、封建(fēng jiàn)、封面(fēng miàn)、封锁(fēng suǒ)、疯(fēng)、疯子(fēng zi)、锋利(fēng lì)、蜂蜜(fēng mì)、逢(féng)、缝(féng)、缝合(féng hé)、讽刺(fěng cì)、凤凰(Fèng huáng)、佛(Fó)、否决(fǒu jué)、肤浅(fū qiǎn)、孵化(fū huà)、敷(fū)、敷衍(fū yǎn)、扶持(fú chí)、服气(fú qì)、服饰(fú shì)、服务器(fú wù qì)、俘获(fú huò)、俘虏(fú lǔ)、浮动(fú dòng)、浮力(fú lì)、浮现(fú xiàn)、浮躁(fú zào)、辐射(fú shè)、福气(fú qi)、抚摸(fǔ mō)、抚恤(fǔ xù)、抚养(fǔ yǎng)、斧子(fǔ zi)、俯视(fǔ shì)、俯首(fǔ shǒu)、腐败(fǔ bài)、腐烂(fǔ làn)、腐蚀(fǔ shí)、腐朽(fǔ xiǔ)、负(fù)、负重(fù zhòng)、附(fù)、附带(fù dài)、附和(fù hè)、附加(fù jiā)、附属(fù shǔ)、赴(fù)、复查(fù chá)、复发(fù fā)、复合(fù hé)、复活(fù huó)、复苏(fù sū)、复兴(Fù xīng)、复原(fù yuán)、副本(fù běn)、副作用(fù zuò yòng)、富含(fù hán)、富豪(fù háo)、富强(fù qiáng)、富翁(fù wēng)、富足(fù zú)、腹(fù)、腹泻(fù xiè)、改版(gǎi bǎn)、改动(gǎi dòng)、改观(gǎi guān)、改良(gǎi liáng)、改日(gǎi rì)、改邪归正(gǎi xié guī zhèng)、改装(gǎi zhuāng)、钙(gài)、概(gài)、概况(gài kuàng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "分裂",
+   "pinyin": "fēn liè"
+  },
+  {
+   "hanzi": "分泌",
+   "pinyin": "fēn mì"
+  },
+  {
+   "hanzi": "分明",
+   "pinyin": "fēn míng"
+  },
+  {
+   "hanzi": "分歧",
+   "pinyin": "fēn qí"
+  },
+  {
+   "hanzi": "分支",
+   "pinyin": "fēn zhī"
+  },
+  {
+   "hanzi": "芬芳",
+   "pinyin": "fēn fāng"
+  },
+  {
+   "hanzi": "吩咐",
+   "pinyin": "fēn fù"
+  },
+  {
+   "hanzi": "坟",
+   "pinyin": "fén"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Giáo dục & việc làm thế hệ trẻ.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 645, 646, 647, 648, 649). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "服饰",
+     "pinyin": "fú shì",
+     "vietnamese": "trang phục",
+     "note": "Hán-Việt: phục sức"
+    },
+    {
+     "hanzi": "复发",
+     "pinyin": "fù fā",
+     "vietnamese": "tái phát (bệnh)",
+     "note": "Hán-Việt: phục phát"
+    },
+    {
+     "hanzi": "钙",
+     "pinyin": "gài",
+     "vietnamese": "canxi (hóa học)",
+     "note": "Hán-Việt: cái"
+    },
+    {
+     "hanzi": "孵化",
+     "pinyin": "fū huà",
+     "vietnamese": "sinh sản",
+     "note": "Hán-Việt: phu hóa"
+    },
+    {
+     "hanzi": "赴",
+     "pinyin": "fù",
+     "vietnamese": "đi",
+     "note": "Hán-Việt: phó"
+    },
+    {
+     "hanzi": "浮动",
+     "pinyin": "fú dòng",
+     "vietnamese": "trôi nổi",
+     "note": "Hán-Việt: phù động"
+    },
+    {
+     "hanzi": "封顶",
+     "pinyin": "fēng dǐng",
+     "vietnamese": "lợp mái (một tòa nhà)",
+     "note": "Hán-Việt: phong đính"
+    },
+    {
+     "hanzi": "辐射",
+     "pinyin": "fú shè",
+     "vietnamese": "bức xạ",
+     "note": "Hán-Việt: phúc xạ"
+    },
+    {
+     "hanzi": "敷",
+     "pinyin": "fū",
+     "vietnamese": "phết",
+     "note": "Hán-Việt: phu"
+    },
+    {
+     "hanzi": "富含",
+     "pinyin": "fù hán",
+     "vietnamese": "chứa đựng số lượng lớn",
+     "note": "Hán-Việt: phú hàm"
+    },
+    {
+     "hanzi": "抚摸",
+     "pinyin": "fǔ mō",
+     "vietnamese": "vuốt ve nhẹ nhàng",
+     "note": "Hán-Việt: phủ mò"
+    },
+    {
+     "hanzi": "负重",
+     "pinyin": "fù zhòng",
+     "vietnamese": "(nghĩa đen và bóng) mang gánh nặng",
+     "note": "Hán-Việt: phụ trọng"
+    },
+    {
+     "hanzi": "凤凰",
+     "pinyin": "Fèng huáng",
+     "vietnamese": "phượng hoàng",
+     "note": "Hán-Việt: phượng hoàng"
+    },
+    {
+     "hanzi": "佛",
+     "pinyin": "Fó",
+     "vietnamese": "Phật",
+     "note": "Hán-Việt: phật",
+     "example": {
+      "hanzi": "佛前跪拜，只为求你一世安康",
+      "pinyin": "Fó qián guìbài, zhǐ wèi qiú nǐ yíshì ānkāng",
+      "vietnamese": "Quỳ lạy trước Phật đài, chỉ mong cầu cho nàng một đời an khang yên bình"
+     }
+    },
+    {
+     "hanzi": "改版",
+     "pinyin": "gǎi bǎn",
+     "vietnamese": "sửa đổi phiên bản hiện tại",
+     "note": "Hán-Việt: cải bản"
+    },
+    {
+     "hanzi": "改日",
+     "pinyin": "gǎi rì",
+     "vietnamese": "một ngày khác",
+     "note": "Hán-Việt: cải nhật"
+    },
+    {
+     "hanzi": "缝",
+     "pinyin": "féng",
+     "vietnamese": "khâu",
+     "note": "Hán-Việt: phùng"
+    },
+    {
+     "hanzi": "附加",
+     "pinyin": "fù jiā",
+     "vietnamese": "bổ sung",
+     "note": "Hán-Việt: phụ gia"
+    },
+    {
+     "hanzi": "腐烂",
+     "pinyin": "fǔ làn",
+     "vietnamese": "thối rữa",
+     "note": "Hán-Việt: hủ lạn"
+    },
+    {
+     "hanzi": "复活",
+     "pinyin": "fù huó",
+     "vietnamese": "hồi sinh",
+     "note": "Hán-Việt: phục hoạt"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “辐射” theo âm Hán-Việt “phúc” rồi gắn nghĩa “bức xạ” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 辐射 (fú shè) = bức xạ [Hán-Việt: phúc]\n• 腐烂 (fǔ làn) = thối rữa [Hán-Việt: hủ]\n• 抚摸 (fǔ mō) = vuốt ve nhẹ nhàng [Hán-Việt: phủ]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. Cặp liên từ 因为……所以……\n2. Cấu trúc 是……的 nhấn mạnh thời gian/nơi chốn\n3. Giới từ 对 — đối với\n4. Câu bị động với 被 (bèi)\n5. Ngoài ra với 除了……以外，还…… Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Bảo hiểm & khám định kỳ",
+   "sentences": [
+    {
+     "hanzi": "我们不喜欢问医生建议。",
+     "pinyin": "Wǒmen bù xǐhuan wèn yīshēng jiànyì",
+     "vietnamese": "Chúng tôi không thích hỏi ý kiến bác sĩ."
+    },
+    {
+     "hanzi": "你不喜欢定期复查。",
+     "pinyin": "Nǐ bù xǐhuan dìngqī fùchá",
+     "vietnamese": "Bạn không thích tái khám định kỳ."
+    },
+    {
+     "hanzi": "他们以前保持健康。",
+     "pinyin": "Tāmen yǐqián bǎochí jiànkāng",
+     "vietnamese": "Họ trước đây giữ sức khỏe."
+    },
+    {
+     "hanzi": "他们经常买保险。",
+     "pinyin": "Tāmen jīngcháng mǎi bǎoxiǎn",
+     "vietnamese": "Họ thường mua bảo hiểm."
+    },
+    {
+     "hanzi": "她经常报销医疗费。",
+     "pinyin": "Tā jīngcháng bàoxiāo yīliáo fèi",
+     "vietnamese": "Chị ấy thường báo chi phí y tế."
+    },
+    {
+     "hanzi": "我经常体检。",
+     "pinyin": "Wǒ jīngcháng tǐjiǎn",
+     "vietnamese": "Tôi thường khám tổng quát."
+    },
+    {
+     "hanzi": "他经常预约检查。",
+     "pinyin": "Tā jīngcháng yùyuē jiǎnchá",
+     "vietnamese": "Anh ấy thường đặt lịch kiểm tra."
+    },
+    {
+     "hanzi": "咱们经常问医生建议。",
+     "pinyin": "Zánmen jīngcháng wèn yīshēng jiànyì",
+     "vietnamese": "Chúng mình thường hỏi ý kiến bác sĩ."
+    },
+    {
+     "hanzi": "我们经常定期复查。",
+     "pinyin": "Wǒmen jīngcháng dìngqī fùchá",
+     "vietnamese": "Chúng tôi thường tái khám định kỳ."
+    },
+    {
+     "hanzi": "你保持健康吗？",
+     "pinyin": "Nǐ bǎochí jiànkāng ma",
+     "vietnamese": "Bạn giữ sức khỏe không?"
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại chủ đề: Nhà thuốc & thuốc men",
+   "lines": [
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "他们可以饭后服用吗？",
+     "pinyin": "Tāmen kěyǐ fàn hòu fúyòng ma",
+     "vietnamese": "Họ có thể uống sau bữa ăn không?"
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "我喜欢买药。",
+     "pinyin": "Wǒ xǐhuan mǎi yào",
+     "vietnamese": "Tôi thích mua thuốc."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "我可以买创可贴吗？",
+     "pinyin": "Wǒ kěyǐ mǎi chuāngkětiē ma",
+     "vietnamese": "Tôi có thể mua băng gạc không?"
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "你们最近买感冒药了。",
+     "pinyin": "Nǐmen zuìjìn mǎi gǎnmào yào le",
+     "vietnamese": "Các bạn gần đây đã mua thuốc cảm."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "她可以问副作用吗？",
+     "pinyin": "Tā kěyǐ wèn fùzuòyòng ma",
+     "vietnamese": "Chị ấy có thể hỏi tác dụng phụ không?"
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "他喜欢退烧药。",
+     "pinyin": "Tā xǐhuan tuìshāo yào",
+     "vietnamese": "Anh ấy thích thuốc hạ sốt."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "你们可以买药吗？",
+     "pinyin": "Nǐmen kěyǐ mǎi yào ma",
+     "vietnamese": "Các bạn có thể mua thuốc không?"
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "咱们喜欢止痛药。",
+     "pinyin": "Zánmen xǐhuan zhǐtòng yào",
+     "vietnamese": "Chúng mình thích thuốc giảm đau."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "咱们可以退烧药吗？",
+     "pinyin": "Zánmen kěyǐ tuìshāo yào ma",
+     "vietnamese": "Chúng mình có thể thuốc hạ sốt không?"
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "我们喜欢按说明吃。",
+     "pinyin": "Wǒmen xǐhuan àn shuōmíng chī",
+     "vietnamese": "Chúng tôi thích uống theo hướng dẫn."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 封顶 (fēng dǐng) — lợp mái (một tòa nhà) 封 = phong \"phong tước\" + 顶 = đính \"đỉnh\" Âm Hán-Việt ghép: phong đính — gợi nhớ rất gần nghĩa thật. 2. 封建 (fēng jiàn) — chế độ phong kiến 封 = phong \"phong tước\" + 建 = kiến \"thiết lập\" Âm Hán-Việt ghép: phong kiến — gợi nhớ rất gần nghĩa thật. 3. 封面 (fēng miàn) — bìa (của ấn phẩm) 封 = phong \"phong tước\" + 面 = diện \"mặt\" Âm Hán-Việt ghép: phong diện — gợi nhớ rất gần nghĩa thật. 4. 封锁 (fēng suǒ) — phong tỏa 封 = phong \"phong tước\" + 锁 = tỏa \"khóa\" Âm Hán-Việt ghép: phong tỏa — gợi nhớ rất gần nghĩa thật. 5. 疯子 (fēng zi) — người điên 疯 = phong \"điên\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: phong tử — gợi nhớ rất gần nghĩa thật. 6. 锋利 (fēng lì) — sắc bén (ví dụ: lưỡi dao) 锋 = phong \"sắc sảo\" + 利 = lợi \"sắc\" Âm Hán-Việt ghép: phong lợi — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 合 (đóng) · 否 (phủ định) · 和 (Và) · 含 (ngậm trong miệng) 2. Bộ 亻 — Con người (biến thể bên trái) 佛 (Phật) · 俘 (bắt làm tù binh) · 虏 (tù binh) · 俯 () 3. Bộ 氵 — Nước / Chất lỏng (bên trái) 浅 (cạn) · 浮 (nổi) · 活 (sống) · 泻 (chảy ra nhanh) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 2. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 3. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"负重\"?",
+     "options": [
+      "khôi phục (cái gì) về trạng thái ban đầu",
+      "Phật",
+      "tình hình chung",
+      "(nghĩa đen và bóng) mang gánh nặng"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: (nghĩa đen và bóng) mang gánh nặng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"改日\"?",
+     "options": [
+      "phủ quyết",
+      "một ngày khác",
+      "tái phát (bệnh)",
+      "công ty con"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: một ngày khác."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"改版\"?",
+     "options": [
+      "bắt giữ (tài sản hoặc nhân sự địch)",
+      "sửa đổi phiên bản hiện tại",
+      "sự ăn mòn",
+      "bìa (của ấn phẩm)"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: sửa đổi phiên bản hiện tại."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"服饰\"?",
+     "options": [
+      "sửa đổi phiên bản hiện tại",
+      "giúp đỡ",
+      "trang phục",
+      "chung"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: trang phục."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"缝\"?",
+     "options": [
+      "fǔ xù",
+      "gǎi guān",
+      "fú chí",
+      "féng"
+     ],
+     "answer": 3,
+     "explain": "缝 = féng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"凤凰\"?",
+     "options": [
+      "fú lì",
+      "fú qì",
+      "Fèng huáng",
+      "fù fā"
+     ],
+     "answer": 2,
+     "explain": "凤凰 = Fèng huáng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"敷\"?",
+     "options": [
+      "fū",
+      "fù",
+      "fǔ shì"
+     ],
+     "answer": 0,
+     "explain": "敷 = fū."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"扌\" (Bàn tay (bên trái)), tổng 9 nét, âm Hán-Việt \"phục\", pinyin bắt đầu \"f\" — là chữ gì?",
+     "answer": "复 (fù) — đi rồi quay lại",
+     "explain": "Bộ 扌 (Bàn tay (bên trái)) gợi nghĩa, 9 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: phượng hoàng",
+     "answer": "凤凰",
+     "explain": "Đáp án: 凤凰 (Fèng huáng) = phượng hoàng."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 极了！ / 锋利 / 接着他又举起长矛，夸口说：我的矛",
+     "answer": "接着他又举起长矛，夸口说：我的矛锋利极了！",
+     "explain": "Câu đúng: 接着他又举起长矛，夸口说：我的矛锋利极了！ (Jiēzhe tā yòu jǔqǐ chángmáo, kuākǒu shuō: Wǒ de máo fēnglì jí le!) — Tiếp đó chàng ta lại giơ cây giáo dài, khoe khoang: Giáo của ta sắc bén vô cùng!"
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 645, 646, 647, 648, 649. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 645, 646, 647, 648, 649.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 650: ôn 5 ngày trước, 20 từ mẫu. 5 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

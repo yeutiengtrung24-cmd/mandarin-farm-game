@@ -1,0 +1,881 @@
+{
+ "meta": {
+  "day_id": 867,
+  "day_code": "0867",
+  "theme": "Tổng ôn tuần 116: Thuyết trình học thuật & phản biện",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Thuyết trình học thuật & phản biện",
+  "week_global": 116,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 6,
+  "month": 29,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0867_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “如意”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "như mong muốn",
+      "vào địa điểm cho một cuộc họp",
+      "có lòng làm việc gì đó",
+      "được toại nguyện"
+     ],
+     "answer": "như mong muốn",
+     "hint": "“如意” = như mong muốn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “容颜”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "diện mạo",
+      "nhào",
+      "chịu đựng",
+      "giàu"
+     ],
+     "answer": "diện mạo",
+     "hint": "“容颜” = diện mạo"
+    }
+   ]
+  },
+  {
+   "id": "e_0867_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "请给我一杯热水，谢谢！",
+     "options": [
+      "Làm ơn cho tôi một ly nước ấm, cảm ơn!",
+      "giàu",
+      "bổ nhiệm",
+      "bán chạy"
+     ],
+     "answer": "Làm ơn cho tôi một ly nước ấm, cảm ơn!",
+     "hint": "请给我一杯热水，谢谢！"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他是我的好朋友，也是我的同学。",
+     "options": [
+      "Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.",
+      "giàu",
+      "bổ nhiệm",
+      "bán chạy"
+     ],
+     "answer": "Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.",
+     "hint": "他是我的好朋友，也是我的同学。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你的汉语老师非常漂亮。",
+     "options": [
+      "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.",
+      "giàu",
+      "bổ nhiệm",
+      "bán chạy"
+     ],
+     "answer": "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.",
+     "hint": "你的汉语老师非常漂亮。"
+    }
+   ]
+  },
+  {
+   "id": "e_0867_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.”",
+     "options": [
+      "你的汉语老师非常漂亮。",
+      "我早上八点去上班。",
+      "他是我的好朋友，也是我的同学。",
+      "请给我一杯热水，谢谢！"
+     ],
+     "answer": "你的汉语老师非常漂亮。",
+     "hint": "你的汉语老师非常漂亮。 — Nǐ de Hànyǔ lǎoshī fēicháng piàoliang."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Buổi sáng tôi đi làm lúc 8 giờ.”",
+     "options": [
+      "我早上八点去上班。",
+      "你的汉语老师非常漂亮。",
+      "他是我的好朋友，也是我的同学。",
+      "请给我一杯热水，谢谢！"
+     ],
+     "answer": "我早上八点去上班。",
+     "hint": "我早上八点去上班。 — Wǒ zǎoshang bā diǎn qù shàngbān."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.”",
+     "options": [
+      "他是我的好朋友，也是我的同学。",
+      "你的汉语老师非常漂亮。",
+      "我早上八点去上班。",
+      "请给我一杯热水，谢谢！"
+     ],
+     "answer": "他是我的好朋友，也是我的同学。",
+     "hint": "他是我的好朋友，也是我的同学。 — Tā shì wǒ de hǎo péngyou, yě shì wǒ de tóngxué."
+    }
+   ]
+  },
+  {
+   "id": "e_0867_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bước đi ngược ánh sáng, mặc cho gió mưa giày vò thân ta”",
+     "hanzi": "逆着光行走，____风吹雨打",
+     "pinyin": "Nì zhe guāng xíngzǒu, rèn fēng chuī yǔ dǎ",
+     "speech": "逆着光行走，任风吹雨打",
+     "options": [
+      "任",
+      "韧性",
+      "如一",
+      "缺失"
+     ],
+     "answer": "任",
+     "hint": "Đáp án: 任 = bổ nhiệm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Hằng Nga để không cho tiên dược lọt vào tay kẻ xấu, một hơi nuốt lấy.”",
+     "hanzi": "嫦娥为了不让仙药落到坏____里，一口吞了下去。",
+     "pinyin": "Cháng'é wèile bú ràng xiānyào luò dào huàirén shǒu lǐ, yìkǒu tūn le xiàqù.",
+     "speech": "嫦娥为了不让仙药落到坏人手里，一口吞了下去。",
+     "options": [
+      "人手",
+      "韧性",
+      "如一",
+      "缺失"
+     ],
+     "answer": "人手",
+     "hint": "Đáp án: 人手 = nhân lực"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng mình muốn diệt virus.”",
+     "hanzi": "咱们想____。",
+     "pinyin": "Zánmen xiǎng shā dú",
+     "speech": "咱们想杀毒。",
+     "options": [
+      "杀毒",
+      "任重道远",
+      "如实",
+      "缺失"
+     ],
+     "answer": "杀毒",
+     "hint": "Đáp án: 杀毒 = khử trùng"
+    }
+   ]
+  },
+  {
+   "id": "e_0867_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “任意”",
+     "hanzi": "任意",
+     "pinyin": "rèn yì",
+     "speech": "任意",
+     "options": [
+      "bất kỳ",
+      "phát tán",
+      "lịch trình",
+      "chạy đua"
+     ],
+     "answer": "bất kỳ",
+     "hint": "任意 — rèn yì — bất kỳ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “人权”",
+     "hanzi": "人权",
+     "pinyin": "rén quán",
+     "speech": "人权",
+     "options": [
+      "nhân quyền",
+      "phát tán",
+      "lịch trình",
+      "chạy đua"
+     ],
+     "answer": "nhân quyền",
+     "hint": "人权 — rén quán — nhân quyền"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “如一”",
+     "hanzi": "如一",
+     "pinyin": "rú yī",
+     "speech": "如一",
+     "options": [
+      "nhất quán",
+      "phát tán",
+      "độ bền",
+      "chạy đua"
+     ],
+     "answer": "nhất quán",
+     "hint": "如一 — rú yī — nhất quán"
+    }
+   ]
+  },
+  {
+   "id": "e_0867_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “热衷”",
+     "hanzi": "热衷",
+     "pinyin": "rè zhōng",
+     "speech": "热衷",
+     "options": [
+      "đam mê",
+      "rõ ràng",
+      "gánh nặng lớn và đường dài",
+      "ngày này qua ngày khác"
+     ],
+     "answer": "đam mê",
+     "hint": "热衷 — rè zhōng — đam mê"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “人情”",
+     "hanzi": "人情",
+     "pinyin": "rén qíng",
+     "speech": "人情",
+     "options": [
+      "tình cảm con người",
+      "rõ ràng",
+      "gánh nặng lớn và đường dài",
+      "ngày này qua ngày khác"
+     ],
+     "answer": "tình cảm con người",
+     "hint": "人情 — rén qíng — tình cảm con người"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “散落”",
+     "hanzi": "散落",
+     "pinyin": "sàn luò",
+     "speech": "散落",
+     "options": [
+      "nằm rải rác (trên một khu vực)",
+      "rõ ràng",
+      "giữ chức vụ",
+      "lịch trình"
+     ],
+     "answer": "nằm rải rác (trên một khu vực)",
+     "hint": "散落 — sàn luò — nằm rải rác (trên một khu vực)"
+    }
+   ]
+  },
+  {
+   "id": "e_0867_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "任",
+     "pinyin": "Rén",
+     "speech": "任",
+     "options": [
+      "bổ nhiệm",
+      "chọc giận",
+      "phát tán",
+      "đốt, bắn (pháo hoa, pháo, v.v.)"
+     ],
+     "answer": "bổ nhiệm",
+     "hint": "任 — Rén — bổ nhiệm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "人气",
+     "pinyin": "rén qì",
+     "speech": "人气",
+     "options": [
+      "độ nổi tiếng",
+      "mỗi ngày đổi mới, mỗi tháng thay đổi (thành ngữ)",
+      "tan",
+      "khử trùng"
+     ],
+     "answer": "độ nổi tiếng",
+     "hint": "人气 — rén qì — độ nổi tiếng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "热衷",
+     "pinyin": "rè zhōng",
+     "speech": "热衷",
+     "options": [
+      "đam mê",
+      "mỗi ngày đổi mới, mỗi tháng thay đổi (thành ngữ)",
+      "tan",
+      "khử trùng"
+     ],
+     "answer": "đam mê",
+     "hint": "热衷 — rè zhōng — đam mê"
+    }
+   ]
+  },
+  {
+   "id": "e_0867_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "纱",
+     "pinyin": "shā",
+     "speech": "纱",
+     "options": [
+      "sợi bông",
+      "xác thực",
+      "hòa thuận",
+      "giọng nói"
+     ],
+     "answer": "sợi bông",
+     "hint": "纱 — shā — sợi bông"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "僧人",
+     "pinyin": "sēng rén",
+     "speech": "僧人",
+     "options": [
+      "nhà sư",
+      "xác thực",
+      "hòa thuận",
+      "giọng nói"
+     ],
+     "answer": "nhà sư",
+     "hint": "僧人 — sēng rén — nhà sư"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "饶恕",
+     "pinyin": "ráo shù",
+     "speech": "饶恕",
+     "options": [
+      "tha thứ",
+      "bổ nhiệm",
+      "huy động vốn",
+      "chết"
+     ],
+     "answer": "tha thứ",
+     "hint": "饶恕 — ráo shù — tha thứ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Thuyết trình học thuật & phản biện. CHỈ dùng các từ trong danh sách được phép: 缺口(quē kǒu)、缺失(quē shī)、缺席(quē xí)、瘸(qué)、确切(què qiè)、确信(què xìn)、确凿(què záo)、确诊(què zhěn)、燃放(rán fàng)、燃气(rán qì)、燃油(rán yóu)、嚷(rǎng)、让步(ràng bù)、饶(Ráo)、饶恕(ráo shù)、扰乱(rǎo luàn)、绕行(rào xíng)、绕远儿(rào yuǎn r)、惹(rě)、热潮(rè cháo)、热带(rè dài)、热泪盈眶(rè lèi yíng kuàng)、热腾腾(rè téng téng)、热销(rè xiāo)、热衷(rè zhōng)、人次(rén cì)、人道(rén dào)、人格(rén gé)、人间(rén jiān)、人品(rén pǐn)、人气(rén qì)、人情(rén qíng)、人权(rén quán)、人身(rén shēn)、人手(rén shǒu)、人文(rén wén)、人性(rén xìng)、人选(rén xuǎn)、人缘儿(rén yuán r)、人造(rén zào)、人质(rén zhì)、仁慈(rén cí)、忍耐(rěn nài)、忍心(rěn xīn)、认证(rèn zhèng)、任(Rén)、任命(rèn mìng)、任期(rèn qī)、任性(rèn xìng)、任意(rèn yì)、任职(rèn zhí)、任重道远(rèn zhòng dào yuǎn)、韧性(rèn xìng)、日程(rì chéng)、日复一日(rì fù yī rì)、日趋(rì qū)、日新月异(rì xīn yuè yì)、荣获(róng huò)、荣幸(róng xìng)、荣耀(róng yào)、容光焕发(róng guāng huàn fā)、容貌(róng mào)、容纳(róng nà)、容器(róng qì)、容忍(róng rěn)、容许(róng xǔ)、容颜(róng yán)、溶解(róng jiě)、融(róng)、融洽(róng qià)、融资(róng zī)、冗长(rǒng cháng)、柔和(róu hé)、揉(róu)、如期(rú qī)、如实(rú shí)、如一(rú yī)、如意(rú yì)、如愿以偿(rú yuàn yǐ cháng)、乳制品(rǔ zhì pǐn)、入场(rù chǎng)、入场券(rù chǎng quàn)、入侵(rù qīn)、入手(rù shǒu)、软弱(ruǎn ruò)、软实力(ruǎn shí lì)、瑞雪(ruì xuě)、润(rùn)、若(ruò)、若干(ruò gān)、若是(ruò shì)、弱势(ruò shì)、弱项(ruò xiàng)、撒谎(sā huǎng)、赛(sài)、赛车(sài chē)、赛季(sài jì)、赛跑(sài pǎo)、三番五次(sān fān wǔ cì)、三角(sān jiǎo)、三维(sān wéi)、散布(sàn bù)、散落(sàn luò)、桑拿(sāng ná)、嗓音(sǎng yīn)、丧生(sàng shēng)、骚乱(sāo luàn)、骚扰(sāo rǎo)、扫除(sǎo chú)、扫墓(sǎo mù)、扫兴(sǎo xìng)、嫂子(sǎo zi)、扫帚(sào zhou)、僧人(sēng rén)、杀毒(shā dú)、杀害(shā hài)、杀手(shā shǒu)、沙龙(shā lóng)、沙滩(shā tān)、纱(shā). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "缺口",
+   "pinyin": "quē kǒu"
+  },
+  {
+   "hanzi": "缺失",
+   "pinyin": "quē shī"
+  },
+  {
+   "hanzi": "缺席",
+   "pinyin": "quē xí"
+  },
+  {
+   "hanzi": "瘸",
+   "pinyin": "qué"
+  },
+  {
+   "hanzi": "确切",
+   "pinyin": "què qiè"
+  },
+  {
+   "hanzi": "确信",
+   "pinyin": "què xìn"
+  },
+  {
+   "hanzi": "确凿",
+   "pinyin": "què záo"
+  },
+  {
+   "hanzi": "确诊",
+   "pinyin": "què zhěn"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Thuyết trình học thuật & phản biện.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 72 từ của 5 ngày trước (ngày 862, 863, 864, 865, 866). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "杀手",
+     "pinyin": "shā shǒu",
+     "vietnamese": "kẻ giết người",
+     "note": "Hán-Việt: sát thủ"
+    },
+    {
+     "hanzi": "赛车",
+     "pinyin": "sài chē",
+     "vietnamese": "đua ô tô",
+     "note": "Hán-Việt: tái xa"
+    },
+    {
+     "hanzi": "软弱",
+     "pinyin": "ruǎn ruò",
+     "vietnamese": "yếu",
+     "note": "Hán-Việt: nhuyễn nhược"
+    },
+    {
+     "hanzi": "骚扰",
+     "pinyin": "sāo rǎo",
+     "vietnamese": "quấy rầy",
+     "note": "Hán-Việt: tao nhiễu"
+    },
+    {
+     "hanzi": "三番五次",
+     "pinyin": "sān fān wǔ cì",
+     "vietnamese": "lặp đi lặp lại (thành ngữ)",
+     "note": "Hán-Việt: tam phiên ngũ thứ"
+    },
+    {
+     "hanzi": "任性",
+     "pinyin": "rèn xìng",
+     "vietnamese": "bướng bỉnh",
+     "note": "Hán-Việt: nhâm tính",
+     "example": {
+      "hanzi": "甜蜜得很轻易，亲爱的，别任性",
+      "pinyin": "Tiánmì de hěn qīngyì, qīn'ài de, bié rènxìng",
+      "vietnamese": "Ngọt ngào đến thật tự nhiên, em yêu ơi, đừng bướng bỉnh nữa"
+     }
+    },
+    {
+     "hanzi": "沙滩",
+     "pinyin": "shā tān",
+     "vietnamese": "bãi biển",
+     "note": "Hán-Việt: sa than"
+    },
+    {
+     "hanzi": "容许",
+     "pinyin": "róng xǔ",
+     "vietnamese": "cho phép",
+     "note": "Hán-Việt: dong hứa"
+    },
+    {
+     "hanzi": "融",
+     "pinyin": "róng",
+     "vietnamese": "tan",
+     "note": "Hán-Việt: dung",
+     "example": {
+      "hanzi": "金融科技创新不断涌现。",
+      "pinyin": "Jīnróng kējì chuàngxīn búduàn yǒngxiàn.",
+      "vietnamese": "Đổi mới công nghệ tài chính không ngừng xuất hiện."
+     }
+    },
+    {
+     "hanzi": "日趋",
+     "pinyin": "rì qū",
+     "vietnamese": "dần dần",
+     "note": "Hán-Việt: nhật xu"
+    },
+    {
+     "hanzi": "如实",
+     "pinyin": "rú shí",
+     "vietnamese": "như thực tế",
+     "note": "Hán-Việt: như thật"
+    },
+    {
+     "hanzi": "任重道远",
+     "pinyin": "rèn zhòng dào yuǎn",
+     "vietnamese": "gánh nặng lớn và đường dài",
+     "note": "Hán-Việt: nhâm trọng đạo viễn"
+    },
+    {
+     "hanzi": "三维",
+     "pinyin": "sān wéi",
+     "vietnamese": "ba chiều",
+     "note": "Hán-Việt: tam duy"
+    },
+    {
+     "hanzi": "柔和",
+     "pinyin": "róu hé",
+     "vietnamese": "dịu dàng",
+     "note": "Hán-Việt: nhu hòa"
+    },
+    {
+     "hanzi": "赛",
+     "pinyin": "sài",
+     "vietnamese": "thi đấu",
+     "note": "Hán-Việt: tái",
+     "example": {
+      "hanzi": "在森林运动会上，兔子和乌龟报名参加赛跑。",
+      "pinyin": "Zài sēnlín yùndònghuì shàng, tùzǐ hé wūguī bàomíng cānjiā sàipǎo.",
+      "vietnamese": "Tại hội thao rừng xanh, thỏ và rùa cùng đăng ký thi chạy đua."
+     }
+    },
+    {
+     "hanzi": "润",
+     "pinyin": "rùn",
+     "vietnamese": "ẩm",
+     "note": "Hán-Việt: nhuận"
+    },
+    {
+     "hanzi": "骚乱",
+     "pinyin": "sāo luàn",
+     "vietnamese": "náo động",
+     "note": "Hán-Việt: tao loạn"
+    },
+    {
+     "hanzi": "若",
+     "pinyin": "ruò",
+     "vietnamese": "dường như",
+     "note": "Hán-Việt: nhược"
+    },
+    {
+     "hanzi": "杀害",
+     "pinyin": "shā hài",
+     "vietnamese": "sát hại",
+     "note": "Hán-Việt: sát hại"
+    },
+    {
+     "hanzi": "入手",
+     "pinyin": "rù shǒu",
+     "vietnamese": "lấy {danh từ} làm điểm bắt đầu\")",
+     "note": "Hán-Việt: nhập thủ"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “任重道远” theo âm Hán-Việt “nhâm” rồi gắn nghĩa “gánh nặng lớn và đường dài” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 任重道远 (rèn zhòng dào yuǎn) = gánh nặng lớn và đường dài [Hán-Việt: nhâm]\n• 三番五次 (sān fān wǔ cì) = lặp đi lặp lại (thành ngữ) [Hán-Việt: tam]\n• 沙滩 (shā tān) = bãi biển [Hán-Việt: sa]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 结构类型 — 动宾短语\n2. 结构类型 — 主谓短语\n3. 结构类型 — 数量短语\n4. 结构类型 — 方位短语 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Máy tính & văn bản",
+   "sentences": [
+    {
+     "hanzi": "他们经常备份资料。",
+     "pinyin": "Tāmen jīngcháng bèifèn zīliào",
+     "vietnamese": "Họ thường sao lưu tài liệu."
+    },
+    {
+     "hanzi": "他们很少开机。",
+     "pinyin": "Tāmen hěn shǎo kāi jī",
+     "vietnamese": "Họ ít khi bật máy."
+    },
+    {
+     "hanzi": "她很少关机。",
+     "pinyin": "Tā hěn shǎo guān jī",
+     "vietnamese": "Chị ấy ít khi tắt máy."
+    },
+    {
+     "hanzi": "我很少保存文件。",
+     "pinyin": "Wǒ hěn shǎo bǎocún wénjiàn",
+     "vietnamese": "Tôi ít khi lưu file."
+    },
+    {
+     "hanzi": "你们很少复制粘贴。",
+     "pinyin": "Nǐmen hěn shǎo fùzhì zhāntiē",
+     "vietnamese": "Các bạn ít khi copy dán."
+    },
+    {
+     "hanzi": "他很少建文件夹。",
+     "pinyin": "Tā hěn shǎo jiàn wénjiànjiā",
+     "vietnamese": "Anh ấy ít khi tạo thư mục."
+    },
+    {
+     "hanzi": "咱们很少发文件。",
+     "pinyin": "Zánmen hěn shǎo fā wénjiàn",
+     "vietnamese": "Chúng mình ít khi gửi file."
+    },
+    {
+     "hanzi": "我们很少杀毒。",
+     "pinyin": "Wǒmen hěn shǎo shā dú",
+     "vietnamese": "Chúng tôi ít khi diệt virus."
+    },
+    {
+     "hanzi": "你很少备份资料。",
+     "pinyin": "Nǐ hěn shǎo bèifèn zīliào",
+     "vietnamese": "Bạn ít khi sao lưu tài liệu."
+    },
+    {
+     "hanzi": "你正在开机。",
+     "pinyin": "Nǐ zhèngzài kāi jī",
+     "vietnamese": "Bạn đang bật máy."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "他们正在借东西。",
+     "pinyin": "Tāmen zhèngzài jiè dōngxi",
+     "vietnamese": "Họ đang mượn đồ."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "她正在还东西。",
+     "pinyin": "Tā zhèngzài huán dōngxi",
+     "vietnamese": "Chị ấy đang trả đồ."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "我正在帮忙看门。",
+     "pinyin": "Wǒ zhèngzài bāngmáng kān mén",
+     "vietnamese": "Tôi đang giữ cửa giúp."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "你们正在投诉噪音。",
+     "pinyin": "Nǐmen zhèngzài tóusù zàoyīn",
+     "vietnamese": "Các bạn đang phàn nàn tiếng ồn."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "他正在一起锻炼。",
+     "pinyin": "Tā zhèngzài yìqǐ duànliàn",
+     "vietnamese": "Anh ấy đang cùng tập luyện."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "咱们正在参加聚会。",
+     "pinyin": "Zánmen zhèngzài cānjiā jùhuì",
+     "vietnamese": "Chúng mình đang tham gia tụ họp."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 任性 (rèn xìng) — bướng bỉnh 任 = nhâm \"bổ nhiệm\" + 性 = tính \"bản chất\" Âm Hán-Việt ghép: nhâm tính — gợi nhớ rất gần nghĩa thật. 2. 任意 (rèn yì) — bất kỳ 任 = nhâm \"bổ nhiệm\" + 意 = ý \"\" Âm Hán-Việt ghép: nhâm ý — gợi nhớ rất gần nghĩa thật. 3. 任职 (rèn zhí) — giữ chức vụ 任 = nhâm \"bổ nhiệm\" + 职 = chức \"từ chức\" Âm Hán-Việt ghép: nhâm chức — gợi nhớ rất gần nghĩa thật. 4. 韧性 (rèn xìng) — độ bền 韧 = nhận \"kiên trì\" + 性 = tính \"bản chất\" Âm Hán-Việt ghép: nhận tính — gợi nhớ rất gần nghĩa thật. 5. 日程 (rì chéng) — lịch trình 日 = nhật \"Ngày\" + 程 = trình \"mức độ\" Âm Hán-Việt ghép: nhật trình — gợi nhớ rất gần nghĩa thật. 6. 日趋 (rì qū) — dần dần 日 = nhật \"Ngày\" + 趋 = xu \"xu hướng\" Âm Hán-Việt ghép: nhật xu — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 土 — Đất đai / Thổ nhưỡng 韧 (kiên trì) · 场 (sân phơi) · 势 (quyền lực) · 丧 (đồ tang) 2. Bộ 扌 — Bàn tay (bên trái) 复 (đi rồi quay lại) · 揉 (nhào) · 撒 (thả ra) · 扰 (Làm phiền) 3. Bộ 讠 — Lời nói / Ngôn ngữ 许 (cho phép) · 实 (thật) · 谎 (lời nói dối) · 音 (cách phát âm) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 2. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. 3. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"融\"?",
+     "options": [
+      "như dự kiến",
+      "chạy đua",
+      "tan",
+      "chị dâu"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: tan."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"任性\"?",
+     "options": [
+      "bướng bỉnh",
+      "hình tam giác",
+      "chị dâu",
+      "bất kỳ"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: bướng bỉnh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"容许\"?",
+     "options": [
+      "một số lượng hoặc con số nhất định",
+      "ba chiều",
+      "dọn dẹp",
+      "cho phép"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: cho phép."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"赛\"?",
+     "options": [
+      "quét mộ (và bày tỏ lòng tôn kính với người đã khuất)",
+      "sợi bông",
+      "tuyết kịp thời",
+      "thi đấu"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: thi đấu."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"日趋\"?",
+     "options": [
+      "rì qū",
+      "sàn luò",
+      "róng zī",
+      "rì xīn yuè yì"
+     ],
+     "answer": 0,
+     "explain": "日趋 = rì qū."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"软弱\"?",
+     "options": [
+      "sǎo chú",
+      "róu",
+      "shā hài",
+      "ruǎn ruò"
+     ],
+     "answer": 3,
+     "explain": "软弱 = ruǎn ruò."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"骚扰\"?",
+     "options": [
+      "ruì xuě",
+      "rèn zhí",
+      "sāo rǎo",
+      "róng jiě"
+     ],
+     "answer": 2,
+     "explain": "骚扰 = sāo rǎo."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"氵\" (Nước / Chất lỏng (bên trái)), tổng 10 nét, âm Hán-Việt \"nhuận\", pinyin bắt đầu \"r\" — là chữ gì?",
+     "answer": "润 (rùn) — ẩm",
+     "explain": "Bộ 氵 (Nước / Chất lỏng (bên trái)) gợi nghĩa, 10 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: bãi biển",
+     "answer": "沙滩",
+     "explain": "Đáp án: 沙滩 (shā tān) = bãi biển."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 在森林运动会上，兔子和乌龟报名参加 / 。 / 赛跑",
+     "answer": "在森林运动会上，兔子和乌龟报名参加赛跑。",
+     "explain": "Câu đúng: 在森林运动会上，兔子和乌龟报名参加赛跑。 (Zài sēnlín yùndònghuì shàng, tùzǐ hé wūguī bàomíng cānjiā sàipǎo.) — Tại hội thao rừng xanh, thỏ và rùa cùng đăng ký thi chạy đua."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 862, 863, 864, 865, 866. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 862, 863, 864, 865, 866.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 867: ôn 5 ngày trước, 20 từ mẫu. 4 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   6,
+   "7-9"
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

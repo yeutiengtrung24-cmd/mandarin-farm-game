@@ -1,0 +1,1307 @@
+{
+ "meta": {
+  "day_id": 413,
+  "day_code": "0413",
+  "theme": "Thuyết trình 2 phút — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 8 từ mới; nắm: Cấu trúc 3 phần",
+  "week_topic": "Thuyết trình 2 phút",
+  "week_global": 56,
+  "level": "HSK 3.0 · Band 6",
+  "day_type": "new",
+  "phase": 4,
+  "month": 14,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "货车",
+   "pinyin": "huò chē",
+   "hanViet": "hóa xa",
+   "vietBoi": "hủa chơ",
+   "vietnamese": "xe tải",
+   "strokes": 12,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "货车",
+    "pinyin": "huò chē",
+    "vietnamese": "xe tải"
+   }
+  },
+  {
+   "hanzi": "击败",
+   "pinyin": "jī bài",
+   "hanViet": "kích bại",
+   "vietBoi": "kích bại",
+   "vietnamese": "đánh bại",
+   "strokes": 13,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "击败",
+    "pinyin": "jī bài",
+    "vietnamese": "đánh bại"
+   }
+  },
+  {
+   "hanzi": "饥饿",
+   "pinyin": "jī è",
+   "hanViet": "cơ ngạ",
+   "vietBoi": "chi e",
+   "vietnamese": "đói",
+   "strokes": 15,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "形",
+   "band": 6,
+   "example": {
+    "hanzi": "饥饿",
+    "pinyin": "jī è",
+    "vietnamese": "đói"
+   }
+  },
+  {
+   "hanzi": "机动车",
+   "pinyin": "jī dòng chē",
+   "hanViet": "ky động xa",
+   "vietBoi": "chi thonc chơ",
+   "vietnamese": "phương tiện cơ giới",
+   "strokes": 16,
+   "tone": [
+    1,
+    4,
+    1
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "机动车",
+    "pinyin": "jī dòng chē",
+    "vietnamese": "phương tiện cơ giới"
+   }
+  },
+  {
+   "hanzi": "机械",
+   "pinyin": "jī xiè",
+   "hanViet": "ky giới",
+   "vietBoi": "chi xia",
+   "vietnamese": "máy",
+   "strokes": 17,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名、形",
+   "band": 6,
+   "example": {
+    "hanzi": "机械",
+    "pinyin": "jī xiè",
+    "vietnamese": "máy"
+   }
+  },
+  {
+   "hanzi": "机遇",
+   "pinyin": "jī yù",
+   "hanViet": "ky ngộ",
+   "vietBoi": "chi yu",
+   "vietnamese": "cơ hội",
+   "strokes": 18,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "机遇",
+    "pinyin": "jī yù",
+    "vietnamese": "cơ hội"
+   }
+  },
+  {
+   "hanzi": "机制",
+   "pinyin": "jī zhì",
+   "hanViet": "ky chế",
+   "vietBoi": "chi thri",
+   "vietnamese": "cơ chế",
+   "strokes": 14,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "机制",
+    "pinyin": "jī zhì",
+    "vietnamese": "cơ chế"
+   }
+  },
+  {
+   "hanzi": "基地",
+   "pinyin": "jī dì",
+   "hanViet": "cơ địa",
+   "vietBoi": "chi thi",
+   "vietnamese": "căn cứ",
+   "strokes": 17,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "基地",
+    "pinyin": "jī dì",
+    "vietnamese": "căn cứ"
+   }
+  },
+  {
+   "hanzi": "基金",
+   "pinyin": "jī jīn",
+   "hanViet": "cơ kim",
+   "vietBoi": "chi chin",
+   "vietnamese": "quỹ",
+   "strokes": 19,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "基金",
+    "pinyin": "jī jīn",
+    "vietnamese": "quỹ"
+   }
+  },
+  {
+   "hanzi": "基因",
+   "pinyin": "jī yīn",
+   "hanViet": "cơ nhân",
+   "vietBoi": "chi yin",
+   "vietnamese": "gen (từ mượn)",
+   "strokes": 17,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "基因",
+    "pinyin": "jī yīn",
+    "vietnamese": "gen (từ mượn)"
+   }
+  },
+  {
+   "hanzi": "激发",
+   "pinyin": "jī fā",
+   "hanViet": "kích phát",
+   "vietBoi": "chi fa",
+   "vietnamese": "khơi dậy",
+   "strokes": 21,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "激发我民族意识",
+    "pinyin": "Jīfā wǒ mínzú yìshí",
+    "vietnamese": "Khơi dậy ý thức dân tộc của tôi"
+   }
+  },
+  {
+   "hanzi": "激励",
+   "pinyin": "jī lì",
+   "hanViet": "kích lệ",
+   "vietBoi": "chi li",
+   "vietnamese": "khích lệ",
+   "strokes": 23,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "激励",
+    "pinyin": "jī lì",
+    "vietnamese": "khích lệ"
+   }
+  },
+  {
+   "hanzi": "激情",
+   "pinyin": "jī qíng",
+   "hanViet": "kích tình",
+   "vietBoi": "chi chỉnh",
+   "vietnamese": "đam mê",
+   "strokes": 27,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "激情",
+    "pinyin": "jī qíng",
+    "vietnamese": "đam mê"
+   }
+  },
+  {
+   "hanzi": "吉祥",
+   "pinyin": "jí xiáng",
+   "hanViet": "cát tường",
+   "vietBoi": "chi xianc",
+   "vietnamese": "may mắn",
+   "strokes": 16,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "形",
+   "band": 6,
+   "example": {
+    "hanzi": "吉祥",
+    "pinyin": "jí xiáng",
+    "vietnamese": "may mắn"
+   }
+  },
+  {
+   "hanzi": "极端",
+   "pinyin": "jí duān",
+   "hanViet": "cực đoan",
+   "vietBoi": "chi thuan",
+   "vietnamese": "cực đoan",
+   "strokes": 21,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "名、副、形",
+   "band": 6,
+   "example": {
+    "hanzi": "极端",
+    "pinyin": "jí duān",
+    "vietnamese": "cực đoan"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0413_1",
+   "title": "复句 — 一时……一时……",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 6 (复句): 一时……一时…….",
+   "example": {
+    "hanzi": "最近产品价格不太稳定，一时上升一时下降。",
+    "pinyin": "zui jin chan pin jia ge bu tai wen ding yi shi shang sheng yi shi xia jiang",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Ngữ pháp phức & từ đồng nghĩa",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "Cấu trúc 3 phần"
+ ],
+ "exercises": [
+  {
+   "id": "e_0413_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “激发”: Uống cà phê không chỉ giúp tỉnh táo mà còn khiến tâm trạng tốt hơn. Xin hỏi đi đến ga tàu ",
+     "hanzi": "喝咖啡不仅能提神，还能让人心情变好。请问去火车站坐几号线地铁最快？这家超市的环境非常干净，而且商品价格很实惠。无论去哪里旅游，我都喜欢用镜头记录美丽的风景。",
+     "speech": "喝咖啡不仅能提神，还能让人心情变好。请问去火车站坐几号线地铁最快？这家超市的环境非常干净，而且商品价格很实惠。无论去哪里旅游，我都喜欢用镜头记录美丽的风景。",
+     "options": [
+      "khơi dậy",
+      "quý giá",
+      "ghét",
+      "dễ học"
+     ],
+     "answer": "khơi dậy",
+     "hint": "“激发” = khơi dậy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “货车”: Uống cà phê không chỉ giúp tỉnh táo mà còn khiến tâm trạng tốt hơn. Xin hỏi đi đến ga tàu ",
+     "hanzi": "喝咖啡不仅能提神，还能让人心情变好。请问去火车站坐几号线地铁最快？这家超市的环境非常干净，而且商品价格很实惠。无论去哪里旅游，我都喜欢用镜头记录美丽的风景。",
+     "speech": "喝咖啡不仅能提神，还能让人心情变好。请问去火车站坐几号线地铁最快？这家超市的环境非常干净，而且商品价格很实惠。无论去哪里旅游，我都喜欢用镜头记录美丽的风景。",
+     "options": [
+      "xe tải",
+      "quý giá",
+      "ghét",
+      "dễ học"
+     ],
+     "answer": "xe tải",
+     "hint": "“货车” = xe tải"
+    }
+   ]
+  },
+  {
+   "id": "e_0413_2",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "击败",
+     "pinyin": "jī bài",
+     "speech": "击败",
+     "options": [
+      "đánh bại",
+      "sản xuất trong nước",
+      "quỳ",
+      "năng động"
+     ],
+     "answer": "đánh bại",
+     "hint": "击败 — jī bài — đánh bại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "基金",
+     "pinyin": "jī jīn",
+     "speech": "基金",
+     "options": [
+      "quỹ",
+      "sản xuất trong nước",
+      "quỳ",
+      "năng động"
+     ],
+     "answer": "quỹ",
+     "hint": "基金 — jī jīn — quỹ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "货车",
+     "pinyin": "huò chē",
+     "speech": "货车",
+     "options": [
+      "xe tải",
+      "sản xuất trong nước",
+      "quỳ",
+      "năng động"
+     ],
+     "answer": "xe tải",
+     "hint": "货车 — huò chē — xe tải"
+    }
+   ]
+  },
+  {
+   "id": "e_0413_3",
+   "type": "synonym_choice",
+   "feature_id": 25,
+   "prompt": "Chọn từ đồng nghĩa.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “饥饿”",
+     "hanzi": "饥饿",
+     "pinyin": "jī è",
+     "speech": "饥饿",
+     "options": [
+      "đói",
+      "ấn tượng tốt",
+      "giai đoạn sau",
+      "quốc kỳ"
+     ],
+     "answer": "đói",
+     "hint": "饥饿 — jī è — đói"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “机械”",
+     "hanzi": "机械",
+     "pinyin": "jī xiè",
+     "speech": "机械",
+     "options": [
+      "máy",
+      "ấn tượng tốt",
+      "giai đoạn sau",
+      "quốc kỳ"
+     ],
+     "answer": "máy",
+     "hint": "机械 — jī xiè — máy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “货车”",
+     "hanzi": "货车",
+     "pinyin": "huò chē",
+     "speech": "货车",
+     "options": [
+      "xe tải",
+      "ấn tượng tốt",
+      "giai đoạn sau",
+      "quốc kỳ"
+     ],
+     "answer": "xe tải",
+     "hint": "货车 — huò chē — xe tải"
+    }
+   ]
+  },
+  {
+   "id": "e_0413_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Khơi dậy ý thức dân tộc của tôi”",
+     "hanzi": "____我民族意识",
+     "pinyin": "Jīfā wǒ mínzú yìshí",
+     "speech": "激发我民族意识",
+     "options": [
+      "激发",
+      "好客",
+      "滑雪",
+      "患者"
+     ],
+     "answer": "激发",
+     "hint": "Đáp án: 激发 = khơi dậy"
+    }
+   ]
+  },
+  {
+   "id": "e_0413_5",
+   "type": "sentence_order",
+   "feature_id": 25,
+   "prompt": "Sắp xếp các câu thành đoạn mạch lạc.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “激情”",
+     "hanzi": "激情",
+     "pinyin": "jī qíng",
+     "speech": "激情",
+     "options": [
+      "đam mê",
+      "khích lệ",
+      "cái sau",
+      "trong nước và quốc tế"
+     ],
+     "answer": "đam mê",
+     "hint": "激情 — jī qíng — đam mê"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “机动车”",
+     "hanzi": "机动车",
+     "pinyin": "jī dòng chē",
+     "speech": "机动车",
+     "options": [
+      "phương tiện cơ giới",
+      "đam mê",
+      "cái sau",
+      "trong nước và quốc tế"
+     ],
+     "answer": "phương tiện cơ giới",
+     "hint": "机动车 — jī dòng chē — phương tiện cơ giới"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “极端”",
+     "hanzi": "极端",
+     "pinyin": "jí duān",
+     "speech": "极端",
+     "options": [
+      "cực đoan",
+      "khích lệ",
+      "cái sau",
+      "trong nước và quốc tế"
+     ],
+     "answer": "cực đoan",
+     "hint": "极端 — jí duān — cực đoan"
+    }
+   ]
+  },
+  {
+   "id": "e_0413_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “机械”",
+     "hanzi": "机械",
+     "pinyin": "jī xiè",
+     "speech": "机械",
+     "options": [
+      "máy",
+      "hỗ trợ lẫn nhau",
+      "bị (bệnh)",
+      "ghét"
+     ],
+     "answer": "máy",
+     "hint": "机械 — jī xiè — máy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “基因”",
+     "hanzi": "基因",
+     "pinyin": "jī yīn",
+     "speech": "基因",
+     "options": [
+      "gen (từ mượn)",
+      "hỗ trợ lẫn nhau",
+      "bị (bệnh)",
+      "ghét"
+     ],
+     "answer": "gen (từ mượn)",
+     "hint": "基因 — jī yīn — gen (từ mượn)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “基金”",
+     "hanzi": "基金",
+     "pinyin": "jī jīn",
+     "speech": "基金",
+     "options": [
+      "quỹ",
+      "hỗ trợ lẫn nhau",
+      "bị (bệnh)",
+      "ghét"
+     ],
+     "answer": "quỹ",
+     "hint": "基金 — jī jīn — quỹ"
+    }
+   ]
+  },
+  {
+   "id": "e_0413_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "机动车",
+     "pinyin": "jī dòng chē",
+     "speech": "机动车",
+     "options": [
+      "phương tiện cơ giới",
+      "hậu duệ",
+      "màu vàng",
+      "bụi"
+     ],
+     "answer": "phương tiện cơ giới",
+     "hint": "机动车 — jī dòng chē — phương tiện cơ giới"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "机械",
+     "pinyin": "jī xiè",
+     "speech": "机械",
+     "options": [
+      "máy",
+      "hậu duệ",
+      "màu vàng",
+      "bụi"
+     ],
+     "answer": "máy",
+     "hint": "机械 — jī xiè — máy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "激发",
+     "pinyin": "jī fā",
+     "speech": "激发",
+     "options": [
+      "khơi dậy",
+      "hậu duệ",
+      "màu vàng",
+      "bụi"
+     ],
+     "answer": "khơi dậy",
+     "hint": "激发 — jī fā — khơi dậy"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "dictation",
+  "synonym_choice",
+  "cloze",
+  "sentence_order",
+  "meaning_choice",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Thuyết trình 2 phút. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 官员(guān yuán)、管道(guǎn dào)、罐(guàn)、广阔(guǎng kuò)、归(Guī)、归还(guī huán)、规范(guī fàn)、规划(guī huà)、规矩(guī ju)、轨道(guǐ dào)、贵重(guì zhòng)、跪(guì)、棍(gùn)、国宝(guó bǎo)、国产(guó chǎn)、国歌(guó gē)、国旗(guó qí)、国情(guó qíng)、国王(guó wáng)、过渡(guò dù)、过后(guò hòu)、过时(guò shí)、海岸(hǎi àn)、海拔(hǎi bá)、海面(hǎi miàn)、海内外(hǎi nèi wài)、海域(hǎi yù)、害(hài)、含义(hán yì)、寒冬(hán dōng)、罕见(hǎn jiàn)、旱灾(hàn zāi)、航空(háng kōng)、毫不(háo bù)、毫米(háo mǐ)、毫升(háo shēng)、毫无(háo wú)、好不(hǎo bù)、好感(hǎo gǎn)、好容易(hǎo róng yì)、号召(hào zhào)、好客(hào kè)、好学(hǎo xué)、合并(hé bìng)、合成(hé chéng)、和平(Hé píng)、和谐(hé xié)、核心(hé xīn)、黑暗(hēi àn)、痕迹(hén jì)、狠(hěn)、恨(hèn)、横(héng)、衡量(héng liáng)、宏大(hóng dà)、洪水(hóng shuǐ)、后代(hòu dài)、后期(hòu qī)、后人(hòu rén)、后退(hòu tuì)、后者(hòu zhě)、忽略(hū lüè)、胡子(hú zi)、壶(hú)、互助(Hù zhù)、户(hù)、花朵(huā duǒ)、花生(huā shēng)、滑冰(huá bīng)、滑行(huá xíng)、滑雪(huá xuě)、化石(huà shí)、化妆(huà zhuāng)、划分(huà fēn)、话筒(huà tǒng)、怀(huái)、怀念(huái niàn)、怀孕(huái yùn)、欢乐(huān lè)、还原(huán yuán)、环(Huán)、幻想(huàn xiǎng)、患(huàn)、患者(huàn zhě)、皇帝(huáng dì)、黄(Huáng)、灰尘(huī chén)、灰心(huī xīn)、回报(huí bào)、回顾(huí gù)、回头(huí tóu)、汇(huì)、汇报(huì bào)、汇款(huì kuǎn)、会见(huì jiàn)、绘画(huì huà)、婚姻(hūn yīn)、混(hún)、混合(hùn hé)、混乱(hùn luàn)、活力(huó lì)、活跃(huó yuè)、火柴(huǒ chái)、火灾(huǒ zāi)、货币(huò bì)、货车(huò chē)、击败(jī bài)、饥饿(jī è)、机动车(jī dòng chē)、机械(jī xiè)、机遇(jī yù)、机制(jī zhì)、基地(jī dì)、基金(jī jīn)、基因(jī yīn)、激发(jī fā)、激励(jī lì)、激情(jī qíng)、吉祥(jí xiáng)、极端(jí duān). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "货车",
+   "pinyin": "huò chē"
+  },
+  {
+   "hanzi": "击败",
+   "pinyin": "jī bài"
+  },
+  {
+   "hanzi": "饥饿",
+   "pinyin": "jī è"
+  },
+  {
+   "hanzi": "机动车",
+   "pinyin": "jī dòng chē"
+  },
+  {
+   "hanzi": "机械",
+   "pinyin": "jī xiè"
+  },
+  {
+   "hanzi": "机遇",
+   "pinyin": "jī yù"
+  },
+  {
+   "hanzi": "机制",
+   "pinyin": "jī zhì"
+  },
+  {
+   "hanzi": "基地",
+   "pinyin": "jī dì"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Thuyết trình 2 phút. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Thuyết trình 2 phút. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 8 từ mới; nắm: Cấu trúc 3 phần Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 复句 — 一时……一时……",
+   "body": "\"复句 — 一时……一时……\" thuộc nhóm điểm ngữ pháp (复句). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 一时……一时……. Giải thích: Điểm ngữ pháp HSK 3.0 Band 6 (复句): 一时……一时……. Ví dụ: 最近产品价格不太稳定，一时上升一时下降。 (zui jin chan pin jia ge bu tai wen ding yi shi shang sheng yi shi xia jiang) — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (复句 — 并列复句): 一时……一时…… Câu mẫu chuẩn: 最近产品价格不太稳定，一时上升一时下降。 / 这段时间天气变化快，一时冷一时热。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "最近产品价格不太稳定，一时上升一时下降。",
+     "pinyin": "zui jin chan pin jia ge bu tai wen ding yi shi shang sheng yi shi xia jiang",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "货车",
+     "pinyin": "huò chē",
+     "vietnamese": "xe tải",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hóa xa · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 12 nét · thanh 4,1 · tần suất #4418"
+    },
+    {
+     "hanzi": "击败",
+     "pinyin": "jī bài",
+     "vietnamese": "đánh bại",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: kích bại · bộ 冫 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 13 nét · thanh 1,4"
+    },
+    {
+     "hanzi": "饥饿",
+     "pinyin": "jī è",
+     "vietnamese": "đói",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: cơ ngạ · bộ 饣 · 15 nét · thanh 1,4 · tần suất #9185"
+    },
+    {
+     "hanzi": "机动车",
+     "pinyin": "jī dòng chē",
+     "vietnamese": "phương tiện cơ giới",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: ky động xa · bộ 木 · bộ 力 \"Sức lực / Nỗ lực\" — Chỉ sức mạnh, cố gắng, lao động, giúp đỡ. · 16 nét · thanh 1,4,1 · tần suất #18763"
+    },
+    {
+     "hanzi": "机械",
+     "pinyin": "jī xiè",
+     "vietnamese": "máy",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: ky giới · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 17 nét · thanh 1,4 · tần suất #3710"
+    },
+    {
+     "hanzi": "机遇",
+     "pinyin": "jī yù",
+     "vietnamese": "cơ hội",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: ky ngộ · bộ 木 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 18 nét · thanh 1,4 · tần suất #6091"
+    },
+    {
+     "hanzi": "机制",
+     "pinyin": "jī zhì",
+     "vietnamese": "cơ chế",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: ky chế · bộ 木 · 14 nét · thanh 1,4 · tần suất #6578"
+    },
+    {
+     "hanzi": "基地",
+     "pinyin": "jī dì",
+     "vietnamese": "căn cứ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cơ địa · bộ 土 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 17 nét · thanh 1,4 · tần suất #1799"
+    },
+    {
+     "hanzi": "基金",
+     "pinyin": "jī jīn",
+     "vietnamese": "quỹ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cơ kim · bộ 土 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 19 nét · thanh 1,1 · tần suất #1874"
+    },
+    {
+     "hanzi": "基因",
+     "pinyin": "jī yīn",
+     "vietnamese": "gen (từ mượn)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cơ nhân · bộ 土 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 17 nét · thanh 1,1 · tần suất #2983"
+    },
+    {
+     "hanzi": "激发",
+     "pinyin": "jī fā",
+     "vietnamese": "khơi dậy",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: kích phát · bộ 氵 · 21 nét · thanh 1,1 · tần suất #6298",
+     "example": {
+      "hanzi": "激发我民族意识",
+      "pinyin": "Jīfā wǒ mínzú yìshí",
+      "vietnamese": "Khơi dậy ý thức dân tộc của tôi"
+     }
+    },
+    {
+     "hanzi": "激励",
+     "pinyin": "jī lì",
+     "vietnamese": "khích lệ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: kích lệ · bộ 氵 · 23 nét · thanh 1,4 · tần suất #4775"
+    },
+    {
+     "hanzi": "激情",
+     "pinyin": "jī qíng",
+     "vietnamese": "đam mê",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: kích tình · bộ 氵 · bộ 忄 \"Tâm trạng / Cảm xúc (bên trái)\" — Chỉ cảm xúc, tâm lý, tính tình, thói quen. · 27 nét · thanh 1,2 · tần suất #2822"
+    },
+    {
+     "hanzi": "吉祥",
+     "pinyin": "jí xiáng",
+     "vietnamese": "may mắn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: cát tường · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 16 nét · thanh 2,2 · tần suất #16584"
+    },
+    {
+     "hanzi": "极端",
+     "pinyin": "jí duān",
+     "vietnamese": "cực đoan",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cực đoan · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 21 nét · thanh 2,1 · tần suất #5189"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “激情” theo âm Hán-Việt “kích” rồi gắn nghĩa “đam mê” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 激情 (jī qíng) = đam mê [Hán-Việt: kích]\n• 激励 (jī lì) = khích lệ [Hán-Việt: kích]\n• 激发 (jī fā) = khơi dậy [Hán-Việt: kích]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 机",
+   "seed": {
+    "hanzi": "机",
+    "pinyin": "jī",
+    "meaning": "nắm bắt cơ hội",
+    "hanviet": "ky",
+    "defEn": "desk; machine; moment",
+    "radical": "走",
+    "strokes": 6,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "机械",
+     "pinyin": "jīxiè",
+     "vietnamese": "máy"
+    },
+    {
+     "hanzi": "机遇",
+     "pinyin": "jīyù",
+     "vietnamese": "cơ hội"
+    },
+    {
+     "hanzi": "机制",
+     "pinyin": "jīzhì",
+     "vietnamese": "cơ chế"
+    },
+    {
+     "hanzi": "机动车",
+     "pinyin": "jīdòngchē",
+     "vietnamese": "phương tiện cơ giới"
+    },
+    {
+     "hanzi": "手机",
+     "pinyin": "shǒujī",
+     "vietnamese": "điện thoại di động"
+    },
+    {
+     "hanzi": "飞机",
+     "pinyin": "fēijī",
+     "vietnamese": "Máy bay"
+    },
+    {
+     "hanzi": "电视机",
+     "pinyin": "diàn shì jī",
+     "vietnamese": "máy thu hình"
+    },
+    {
+     "hanzi": "机场",
+     "pinyin": "jīchǎng",
+     "vietnamese": "sân bay"
+    },
+    {
+     "hanzi": "机票",
+     "pinyin": "jīpiào",
+     "vietnamese": "Vé máy bay"
+    },
+    {
+     "hanzi": "机会",
+     "pinyin": "jīhuì",
+     "vietnamese": "Cơ hội"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 货车 (huò chē) — xe tải 货 = hóa \"hàng hóa\" + 车 = xa \"xe\" Âm Hán-Việt ghép: hóa xa — gợi nhớ rất gần nghĩa thật. 2. 击败 (jī bài) — đánh bại 击 = kích \"tấn công\" + 败 = bại \"đánh bại\" Âm Hán-Việt ghép: kích bại — gợi nhớ rất gần nghĩa thật. 3. 饥饿 (jī è) — đói 饥 = cơ \"đói\" + 饿 = ngạ \"đói\" Âm Hán-Việt ghép: cơ ngạ — gợi nhớ rất gần nghĩa thật. 4. 机械 (jī xiè) — máy 机 = ky \"nắm bắt cơ hội\" + 械 = giới \"máy\" Âm Hán-Việt ghép: ky giới — gợi nhớ rất gần nghĩa thật. 5. 机遇 (jī yù) — cơ hội 机 = ky \"nắm bắt cơ hội\" + 遇 = ngộ \"tình cờ gặp\" Âm Hán-Việt ghép: ky ngộ — gợi nhớ rất gần nghĩa thật. 6. 机制 (jī zhì) — cơ chế 机 = ky \"nắm bắt cơ hội\" + 制 = chế \"hệ thống\" Âm Hán-Việt ghép: ky chế — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 木 — Cây cối / Gỗ 械 (máy) · 基 (cơ sở) · 极 (cực kỳ) 2. Bộ 贝 — Vỏ sò / Tiền bạc thời cổ 货 (hàng hóa) · 败 (đánh bại) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi dịch từng chữ (翻译腔): \"我非常喜欢这个颜色\" dịch sát sẽ gượng — tiếng Trung thành ngữ/cụm từ phải học nguyên cụm. 2. Phân biệt 面子/里子, 关系/感情: từ trừu tượng xã hội không có từ Việt tương đương — học qua ngữ cảnh câu, đừng dịch từng chữ. 3. 成语 đọc sai biến thành từ khác: \"一见钟情\" (yī jiàn zhōng qíng) — người Việt đọc \"chung tình\" sai thành \"trung tình\". Học pinyin trước khi học chữ. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Bài báo: 中国传统文化保护 (chỉ dùng chữ đã học, đọc to theo pinyin) — kèm câu luyện tập mở rộng",
+   "sentences": [
+    {
+     "hanzi": "中国政府重视传统文化的保护。",
+     "pinyin": "Zhōngguó zhèngfǔ zhòngshì chuántǒng wénhuà de bǎohù.",
+     "vietnamese": "Chính phủ Trung Quốc coi trọng việc bảo vệ văn hóa truyền thống."
+    },
+    {
+     "hanzi": "许多传统节日受到年轻一代的喜爱。",
+     "pinyin": "Xǔduō chuántǒng jiérì shòudào niánqīng yīdài de xǐ'ài.",
+     "vietnamese": "Nhiều lễ hội truyền thống được thế hệ trẻ yêu thích."
+    },
+    {
+     "hanzi": "书法、绘画等传统艺术重新流行。",
+     "pinyin": "Shūfǎ, huìhuà děng chuántǒng yìshù chóngxīn liúxíng.",
+     "vietnamese": "Các nghệ thuật truyền thống như thư pháp, hội họa lại trở nên phổ biến."
+    },
+    {
+     "hanzi": "博物馆举办传统文化展览。",
+     "pinyin": "Bówùguǎn jǔbàn chuántǒng wénhuà zhǎnlǎn.",
+     "vietnamese": "Các bảo tàng tổ chức triển lãm văn hóa truyền thống."
+    },
+    {
+     "hanzi": "激发我民族意识",
+     "pinyin": "Jīfā wǒ mínzú yìshí",
+     "vietnamese": "Khơi dậy ý thức dân tộc của tôi",
+     "lvl": 6,
+     "src": "song",
+     "chars": [
+      "激",
+      "发",
+      "我",
+      "民",
+      "族",
+      "意",
+      "识"
+     ]
+    },
+    {
+     "hanzi": "你们现在想打电话。",
+     "pinyin": "Nǐmen xiànzài xiǎng dǎ diànhuà",
+     "vietnamese": "Các bạn bây giờ muốn gọi điện thoại.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "你",
+      "们",
+      "现",
+      "在",
+      "想",
+      "打",
+      "电",
+      "话"
+     ]
+    },
+    {
+     "hanzi": "我们不喜欢读小说。",
+     "pinyin": "Wǒmen bù xǐhuan dú xiǎoshuō",
+     "vietnamese": "Chúng tôi không thích đọc tiểu thuyết.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "们",
+      "不",
+      "喜",
+      "欢",
+      "读",
+      "小",
+      "说"
+     ]
+    },
+    {
+     "hanzi": "我看了他的书。",
+     "pinyin": "wǒ kàn le tā de shū 。",
+     "vietnamese": "Tôi đã xem sách của ổng.",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "我",
+      "看",
+      "了",
+      "他",
+      "的",
+      "书"
+     ]
+    },
+    {
+     "hanzi": "她昨天做PPT了。",
+     "pinyin": "Tā zuótiān zuò PPT le",
+     "vietnamese": "Chị ấy hôm qua đã làm slides.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "她",
+      "昨",
+      "天",
+      "做",
+      "了"
+     ]
+    },
+    {
+     "hanzi": "我想吃晚饭。",
+     "pinyin": "Wǒ xiǎng chī wǎnfàn",
+     "vietnamese": "Tôi muốn ăn tối.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "想",
+      "吃",
+      "晚",
+      "饭"
+     ]
+    },
+    {
+     "hanzi": "她会吃水果。",
+     "pinyin": "Tā huì chī shuǐguǒ",
+     "vietnamese": "Chị ấy sẽ ăn trái cây.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "她",
+      "会",
+      "吃",
+      "水",
+      "果"
+     ]
+    },
+    {
+     "hanzi": "他喜欢说再见。",
+     "pinyin": "Tā xǐhuan shuō zàijiàn",
+     "vietnamese": "Anh ấy thích nói tạm biệt.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "他",
+      "喜",
+      "欢",
+      "说",
+      "再",
+      "见"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "她已经交通事故了。",
+     "pinyin": "Tā yǐjīng jiāotōng shìgù le",
+     "vietnamese": "Chị ấy đã tai nạn giao thông rồi."
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "我已经变道了。",
+     "pinyin": "Wǒ yǐjīng biàn dào le",
+     "vietnamese": "Tôi đã chuyển làn rồi."
+    },
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "你们已经开导航了。",
+     "pinyin": "Nǐmen yǐjīng kāi dǎoháng le",
+     "vietnamese": "Các bạn đã bật dẫn đường rồi."
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "他已经注意安全了。",
+     "pinyin": "Tā yǐjīng zhùyì ānquán le",
+     "vietnamese": "Anh ấy đã chú ý an toàn rồi."
+    },
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "他希望不要再堵车了。",
+     "pinyin": "Tā xīwàng búyào zài dǔ chē le",
+     "vietnamese": "Anh ấy hy vọng đừng kẹt xe rồi nữa."
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "咱们昨天赶时间了。",
+     "pinyin": "Zánmen zuótiān gǎn shíjiān le",
+     "vietnamese": "Chúng mình hôm qua đã vội thời gian."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"基金\" (jī jīn)",
+     "options": [
+      "căn cứ",
+      "may mắn",
+      "cơ hội",
+      "quỹ"
+     ],
+     "answer": 3,
+     "explain": "\"基金\" = quỹ. Ví dụ: quỹ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"货车\" (huò chē)",
+     "options": [
+      "xe tải",
+      "căn cứ",
+      "máy",
+      "cực đoan"
+     ],
+     "answer": 0,
+     "explain": "\"货车\" = xe tải. Ví dụ: xe tải"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"基地\" (jī dì)",
+     "options": [
+      "gen (từ mượn)",
+      "cơ chế",
+      "đói",
+      "căn cứ"
+     ],
+     "answer": 3,
+     "explain": "\"基地\" = căn cứ. Ví dụ: căn cứ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"机动车\"",
+     "options": [
+      "jī lì",
+      "jī jīn",
+      "jī dòng chē",
+      "huò chē"
+     ],
+     "answer": 2,
+     "explain": "\"机动车\" đọc là jī dòng chē = phương tiện cơ giới."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"击败\"",
+     "options": [
+      "jī bài",
+      "jī è",
+      "jí duān",
+      "jī fā"
+     ],
+     "answer": 0,
+     "explain": "\"击败\" đọc là jī bài = đánh bại."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我想吃晚饭。\" nghĩa là gì?",
+     "options": [
+      "Tôi muốn ăn tối",
+      "Các bạn bây giờ muốn gọi điện thoại",
+      "Các bảo tàng tổ chức triển lãm văn hóa truyền thống",
+      "Các nghệ thuật truyền thống như thư pháp, hội họa lại trở nên phổ biến"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Tôi muốn ăn tối."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"中国政府重视传统文化的保护。\" nghĩa là gì?",
+     "options": [
+      "Chị ấy sẽ ăn trái cây",
+      "Chính phủ Trung Quốc coi trọng việc bảo vệ văn hóa truyền thống",
+      "Tôi đã xem sách của ổng",
+      "Anh ấy thích nói tạm biệt"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Chính phủ Trung Quốc coi trọng việc bảo vệ văn hóa truyền thống."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “＿＿我民族意识” (Khơi dậy ý thức dân tộc của tôi)",
+     "answer": "激发",
+     "explain": "Câu đúng: 激发我民族意识 (Jīfā wǒ mínzú yìshí) — “激发” = khơi dậy."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: máy",
+     "answer": "机械",
+     "explain": "Đáp án: 机械 (jī xiè) = máy."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: may mắn",
+     "answer": "吉祥",
+     "explain": "Đáp án: 吉祥 (jí xiáng) = may mắn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “基因” (gen (từ mượn)): “基因” đọc là “＿＿”",
+     "answer": "jī yīn",
+     "explain": "基因 đọc là jī yīn = gen (từ mượn)."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"复句 — 一时……一时……\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 6 (复句): 一时……一时…….",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"由\" (yóu) và \"优\" (yōu) chỉ khác thanh điệu. \"优\" nghĩa là gì?",
+     "options": [
+      "xuất sắc",
+      "đói",
+      "khơi dậy",
+      "cực đoan"
+     ],
+     "answer": 0,
+     "explain": "\"由\" = theo · \"优\" = xuất sắc — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"醒\" (xǐng) và \"性\" (xìng) chỉ khác thanh điệu. \"性\" nghĩa là gì?",
+     "options": [
+      "phương tiện cơ giới",
+      "cơ chế",
+      "may mắn",
+      "bản chất"
+     ],
+     "answer": 3,
+     "explain": "\"醒\" = tỉnh dậy · \"性\" = bản chất — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 作业了。 / 辅导 / 他们昨天",
+     "answer": "他们昨天辅导作业了。",
+     "explain": "Câu đúng: 他们昨天辅导作业了。 (Tāmen zuótiān fǔdǎo zuòyè le) — Họ hôm qua đã hướng dẫn bài tập."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"又\" (Hựu), tổng 5 nét, âm Hán-Việt \"phát\", pinyin bắt đầu \"f\" — là chữ gì?",
+     "answer": "发 (fā) — gửi đi",
+     "explain": "Bộ 又 (Hựu) gợi nghĩa, 5 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ghi âm lại giọng mình đọc 3 câu ví dụ bất kỳ, so sánh với audio mẫu — chú ý thanh điệu và bật hơi.",
+     "answer": "Tự đánh giá: thanh điệu đúng ≥ 80% là đạt.",
+     "explain": "Phát âm đúng sớm quan trọng hơn thuộc nhiều từ — sai âm phải sửa lại rất tốn thời gian."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (复句 — 一时……一时……). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Thuyết trình 2 phút — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 复句 — 一时……一时…….",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 8 từ mới; nắm: Cấu trúc 3 phần"
+ ],
+ "summary": "Ngày 413: Thuyết trình 2 phút — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (货车 击败 饥饿 机动车 机械) — ngày mai: Thuyết trình 2 phút — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   6
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

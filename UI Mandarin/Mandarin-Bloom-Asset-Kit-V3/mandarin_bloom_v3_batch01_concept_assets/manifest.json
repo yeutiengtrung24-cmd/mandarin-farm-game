@@ -1,0 +1,815 @@
+{
+  "kit": "Mandarin Bloom Asset Kit V3",
+  "batch": "01_mascot_concept_library",
+  "source_image": "a_clean_high_resolution_sticker_sheet_illustratio.png",
+  "source_dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "grid": {
+    "columns": 8,
+    "rows": 8,
+    "cell_width": 192,
+    "cell_height": 128
+  },
+  "counts": {
+    "expressions": 40,
+    "outfits": 26,
+    "total": 66
+  },
+  "important_note": "These are individually cropped concept PNGs. The source sheet has a rendered background, so these files are NOT transparent RGBA production cutouts. Alpha cleanup, silhouette QA, and per-asset padding are still required.",
+  "assets": [
+    {
+      "file": "expressions/m_cloud_joy.png",
+      "category": "mascot_expression",
+      "name": "joy",
+      "source_cell": {
+        "row": 1,
+        "column": 1
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_reading.png",
+      "category": "mascot_expression",
+      "name": "reading",
+      "source_cell": {
+        "row": 1,
+        "column": 2
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_wink.png",
+      "category": "mascot_expression",
+      "name": "wink",
+      "source_cell": {
+        "row": 1,
+        "column": 3
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_love.png",
+      "category": "mascot_expression",
+      "name": "love",
+      "source_cell": {
+        "row": 1,
+        "column": 4
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_starry_eyes.png",
+      "category": "mascot_expression",
+      "name": "starry_eyes",
+      "source_cell": {
+        "row": 1,
+        "column": 5
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_sad.png",
+      "category": "mascot_expression",
+      "name": "sad",
+      "source_cell": {
+        "row": 1,
+        "column": 6
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_angry.png",
+      "category": "mascot_expression",
+      "name": "angry",
+      "source_cell": {
+        "row": 1,
+        "column": 7
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_crying.png",
+      "category": "mascot_expression",
+      "name": "crying",
+      "source_cell": {
+        "row": 1,
+        "column": 8
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_curious.png",
+      "category": "mascot_expression",
+      "name": "curious",
+      "source_cell": {
+        "row": 2,
+        "column": 1
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_sleepy.png",
+      "category": "mascot_expression",
+      "name": "sleepy",
+      "source_cell": {
+        "row": 2,
+        "column": 2
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_surprised.png",
+      "category": "mascot_expression",
+      "name": "surprised",
+      "source_cell": {
+        "row": 2,
+        "column": 3
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_shy.png",
+      "category": "mascot_expression",
+      "name": "shy",
+      "source_cell": {
+        "row": 2,
+        "column": 4
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_dizzy.png",
+      "category": "mascot_expression",
+      "name": "dizzy",
+      "source_cell": {
+        "row": 2,
+        "column": 5
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_cheerful.png",
+      "category": "mascot_expression",
+      "name": "cheerful",
+      "source_cell": {
+        "row": 2,
+        "column": 6
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_heart_hug.png",
+      "category": "mascot_expression",
+      "name": "heart_hug",
+      "source_cell": {
+        "row": 2,
+        "column": 7
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_cool.png",
+      "category": "mascot_expression",
+      "name": "cool",
+      "source_cell": {
+        "row": 2,
+        "column": 8
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_peek.png",
+      "category": "mascot_expression",
+      "name": "peek",
+      "source_cell": {
+        "row": 3,
+        "column": 1
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_determined.png",
+      "category": "mascot_expression",
+      "name": "determined",
+      "source_cell": {
+        "row": 3,
+        "column": 2
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_study.png",
+      "category": "mascot_expression",
+      "name": "study",
+      "source_cell": {
+        "row": 3,
+        "column": 3
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_drink.png",
+      "category": "mascot_expression",
+      "name": "drink",
+      "source_cell": {
+        "row": 3,
+        "column": 4
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_cheer.png",
+      "category": "mascot_expression",
+      "name": "cheer",
+      "source_cell": {
+        "row": 3,
+        "column": 5
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_happy.png",
+      "category": "mascot_expression",
+      "name": "happy",
+      "source_cell": {
+        "row": 3,
+        "column": 6
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_gift.png",
+      "category": "mascot_expression",
+      "name": "gift",
+      "source_cell": {
+        "row": 3,
+        "column": 7
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_affection.png",
+      "category": "mascot_expression",
+      "name": "affection",
+      "source_cell": {
+        "row": 3,
+        "column": 8
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_resting.png",
+      "category": "mascot_expression",
+      "name": "resting",
+      "source_cell": {
+        "row": 4,
+        "column": 1
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_hopeful.png",
+      "category": "mascot_expression",
+      "name": "hopeful",
+      "source_cell": {
+        "row": 4,
+        "column": 2
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_frustrated.png",
+      "category": "mascot_expression",
+      "name": "frustrated",
+      "source_cell": {
+        "row": 4,
+        "column": 3
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_idea.png",
+      "category": "mascot_expression",
+      "name": "idea",
+      "source_cell": {
+        "row": 4,
+        "column": 4
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_celebration.png",
+      "category": "mascot_expression",
+      "name": "celebration",
+      "source_cell": {
+        "row": 4,
+        "column": 5
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_grateful.png",
+      "category": "mascot_expression",
+      "name": "grateful",
+      "source_cell": {
+        "row": 4,
+        "column": 6
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_victory.png",
+      "category": "mascot_expression",
+      "name": "victory",
+      "source_cell": {
+        "row": 4,
+        "column": 7
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_calm.png",
+      "category": "mascot_expression",
+      "name": "calm",
+      "source_cell": {
+        "row": 4,
+        "column": 8
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_cozy.png",
+      "category": "mascot_expression",
+      "name": "cozy",
+      "source_cell": {
+        "row": 5,
+        "column": 1
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_christmas_joy.png",
+      "category": "mascot_expression",
+      "name": "christmas_joy",
+      "source_cell": {
+        "row": 5,
+        "column": 2
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_summer.png",
+      "category": "mascot_expression",
+      "name": "summer",
+      "source_cell": {
+        "row": 5,
+        "column": 3
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_snack.png",
+      "category": "mascot_expression",
+      "name": "snack",
+      "source_cell": {
+        "row": 5,
+        "column": 4
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_rainy_day.png",
+      "category": "mascot_expression",
+      "name": "rainy_day",
+      "source_cell": {
+        "row": 5,
+        "column": 5
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_lantern_festival.png",
+      "category": "mascot_expression",
+      "name": "lantern_festival",
+      "source_cell": {
+        "row": 5,
+        "column": 6
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_wizard.png",
+      "category": "mascot_expression",
+      "name": "wizard",
+      "source_cell": {
+        "row": 5,
+        "column": 7
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "expressions/m_cloud_chef.png",
+      "category": "mascot_expression",
+      "name": "chef",
+      "source_cell": {
+        "row": 5,
+        "column": 8
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_traditional_red.png",
+      "category": "mascot_outfit",
+      "name": "traditional_red",
+      "source_cell": {
+        "row": 6,
+        "column": 1
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_traditional_blue.png",
+      "category": "mascot_outfit",
+      "name": "traditional_blue",
+      "source_cell": {
+        "row": 6,
+        "column": 2
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_hanfu_pink.png",
+      "category": "mascot_outfit",
+      "name": "hanfu_pink",
+      "source_cell": {
+        "row": 6,
+        "column": 3
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_scholar_blue.png",
+      "category": "mascot_outfit",
+      "name": "scholar_blue",
+      "source_cell": {
+        "row": 6,
+        "column": 4
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_astronaut.png",
+      "category": "mascot_outfit",
+      "name": "astronaut",
+      "source_cell": {
+        "row": 6,
+        "column": 5
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_explorer.png",
+      "category": "mascot_outfit",
+      "name": "explorer",
+      "source_cell": {
+        "row": 6,
+        "column": 6
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_winter_scarf.png",
+      "category": "mascot_outfit",
+      "name": "winter_scarf",
+      "source_cell": {
+        "row": 6,
+        "column": 7
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_bunny.png",
+      "category": "mascot_outfit",
+      "name": "bunny",
+      "source_cell": {
+        "row": 6,
+        "column": 8
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_tiger.png",
+      "category": "mascot_outfit",
+      "name": "tiger",
+      "source_cell": {
+        "row": 7,
+        "column": 1
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_panda.png",
+      "category": "mascot_outfit",
+      "name": "panda",
+      "source_cell": {
+        "row": 7,
+        "column": 2
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_bee.png",
+      "category": "mascot_outfit",
+      "name": "bee",
+      "source_cell": {
+        "row": 7,
+        "column": 3
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_flower_fairy.png",
+      "category": "mascot_outfit",
+      "name": "flower_fairy",
+      "source_cell": {
+        "row": 7,
+        "column": 4
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_graduate.png",
+      "category": "mascot_outfit",
+      "name": "graduate",
+      "source_cell": {
+        "row": 7,
+        "column": 5
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_chef.png",
+      "category": "mascot_outfit",
+      "name": "chef",
+      "source_cell": {
+        "row": 7,
+        "column": 6
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_nurse.png",
+      "category": "mascot_outfit",
+      "name": "nurse",
+      "source_cell": {
+        "row": 7,
+        "column": 7
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_hanfu_floral.png",
+      "category": "mascot_outfit",
+      "name": "hanfu_floral",
+      "source_cell": {
+        "row": 7,
+        "column": 8
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_astronaut_alt.png",
+      "category": "mascot_outfit",
+      "name": "astronaut_alt",
+      "source_cell": {
+        "row": 8,
+        "column": 1
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_christmas_tree.png",
+      "category": "mascot_outfit",
+      "name": "christmas_tree",
+      "source_cell": {
+        "row": 8,
+        "column": 2
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_pumpkin.png",
+      "category": "mascot_outfit",
+      "name": "pumpkin",
+      "source_cell": {
+        "row": 8,
+        "column": 3
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_detective.png",
+      "category": "mascot_outfit",
+      "name": "detective",
+      "source_cell": {
+        "row": 8,
+        "column": 4
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_doctor.png",
+      "category": "mascot_outfit",
+      "name": "doctor",
+      "source_cell": {
+        "row": 8,
+        "column": 5
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_basketball.png",
+      "category": "mascot_outfit",
+      "name": "basketball",
+      "source_cell": {
+        "row": 8,
+        "column": 6
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_police.png",
+      "category": "mascot_outfit",
+      "name": "police",
+      "source_cell": {
+        "row": 8,
+        "column": 7
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_pirate.png",
+      "category": "mascot_outfit",
+      "name": "pirate",
+      "source_cell": {
+        "row": 8,
+        "column": 8
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_royal_pirate.png",
+      "category": "mascot_outfit",
+      "name": "royal_pirate",
+      "source_cell": {
+        "row": 9,
+        "column": 1
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    },
+    {
+      "file": "outfits/m_cloud_princess.png",
+      "category": "mascot_outfit",
+      "name": "princess",
+      "source_cell": {
+        "row": 9,
+        "column": 2
+      },
+      "format": "PNG",
+      "alpha": "opaque_source_background",
+      "production_status": "concept_crop_not_final_transparent_asset"
+    }
+  ]
+}

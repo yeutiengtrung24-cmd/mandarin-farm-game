@@ -1,0 +1,1287 @@
+{
+ "meta": {
+  "day_id": 911,
+  "day_code": "0911",
+  "theme": "Ngân hàng, lãi suất, bất động sản — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 12 từ mới; nắm: 与…挂钩",
+  "week_topic": "Ngân hàng, lãi suất, bất động sản",
+  "week_global": 122,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 31,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "索赔",
+   "pinyin": "suǒ péi",
+   "hanViet": "tác bồi",
+   "vietBoi": "suo phei",
+   "vietnamese": "yêu cầu bồi thường",
+   "strokes": 22,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "索赔",
+    "pinyin": "suǒ péi",
+    "vietnamese": "yêu cầu bồi thường"
+   }
+  },
+  {
+   "hanzi": "索取",
+   "pinyin": "suǒ qǔ",
+   "hanViet": "tác thủ",
+   "vietBoi": "suo xhu",
+   "vietnamese": "hỏi",
+   "strokes": 18,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "索取",
+    "pinyin": "suǒ qǔ",
+    "vietnamese": "hỏi"
+   }
+  },
+  {
+   "hanzi": "索性",
+   "pinyin": "suǒ xìng",
+   "hanViet": "tác tính",
+   "vietBoi": "suo xinc",
+   "vietnamese": "có lẽ nên (làm vậy)",
+   "strokes": 18,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "副",
+   "band": 7,
+   "example": {
+    "hanzi": "索性",
+    "pinyin": "suǒ xìng",
+    "vietnamese": "có lẽ nên (làm vậy)"
+   }
+  },
+  {
+   "hanzi": "琐碎",
+   "pinyin": "suǒ suì",
+   "hanViet": "tỏa toái",
+   "vietBoi": "tỏa toái",
+   "vietnamese": "nhỏ nhặt",
+   "strokes": 24,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "琐碎",
+    "pinyin": "suǒ suì",
+    "vietnamese": "nhỏ nhặt"
+   }
+  },
+  {
+   "hanzi": "锁定",
+   "pinyin": "suǒ dìng",
+   "hanViet": "tỏa định",
+   "vietBoi": "suo thinc",
+   "vietnamese": "khóa (cửa)",
+   "strokes": 20,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "锁定",
+    "pinyin": "suǒ dìng",
+    "vietnamese": "khóa (cửa)"
+   }
+  },
+  {
+   "hanzi": "塌",
+   "pinyin": "tā",
+   "hanViet": "tháp",
+   "vietBoi": "tha",
+   "vietnamese": "sụp đổ",
+   "strokes": 13,
+   "tone": 1,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "塌",
+    "pinyin": "tā",
+    "vietnamese": "sụp đổ"
+   }
+  },
+  {
+   "hanzi": "踏",
+   "pinyin": "tā",
+   "hanViet": "đạp",
+   "vietBoi": "tha",
+   "vietnamese": "dẫm",
+   "strokes": 15,
+   "tone": 1,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "踏",
+    "pinyin": "tā",
+    "vietnamese": "dẫm"
+   }
+  },
+  {
+   "hanzi": "胎",
+   "pinyin": "tāi",
+   "hanViet": "thai",
+   "vietBoi": "thài",
+   "vietnamese": "bào thai",
+   "strokes": 9,
+   "tone": 1,
+   "pos": "量、名",
+   "band": 7,
+   "example": {
+    "hanzi": "胎",
+    "pinyin": "tāi",
+    "vietnamese": "bào thai"
+   }
+  },
+  {
+   "hanzi": "胎儿",
+   "pinyin": "tāi ér",
+   "hanViet": "thai nhân",
+   "vietBoi": "thài ở",
+   "vietnamese": "thai nhi",
+   "strokes": 11,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "胎儿",
+    "pinyin": "tāi ér",
+    "vietnamese": "thai nhi"
+   }
+  },
+  {
+   "hanzi": "太极",
+   "pinyin": "Tài jí",
+   "hanViet": "thái cực",
+   "vietBoi": "thài chi",
+   "vietnamese": "Thái Cực, nguồn gốc của vạn vật theo một số diễn giải của thần thoại Trung Quốc",
+   "strokes": 11,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "太极拳是中国传统武术。",
+    "pinyin": "Tàijíquán shì Zhōngguó chuántǒng wǔshù.",
+    "vietnamese": "Thái Cực Quyền là võ thuật truyền thống Trung Quốc."
+   }
+  },
+  {
+   "hanzi": "太平",
+   "pinyin": "Tài píng",
+   "hanViet": "thái bình",
+   "vietBoi": "thài phính",
+   "vietnamese": "tên địa danh",
+   "strokes": 9,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "太平",
+    "pinyin": "Tài píng",
+    "vietnamese": "tên địa danh"
+   }
+  },
+  {
+   "hanzi": "态势",
+   "pinyin": "tài shì",
+   "hanViet": "thái thế",
+   "vietBoi": "thái thế",
+   "vietnamese": "tư thế",
+   "strokes": 16,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "态势",
+    "pinyin": "tài shì",
+    "vietnamese": "tư thế"
+   }
+  },
+  {
+   "hanzi": "泰斗",
+   "pinyin": "tài dǒu",
+   "hanViet": "thái đẩu",
+   "vietBoi": "thài thou",
+   "vietnamese": "cây đại thụ",
+   "strokes": 14,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "泰斗",
+    "pinyin": "tài dǒu",
+    "vietnamese": "cây đại thụ"
+   }
+  },
+  {
+   "hanzi": "贪",
+   "pinyin": "tān",
+   "hanViet": "tham",
+   "vietBoi": "than",
+   "vietnamese": "có khao khát mãnh liệt",
+   "strokes": 8,
+   "tone": 1,
+   "pos": "动、形",
+   "band": 7,
+   "example": {
+    "hanzi": "贪",
+    "pinyin": "tān",
+    "vietnamese": "có khao khát mãnh liệt"
+   }
+  },
+  {
+   "hanzi": "贪吃",
+   "pinyin": "tān chī",
+   "hanViet": "tham cật",
+   "vietBoi": "tham cật",
+   "vietnamese": "háu ăn; phàm ăn",
+   "strokes": 14,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "贪吃",
+    "pinyin": "tān chī",
+    "vietnamese": "háu ăn; phàm ăn"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0911_1",
+   "title": "动作的态 — ……呢",
+   "rule": "Danh từ / đại từ + 呢？. 呢 dùng để hỏi lại \"còn ... thì sao?\", rất phổ biến trong hội thoại.",
+   "example": {
+    "hanzi": "我很好，你呢？",
+    "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+    "vietnamese": "Mình khỏe, còn bạn?"
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "与…挂钩"
+ ],
+ "exercises": [
+  {
+   "id": "e_0911_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “太极”: Thái Cực Quyền là võ thuật truyền thống Trung Quốc. Nhiều người già thích tập Thái Cực Quy",
+     "hanzi": "太极拳是中国传统武术。很多老人喜欢打太极拳。太极拳还可以帮助人放松。现在越来越多人练习太极拳。",
+     "speech": "太极拳是中国传统武术。很多老人喜欢打太极拳。太极拳还可以帮助人放松。现在越来越多人练习太极拳。",
+     "options": [
+      "Thái Cực, nguồn gốc của vạn vật theo một số diễn giải của thần thoại Trung Quốc",
+      "bốn chi của cơ thể",
+      "nước lên thì thuyền lên (thành ngữ)",
+      "háu ăn; phàm ăn"
+     ],
+     "answer": "Thái Cực, nguồn gốc của vạn vật theo một số diễn giải của thần thoại Trung Quốc",
+     "hint": "“太极” = Thái Cực, nguồn gốc của vạn vật theo một số diễn giải của thần thoại Trung Quốc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “贪”: Thái Cực Quyền là võ thuật truyền thống Trung Quốc. Nhiều người già thích tập Thái Cực Quy",
+     "hanzi": "太极拳是中国传统武术。很多老人喜欢打太极拳。太极拳还可以帮助人放松。现在越来越多人练习太极拳。",
+     "speech": "太极拳是中国传统武术。很多老人喜欢打太极拳。太极拳还可以帮助人放松。现在越来越多人练习太极拳。",
+     "options": [
+      "có khao khát mãnh liệt",
+      "bốn chi của cơ thể",
+      "nước lên thì thuyền lên (thành ngữ)",
+      "háu ăn; phàm ăn"
+     ],
+     "answer": "có khao khát mãnh liệt",
+     "hint": "“贪” = có khao khát mãnh liệt"
+    }
+   ]
+  },
+  {
+   "id": "e_0911_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "太极拳还可以帮助人放松。",
+     "options": [
+      "Thái Cực Quyền còn có thể giúp người ta thư giãn.",
+      "kêu gọi (lý trí, tình cảm, lòng từ thiện, v.v.)",
+      "khắp mọi hướng",
+      "tuy"
+     ],
+     "answer": "Thái Cực Quyền còn có thể giúp người ta thư giãn.",
+     "hint": "太极拳还可以帮助人放松。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "太极拳是中国传统武术。",
+     "options": [
+      "Thái Cực Quyền là võ thuật truyền thống Trung Quốc.",
+      "kêu gọi (lý trí, tình cảm, lòng từ thiện, v.v.)",
+      "khắp mọi hướng",
+      "tuy"
+     ],
+     "answer": "Thái Cực Quyền là võ thuật truyền thống Trung Quốc.",
+     "hint": "太极拳是中国传统武术。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "现在越来越多人练习太极拳。",
+     "options": [
+      "Hiện nay ngày càng nhiều người tập Thái Cực Quyền.",
+      "kêu gọi (lý trí, tình cảm, lòng từ thiện, v.v.)",
+      "khắp mọi hướng",
+      "tuy"
+     ],
+     "answer": "Hiện nay ngày càng nhiều người tập Thái Cực Quyền.",
+     "hint": "现在越来越多人练习太极拳。"
+    }
+   ]
+  },
+  {
+   "id": "e_0911_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Thái Cực Quyền còn có thể giúp người ta thư giãn.”",
+     "options": [
+      "太极拳还可以帮助人放松。",
+      "现在越来越多人练习太极拳。",
+      "太极拳是中国传统武术。",
+      "很多老人喜欢打太极拳。"
+     ],
+     "answer": "太极拳还可以帮助人放松。",
+     "hint": "太极拳还可以帮助人放松。 — Tàijíquán hái kěyǐ bāngzhù rén fàngsōng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Thái Cực Quyền là võ thuật truyền thống Trung Quốc.”",
+     "options": [
+      "太极拳是中国传统武术。",
+      "现在越来越多人练习太极拳。",
+      "很多老人喜欢打太极拳。",
+      "太极拳还可以帮助人放松。"
+     ],
+     "answer": "太极拳是中国传统武术。",
+     "hint": "太极拳是中国传统武术。 — Tàijíquán shì Zhōngguó chuántǒng wǔshù."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Nhiều người già thích tập Thái Cực Quyền.”",
+     "options": [
+      "很多老人喜欢打太极拳。",
+      "现在越来越多人练习太极拳。",
+      "太极拳是中国传统武术。",
+      "太极拳还可以帮助人放松。"
+     ],
+     "answer": "很多老人喜欢打太极拳。",
+     "hint": "很多老人喜欢打太极拳。 — Hěnduō lǎorén xǐhuan dǎ tàijíquán."
+    }
+   ]
+  },
+  {
+   "id": "e_0911_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Thái Cực Quyền là võ thuật truyền thống Trung Quốc.”",
+     "hanzi": "____拳是中国传统武术。",
+     "pinyin": "Tàijíquán shì Zhōngguó chuántǒng wǔshù.",
+     "speech": "太极拳是中国传统武术。",
+     "options": [
+      "太极",
+      "水涨船高",
+      "顺路",
+      "私家车"
+     ],
+     "answer": "太极",
+     "hint": "Đáp án: 太极 = Thái Cực, nguồn gốc của vạn vật theo một số diễn giải của thần thoại Trung Quốc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Từ đó thiên hạ trở lại thái bình, mọi người đều biết ơn Hậu Nghệ.”",
+     "hanzi": "从此天下恢复了____，人们都很感激后羿。",
+     "pinyin": "Cóngcǐ tiānxià huīfù le tàipíng, rénmen dōu hěn gǎnjī Hòuyì.",
+     "speech": "从此天下恢复了太平，人们都很感激后羿。",
+     "options": [
+      "太平",
+      "水涨船高",
+      "顺路",
+      "私家车"
+     ],
+     "answer": "太平",
+     "hint": "Đáp án: 太平 = tên địa danh"
+    }
+   ]
+  },
+  {
+   "id": "e_0911_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “锁定”",
+     "hanzi": "锁定",
+     "pinyin": "suǒ dìng",
+     "speech": "锁定",
+     "options": [
+      "khóa (cửa)",
+      "sụp đổ",
+      "sự trực thuộc (tức là tổ chức mà một người trực thuộc)",
+      "hợp lý, tất yếu, theo lẽ tự nhiên"
+     ],
+     "answer": "khóa (cửa)",
+     "hint": "锁定 — suǒ dìng — khóa (cửa)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “踏”",
+     "hanzi": "踏",
+     "pinyin": "tā",
+     "speech": "踏",
+     "options": [
+      "dẫm",
+      "khóa (cửa)",
+      "sự trực thuộc (tức là tổ chức mà một người trực thuộc)",
+      "hợp lý, tất yếu, theo lẽ tự nhiên"
+     ],
+     "answer": "dẫm",
+     "hint": "踏 — tā — dẫm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “琐碎”",
+     "hanzi": "琐碎",
+     "pinyin": "suǒ suì",
+     "speech": "琐碎",
+     "options": [
+      "nhỏ nhặt",
+      "sụp đổ",
+      "sự trực thuộc (tức là tổ chức mà một người trực thuộc)",
+      "hợp lý, tất yếu, theo lẽ tự nhiên"
+     ],
+     "answer": "nhỏ nhặt",
+     "hint": "琐碎 — suǒ suì — nhỏ nhặt"
+    }
+   ]
+  },
+  {
+   "id": "e_0911_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “态势”",
+     "hanzi": "态势",
+     "pinyin": "tài shì",
+     "speech": "态势",
+     "options": [
+      "tư thế",
+      "riêng tư",
+      "tên địa danh",
+      "cái gọi là"
+     ],
+     "answer": "tư thế",
+     "hint": "态势 — tài shì — tư thế"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “太极”",
+     "hanzi": "太极",
+     "pinyin": "Tài jí",
+     "speech": "太极",
+     "options": [
+      "Thái Cực, nguồn gốc của vạn vật theo một số diễn giải của thần thoại Trung Quốc",
+      "riêng tư",
+      "tư thế",
+      "cái gọi là"
+     ],
+     "answer": "Thái Cực, nguồn gốc của vạn vật theo một số diễn giải của thần thoại Trung Quốc",
+     "hint": "太极 — Tài jí — Thái Cực, nguồn gốc của vạn vật theo một số diễn giải của thần thoại Trung Quốc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “索取”",
+     "hanzi": "索取",
+     "pinyin": "suǒ qǔ",
+     "speech": "索取",
+     "options": [
+      "hỏi",
+      "riêng tư",
+      "tư thế",
+      "cái gọi là"
+     ],
+     "answer": "hỏi",
+     "hint": "索取 — suǒ qǔ — hỏi"
+    }
+   ]
+  },
+  {
+   "id": "e_0911_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "塌",
+     "pinyin": "tā",
+     "speech": "塌",
+     "options": [
+      "sụp đổ",
+      "kêu gọi (lý trí, tình cảm, lòng từ thiện, v.v.)",
+      "(thặng dư thương mại hoặc ngân sách)",
+      "bốn chi của cơ thể"
+     ],
+     "answer": "sụp đổ",
+     "hint": "塌 — tā — sụp đổ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "态势",
+     "pinyin": "tài shì",
+     "speech": "态势",
+     "options": [
+      "tư thế",
+      "kêu gọi (lý trí, tình cảm, lòng từ thiện, v.v.)",
+      "(thặng dư thương mại hoặc ngân sách)",
+      "bốn chi của cơ thể"
+     ],
+     "answer": "tư thế",
+     "hint": "态势 — tài shì — tư thế"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "贪",
+     "pinyin": "tān",
+     "speech": "贪",
+     "options": [
+      "có khao khát mãnh liệt",
+      "kêu gọi (lý trí, tình cảm, lòng từ thiện, v.v.)",
+      "(thặng dư thương mại hoặc ngân sách)",
+      "bốn chi của cơ thể"
+     ],
+     "answer": "có khao khát mãnh liệt",
+     "hint": "贪 — tān — có khao khát mãnh liệt"
+    }
+   ]
+  },
+  {
+   "id": "e_0911_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "贪吃",
+     "pinyin": "tān chī",
+     "speech": "贪吃",
+     "options": [
+      "háu ăn; phàm ăn",
+      "cây đại thụ",
+      "tư thế",
+      "thuỷ lợi"
+     ],
+     "answer": "háu ăn; phàm ăn",
+     "hint": "贪吃 — tān chī — háu ăn; phàm ăn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "索性",
+     "pinyin": "suǒ xìng",
+     "speech": "索性",
+     "options": [
+      "có lẽ nên (làm vậy)",
+      "có khao khát mãnh liệt",
+      "cây đại thụ",
+      "thuỷ lợi"
+     ],
+     "answer": "có lẽ nên (làm vậy)",
+     "hint": "索性 — suǒ xìng — có lẽ nên (làm vậy)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "塌",
+     "pinyin": "tā",
+     "speech": "塌",
+     "options": [
+      "sụp đổ",
+      "có khao khát mãnh liệt",
+      "cây đại thụ",
+      "thuỷ lợi"
+     ],
+     "answer": "sụp đổ",
+     "hint": "塌 — tā — sụp đổ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Ngân hàng, lãi suất, bất động sản. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 水晶(shuǐ jīng)、水利(shuǐ lì)、水龙头(shuǐ lóng tóu)、水落石出(shuǐ luò shí chū)、水汽(shuǐ qì)、水土(shuǐ tǔ)、水域(shuǐ yù)、水源(shuǐ yuán)、水涨船高(shuǐ zhǎng chuán gāo)、水准(shuǐ zhǔn)、税收(shuì shōu)、税务(shuì wù)、睡袋(shuì dài)、顺差(shùn chā)、顺畅(shùn chàng)、顺从(shùn cóng)、顺理成章(shùn lǐ chéng zhāng)、顺路(shùn lù)、顺其自然(shùn qí zì rán)、顺势(shùn shì)、顺手(shùn shǒu)、顺心(shùn xīn)、顺延(shùn yán)、顺应(shùn yìng)、说不上(shuō bu shàng)、说谎(shuō huǎng)、说情(shuō qíng)、硕果(shuò guǒ)、司法(sī fǎ)、司空见惯(sī kōng jiàn guàn)、司令(sī lìng)、丝(sī)、丝绸(sī chóu)、丝毫(sī háo)、私家车(sī jiā chē)、私立(sī lì)、私事(sī shì)、私下(sī xià)、私营(sī yíng)、私有(sī yǒu)、私自(sī zì)、思前想后(sī qián xiǎng hòu)、思索(sī suǒ)、思绪(sī xù)、撕(sī)、死心(sǐ xīn)、四方(sì fāng)、四面八方(sì miàn bā fāng)、四肢(sì zhī)、寺(sì)、寺庙(sì miào)、似曾相识(sì céng xiāng shí)、似是而非(sì shì ér fēi)、伺机(sì jī)、饲料(sì liào)、饲养(sì yǎng)、松弛(sōng chí)、松树(sōng shù)、松懈(sōng xiè)、怂恿(sǒng yǒng)、耸(sǒng)、耸立(sǒng lì)、送别(sòng bié)、送行(sòng xíng)、搜查(sōu chá)、搜救(sōu jiù)、搜寻(sōu xún)、苏醒(sū xǐng)、酥(sū)、俗(sú)、俗称(sú chēng)、俗话(sú huà)、俗语(sú yǔ)、诉苦(sù kǔ)、诉求(sù qiú)、诉说(sù shuō)、诉讼(sù sòng)、诉诸(sù zhū)、素(sù)、素不相识(sù bù xiāng shí)、素材(sù cái)、素食(sù shí)、素养(sù yǎng)、蒜(suàn)、算计(suàn ji)、算盘(suàn pán)、算数(suàn shù)、算账(suàn zhàng)、虽说(suī shuō)、随处可见(suí chù kě jiàn)、随机(suí jī)、随即(suí jí)、随身(suí shēn)、随时随地(suí shí suí dì)、随心所欲(suí xīn suǒ yù)、隧道(suì dào)、损人利己(sǔn rén lì jǐ)、缩(suō)、缩减(suō jiǎn)、缩水(suō shuǐ)、缩影(suō yǐng)、所属(suǒ shǔ)、所谓(suǒ wèi)、所在(suǒ zài)、所作所为(suǒ zuò suǒ wéi)、索赔(suǒ péi)、索取(suǒ qǔ)、索性(suǒ xìng)、琐碎(suǒ suì)、锁定(suǒ dìng)、塌(tā)、踏(tā)、胎(tāi)、胎儿(tāi ér)、太极(Tài jí)、太平(Tài píng)、态势(tài shì)、泰斗(tài dǒu)、贪(tān)、贪吃(tān chī). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "索赔",
+   "pinyin": "suǒ péi"
+  },
+  {
+   "hanzi": "索取",
+   "pinyin": "suǒ qǔ"
+  },
+  {
+   "hanzi": "索性",
+   "pinyin": "suǒ xìng"
+  },
+  {
+   "hanzi": "琐碎",
+   "pinyin": "suǒ suì"
+  },
+  {
+   "hanzi": "锁定",
+   "pinyin": "suǒ dìng"
+  },
+  {
+   "hanzi": "塌",
+   "pinyin": "tā"
+  },
+  {
+   "hanzi": "踏",
+   "pinyin": "tā"
+  },
+  {
+   "hanzi": "胎",
+   "pinyin": "tāi"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Ngân hàng, lãi suất, bất động sản. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Ngân hàng, lãi suất, bất động sản. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: 与…挂钩 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 动作的态 — ……呢",
+   "body": "\"动作的态 — ……呢\" thuộc nhóm điểm ngữ pháp (动作的态). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: ……呢. Giải thích: Danh từ / đại từ + 呢？. 呢 dùng để hỏi lại \"còn... thì sao?\", rất phổ biến trong hội thoại. Ví dụ: 我很好，你呢？ (Wǒ hěn hǎo, nǐ ne?) — Mình khỏe, còn bạn?. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我很好，你呢？",
+     "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+     "vietnamese": "Mình khỏe, còn bạn?",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 水调歌头 (Trích đoạn Tống Từ — Chúc đoàn viên) (《水调歌头·明月几时有》 — Tô Thức (苏轼)):\n人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。\nRén yǒu bēi huān lí hé, yuè yǒu yīn qíng yuán quē, cǐ shì gǔ nán quán. Dàn yuàn rén chángjiǔ, qiānlǐ gòng chánjuān.\nNgười có lúc buồn vui ly hợp, trăng có khi mờ tỏ tròn khuyết, chuyện ấy xưa nay khó vẹn toàn. Chỉ mong người mãi bình an trường cửu, cách ngàn dặm vẫn chung ánh trăng ngà. Thành ngữ hôm nay — 一无所有 (yī wú suǒ yǒu): không có gì cả (thành ngữ); hoàn toàn thiếu thốn Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "索赔",
+     "pinyin": "suǒ péi",
+     "vietnamese": "yêu cầu bồi thường",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tác bồi · bộ 糸 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 22 nét · thanh 3,2 · tần suất #12486"
+    },
+    {
+     "hanzi": "索取",
+     "pinyin": "suǒ qǔ",
+     "vietnamese": "hỏi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tác thủ · bộ 糸 · 18 nét · thanh 3,3 · tần suất #14942"
+    },
+    {
+     "hanzi": "索性",
+     "pinyin": "suǒ xìng",
+     "vietnamese": "có lẽ nên (làm vậy)",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: tác tính · bộ 糸 · bộ 忄 \"Tâm trạng / Cảm xúc (bên trái)\" — Chỉ cảm xúc, tâm lý, tính tình, thói quen. · 18 nét · thanh 3,4 · tần suất #18443"
+    },
+    {
+     "hanzi": "琐碎",
+     "pinyin": "suǒ suì",
+     "vietnamese": "nhỏ nhặt",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tỏa toái · bộ 石 · bộ 石 \"Đá / Đá cứng\" — Chỉ đá, khoáng vật cứng, sự kiên cố hoặc nghiền nát. · 24 nét · thanh 3,4"
+    },
+    {
+     "hanzi": "锁定",
+     "pinyin": "suǒ dìng",
+     "vietnamese": "khóa (cửa)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tỏa định · bộ 钅 · bộ 钅 \"Kim loại / Tiền vàng\" — Chỉ tiền tệ, khoáng sản, dụng cụ kim khí sắc bén, chuông đồng. · 20 nét · thanh 3,4 · tần suất #5401"
+    },
+    {
+     "hanzi": "塌",
+     "pinyin": "tā",
+     "vietnamese": "sụp đổ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tháp · bộ 土 · bộ 土 \"Đất đai / Thổ nhưỡng\" — Chỉ mặt đất, vị trí địa lý, bờ thành, tường đất. · 13 nét · thanh 1 · tần suất #8276"
+    },
+    {
+     "hanzi": "踏",
+     "pinyin": "tā",
+     "vietnamese": "dẫm",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: đạp · bộ 足 · bộ 足 \"Bàn chân / Đầy đủ (biến thể ⻊)\" — Chỉ đôi chân, chạy nhảy, bước đi, đá. · 15 nét · thanh 1 · tần suất #3442"
+    },
+    {
+     "hanzi": "胎",
+     "pinyin": "tāi",
+     "vietnamese": "bào thai",
+     "pos": "lượng từ",
+     "note": "lượng từ — Đơn vị đếm — đứng giữa số từ và danh từ: 三本书. · Hán-Việt: thai · bộ ⺼ · 9 nét · thanh 1 · tần suất #6282"
+    },
+    {
+     "hanzi": "胎儿",
+     "pinyin": "tāi ér",
+     "vietnamese": "thai nhi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thai nhân · bộ ⺼ · 11 nét · thanh 1,2 · tần suất #7319"
+    },
+    {
+     "hanzi": "太极",
+     "pinyin": "Tài jí",
+     "vietnamese": "Thái Cực, nguồn gốc của vạn vật theo một số diễn giải của thần thoại Trung Quốc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thái cực · bộ 大 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 11 nét · thanh 4,2 · tần suất #17618",
+     "example": {
+      "hanzi": "太极拳是中国传统武术。",
+      "pinyin": "Tàijíquán shì Zhōngguó chuántǒng wǔshù.",
+      "vietnamese": "Thái Cực Quyền là võ thuật truyền thống Trung Quốc."
+     }
+    },
+    {
+     "hanzi": "太平",
+     "pinyin": "Tài píng",
+     "vietnamese": "tên địa danh",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: thái bình · bộ 大 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 9 nét · thanh 4,2 · tần suất #11020"
+    },
+    {
+     "hanzi": "态势",
+     "pinyin": "tài shì",
+     "vietnamese": "tư thế",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thái thế · bộ 衣 · bộ 衣 \"Quần áo / Trang phục\" — Chỉ quần áo, váy áo, may mặc, che phủ (lưu ý: 衤 có 2 chấm, khác 礻 có 1 chấm). · 16 nét · thanh 4,4"
+    },
+    {
+     "hanzi": "泰斗",
+     "pinyin": "tài dǒu",
+     "vietnamese": "cây đại thụ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thái đẩu · bộ 氺 · 14 nét · thanh 4,3 · tần suất #47526"
+    },
+    {
+     "hanzi": "贪",
+     "pinyin": "tān",
+     "vietnamese": "có khao khát mãnh liệt",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tham · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 8 nét · thanh 1 · tần suất #10632"
+    },
+    {
+     "hanzi": "贪吃",
+     "pinyin": "tān chī",
+     "vietnamese": "háu ăn; phàm ăn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tham cật · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 14 nét · thanh 1,1"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “琐碎” theo âm Hán-Việt “tỏa” rồi gắn nghĩa “nhỏ nhặt” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 琐碎 (suǒ suì) = nhỏ nhặt [Hán-Việt: tỏa]\n• 索赔 (suǒ péi) = yêu cầu bồi thường [Hán-Việt: tác]\n• 锁定 (suǒ dìng) = khóa (cửa) [Hán-Việt: tỏa]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 索 (tác)",
+   "seed": {
+    "hanzi": "索",
+    "pinyin": "suǒ",
+    "meaning": "(thành ngữ) hành động không cần suy nghĩ; phản ứng ngay lập tức; phản ứng bộc phát",
+    "hanviet": "tác",
+    "defEn": "large rope, cable; rules, laws; to demand, to exact; to search, inquire; isolated",
+    "radical": "一",
+    "strokes": 10,
+    "level": 5
+   },
+   "items": [
+    {
+     "hanzi": "索赔",
+     "pinyin": "suǒpéi",
+     "vietnamese": "yêu cầu bồi thường"
+    },
+    {
+     "hanzi": "索取",
+     "pinyin": "suǒqǔ",
+     "vietnamese": "hỏi"
+    },
+    {
+     "hanzi": "索性",
+     "pinyin": "suǒxìng",
+     "vietnamese": "có lẽ nên (làm vậy)"
+    },
+    {
+     "hanzi": "搜索",
+     "pinyin": "sōusuǒ",
+     "vietnamese": "tìm kiếm (một địa điểm)"
+    },
+    {
+     "hanzi": "线索",
+     "pinyin": "xiànsuǒ",
+     "vietnamese": "manh mối"
+    },
+    {
+     "hanzi": "探索",
+     "pinyin": "tànsuǒ",
+     "vietnamese": "khám phá"
+    },
+    {
+     "hanzi": "思索",
+     "pinyin": "sīsuǒ",
+     "vietnamese": "suy nghĩ sâu sắc"
+    },
+    {
+     "hanzi": "摸索",
+     "pinyin": "mōsuǒ",
+     "vietnamese": "dò dẫm"
+    },
+    {
+     "hanzi": "利索",
+     "pinyin": "lìsuo",
+     "vietnamese": "nhanh nhẹn"
+    },
+    {
+     "hanzi": "导火索",
+     "pinyin": "dǎohuǒsuǒ",
+     "vietnamese": "ngòi nổ (cho chất nổ)"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 索赔 (suǒ péi) — yêu cầu bồi thường 索 = tác \"\" + 赔 = bồi \"bồi thường\" Âm Hán-Việt ghép: tác bồi — gợi nhớ rất gần nghĩa thật. 2. 索取 (suǒ qǔ) — hỏi 索 = tác \"\" + 取 = thủ \"lấy\" Âm Hán-Việt ghép: tác thủ — gợi nhớ rất gần nghĩa thật. 3. 索性 (suǒ xìng) — có lẽ nên (làm vậy) 索 = tác \"\" + 性 = tính \"bản chất\" Âm Hán-Việt ghép: tác tính — gợi nhớ rất gần nghĩa thật. 4. 琐碎 (suǒ suì) — nhỏ nhặt 琐 = tỏa \"Chữ Hán mở rộng\" + 碎 = toái \"vỡ thành mảnh\" Âm Hán-Việt ghép: tỏa toái — gợi nhớ rất gần nghĩa thật. 5. 锁定 (suǒ dìng) — khóa (cửa) 锁 = tỏa \"khóa\" + 定 = định \"cố định\" Âm Hán-Việt ghép: tỏa định — gợi nhớ rất gần nghĩa thật. 6. 胎儿 (tāi ér) — thai nhi 胎 = thai \"bào thai\" + 儿 = nhân \"\" Âm Hán-Việt ghép: thai nhân — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 贝 — Vỏ sò / Tiền bạc thời cổ 赔 (bồi thường) · 贪 (thèm muốn) 2. Bộ 土 — Đất đai / Thổ nhưỡng 塌 (sụp đổ) · 势 (quyền lực) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. 2. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 3. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Xin phép & mời mọc (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "她能约时间。",
+     "pinyin": "Tā néng yuē shíjiān",
+     "vietnamese": "Chị ấy có thể hẹn thời gian."
+    },
+    {
+     "hanzi": "她可以提出请求吗？",
+     "pinyin": "Tā kěyǐ tíchū qǐngqiú ma",
+     "vietnamese": "Chị ấy có thể đưa ra yêu cầu không?"
+    },
+    {
+     "hanzi": "我可以邀请朋友吗？",
+     "pinyin": "Wǒ kěyǐ yāoqǐng péngyou ma",
+     "vietnamese": "Tôi có thể mời bạn không?"
+    },
+    {
+     "hanzi": "你们可以接受邀请吗？",
+     "pinyin": "Nǐmen kěyǐ jiēshòu yāoqǐng ma",
+     "vietnamese": "Các bạn có thể nhận lời mời không?"
+    },
+    {
+     "hanzi": "咱们可以请人帮忙吗？",
+     "pinyin": "Zánmen kěyǐ qǐng rén bāngmáng ma",
+     "vietnamese": "Chúng mình có thể nhờ người giúp không?"
+    },
+    {
+     "hanzi": "我们可以允许一下吗？",
+     "pinyin": "Wǒmen kěyǐ yǔnxǔ yíxià ma",
+     "vietnamese": "Chúng tôi có thể cho phép một chút không?"
+    },
+    {
+     "hanzi": "你可以打扰一下吗？",
+     "pinyin": "Nǐ kěyǐ dǎrǎo yíxià ma",
+     "vietnamese": "Bạn có thể xin lỗi làm phiền không?"
+    },
+    {
+     "hanzi": "他们可以约时间吗？",
+     "pinyin": "Tāmen kěyǐ yuē shíjiān ma",
+     "vietnamese": "Họ có thể hẹn thời gian không?"
+    },
+    {
+     "hanzi": "他们喜欢提出请求。",
+     "pinyin": "Tāmen xǐhuan tíchū qǐngqiú",
+     "vietnamese": "Họ thích đưa ra yêu cầu."
+    },
+    {
+     "hanzi": "她喜欢邀请朋友。",
+     "pinyin": "Tā xǐhuan yāoqǐng péngyou",
+     "vietnamese": "Chị ấy thích mời bạn."
+    },
+    {
+     "hanzi": "我喜欢接受邀请。",
+     "pinyin": "Wǒ xǐhuan jiēshòu yāoqǐng",
+     "vietnamese": "Tôi thích nhận lời mời."
+    },
+    {
+     "hanzi": "他喜欢请人帮忙。",
+     "pinyin": "Tā xǐhuan qǐng rén bāngmáng",
+     "vietnamese": "Anh ấy thích nhờ người giúp."
+    },
+    {
+     "hanzi": "咱们喜欢允许一下。",
+     "pinyin": "Zánmen xǐhuan yǔnxǔ yíxià",
+     "vietnamese": "Chúng mình thích cho phép một chút."
+    },
+    {
+     "hanzi": "我们喜欢打扰一下。",
+     "pinyin": "Wǒmen xǐhuan dǎrǎo yíxià",
+     "vietnamese": "Chúng tôi thích xin lỗi làm phiền."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "咱们打算提起孩子。",
+     "pinyin": "Zánmen dǎsuàn tíqǐ háizi",
+     "vietnamese": "Chúng mình định nhắc đến con cái."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "我们打算聊家常。",
+     "pinyin": "Wǒmen dǎsuàn liáo jiācháng",
+     "vietnamese": "Chúng tôi định chuyện gia đình."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "我们会拜访家人。",
+     "pinyin": "Wǒmen huì bàifǎng jiārén",
+     "vietnamese": "Chúng tôi sẽ thăm người nhà."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "你会和家人吃饭。",
+     "pinyin": "Nǐ huì hé jiārén chīfàn",
+     "vietnamese": "Bạn sẽ ăn cơm với gia đình."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "他们会照顾父母。",
+     "pinyin": "Tāmen huì zhàogù fùmǔ",
+     "vietnamese": "Họ sẽ chăm sóc bố mẹ."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "她会帮做家务。",
+     "pinyin": "Tā huì bāng zuò jiāwù",
+     "vietnamese": "Chị ấy sẽ giúp việc nhà."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"索取\" (suǒ qǔ)",
+     "options": [
+      "có lẽ nên (làm vậy)",
+      "cây đại thụ",
+      "hỏi",
+      "thai nhi"
+     ],
+     "answer": 2,
+     "explain": "\"索取\" = hỏi. Ví dụ: hỏi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"踏\" (tā)",
+     "options": [
+      "có lẽ nên (làm vậy)",
+      "tư thế",
+      "dẫm",
+      "yêu cầu bồi thường"
+     ],
+     "answer": 2,
+     "explain": "\"踏\" = dẫm. Ví dụ: dẫm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"态势\" (tài shì)",
+     "options": [
+      "tư thế",
+      "bào thai",
+      "có lẽ nên (làm vậy)",
+      "háu ăn"
+     ],
+     "answer": 0,
+     "explain": "\"态势\" = tư thế. Ví dụ: tư thế"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"锁定\"",
+     "options": [
+      "suǒ dìng",
+      "Tài píng",
+      "suǒ suì",
+      "tāi ér"
+     ],
+     "answer": 0,
+     "explain": "\"锁定\" đọc là suǒ dìng = khóa (cửa)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"泰斗\"",
+     "options": [
+      "Tài jí",
+      "tài dǒu",
+      "suǒ suì",
+      "suǒ dìng"
+     ],
+     "answer": 1,
+     "explain": "\"泰斗\" đọc là tài dǒu = cây đại thụ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你可以打扰一下吗？\" nghĩa là gì?",
+     "options": [
+      "Tôi thích nhận lời mời",
+      "Chúng tôi có thể cho phép một chút không?",
+      "Chị ấy có thể hẹn thời gian",
+      "Bạn có thể xin lỗi làm phiền không?"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Bạn có thể xin lỗi làm phiền không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"她喜欢邀请朋友。\" nghĩa là gì?",
+     "options": [
+      "Các bạn có thể nhận lời mời không?",
+      "Chị ấy thích mời bạn",
+      "Tôi có thể mời bạn không?",
+      "Chị ấy có thể đưa ra yêu cầu không?"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Chị ấy thích mời bạn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我很好，你呢？\" (ví dụ 动作的态 — ……呢) nghĩa là gì?",
+     "options": [
+      "Chị ấy có thể đưa ra yêu cầu không?",
+      "Mình khỏe, còn bạn?",
+      "Chị ấy có thể hẹn thời gian",
+      "Tôi có thể mời bạn không?"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 动作的态 — ……呢: Danh từ / đại từ + 呢？. 呢 dùng để hỏi lại \"còn... thì sao?\", rất phổ biến trong hội thoại."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “＿＿拳是中国传统武术。” (Thái Cực Quyền là võ thuật truyền thống Trung Quốc.)",
+     "answer": "太极",
+     "explain": "Câu đúng: 太极拳是中国传统武术。 (Tàijíquán shì Zhōngguó chuántǒng wǔshù.) — “太极” = Thái Cực."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: có khao khát mãnh liệt",
+     "answer": "贪",
+     "explain": "Đáp án: 贪 (tān) = có khao khát mãnh liệt."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: 听一曲经典，品一段人生：伤心＿＿洋",
+     "answer": "太平",
+     "explain": "Câu đúng: 听一曲经典，品一段人生：伤心太平洋 (Tīng yì qǔ jīngdiǎn, pǐn yí duàn rénshēng: 伤心太平洋) — Lắng nghe khúc ca kinh điển: Thương Tâm Thái Bình Dương (任贤齐) · \"太平\" = tên địa danh."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “太平” (tên địa danh): “太平” đọc là “＿＿”",
+     "answer": "Tài píng",
+     "explain": "太平 đọc là Tài píng = tên địa danh."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"动作的态 — ……呢\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Danh từ / đại từ + 呢？. 呢 dùng để hỏi lại \"còn... thì sao?\", rất phổ biến trong hội thoại.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"关\" (guān) và \"惯\" (guàn) chỉ khác thanh điệu. \"惯\" nghĩa là gì?",
+     "options": [
+      "háu ăn",
+      "nhỏ nhặt",
+      "Thái Cực",
+      "quen với"
+     ],
+     "answer": 3,
+     "explain": "\"关\" = họ [Guan1] · \"惯\" = quen với — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"全\" (quán) và \"券\" (quàn) chỉ khác thanh điệu. \"券\" nghĩa là gì?",
+     "options": [
+      "yêu cầu bồi thường",
+      "trái phiếu (đặc biệt là tài liệu chia làm hai, mỗi bên giữ một nửa)",
+      "có lẽ nên (làm vậy)",
+      "háu ăn"
+     ],
+     "answer": 1,
+     "explain": "\"全\" = họ [Quan2] · \"券\" = trái phiếu (đặc biệt là tài liệu chia làm hai, mỗi bên giữ một nửa) — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 水汽 / 云是天空中的 / 团。",
+     "answer": "云是天空中的水汽团。",
+     "explain": "Câu đúng: 云是天空中的水汽团。 (yún shì tiān kōng zhōng de shuǐ qì tuán 。) — Mây là do hơi nước trong không trung tích tụ thành."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"钅\" (Kim loại / Tiền vàng), tổng 12 nét, âm Hán-Việt \"tỏa\", pinyin bắt đầu \"s\" — là chữ gì?",
+     "answer": "锁 (suǒ) — khóa",
+     "explain": "Bộ 钅 (Kim loại / Tiền vàng) gợi nghĩa, 12 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (动作的态 — ……呢). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Ngân hàng, lãi suất, bất động sản — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 动作的态 — ……呢.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: 与…挂钩"
+ ],
+ "summary": "Ngày 911: Ngân hàng, lãi suất, bất động sản — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (索赔 索取 索性 琐碎 锁定) — ngày mai: Ngân hàng, lãi suất, bất động sản — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

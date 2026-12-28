@@ -1,0 +1,881 @@
+{
+ "meta": {
+  "day_id": 207,
+  "day_code": "0207",
+  "theme": "Tổng ôn tuần 28: Kể lại chuyến đi",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Kể lại chuyến đi",
+  "week_global": 28,
+  "level": "HSK 3.0 · Band 4–Band 5",
+  "day_type": "review",
+  "phase": 3,
+  "month": 7,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0207_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “不良”: Họ sẽ rẻ hơn một chút. Bạn thích rẻ hơn một chút. Bạn đang rẻ hơn một chút. Có thể bớt chú",
+     "hanzi": "他们会便宜一点。你喜欢便宜一点。你正在便宜一点。能不能便宜一点？",
+     "speech": "他们会便宜一点。你喜欢便宜一点。你正在便宜一点。能不能便宜一点？",
+     "options": [
+      "xấu",
+      "cách xử lý",
+      "bảo tồn",
+      "cực kỳ nghiêm trọng"
+     ],
+     "answer": "xấu",
+     "hint": "“不良” = xấu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “测试”: Họ sẽ rẻ hơn một chút. Bạn thích rẻ hơn một chút. Bạn đang rẻ hơn một chút. Có thể bớt chú",
+     "hanzi": "他们会便宜一点。你喜欢便宜一点。你正在便宜一点。能不能便宜一点？",
+     "speech": "他们会便宜一点。你喜欢便宜一点。你正在便宜一点。能不能便宜一点？",
+     "options": [
+      "kiểm tra (máy móc, v.v.)",
+      "cách xử lý",
+      "bảo tồn",
+      "cực kỳ nghiêm trọng"
+     ],
+     "answer": "kiểm tra (máy móc, v.v.)",
+     "hint": "“测试” = kiểm tra (máy móc, v.v.)"
+    }
+   ]
+  },
+  {
+   "id": "e_0207_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng mình muốn nhường chỗ.”",
+     "hanzi": "咱们想让____。",
+     "pinyin": "Zánmen xiǎng ràng zuò",
+     "speech": "咱们想让座。",
+     "options": [
+      "座",
+      "比例",
+      "宝贵",
+      "不良"
+     ],
+     "answer": "座",
+     "hint": "Đáp án: 座 = chỗ ngồi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ mua bảo hiểm.”",
+     "hanzi": "你会买____。",
+     "pinyin": "Nǐ huì mǎi bǎoxiǎn",
+     "speech": "你会买保险。",
+     "options": [
+      "保险",
+      "比例",
+      "宝贝",
+      "不良"
+     ],
+     "answer": "保险",
+     "hint": "Đáp án: 保险 = bảo hiểm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Với thế giới này, nếu bạn có quá nhiều lời than vãn”",
+     "hanzi": "对这个世界如果你有太多的____",
+     "pinyin": "Duì zhège shìjiè rúguǒ nǐ yǒu tài duō de bàoyuàn",
+     "speech": "对这个世界如果你有太多的抱怨",
+     "options": [
+      "抱怨",
+      "比例",
+      "宝贝",
+      "不良"
+     ],
+     "answer": "抱怨",
+     "hint": "Đáp án: 抱怨 = phàn nàn"
+    }
+   ]
+  },
+  {
+   "id": "e_0207_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自然”",
+     "hanzi": "自然",
+     "pinyin": "zì rán",
+     "speech": "自然",
+     "options": [
+      "tự nhiên",
+      "biểu cảm (khuôn mặt)",
+      "chăn",
+      "tình trạng bệnh"
+     ],
+     "answer": "tự nhiên",
+     "hint": "自然 — zì rán — tự nhiên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “作文”",
+     "hanzi": "作文",
+     "pinyin": "zuò wén",
+     "speech": "作文",
+     "options": [
+      "viết bài văn",
+      "biểu cảm (khuôn mặt)",
+      "chăn",
+      "tình trạng bệnh"
+     ],
+     "answer": "viết bài văn",
+     "hint": "作文 — zuò wén — viết bài văn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自习”",
+     "hanzi": "自习",
+     "pinyin": "zì xí",
+     "speech": "自习",
+     "options": [
+      "học ngoài giờ lên lớp (ôn bài)",
+      "biểu cảm (khuôn mặt)",
+      "chăn",
+      "tình trạng bệnh"
+     ],
+     "answer": "học ngoài giờ lên lớp (ôn bài)",
+     "hint": "自习 — zì xí — học ngoài giờ lên lớp (ôn bài)"
+    }
+   ]
+  },
+  {
+   "id": "e_0207_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "包括",
+     "pinyin": "bāo kuò",
+     "speech": "包括",
+     "options": [
+      "bao gồm",
+      "nĩa",
+      "tình trạng bệnh",
+      "mỏng"
+     ],
+     "answer": "bao gồm",
+     "hint": "包括 — bāo kuò — bao gồm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "保险",
+     "pinyin": "bǎo xiǎn",
+     "speech": "保险",
+     "options": [
+      "bảo hiểm",
+      "nĩa",
+      "tình trạng bệnh",
+      "đóng gói"
+     ],
+     "answer": "bảo hiểm",
+     "hint": "保险 — bǎo xiǎn — bảo hiểm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "安装",
+     "pinyin": "ān zhuāng",
+     "speech": "安装",
+     "options": [
+      "lắp đặt",
+      "nĩa",
+      "tình trạng bệnh",
+      "mỏng"
+     ],
+     "answer": "lắp đặt",
+     "hint": "安装 — ān zhuāng — lắp đặt"
+    }
+   ]
+  },
+  {
+   "id": "e_0207_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “报警”",
+     "hanzi": "报警",
+     "pinyin": "bào jǐng",
+     "speech": "报警",
+     "options": [
+      "báo động",
+      "biểu cảm (khuôn mặt)",
+      "cần thiết",
+      "một lần"
+     ],
+     "answer": "báo động",
+     "hint": "报警 — bào jǐng — báo động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “保”",
+     "hanzi": "保",
+     "pinyin": "Bǎo",
+     "speech": "保",
+     "options": [
+      "phòng thủ",
+      "biểu cảm (khuôn mặt)",
+      "cần thiết",
+      "một lần"
+     ],
+     "answer": "phòng thủ",
+     "hint": "保 — Bǎo — phòng thủ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “包括”",
+     "hanzi": "包括",
+     "pinyin": "bāo kuò",
+     "speech": "包括",
+     "options": [
+      "bao gồm",
+      "biểu cảm (khuôn mặt)",
+      "cần thiết",
+      "một lần"
+     ],
+     "answer": "bao gồm",
+     "hint": "包括 — bāo kuò — bao gồm"
+    }
+   ]
+  },
+  {
+   "id": "e_0207_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “半夜”",
+     "hanzi": "半夜",
+     "pinyin": "bàn yè",
+     "speech": "半夜",
+     "options": [
+      "nửa đêm",
+      "thủy tinh",
+      "màu",
+      "nĩa"
+     ],
+     "answer": "nửa đêm",
+     "hint": "半夜 — bàn yè — nửa đêm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “做梦”",
+     "hanzi": "做梦",
+     "pinyin": "zuò mèng",
+     "speech": "做梦",
+     "options": [
+      "mơ",
+      "thủy tinh",
+      "màu",
+      "nĩa"
+     ],
+     "answer": "mơ",
+     "hint": "做梦 — zuò mèng — mơ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “爱护”",
+     "hanzi": "爱护",
+     "pinyin": "ài hù",
+     "speech": "爱护",
+     "options": [
+      "yêu quý",
+      "thủy tinh",
+      "màu",
+      "nĩa"
+     ],
+     "answer": "yêu quý",
+     "hint": "爱护 — ài hù — yêu quý"
+    }
+   ]
+  },
+  {
+   "id": "e_0207_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "产",
+     "pinyin": "chǎn",
+     "speech": "产",
+     "options": [
+      "sinh đẻ",
+      "an ủi",
+      "tôi",
+      "đóng gói"
+     ],
+     "answer": "sinh đẻ",
+     "hint": "产 — chǎn — sinh đẻ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "不足",
+     "pinyin": "bù zú",
+     "speech": "不足",
+     "options": [
+      "không đủ",
+      "an ủi",
+      "tôi",
+      "đóng gói"
+     ],
+     "answer": "không đủ",
+     "hint": "不足 — bù zú — không đủ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "拆",
+     "pinyin": "chāi",
+     "speech": "拆",
+     "options": [
+      "xé mở",
+      "an ủi",
+      "tôi",
+      "đóng gói"
+     ],
+     "answer": "xé mở",
+     "hint": "拆 — chāi — xé mở"
+    }
+   ]
+  },
+  {
+   "id": "e_0207_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Khoảng cách thành nông dần được thu hẹp.”",
+     "hanzi": "城乡____逐步缩小。",
+     "pinyin": "Chéngxiāng chājù zhúbù suōxiǎo.",
+     "speech": "城乡差距逐步缩小。",
+     "options": [
+      "差距",
+      "宝贝",
+      "操作",
+      "抱怨"
+     ],
+     "answer": "差距",
+     "hint": "Đáp án: 差距 = chênh lệch"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng tôi muốn thức khuya.”",
+     "hanzi": "我们想____。",
+     "pinyin": "Wǒmen xiǎng áoyè",
+     "speech": "我们想熬夜。",
+     "options": [
+      "熬夜",
+      "宝贵",
+      "册",
+      "暴雨"
+     ],
+     "answer": "熬夜",
+     "hint": "Đáp án: 熬夜 = thức khuya hoặc suốt đêm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng tôi muốn bày tỏ lo lắng.”",
+     "hanzi": "我们想____担心。",
+     "pinyin": "Wǒmen xiǎng biǎodá dānxīn",
+     "speech": "我们想表达担心。",
+     "options": [
+      "表达",
+      "宝贝",
+      "册",
+      "抱怨"
+     ],
+     "answer": "表达",
+     "hint": "Đáp án: 表达 = diễn đạt"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Kể lại chuyến đi. CHỈ dùng các từ trong danh sách được phép: 自(zì)、自然(zì rán)、自习(zì xí)、自信(zì xìn)、自学(zì xué)、总结(zǒng jié)、租(zū)、组(Zǔ)、最终(zuì zhōng)、尊重(zūn zhòng)、左右(zuǒ yòu)、作家(zuò jiā)、作品(zuò pǐn)、作为(zuò wéi)、作文(zuò wén)、作用(zuò yòng)、作者(zuò zhě)、座(zuò)、座位(zuò wèi)、做法(zuò fǎ)、做梦(zuò mèng)、唉(āi)、爱护(ài hù)、安(Ān)、安全带(ān quán dài)、安慰(ān wèi)、安装(ān zhuāng)、暗(àn)、熬夜(áo yè)、把握(bǎ wò)、白(Bái)、半夜(bàn yè)、傍晚(bàng wǎn)、包裹(bāo guǒ)、包含(bāo hán)、包括(bāo kuò)、包装(bāo zhuāng)、薄(Bó)、宝(bǎo)、宝贝(bǎo bèi)、宝贵(bǎo guì)、保(Bǎo)、保安(bǎo ān)、保持(bǎo chí)、保存(bǎo cún)、保留(bǎo liú)、保险(bǎo xiǎn)、保质期(bǎo zhì qī)、报到(bào dào)、报道(bào dào)、报警(bào jǐng)、抱怨(bào yuàn)、暴雨(bào yǔ)、背后(bèi hòu)、背景(bèi jǐng)、被子(bèi zi)、本地(běn dì)、本领(běn lǐng)、本人(běn rén)、本质(běn zhì)、比分(bǐ fēn)、比例(bǐ lì)、比喻(bǐ yù)、彼此(bǐ cǐ)、必(bì)、必然(bì rán)、必需(bì xū)、必要(bì yào)、毕竟(bì jìng)、闭幕式(bì mù shì)、避免(bì miǎn)、变动(biàn dòng)、便(biàn)、便利(biàn lì)、便利店(biàn lì diàn)、标题(biāo tí)、标志(biāo zhì)、表达(biǎo dá)、表面(biǎo miàn)、表明(biǎo míng)、表情(biǎo qíng)、饼(bǐng)、病房(bìng fáng)、病情(bìng qíng)、拨打(bō dǎ)、玻璃(bō li)、博物馆(bó wù guǎn)、补充(bǔ chōng)、不得了(bù dé liǎo)、不符(bù fú)、不利(bù lì)、不良(bù liáng)、不然(bù rán)、不幸(bù xìng)、不要紧(bù yào jǐn)、不足(bù zú)、步行(bù xíng)、裁判(cái pàn)、采访(cǎi fǎng)、采取(cǎi qǔ)、采用(cǎi yòng)、彩色(cǎi sè)、参考(cān kǎo)、参与(cān yù)、藏(Zàng)、操作(cāo zuò)、册(cè)、测(cè)、测试(cè shì)、曾(Zēng)、曾经(céng jīng)、叉子(chā zi)、差别(chā bié)、差距(chā jù)、插(chā)、拆(chāi)、产(chǎn)、产量(chǎn liàng)、产品(chǎn pǐn)、产业(chǎn yè). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "自",
+   "pinyin": "zì"
+  },
+  {
+   "hanzi": "自然",
+   "pinyin": "zì rán"
+  },
+  {
+   "hanzi": "自习",
+   "pinyin": "zì xí"
+  },
+  {
+   "hanzi": "自信",
+   "pinyin": "zì xìn"
+  },
+  {
+   "hanzi": "自学",
+   "pinyin": "zì xué"
+  },
+  {
+   "hanzi": "总结",
+   "pinyin": "zǒng jié"
+  },
+  {
+   "hanzi": "租",
+   "pinyin": "zū"
+  },
+  {
+   "hanzi": "组",
+   "pinyin": "Zǔ"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Kể lại chuyến đi.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 202, 203, 204, 205, 206). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "必",
+     "pinyin": "bì",
+     "vietnamese": "nhất định",
+     "note": "Hán-Việt: tất"
+    },
+    {
+     "hanzi": "便利",
+     "pinyin": "biàn lì",
+     "vietnamese": "thuận tiện",
+     "note": "Hán-Việt: tiện lợi"
+    },
+    {
+     "hanzi": "采访",
+     "pinyin": "cǎi fǎng",
+     "vietnamese": "phỏng vấn",
+     "note": "Hán-Việt: thải phóng"
+    },
+    {
+     "hanzi": "保留",
+     "pinyin": "bǎo liú",
+     "vietnamese": "giữ",
+     "note": "Hán-Việt: bảo lưu"
+    },
+    {
+     "hanzi": "毕竟",
+     "pinyin": "bì jìng",
+     "vietnamese": "sau tất cả",
+     "note": "Hán-Việt: tất cánh"
+    },
+    {
+     "hanzi": "彩色",
+     "pinyin": "cǎi sè",
+     "vietnamese": "màu",
+     "note": "Hán-Việt: thải sắc"
+    },
+    {
+     "hanzi": "补充",
+     "pinyin": "bǔ chōng",
+     "vietnamese": "bổ sung",
+     "note": "Hán-Việt: bổ sung",
+     "example": {
+      "hanzi": "我会补充观点。",
+      "pinyin": "Wǒ huì bǔchōng guāndiǎn",
+      "vietnamese": "Tôi sẽ bổ sung quan điểm."
+     }
+    },
+    {
+     "hanzi": "本地",
+     "pinyin": "běn dì",
+     "vietnamese": "địa phương",
+     "note": "Hán-Việt: bổn địa"
+    },
+    {
+     "hanzi": "曾经",
+     "pinyin": "céng jīng",
+     "vietnamese": "một lần",
+     "note": "Hán-Việt: tằng kinh",
+     "example": {
+      "hanzi": "那个曾经爱过的少年",
+      "pinyin": "Nàge céngjīng àiguò de shàonián",
+      "vietnamese": "Chàng thiếu niên từng yêu thương ấy"
+     }
+    },
+    {
+     "hanzi": "测",
+     "pinyin": "cè",
+     "vietnamese": "khảo sát",
+     "note": "Hán-Việt: trắc"
+    },
+    {
+     "hanzi": "采取",
+     "pinyin": "cǎi qǔ",
+     "vietnamese": "áp dụng hoặc tiến hành (biện pháp",
+     "note": "Hán-Việt: thải thủ"
+    },
+    {
+     "hanzi": "表明",
+     "pinyin": "biǎo míng",
+     "vietnamese": "làm rõ",
+     "note": "Hán-Việt: biểu minh"
+    },
+    {
+     "hanzi": "叉子",
+     "pinyin": "chā zi",
+     "vietnamese": "nĩa",
+     "note": "Hán-Việt: xoa tử"
+    },
+    {
+     "hanzi": "不良",
+     "pinyin": "bù liáng",
+     "vietnamese": "xấu",
+     "note": "Hán-Việt: bất lương"
+    },
+    {
+     "hanzi": "必要",
+     "pinyin": "bì yào",
+     "vietnamese": "cần thiết",
+     "note": "Hán-Việt: tất yếu"
+    },
+    {
+     "hanzi": "不幸",
+     "pinyin": "bù xìng",
+     "vietnamese": "bất hạnh",
+     "note": "Hán-Việt: bất hạnh"
+    },
+    {
+     "hanzi": "玻璃",
+     "pinyin": "bō li",
+     "vietnamese": "thủy tinh",
+     "note": "Hán-Việt: pha ly"
+    },
+    {
+     "hanzi": "裁判",
+     "pinyin": "cái pàn",
+     "vietnamese": "xét xử",
+     "note": "Hán-Việt: tài phán"
+    },
+    {
+     "hanzi": "产品",
+     "pinyin": "chǎn pǐn",
+     "vietnamese": "hàng hóa",
+     "note": "Hán-Việt: sản phẩm",
+     "example": {
+      "hanzi": "咱们想介绍产品。",
+      "pinyin": "Zánmen xiǎng jièshào chǎnpǐn",
+      "vietnamese": "Chúng mình muốn giới thiệu sản phẩm."
+     }
+    },
+    {
+     "hanzi": "拆",
+     "pinyin": "chāi",
+     "vietnamese": "xé mở",
+     "note": "Hán-Việt: sách"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “玻璃” theo âm Hán-Việt “pha” rồi gắn nghĩa “thủy tinh” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 玻璃 (bō li) = thủy tinh [Hán-Việt: pha]\n• 曾经 (céng jīng) = một lần [Hán-Việt: tằng]\n• 保留 (bǎo liú) = giữ [Hán-Việt: bảo]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 代词 — 彼此、如此、本\n2. 副词 — 过于、相当、较1、可2、格外、极其\n3. 副词 — 时刻、曾经、立刻、连忙、始终、早已、即将、急忙、渐渐、尽快、早晚\n4. 副词 — 老是、通常、时常 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Truyện: Truyện Band 5 — chủ đề Ý kiến & thảo luận",
+   "sentences": [
+    {
+     "hanzi": "你们想补充观点。",
+     "pinyin": "Nǐmen xiǎng bǔchōng guāndiǎn",
+     "vietnamese": "Các bạn muốn bổ sung quan điểm."
+    },
+    {
+     "hanzi": "我们打算发表意见。",
+     "pinyin": "Wǒmen dǎsuàn fābiǎo yìjiàn",
+     "vietnamese": "Chúng tôi định nêu ý kiến."
+    },
+    {
+     "hanzi": "她打算补充观点。",
+     "pinyin": "Tā dǎsuàn bǔchōng guāndiǎn",
+     "vietnamese": "Chị ấy định bổ sung quan điểm."
+    },
+    {
+     "hanzi": "咱们会发表意见。",
+     "pinyin": "Zánmen huì fābiǎo yìjiàn",
+     "vietnamese": "Chúng mình sẽ nêu ý kiến."
+    },
+    {
+     "hanzi": "他们会补充观点。",
+     "pinyin": "Tāmen huì bǔchōng guāndiǎn",
+     "vietnamese": "Họ sẽ bổ sung quan điểm."
+    },
+    {
+     "hanzi": "你们可以发表意见吗？",
+     "pinyin": "Nǐmen kěyǐ fābiǎo yìjiàn ma",
+     "vietnamese": "Các bạn có thể nêu ý kiến không?"
+    },
+    {
+     "hanzi": "我们可以补充观点吗？",
+     "pinyin": "Wǒmen kěyǐ bǔchōng guāndiǎn ma",
+     "vietnamese": "Chúng tôi có thể bổ sung quan điểm không?"
+    },
+    {
+     "hanzi": "我喜欢发表意见。",
+     "pinyin": "Wǒ xǐhuan fābiǎo yìjiàn",
+     "vietnamese": "Tôi thích nêu ý kiến."
+    },
+    {
+     "hanzi": "咱们喜欢补充观点。",
+     "pinyin": "Zánmen xǐhuan bǔchōng guāndiǎn",
+     "vietnamese": "Chúng mình thích bổ sung quan điểm."
+    },
+    {
+     "hanzi": "他们经常发表意见。",
+     "pinyin": "Tāmen jīngcháng fābiǎo yìjiàn",
+     "vietnamese": "Họ thường nêu ý kiến."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Bắt Xe Taxi & Chỉ Đường Điểm Đến",
+   "lines": [
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "你好，去哪里啊？",
+     "pinyin": "Nǐ hǎo, qù nǎlǐ a?",
+     "vietnamese": "Xin chào, bạn muốn đi đâu đấy?"
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "师傅你好，我想去北京饭店，请打表。",
+     "pinyin": "Shīfu nǐ hǎo, wǒ xiǎng qù Běijīng Fàndiàn, qǐng dǎbiǎo.",
+     "vietnamese": "Bác tài ơi, tôi muốn đến khách sạn Bắc Kinh, làm ơn bấm đồng hồ tính tiền nhé."
+    },
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "到了，一共三十五块钱。",
+     "pinyin": "Dào le, yígòng sānshíwǔ kuài qián.",
+     "vietnamese": "Đến nơi rồi, tổng cộng là ba mươi lăm tệ."
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "我可以用微信扫码支付吗？",
+     "pinyin": "Wǒ kěyǐ yòng Wēixìn sǎomǎ zhīfù ma?",
+     "vietnamese": "Tôi có thể dùng WeChat quét mã thanh toán được không ạ?"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 保留 (bǎo liú) — giữ 保 = bảo \"phòng thủ\" + 留 = lưu \"giữ lại\" Âm Hán-Việt ghép: bảo lưu — gợi nhớ rất gần nghĩa thật. 2. 保险 (bǎo xiǎn) — bảo hiểm 保 = bảo \"phòng thủ\" + 险 = hiểm \"nguy hiểm\" Âm Hán-Việt ghép: bảo hiểm — gợi nhớ rất gần nghĩa thật. 3. 报到 (bào dào) — báo cáo có mặt 报 = báo \"thông báo\" + 到 = đáo \"đến\" Âm Hán-Việt ghép: báo đáo — gợi nhớ rất gần nghĩa thật. 4. 报道 (bào dào) — đưa tin (tin tức) 报 = báo \"thông báo\" + 道 = đạo \"đường\" Âm Hán-Việt ghép: báo đạo — gợi nhớ rất gần nghĩa thật. 5. 报警 (bào jǐng) — báo động 报 = báo \"thông báo\" + 警 = cảnh \"báo động\" Âm Hán-Việt ghép: báo cảnh — gợi nhớ rất gần nghĩa thật. 6. 抱怨 (bào yuàn) — phàn nàn 抱 = bão \"ôm\" + 怨 = oán \"đổ lỗi\" Âm Hán-Việt ghép: bão oán — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. 带/戴: 带 = mang theo (带书), 戴 = đeo (戴眼镜, 戴帽子). Phân biệt bằng nghĩa vật đi kèm. 2. 得/的/地 trong câu phức: \"他跑得很快\" (得+bổ ngữ mức độ) — lỗi kinh điển của người Việt vì không có cấu trúc này. 3. 还是/或者: câu hỏi chọn 1 dùng 还是 (你喝茶还是咖啡?), câu trần thuật dùng 或者 (茶或者咖啡都行). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại. 1. Bộ 亻 — Con người (biến thể bên trái) 保 (phòng thủ) · 质 (thời hạn sử dụng) · 便 (đơn giản) · 作 (công nhân) 2. Bộ 扌 — Bàn tay (bên trái) 报 (thông báo) · 警 (báo động) · 抱 (ôm) · 拨 (quay số) 3. Bộ 木 — Cây cối / Gỗ 本 (Quyển) · 例 (ví dụ) · 标 (đánh dấu) · 志 (khát vọng) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"本地\"?",
+     "options": [
+      "tình trạng bệnh",
+      "Tây Tạng",
+      "tham gia (vào việc gì)",
+      "địa phương"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: địa phương."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"便利\"?",
+     "options": [
+      "xé mở",
+      "áp dụng hoặc tiến hành (biện pháp",
+      "thuận tiện",
+      "thay đổi"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: thuận tiện."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"曾经\"?",
+     "options": [
+      "chăn",
+      "phía sau",
+      "khác biệt",
+      "một lần"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: một lần."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"测\"?",
+     "options": [
+      "khảo sát",
+      "bánh tròn dẹt",
+      "kiểm tra (máy móc",
+      "diễn đạt"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: khảo sát."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"产品\"?",
+     "options": [
+      "bō dǎ",
+      "běn rén",
+      "chǎn pǐn",
+      "biàn dòng"
+     ],
+     "answer": 2,
+     "explain": "产品 = chǎn pǐn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"彩色\"?",
+     "options": [
+      "cǎi yòng",
+      "chā bié",
+      "cǎi sè",
+      "biàn lì"
+     ],
+     "answer": 2,
+     "explain": "彩色 = cǎi sè."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"不良\"?",
+     "options": [
+      "běn zhì",
+      "bù liáng",
+      "bù xíng",
+      "bào yuàn"
+     ],
+     "answer": 1,
+     "explain": "不良 = bù liáng."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"田\" (Ruộng đồng), tổng 10 nét, âm Hán-Việt \"lưu\", pinyin bắt đầu \"l\" — là chữ gì?",
+     "answer": "留 (liú) — giữ lại",
+     "explain": "Bộ 田 (Ruộng đồng) gợi nghĩa, 10 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: khảo sát",
+     "answer": "测",
+     "explain": "Đáp án: 测 (cè) = khảo sát."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 浪费。 / 他希望不要再 / 避免",
+     "answer": "他希望不要再避免浪费。",
+     "explain": "Câu đúng: 他希望不要再避免浪费。 (Tā xīwàng búyào zài bìmiǎn làngfèi) — Anh ấy hy vọng đừng tránh lãng phí nữa."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 202, 203, 204, 205, 206. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 202, 203, 204, 205, 206.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 207: ôn 5 ngày trước, 20 từ mẫu. 4 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   3
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

@@ -1,0 +1,823 @@
+{
+ "meta": {
+  "day_id": 449,
+  "day_code": "0449",
+  "theme": "Tổng ôn tháng 15: Lối sống hiện đại",
+  "target_goals": "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+  "week_topic": "Tổng ôn tháng",
+  "week_global": null,
+  "level": "HSK 3.0 · Band 6",
+  "day_type": "month_review",
+  "phase": 4,
+  "month": 15,
+  "week": 5,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tháng, không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0449_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “泥”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "bùn",
+      "tưới nhỏ giọt",
+      "tình trạng đường (vd. bề mặt, lưu lượng giao thông, v.v.)",
+      "lưu thông"
+     ],
+     "answer": "bùn",
+     "hint": "“泥” = bùn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “民主”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "dân chủ",
+      "tưới nhỏ giọt",
+      "tình trạng đường (vd. bề mặt, lưu lượng giao thông, v.v.)",
+      "lưu thông"
+     ],
+     "answer": "dân chủ",
+     "hint": "“民主” = dân chủ"
+    }
+   ]
+  },
+  {
+   "id": "e_0449_2",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "淋",
+     "pinyin": "lín",
+     "speech": "淋",
+     "options": [
+      "tưới nhỏ giọt",
+      "trợ từ biểu thị điều gì đó hiển nhiên",
+      "khó tránh",
+      "thần tượng"
+     ],
+     "answer": "tưới nhỏ giọt",
+     "hint": "淋 — lín — tưới nhỏ giọt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "漫画",
+     "pinyin": "màn huà",
+     "speech": "漫画",
+     "options": [
+      "tranh biếm họa",
+      "con kiến",
+      "khó tránh",
+      "thần tượng"
+     ],
+     "answer": "tranh biếm họa",
+     "hint": "漫画 — màn huà — tranh biếm họa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "流入",
+     "pinyin": "liú rù",
+     "speech": "流入",
+     "options": [
+      "chảy vào",
+      "trợ từ biểu thị điều gì đó hiển nhiên",
+      "khó tránh",
+      "thần tượng"
+     ],
+     "answer": "chảy vào",
+     "hint": "流入 — liú rù — chảy vào"
+    }
+   ]
+  },
+  {
+   "id": "e_0449_3",
+   "type": "synonym_choice",
+   "feature_id": 25,
+   "prompt": "Chọn từ đồng nghĩa.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “模仿”",
+     "hanzi": "模仿",
+     "pinyin": "mó fǎng",
+     "speech": "模仿",
+     "options": [
+      "bắt chước",
+      "phát ra",
+      "mô phỏng",
+      "ong mật"
+     ],
+     "answer": "bắt chước",
+     "hint": "模仿 — mó fǎng — bắt chước"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “排名”",
+     "hanzi": "排名",
+     "pinyin": "pái míng",
+     "speech": "排名",
+     "options": [
+      "xếp hạng (1, 2 v.v.)",
+      "phát ra",
+      "bắt chước",
+      "ong mật"
+     ],
+     "answer": "xếp hạng (1, 2 v.v.)",
+     "hint": "排名 — pái míng — xếp hạng (1, 2 v.v.)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “内衣”",
+     "hanzi": "内衣",
+     "pinyin": "nèi yī",
+     "speech": "内衣",
+     "options": [
+      "đồ lót",
+      "phát ra",
+      "bắt chước",
+      "ong mật"
+     ],
+     "answer": "đồ lót",
+     "hint": "内衣 — nèi yī — đồ lót"
+    }
+   ]
+  },
+  {
+   "id": "e_0449_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tình yêu tôi không dập tắt nỗi hối hận”",
+     "hanzi": "我爱不____悔悟",
+     "pinyin": "Wǒ ài bú miè huǐwù",
+     "speech": "我爱不灭悔悟",
+     "options": [
+      "灭",
+      "落地",
+      "弥补",
+      "暖"
+     ],
+     "answer": "灭",
+     "hint": "Đáp án: 灭 = dập tắt hoặc làm tắt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bầu trời thảo nguyên bao la vẫn ấm áp như xưa, cơn gió khẽ thổi về những ngày tháng cũ”",
+     "hanzi": "而长野的天，依旧那么____，风吹起了从前",
+     "pinyin": "Ér chángyě de tiān, yījiù nàme nuǎn, fēng chuī qǐ le cóngqián",
+     "speech": "而长野的天，依旧那么暖，风吹起了从前",
+     "options": [
+      "暖",
+      "落地",
+      "弥补",
+      "浓厚"
+     ],
+     "answer": "暖",
+     "hint": "Đáp án: 暖 = ấm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng”",
+     "hanzi": "瓶身____的牡丹一如你初妆",
+     "pinyin": "Píng shēn miáohuì de mǔdan yīrú nǐ chū zhuāng",
+     "speech": "瓶身描绘的牡丹一如你初妆",
+     "options": [
+      "描绘",
+      "落地",
+      "弥补",
+      "暖"
+     ],
+     "answer": "描绘",
+     "hint": "Đáp án: 描绘 = miêu tả"
+    }
+   ]
+  },
+  {
+   "id": "e_0449_5",
+   "type": "sentence_order",
+   "feature_id": 25,
+   "prompt": "Sắp xếp các câu thành đoạn mạch lạc.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “妙”",
+     "hanzi": "妙",
+     "pinyin": "miào",
+     "speech": "妙",
+     "options": [
+      "khéo léo",
+      "bài hát dân gian",
+      "luân phiên",
+      "microphone (từ mượn)"
+     ],
+     "answer": "khéo léo",
+     "hint": "妙 — miào — khéo léo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “流程”",
+     "hanzi": "流程",
+     "pinyin": "liú chéng",
+     "speech": "流程",
+     "options": [
+      "quy trình",
+      "bài hát dân gian",
+      "xe lăn",
+      "rất dài"
+     ],
+     "answer": "quy trình",
+     "hint": "流程 — liú chéng — quy trình"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “流动”",
+     "hanzi": "流动",
+     "pinyin": "liú dòng",
+     "speech": "流动",
+     "options": [
+      "chảy",
+      "bài hát dân gian",
+      "xe lăn",
+      "rất dài"
+     ],
+     "answer": "chảy",
+     "hint": "流动 — liú dòng — chảy"
+    }
+   ]
+  },
+  {
+   "id": "e_0449_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “母语”",
+     "hanzi": "母语",
+     "pinyin": "mǔ yǔ",
+     "speech": "母语",
+     "options": [
+      "ngôn ngữ mẹ đẻ",
+      "tập trung",
+      "bắt mắt",
+      "bề mặt ngoài"
+     ],
+     "answer": "ngôn ngữ mẹ đẻ",
+     "hint": "母语 — mǔ yǔ — ngôn ngữ mẹ đẻ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “奶粉”",
+     "hanzi": "奶粉",
+     "pinyin": "nǎi fěn",
+     "speech": "奶粉",
+     "options": [
+      "sữa bột",
+      "tập trung",
+      "bắt mắt",
+      "bề mặt ngoài"
+     ],
+     "answer": "sữa bột",
+     "hint": "奶粉 — nǎi fěn — sữa bột"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “难免”",
+     "hanzi": "难免",
+     "pinyin": "nán miǎn",
+     "speech": "难免",
+     "options": [
+      "khó tránh",
+      "tập trung",
+      "bắt mắt",
+      "bề mặt ngoài"
+     ],
+     "answer": "khó tránh",
+     "hint": "难免 — nán miǎn — khó tránh"
+    }
+   ]
+  },
+  {
+   "id": "e_0449_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "脑子",
+     "pinyin": "nǎo zi",
+     "speech": "脑子",
+     "options": [
+      "bộ não",
+      "quy trình",
+      "hoa mai",
+      "thuê (nhân viên)"
+     ],
+     "answer": "bộ não",
+     "hint": "脑子 — nǎo zi — bộ não"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "农产品",
+     "pinyin": "nóng chǎn pǐn",
+     "speech": "农产品",
+     "options": [
+      "nông sản",
+      "quy trình",
+      "hoa mai",
+      "thuê (nhân viên)"
+     ],
+     "answer": "nông sản",
+     "hint": "农产品 — nóng chǎn pǐn — nông sản"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "排除",
+     "pinyin": "pái chú",
+     "speech": "排除",
+     "options": [
+      "loại bỏ",
+      "quy trình",
+      "hoa mai",
+      "thuê (nhân viên)"
+     ],
+     "answer": "loại bỏ",
+     "hint": "排除 — pái chú — loại bỏ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "dictation",
+  "synonym_choice",
+  "cloze",
+  "sentence_order",
+  "meaning_choice",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Ôn tổng hợp tháng 15: Đọc – nghe chủ đề sức khỏe, du lịch, công nghệ, mạng xã hội CHỈ dùng các từ trong danh sách được phép: 晾(liàng)、料(liào)、淋(lín)、凌晨(líng chén)、浏览器(liú lǎn qì)、流程(liú chéng)、流动(liú dòng)、流量(liú liàng)、流入(liú rù)、流通(liú tōng)、楼道(lóu dào)、漏洞(lòu dòng)、露(Lù)、录像(lù xiàng)、录用(lù yòng)、录制(lù zhì)、路程(lù chéng)、路况(lù kuàng)、路面(lù miàn)、旅程(lǚ chéng)、旅途(lǚ tú)、履行(lǚ xíng)、率(lǜ)、绿化(lǜ huà)、轮(lún)、轮船(lún chuán)、轮流(lún liú)、轮椅(lún yǐ)、轮子(lún zi)、论坛(lùn tán)、落地(luò dì)、落后(luò hòu)、马虎(mǎ hu)、码头(mǎ tóu)、蚂蚁(mǎ yǐ)、嘛(má)、埋(mái)、迈(mài)、麦克风(mài kè fēng)、漫长(màn cháng)、漫画(màn huà)、盲人(máng rén)、冒(mào)、冒险(mào xiǎn)、贸易(mào yì)、眉毛(méi mao)、梅花(méi huā)、煤(méi)、美观(měi guān)、弥补(mí bǔ)、迷人(mí rén)、密(Mì)、密度(mì dù)、密集(mì jí)、蜜蜂(mì fēng)、棉(mián)、免(miǎn)、免税(miǎn shuì)、免疫(miǎn yì)、勉强(miǎn qiǎng)、面部(miàn bù)、面粉(miàn fěn)、面子(miàn zi)、描绘(miáo huì)、描写(miáo xiě)、妙(miào)、灭(miè)、民歌(mín gē)、民间(mín jiān)、民俗(mín sú)、民宿(mín sù)、民众(mín zhòng)、民主(mín zhǔ)、名额(míng é)、名气(míng qì)、名胜(míng shèng)、明亮(míng liàng)、明明(míng míng)、命令(mìng lìng)、命名(mìng míng)、模仿(mó fǎng)、模拟(mó nǐ)、模特儿(mó tè r)、模型(mó xíng)、摩托车(mó tuō chē)、默默(mò mò)、模样(mú yàng)、母(mǔ)、母语(mǔ yǔ)、木材(mù cái)、目录(mù lù)、奶粉(nǎi fěn)、南极洲(Nán jí zhōu)、南美洲(Nán měi zhōu)、难点(nán diǎn)、难免(nán miǎn)、脑袋(nǎo dai)、脑子(nǎo zi)、内涵(nèi hán)、内科(nèi kē)、内外(nèi wài)、内衣(nèi yī)、能量(néng liàng)、能源(néng yuán)、泥(ní)、年度(nián dù)、年终(nián zhōng)、念书(niàn shū)、扭(niǔ)、农产品(nóng chǎn pǐn)、农田(nóng tián)、浓厚(nóng hòu)、暖(nuǎn)、暖气(nuǎn qì)、偶像(ǒu xiàng)、排除(pái chú)、排放(pái fàng)、排练(pái liàn)、排名(pái míng)、盘(pán). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "晾",
+   "pinyin": "liàng"
+  },
+  {
+   "hanzi": "料",
+   "pinyin": "liào"
+  },
+  {
+   "hanzi": "淋",
+   "pinyin": "lín"
+  },
+  {
+   "hanzi": "凌晨",
+   "pinyin": "líng chén"
+  },
+  {
+   "hanzi": "浏览器",
+   "pinyin": "liú lǎn qì"
+  },
+  {
+   "hanzi": "流程",
+   "pinyin": "liú chéng"
+  },
+  {
+   "hanzi": "流动",
+   "pinyin": "liú dòng"
+  },
+  {
+   "hanzi": "流量",
+   "pinyin": "liú liàng"
+  }
+ ],
+ "prompt_brief": "Ôn tổng hợp tháng 15: Đọc – nghe chủ đề sức khỏe, du lịch, công nghệ, mạng xã hội",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Mục tiêu ngày hôm nay",
+   "body": "Tổng ôn tháng 15: Lối sống hiện đại Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight Đây là ngày đặc biệt trong lộ trình — tập trung vào mục tiêu, kết hợp ôn tập từ vựng, không cần học từ mới."
+  },
+  {
+   "kind": "words",
+   "title": "Từ vựng ôn tập (từ vựng tháng 15)",
+   "items": [
+    {
+     "hanzi": "民主",
+     "pinyin": "mín zhǔ",
+     "vietnamese": "dân chủ"
+    },
+    {
+     "hanzi": "能量",
+     "pinyin": "néng liàng",
+     "vietnamese": "năng lượng",
+     "example": {
+      "hanzi": "他们能量体温。",
+      "pinyin": "Tāmen néng liáng tǐwēn",
+      "vietnamese": "Họ có thể đo nhiệt độ."
+     }
+    },
+    {
+     "hanzi": "理科",
+     "pinyin": "lǐ kē",
+     "vietnamese": "khoa học tự nhiên (đối lập với nhân văn 文科)"
+    },
+    {
+     "hanzi": "胶水",
+     "pinyin": "jiāo shuǐ",
+     "vietnamese": "keo dán"
+    },
+    {
+     "hanzi": "赖",
+     "pinyin": "Lài",
+     "vietnamese": "dựa vào"
+    },
+    {
+     "hanzi": "免疫",
+     "pinyin": "miǎn yì",
+     "vietnamese": "miễn dịch (với bệnh)"
+    },
+    {
+     "hanzi": "旅途",
+     "pinyin": "lǚ tú",
+     "vietnamese": "hành trình"
+    },
+    {
+     "hanzi": "可行",
+     "pinyin": "kě xíng",
+     "vietnamese": "khả thi"
+    },
+    {
+     "hanzi": "健全",
+     "pinyin": "jiàn quán",
+     "vietnamese": "khỏe mạnh"
+    },
+    {
+     "hanzi": "盘",
+     "pinyin": "pán",
+     "vietnamese": "đĩa",
+     "example": {
+      "hanzi": "火锅米饭大盘鸡，拿走拿走别客气",
+      "pinyin": "Huǒguō mǐfàn dàpánjī, názǒu názǒu bié kèqi",
+      "vietnamese": "Lẩu cay, cơm trắng, đĩa gà lớn mang đi hết đi đừng có ngại!"
+     }
+    },
+    {
+     "hanzi": "民俗",
+     "pinyin": "mín sú",
+     "vietnamese": "phong tục phổ biến"
+    },
+    {
+     "hanzi": "空地",
+     "pinyin": "kōng dì",
+     "vietnamese": "không đối đất (tên lửa)"
+    },
+    {
+     "hanzi": "考察",
+     "pinyin": "kǎo chá",
+     "vietnamese": "kiểm tra"
+    },
+    {
+     "hanzi": "明明",
+     "pinyin": "míng míng",
+     "vietnamese": "rõ ràng"
+    },
+    {
+     "hanzi": "民间",
+     "pinyin": "mín jiān",
+     "vietnamese": "trong nhân dân"
+    },
+    {
+     "hanzi": "描绘",
+     "pinyin": "miáo huì",
+     "vietnamese": "miêu tả"
+    },
+    {
+     "hanzi": "解",
+     "pinyin": "Xiè",
+     "vietnamese": "chia",
+     "example": {
+      "hanzi": "我会找人调解。",
+      "pinyin": "Wǒ huì zhǎo rén tiáojiě",
+      "vietnamese": "Tôi sẽ nhờ người hòa giải."
+     }
+    },
+    {
+     "hanzi": "冒险",
+     "pinyin": "mào xiǎn",
+     "vietnamese": "mạo hiểm"
+    },
+    {
+     "hanzi": "砍",
+     "pinyin": "kǎn",
+     "vietnamese": "chặt",
+     "example": {
+      "hanzi": "咱们想砍价。",
+      "pinyin": "Zánmen xiǎng kǎnjià",
+      "vietnamese": "Chúng mình muốn mặc cả."
+     }
+    },
+    {
+     "hanzi": "模仿",
+     "pinyin": "mó fǎng",
+     "vietnamese": "bắt chước"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “能量” theo âm Hán-Việt “năng” rồi gắn nghĩa “năng lượng” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 能量 (néng liàng) = năng lượng [Hán-Việt: năng]\n• 理科 (lǐ kē) = khoa học tự nhiên (đối lập với nhân văn 文科) [Hán-Việt: lý]\n• 旅途 (lǚ tú) = hành trình [Hán-Việt: lữ]"
+  },
+  {
+   "kind": "reading",
+   "title": "Câu luyện tập",
+   "sentences": [
+    {
+     "hanzi": "他们很少办理入住。",
+     "pinyin": "Tāmen hěn shǎo bànlǐ rùzhù",
+     "vietnamese": "Họ ít khi nhận phòng."
+    },
+    {
+     "hanzi": "她今天要安静房间。",
+     "pinyin": "Tā jīntiān yào ānjìng fángjiān",
+     "vietnamese": "Chị ấy hôm nay phòng yên tĩnh."
+    },
+    {
+     "hanzi": "我很少问 WiFi 密码。",
+     "pinyin": "Wǒ hěn shǎo wèn WiFi mìmǎ",
+     "vietnamese": "Tôi ít khi hỏi mật khẩu WiFi."
+    },
+    {
+     "hanzi": "你们今天要热水。",
+     "pinyin": "Nǐmen jīntiān yào rèshuǐ",
+     "vietnamese": "Các bạn hôm nay xin nước nóng."
+    },
+    {
+     "hanzi": "他很少报修空调。",
+     "pinyin": "Tā hěn shǎo bàoxiū kōngtiáo",
+     "vietnamese": "Anh ấy ít khi báo hỏng điều hòa."
+    },
+    {
+     "hanzi": "咱们很少延长住宿。",
+     "pinyin": "Zánmen hěn shǎo yáncháng zhùsù",
+     "vietnamese": "Chúng mình ít khi gia hạn lưu trú."
+    },
+    {
+     "hanzi": "我们很少办理退房。",
+     "pinyin": "Wǒmen hěn shǎo bànlǐ tuìfáng",
+     "vietnamese": "Chúng tôi ít khi trả phòng."
+    },
+    {
+     "hanzi": "我们正在订房间。",
+     "pinyin": "Wǒmen zhèngzài dìng fángjiān",
+     "vietnamese": "Chúng tôi đang đặt phòng."
+    },
+    {
+     "hanzi": "你正在办理入住。",
+     "pinyin": "Nǐ zhèngzài bànlǐ rùzhù",
+     "vietnamese": "Bạn đang nhận phòng."
+    },
+    {
+     "hanzi": "他们这周要安静房间。",
+     "pinyin": "Tāmen zhè zhōu yào ānjìng fángjiān",
+     "vietnamese": "Họ tuần này phòng yên tĩnh."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại chủ đề: Lo lắng & đối mặt",
+   "lines": [
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "咱们害怕失败吗？",
+     "pinyin": "Zánmen hàipà shībài ma",
+     "vietnamese": "Chúng mình sợ thất bại không?"
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "我经常慢慢适应。",
+     "pinyin": "Wǒ jīngcháng mànmàn shìyìng",
+     "vietnamese": "Tôi thường dần thích nghi."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "她想办法解决吗？",
+     "pinyin": "Tā xiǎng bànfǎ jiějué ma",
+     "vietnamese": "Chị ấy tìm cách giải quyết không?"
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "你们经常重新出发。",
+     "pinyin": "Nǐmen jīngcháng chóngxīn chūfā",
+     "vietnamese": "Các bạn thường bắt đầu lại."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "他感到担心吗？",
+     "pinyin": "Tā gǎndào dānxīn ma",
+     "vietnamese": "Anh ấy cảm thấy lo không?"
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "你们今天感到担心。",
+     "pinyin": "Nǐmen jīntiān gǎndào dānxīn",
+     "vietnamese": "Các bạn hôm nay cảm thấy lo."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "他今天害怕失败。",
+     "pinyin": "Tā jīntiān hàipà shībài",
+     "vietnamese": "Anh ấy hôm nay sợ thất bại."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "我以前想办法解决。",
+     "pinyin": "Wǒ yǐqián xiǎng bànfǎ jiějué",
+     "vietnamese": "Tôi trước đây tìm cách giải quyết."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 民主 (mín zhǔ) — dân chủ 民 = dân \"công dân\" + 主 = chủ \"chủ\" Âm Hán-Việt ghép: dân chủ — gợi nhớ rất gần nghĩa thật. 2. 能量 (néng liàng) — năng lượng 能 = năng \"có thể\" + 量 = lượng \"đo lường\" Âm Hán-Việt ghép: năng lượng — gợi nhớ rất gần nghĩa thật. 3. 理科 (lǐ kē) — khoa học tự nhiên (đối lập với nhân văn 文科) 理 = lý \"kết cấu\" + 科 = khoa \"ngành học\" Âm Hán-Việt ghép: lý khoa — gợi nhớ rất gần nghĩa thật. 4. 胶水 (jiāo shuǐ) — keo dán 胶 = giao \"băng dính\" + 水 = thủy \"Nước\" Âm Hán-Việt ghép: giao thủy — gợi nhớ rất gần nghĩa thật. 5. 免疫 (miǎn yì) — miễn dịch (với bệnh) 免 = miễn \"miễn cho ai\" + 疫 = dịch \"\" Âm Hán-Việt ghép: miễn dịch — gợi nhớ rất gần nghĩa thật. 6. 旅途 (lǚ tú) — hành trình 旅 = lữ \"hành trình\" + 途 = đồ \"\" Âm Hán-Việt ghép: lữ đồ — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) 健 (khỏe mạnh) · 俗 (phong tục) · 仿 (bắt chước) 2. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) 疫 () · 险 (nguy hiểm) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi dịch từng chữ (翻译腔): \"我非常喜欢这个颜色\" dịch sát sẽ gượng — tiếng Trung thành ngữ/cụm từ phải học nguyên cụm. 2. Phân biệt 面子/里子, 关系/感情: từ trừu tượng xã hội không có từ Việt tương đương — học qua ngữ cảnh câu, đừng dịch từng chữ. 3. 成语 đọc sai biến thành từ khác: \"一见钟情\" (yī jiàn zhōng qíng) — người Việt đọc \"chung tình\" sai thành \"trung tình\". Học pinyin trước khi học chữ. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"民主\"?",
+     "options": [
+      "dân chủ",
+      "dựa vào",
+      "chia",
+      "đĩa"
+     ],
+     "answer": 0,
+     "explain": "dân chủ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"能量\"?",
+     "options": [
+      "chặt",
+      "mạo hiểm",
+      "miêu tả",
+      "năng lượng"
+     ],
+     "answer": 3,
+     "explain": "năng lượng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"理科\"?",
+     "options": [
+      "kiểm tra",
+      "khoa học tự nhiên (đối lập với nhân văn 文科)",
+      "mạo hiểm",
+      "dân chủ"
+     ],
+     "answer": 1,
+     "explain": "khoa học tự nhiên (đối lập với nhân văn 文科)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"胶水\"?",
+     "options": [
+      "năng lượng",
+      "dựa vào",
+      "keo dán",
+      "khả thi"
+     ],
+     "answer": 2,
+     "explain": "keo dán"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"赖\"?",
+     "options": [
+      "Lài",
+      "mín sú",
+      "jiàn quán",
+      "Xiè"
+     ],
+     "answer": 0,
+     "explain": "赖 = Lài."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"免疫\"?",
+     "options": [
+      "mín zhǔ",
+      "lǐ kē",
+      "miǎn yì",
+      "kě xíng"
+     ],
+     "answer": 2,
+     "explain": "免疫 = miǎn yì."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"皿\" (Mãnh), tổng 11 nét, âm Hán-Việt \"bàn\", pinyin bắt đầu \"p\" — là chữ gì?",
+     "answer": "盘 (pán) — đĩa",
+     "explain": "Bộ 皿 (Mãnh) gợi nghĩa, 11 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: dân chủ",
+     "answer": "民主",
+     "explain": "Đáp án: 民主 (mín zhǔ) = dân chủ."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các chữ thành câu đúng: 们 / 人 / 。 / 咱 / 谅 / 原 / 想 / 别",
+     "answer": "咱们想原谅别人。",
+     "explain": "Câu đúng: 咱们想原谅别人。 (Zánmen xiǎng yuánliàng biérén) — Chúng mình muốn tha thứ cho người khác."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+     "answer": "Tự đánh giá theo mục tiêu.",
+     "explain": "Ngày đặc biệt — hoàn thành nhiệm vụ chính."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Hoàn thành ngày đặc biệt — tiếp tục lộ trình."
+  }
+ ],
+ "objectives": [
+  "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+  "Hoàn thành hoạt động chính của ngày.",
+  "Ôn 20 từ vựng từ vựng tháng 15."
+ ],
+ "summary": "month_review ngày 449: Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight — kèm ôn 20 từ.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   4
+  ],
+  "note": "Chỉ ôn, không từ mới"
+ }
+}

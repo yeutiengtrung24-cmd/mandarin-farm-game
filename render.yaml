@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: mandarin-bloom
+    runtime: node
+    plan: starter
+    healthCheckPath: /api/status
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: HH_MODE
+        value: multi
+      - key: HH_DATA_DIR
+        value: /data
+      - key: HH_HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: "3000"
+    disk:
+      name: farm-data
+      mountPath: /data
+      sizeGB: 1

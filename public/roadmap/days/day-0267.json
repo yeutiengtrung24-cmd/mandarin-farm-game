@@ -1,0 +1,903 @@
+{
+ "meta": {
+  "day_id": 267,
+  "day_code": "0267",
+  "theme": "Tổng ôn tuần 36: Kể chuyện đã qua có trình tự",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Kể chuyện đã qua có trình tự",
+  "week_global": 36,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "review",
+  "phase": 3,
+  "month": 9,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0267_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “救护车”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "xe cứu thương",
+      "quýt",
+      "khách hàng",
+      "tàu hoả (đường sắt)"
+     ],
+     "answer": "xe cứu thương",
+     "hint": "“救护车” = xe cứu thương"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “据说”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "nghe nói rằng",
+      "cư trú",
+      "khách hàng",
+      "tàu hoả (đường sắt)"
+     ],
+     "answer": "nghe nói rằng",
+     "hint": "“据说” = nghe nói rằng"
+    }
+   ]
+  },
+  {
+   "id": "e_0267_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Họ kết làm vợ chồng, sinh một trai một gái, cuộc sống rất hạnh phúc.”",
+     "hanzi": "他们____为夫妻，生了一儿一女，日子过得很幸福。",
+     "pinyin": "Tāmen jié wéi fūqī, shēng le yì ér yì nǚ, rìzi guò de hěn xìngfú.",
+     "speech": "他们结为夫妻，生了一儿一女，日子过得很幸福。",
+     "options": [
+      "结",
+      "空中",
+      "宽",
+      "里头"
+     ],
+     "answer": "结",
+     "hint": "Đáp án: 结 = nút"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Nỗi lòng tôi lặng lẽ trôi”",
+     "hanzi": "我心事____静淌",
+     "pinyin": "Wǒ xīnshì jìngjìng tǎng",
+     "speech": "我心事静静淌",
+     "options": [
+      "静",
+      "空中",
+      "宽",
+      "里头"
+     ],
+     "answer": "静",
+     "hint": "Đáp án: 静 = yên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn tập trung.”",
+     "hanzi": "你想集中注意____。",
+     "pinyin": "Nǐ xiǎng jízhōng zhùyìlì",
+     "speech": "你想集中注意力。",
+     "options": [
+      "力",
+      "空间",
+      "库",
+      "梨"
+     ],
+     "answer": "力",
+     "hint": "Đáp án: 力 = sức mạnh"
+    }
+   ]
+  },
+  {
+   "id": "e_0267_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “捐”",
+     "hanzi": "捐",
+     "pinyin": "juān",
+     "speech": "捐",
+     "options": [
+      "từ bỏ",
+      "kết hợp",
+      "tuyệt đối",
+      "càng nhiều càng tốt"
+     ],
+     "answer": "từ bỏ",
+     "hint": "捐 — juān — từ bỏ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “类似”",
+     "hanzi": "类似",
+     "pinyin": "lèi sì",
+     "speech": "类似",
+     "options": [
+      "tương tự",
+      "kết hợp",
+      "vai trò",
+      "càng nhiều càng tốt"
+     ],
+     "answer": "tương tự",
+     "hint": "类似 — lèi sì — tương tự"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “久远”",
+     "hanzi": "久远",
+     "pinyin": "jiǔ yuǎn",
+     "speech": "久远",
+     "options": [
+      "cũ",
+      "kết hợp",
+      "tuyệt đối",
+      "càng nhiều càng tốt"
+     ],
+     "answer": "cũ",
+     "hint": "久远 — jiǔ yuǎn — cũ"
+    }
+   ]
+  },
+  {
+   "id": "e_0267_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "力",
+     "pinyin": "Lì",
+     "speech": "力",
+     "options": [
+      "sức mạnh",
+      "nước mắt",
+      "khách quan",
+      "kinh khủng"
+     ],
+     "answer": "sức mạnh",
+     "hint": "力 — Lì — sức mạnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "立刻",
+     "pinyin": "lì kè",
+     "speech": "立刻",
+     "options": [
+      "ngay lập tức",
+      "nước mắt",
+      "khách quan",
+      "từ bỏ"
+     ],
+     "answer": "ngay lập tức",
+     "hint": "立刻 — lì kè — ngay lập tức"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "决赛",
+     "pinyin": "jué sài",
+     "speech": "决赛",
+     "options": [
+      "chung kết (của một cuộc thi)",
+      "ngay lập tức",
+      "xem như",
+      "ngay lập tức"
+     ],
+     "answer": "chung kết (của một cuộc thi)",
+     "hint": "决赛 — jué sài — chung kết (của một cuộc thi)"
+    }
+   ]
+  },
+  {
+   "id": "e_0267_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “控制”",
+     "hanzi": "控制",
+     "pinyin": "kòng zhì",
+     "speech": "控制",
+     "options": [
+      "kiểm soát",
+      "dịch vụ khách hàng",
+      "cứu",
+      "lý do"
+     ],
+     "answer": "kiểm soát",
+     "hint": "控制 — kòng zhì — kiểm soát"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “乐观”",
+     "hanzi": "乐观",
+     "pinyin": "lè guān",
+     "speech": "乐观",
+     "options": [
+      "lạc quan",
+      "dịch vụ khách hàng",
+      "cứu",
+      "lý do"
+     ],
+     "answer": "lạc quan",
+     "hint": "乐观 — lè guān — lạc quan"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “恋爱”",
+     "hanzi": "恋爱",
+     "pinyin": "liàn ài",
+     "speech": "恋爱",
+     "options": [
+      "đang yêu",
+      "dịch vụ khách hàng",
+      "cứu",
+      "lý thuyết"
+     ],
+     "answer": "đang yêu",
+     "hint": "恋爱 — liàn ài — đang yêu"
+    }
+   ]
+  },
+  {
+   "id": "e_0267_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “开放”",
+     "hanzi": "开放",
+     "pinyin": "kāi fàng",
+     "speech": "开放",
+     "options": [
+      "nở hoa",
+      "Robam (thương hiệu)",
+      "đáng tin cậy",
+      "dịch vụ khách hàng"
+     ],
+     "answer": "nở hoa",
+     "hint": "开放 — kāi fàng — nở hoa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “连接”",
+     "hanzi": "连接",
+     "pinyin": "lián jiē",
+     "speech": "连接",
+     "options": [
+      "liên kết",
+      "người dân thường",
+      "có thể thấy rõ (rằng điều này đúng)",
+      "chinh phục"
+     ],
+     "answer": "liên kết",
+     "hint": "连接 — lián jiē — liên kết"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “力量”",
+     "hanzi": "力量",
+     "pinyin": "lì liang",
+     "speech": "力量",
+     "options": [
+      "sức mạnh",
+      "cẩn thận",
+      "lượng từ cho vật nhỏ hình cầu, ngọc trai, hạt bắp, răng, trái tim, vệ tinh, v.v.",
+      "thăm"
+     ],
+     "answer": "sức mạnh",
+     "hint": "力量 — lì liang — sức mạnh"
+    }
+   ]
+  },
+  {
+   "id": "e_0267_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "亏",
+     "pinyin": "kuī",
+     "speech": "亏",
+     "options": [
+      "lỗ (tiền)",
+      "trên bầu trời",
+      "yên",
+      "sở thích của một người"
+     ],
+     "answer": "lỗ (tiền)",
+     "hint": "亏 — kuī — lỗ (tiền)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "列车",
+     "pinyin": "liè chē",
+     "speech": "列车",
+     "options": [
+      "tàu hoả (đường sắt)",
+      "trên bầu trời",
+      "yên",
+      "sở thích của một người"
+     ],
+     "answer": "tàu hoả (đường sắt)",
+     "hint": "列车 — liè chē — tàu hoả (đường sắt)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "乐趣",
+     "pinyin": "lè qù",
+     "speech": "乐趣",
+     "options": [
+      "thích thú",
+      "trên bầu trời",
+      "yên",
+      "sở thích của một người"
+     ],
+     "answer": "thích thú",
+     "hint": "乐趣 — lè qù — thích thú"
+    }
+   ]
+  },
+  {
+   "id": "e_0267_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Gắn bó gần nhau cho đến mãi mãi”",
+     "hanzi": "____紧相依直到永远",
+     "pinyin": "Jǐnjǐn xiāngyī zhídào yǒngyuǎn",
+     "speech": "紧紧相依直到永远",
+     "options": [
+      "紧",
+      "老婆",
+      "口味",
+      "居然"
+     ],
+     "answer": "紧",
+     "hint": "Đáp án: 紧 = chặt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đa tạ! Xin hỏi dạo gần đây có nghe phong thanh gì trên chốn giang hồ không?”",
+     "hanzi": "多谢！请问____可曾听闻江湖上有何风声？",
+     "pinyin": "Duōxiè! Qǐngwèn jìnrì kě céng tīngwén jiānghú shàng yǒu hé fēngshēng?",
+     "speech": "多谢！请问近日可曾听闻江湖上有何风声？",
+     "options": [
+      "近日",
+      "老婆",
+      "口味",
+      "居然"
+     ],
+     "answer": "近日",
+     "hint": "Đáp án: 近日 = gần đây"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Quả thực mô hình này rất có sức thuyết phục về dự báo xu hướng vĩ mô; tuy nhiên xét từ góc độ thực chứng vi mô, sai lệch mẫu vẫn cần được hiệu chỉnh thêm.”",
+     "hanzi": "诚然，该模型在宏观趋势预测上颇具说服力；然而从微观实证角度来看，样本偏差仍有待____修正。",
+     "pinyin": "Chéngrán, gāi móxíng zài hóngguān qūshì yùcè shàng pō jù shuōfúlì; ránér cóng wēiguān shízhèng jiǎodù lái kàn, yàngběn piānchā réng yǒudài jìnyíbù xiūzhèng.",
+     "speech": "诚然，该模型在宏观趋势预测上颇具说服力；然而从微观实证角度来看，样本偏差仍有待进一步修正。",
+     "options": [
+      "进一步",
+      "老婆",
+      "口味",
+      "居然"
+     ],
+     "answer": "进一步",
+     "hint": "Đáp án: 进一步 = tiến thêm một bước"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Kể chuyện đã qua có trình tự. CHỈ dùng các từ trong danh sách được phép: 结(jiē)、结构(jié gòu)、结合(jié hé)、结论(jié lùn)、届(jiè)、今日(jīn rì)、尽快(jǐn kuài)、尽量(jǐn liàng)、紧(jǐn)、紧急(jǐn jí)、紧密(jǐn mì)、谨慎(jǐn shèn)、尽力(jìn lì)、进步(jìn bù)、进口(jìn kǒu)、进一步(jìn yī bù)、近代(jìn dài)、近年来(jìn nián lái)、近期(jìn qī)、近日(jìn rì)、经典(jīng diǎn)、经营(jīng yíng)、惊喜(jīng xǐ)、精力(jīng lì)、精神(jīng shén)、静(jìng)、久远(jiǔ yuǎn)、酒吧(jiǔ bā)、救(jiù)、救护车(jiù hù chē)、就业(jiù yè)、居民(jū mín)、居然(jū rán)、居住(jū zhù)、橘子(jú zi)、巨大(jù dà)、具备(jù bèi)、具体(jù tǐ)、具有(jù yǒu)、剧场(jù chǎng)、据(jù)、据说(jù shuō)、距(jù)、捐(juān)、决赛(jué sài)、决心(jué xīn)、角色(jué sè)、绝对(jué duì)、开发(kāi fā)、开放(kāi fàng)、开幕(kāi mù)、开幕式(kāi mù shì)、开水(kāi shuǐ)、开通(kāi tōng)、开业(kāi yè)、开展(kāi zhǎn)、看望(kàn wàng)、看作(kàn zuò)、靠(kào)、靠近(kào jìn)、科研(kē yán)、颗(kē)、可见(kě jiàn)、可靠(kě kào)、可怕(kě pà)、克服(kè fú)、客服(kè fú)、客观(kè guān)、客户(kè hù)、空间(kōng jiān)、空中(kōng zhōng)、控制(kòng zhì)、口袋(kǒu dài)、口味(kǒu wèi)、库(kù)、宽(Kuān)、宽度(kuān dù)、亏(kuī)、昆虫(kūn chóng)、扩大(kuò dà)、来源(lái yuán)、劳动(láo dòng)、老百姓(lǎo bǎi xìng)、老板(lǎo bǎn)、老公(lǎo gōng)、老婆(lǎo pó)、姥姥(lǎo lao)、姥爷(lǎo ye)、乐观(lè guān)、乐趣(lè qù)、泪(lèi)、泪水(lèi shuǐ)、类(lèi)、类似(lèi sì)、类型(lèi xíng)、厘米(lí mǐ)、离婚(lí hūn)、离职(lí zhí)、梨(lí)、里头(lǐ tou)、理论(lǐ lùn)、理由(lǐ yóu)、力(Lì)、力量(lì liang)、立即(lì jí)、立刻(lì kè)、利润(lì rùn)、利益(lì yì)、利用(lì yòng)、连接(lián jiē)、连忙(lián máng)、连续(lián xù)、联合(lián hé)、脸色(liǎn sè)、恋爱(liàn ài)、良好(liáng hǎo)、粮食(liáng shi)、了不起(liǎo bu qǐ)、列车(liè chē)、临时(lín shí). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "结",
+   "pinyin": "jiē"
+  },
+  {
+   "hanzi": "结构",
+   "pinyin": "jié gòu"
+  },
+  {
+   "hanzi": "结合",
+   "pinyin": "jié hé"
+  },
+  {
+   "hanzi": "结论",
+   "pinyin": "jié lùn"
+  },
+  {
+   "hanzi": "届",
+   "pinyin": "jiè"
+  },
+  {
+   "hanzi": "今日",
+   "pinyin": "jīn rì"
+  },
+  {
+   "hanzi": "尽快",
+   "pinyin": "jǐn kuài"
+  },
+  {
+   "hanzi": "尽量",
+   "pinyin": "jǐn liàng"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Kể chuyện đã qua có trình tự.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 262, 263, 264, 265, 266). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "利用",
+     "pinyin": "lì yòng",
+     "vietnamese": "tận dụng",
+     "note": "Hán-Việt: lợi dụng",
+     "example": {
+      "hanzi": "传统能源利用效率提高。",
+      "pinyin": "Chuántǒng néngyuán lìyòng xiàolǜ tígāo.",
+      "vietnamese": "Hiệu quả sử dụng năng lượng truyền thống được nâng cao."
+     }
+    },
+    {
+     "hanzi": "理论",
+     "pinyin": "lǐ lùn",
+     "vietnamese": "lý thuyết",
+     "note": "Hán-Việt: lý luận"
+    },
+    {
+     "hanzi": "理由",
+     "pinyin": "lǐ yóu",
+     "vietnamese": "lý do",
+     "note": "Hán-Việt: lý do"
+    },
+    {
+     "hanzi": "离职",
+     "pinyin": "lí zhí",
+     "vietnamese": "rời khỏi công việc tạm thời (ví dụ: để học tập)",
+     "note": "Hán-Việt: ly chức",
+     "example": {
+      "hanzi": "你会办离职手续。",
+      "pinyin": "Nǐ huì bàn lízhí shǒuxù",
+      "vietnamese": "Bạn sẽ làm thủ tục nghỉ việc."
+     }
+    },
+    {
+     "hanzi": "口袋",
+     "pinyin": "kǒu dài",
+     "vietnamese": "túi",
+     "note": "Hán-Việt: khẩu đại"
+    },
+    {
+     "hanzi": "良好",
+     "pinyin": "liáng hǎo",
+     "vietnamese": "tốt",
+     "note": "Hán-Việt: lương hảo"
+    },
+    {
+     "hanzi": "立即",
+     "pinyin": "lì jí",
+     "vietnamese": "ngay lập tức",
+     "note": "Hán-Việt: lập tức"
+    },
+    {
+     "hanzi": "看作",
+     "pinyin": "kàn zuò",
+     "vietnamese": "xem như",
+     "note": "Hán-Việt: khán tác"
+    },
+    {
+     "hanzi": "连接",
+     "pinyin": "lián jiē",
+     "vietnamese": "liên kết",
+     "note": "Hán-Việt: liên tiếp"
+    },
+    {
+     "hanzi": "联合",
+     "pinyin": "lián hé",
+     "vietnamese": "kết hợp",
+     "note": "Hán-Việt: liên hợp"
+    },
+    {
+     "hanzi": "列车",
+     "pinyin": "liè chē",
+     "vietnamese": "tàu hoả (đường sắt)",
+     "note": "Hán-Việt: liệt xa"
+    },
+    {
+     "hanzi": "靠近",
+     "pinyin": "kào jìn",
+     "vietnamese": "ở gần",
+     "note": "Hán-Việt: kháo cận"
+    },
+    {
+     "hanzi": "类型",
+     "pinyin": "lèi xíng",
+     "vietnamese": "loại",
+     "note": "Hán-Việt: loại hình"
+    },
+    {
+     "hanzi": "开展",
+     "pinyin": "kāi zhǎn",
+     "vietnamese": "khai mạc",
+     "note": "Hán-Việt: khai triển",
+     "example": {
+      "hanzi": "全民健身运动广泛开展。",
+      "pinyin": "Quánmín jiànshēn yùndòng guǎngfàn kāizhǎn.",
+      "vietnamese": "Phong trào toàn dân tập thể hình được triển khai rộng rãi."
+     }
+    },
+    {
+     "hanzi": "恋爱",
+     "pinyin": "liàn ài",
+     "vietnamese": "đang yêu",
+     "note": "Hán-Việt: luyến ái"
+    },
+    {
+     "hanzi": "口味",
+     "pinyin": "kǒu wèi",
+     "vietnamese": "sở thích của một người",
+     "note": "Hán-Việt: khẩu vị"
+    },
+    {
+     "hanzi": "利益",
+     "pinyin": "lì yì",
+     "vietnamese": "lợi ích",
+     "note": "Hán-Việt: lợi ích"
+    },
+    {
+     "hanzi": "力量",
+     "pinyin": "lì liang",
+     "vietnamese": "sức mạnh",
+     "note": "Hán-Việt: lực lượng"
+    },
+    {
+     "hanzi": "扩大",
+     "pinyin": "kuò dà",
+     "vietnamese": "mở rộng",
+     "note": "Hán-Việt: khoách đại",
+     "example": {
+      "hanzi": "你会扩大规模。",
+      "pinyin": "Nǐ huì kuòdà guīmó",
+      "vietnamese": "Bạn sẽ mở rộng quy mô."
+     }
+    },
+    {
+     "hanzi": "劳动",
+     "pinyin": "láo dòng",
+     "vietnamese": "công việc",
+     "note": "Hán-Việt: lao động",
+     "example": {
+      "hanzi": "你想签劳动合同。",
+      "pinyin": "Nǐ xiǎng qiān láodòng hétong",
+      "vietnamese": "Bạn muốn ký hợp đồng lao động."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “靠近” theo âm Hán-Việt “kháo” rồi gắn nghĩa “ở gần” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 靠近 (kào jìn) = ở gần [Hán-Việt: kháo]\n• 离职 (lí zhí) = rời khỏi công việc tạm thời (ví dụ: để học tập) [Hán-Việt: ly]\n• 恋爱 (liàn ài) = đang yêu [Hán-Việt: luyến]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 补语 — 动词+得/不得\n2. 补语 — 形容词/心理动词+得+不得了\n3. 补语 — 趋向补语的引申用法：表示状态意义：动词/形容词+下来/下去/起来/过来/过去\n4. 补语 — 动词/形容词+得+动词短语\n5. 补语 — 动词/形容词+得+主谓短语 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Khởi nghiệp & kinh doanh",
+   "sentences": [
+    {
+     "hanzi": "我很少写商业计划。",
+     "pinyin": "Wǒ hěn shǎo xiě shāngyè jìhuà",
+     "vietnamese": "Tôi ít khi viết kế hoạch kinh doanh."
+    },
+    {
+     "hanzi": "他很少控制成本。",
+     "pinyin": "Tā hěn shǎo kòngzhì chéngběn",
+     "vietnamese": "Anh ấy ít khi kiểm soát chi phí."
+    },
+    {
+     "hanzi": "咱们很少开发客户。",
+     "pinyin": "Zánmen hěn shǎo kāifā kèhù",
+     "vietnamese": "Chúng mình ít khi phát triển khách hàng."
+    },
+    {
+     "hanzi": "你很少扩大规模。",
+     "pinyin": "Nǐ hěn shǎo kuòdà guīmó",
+     "vietnamese": "Bạn ít khi mở rộng quy mô."
+    },
+    {
+     "hanzi": "你正在创业。",
+     "pinyin": "Nǐ zhèngzài chuàngyè",
+     "vietnamese": "Bạn đang khởi nghiệp."
+    },
+    {
+     "hanzi": "他们正在找合伙人。",
+     "pinyin": "Tāmen zhèngzài zhǎo héhuǒrén",
+     "vietnamese": "Họ đang tìm đối tác."
+    },
+    {
+     "hanzi": "她正在写商业计划。",
+     "pinyin": "Tā zhèngzài xiě shāngyè jìhuà",
+     "vietnamese": "Chị ấy đang viết kế hoạch kinh doanh."
+    },
+    {
+     "hanzi": "你们正在控制成本。",
+     "pinyin": "Nǐmen zhèngzài kòngzhì chéngběn",
+     "vietnamese": "Các bạn đang kiểm soát chi phí."
+    },
+    {
+     "hanzi": "他正在开发客户。",
+     "pinyin": "Tā zhèngzài kāifā kèhù",
+     "vietnamese": "Anh ấy đang phát triển khách hàng."
+    },
+    {
+     "hanzi": "我们正在扩大规模。",
+     "pinyin": "Wǒmen zhèngzài kuòdà guīmó",
+     "vietnamese": "Chúng tôi đang mở rộng quy mô."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Sân Bay & Thủ Tục Check-in",
+   "lines": [
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "您好，请出示您的护照和机票。",
+     "pinyin": "Nín hǎo, qǐng chūshì nín de hùzhào hé jīpiào.",
+     "vietnamese": "Xin chào, xin vui lòng xuất trình hộ chiếu và vé máy bay của bạn."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "这是我的护照，我想选一个靠窗的座位。",
+     "pinyin": "Zhè shì wǒ de hùzhào, wǒ xiǎng xuǎn yí gè kào chuāng de zuòwèi.",
+     "vietnamese": "Đây là hộ chiếu của tôi, tôi muốn chọn một chỗ ngồi cạnh cửa sổ."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "好的，给您登机牌。登机口在12号，请提前半小时登机。",
+     "pinyin": "Hǎo de, gěi nín dēngjīpái. Dēngjīkǒu zài shí’èr hào, qǐng tíqián bàn xiǎoshí dēngjī.",
+     "vietnamese": "Dạ được, gửi bạn thẻ lên máy bay. Cổng lên số 12, vui lòng đến trước 30 phút nhé."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "好的，非常感谢！祝你工作顺利。",
+     "pinyin": "Hǎo de, fēicháng gǎnxiè! Zhù nǐ gōngzuò shùnlì.",
+     "vietnamese": "Vâng, cảm ơn bạn rất nhiều! Chúc bạn công việc thuận lợi."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 决心 (jué xīn) — quyết tâm 决 = quyết \"bán kết\" + 心 = tâm \"tim\" Âm Hán-Việt ghép: quyết tâm — gợi nhớ rất gần nghĩa thật. 2. 角色 (jué sè) — vai trò 角 = giác \"góc\" + 色 = sắc \"màu sắc\" Âm Hán-Việt ghép: giác sắc — gợi nhớ rất gần nghĩa thật. 3. 绝对 (jué duì) — tuyệt đối 绝 = tuyệt \"cắt đứt\" + 对 = đối \"đúng\" Âm Hán-Việt ghép: tuyệt đối — gợi nhớ rất gần nghĩa thật. 4. 开发 (kāi fā) — khai thác (tài nguyên) 开 = khai \"Mở\" + 发 = phát \"gửi đi\" Âm Hán-Việt ghép: khai phát — gợi nhớ rất gần nghĩa thật. 5. 开放 (kāi fàng) — nở hoa 开 = khai \"Mở\" + 放 = phóng \"đặt\" Âm Hán-Việt ghép: khai phóng — gợi nhớ rất gần nghĩa thật. 6. 开幕 (kāi mù) — khai mạc (một hội nghị) 开 = khai \"Mở\" + 幕 = mạc \"rèm hoặc màn\" Âm Hán-Việt ghép: khai mạc — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 扌 — Bàn tay (bên trái) 控 (kiểm soát) · 扩 (mở rộng) · 劳 (lao động) · 接 (nhận) 2. Bộ 大 — To lớn / Vĩ đại 大 · 爷 (bác) · 类 (loại) · 头 (đầu) 3. Bộ 女 — Nữ giới 姓 (họ) · 姥 (bà (ngoại)) · 似 () · 好 (Tốt) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -iong/-uang/-uai: \"jiǒng\" (hướng) vs \"jiàng\" (tướng) — âm cuối -ng vs -ng khác khẩu hình. Tập đọc to cả 2. 2. 量词 nâng cao: 次(lần), 顿(bữa), 场(buổi), 件(kiện/món) — mỗi danh từ có lượng từ riêng, học theo cụm từ chứ đừng học lẻ. 3. 书面语 vs 口语 trong đề thi: phần nghe dùng khẩu ngữ ( gonna→要), phần đọc dùng thư ngữ — luyện tai với 2 tốc độ khác nhau. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"利用\"?",
+     "options": [
+      "nghiên cứu (khoa học)",
+      "tận dụng",
+      "bề rộng",
+      "thăm"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: tận dụng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"良好\"?",
+     "options": [
+      "nước da",
+      "tốt",
+      "lượng từ cho vật nhỏ hình cầu",
+      "khách quan"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: tốt."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"开展\"?",
+     "options": [
+      "bên trong",
+      "khai mạc",
+      "lỗ (tiền)",
+      "nước mắt"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: khai mạc."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"理论\"?",
+     "options": [
+      "không gian",
+      "kết hợp",
+      "lý thuyết",
+      "lạc quan"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: lý thuyết."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"恋爱\"?",
+     "options": [
+      "liàn ài",
+      "kāi zhǎn",
+      "Lì",
+      "lián hé"
+     ],
+     "answer": 0,
+     "explain": "恋爱 = liàn ài."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"立即\"?",
+     "options": [
+      "lǎo lao",
+      "kāi fàng",
+      "lǎo pó",
+      "lì jí"
+     ],
+     "answer": 3,
+     "explain": "立即 = lì jí."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"靠近\"?",
+     "options": [
+      "lián máng",
+      "kě jiàn",
+      "kào jìn",
+      "kāi fàng"
+     ],
+     "answer": 2,
+     "explain": "靠近 = kào jìn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 听一曲经典，品一段人生：＿＿ing",
+     "options": [
+      "看望",
+      "恋爱",
+      "开业",
+      "开幕"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 听一曲经典，品一段人生：恋爱ing (Tīng yì qǔ jīngdiǎn, pǐn yí duàn rénshēng: 恋爱ing) — Lắng nghe khúc ca kinh điển: Đang Yêu ING (五月天) · \"恋爱\" = đang yêu."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"衣\" (Quần áo / Trang phục), tổng 11 nét, âm Hán-Việt \"đại\", pinyin bắt đầu \"d\" — là chữ gì?",
+     "answer": "袋 (dài) — túi",
+     "explain": "Bộ 衣 (Quần áo / Trang phục) gợi nghĩa, 11 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: 听一曲经典，品一段人生：＿＿ing",
+     "answer": "恋爱",
+     "explain": "Câu đúng: 听一曲经典，品一段人生：恋爱ing (Tīng yì qǔ jīngdiǎn, pǐn yí duàn rénshēng: 恋爱ing) — Lắng nghe khúc ca kinh điển: Đang Yêu ING (五月天) · \"恋爱\" = đang yêu."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 他们已经签 / 劳动 / 合同了。",
+     "answer": "他们已经签劳动合同了。",
+     "explain": "Câu đúng: 他们已经签劳动合同了。 (Tāmen yǐjīng qiān láodòng hétong le) — Họ đã ký hợp đồng lao động rồi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 262, 263, 264, 265, 266. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 262, 263, 264, 265, 266.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 267: ôn 5 ngày trước, 20 từ mẫu. 5 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   3
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

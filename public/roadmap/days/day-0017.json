@@ -1,0 +1,1372 @@
+{
+ "meta": {
+  "day_id": 17,
+  "day_code": "0017",
+  "theme": "Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Từ vựng & chữ Hán",
+  "target_goals": "Thuộc 6 từ mới, 2 bộ thủ; nắm: z/zh, c/ch, s/sh, an/ang, in/ing",
+  "week_topic": "Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi",
+  "week_global": 3,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "new",
+  "phase": 1,
+  "month": 1,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "猫",
+   "pinyin": "māo",
+   "hanViet": "miêu",
+   "vietBoi": "mao",
+   "vietnamese": "Con mèo",
+   "strokes": 11,
+   "tone": 1,
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "猫",
+    "pinyin": "māo",
+    "vietnamese": "Con mèo"
+   }
+  },
+  {
+   "hanzi": "没关系",
+   "pinyin": "méi guān xi",
+   "hanViet": "một quan hệ",
+   "vietBoi": "mấy quan xi",
+   "vietnamese": "Không sao",
+   "strokes": 20,
+   "tone": [
+    2,
+    1,
+    5
+   ],
+   "pos": "Động từ",
+   "band": 1,
+   "example": {
+    "hanzi": "没关系。",
+    "pinyin": "Méi guānxi.",
+    "vietnamese": "Không sao."
+   }
+  },
+  {
+   "hanzi": "没事",
+   "pinyin": "méi shì",
+   "hanViet": "một sự",
+   "vietBoi": "một sự",
+   "vietnamese": "không quan trọng",
+   "strokes": 15,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "没事",
+    "pinyin": "méi shì",
+    "vietnamese": "không quan trọng"
+   }
+  },
+  {
+   "hanzi": "没有",
+   "pinyin": "méi yǒu",
+   "hanViet": "một hữu",
+   "vietBoi": "mấy dẩu",
+   "vietnamese": "không có",
+   "strokes": 13,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "动、副",
+   "band": 1,
+   "example": {
+    "hanzi": "我没有哥哥。",
+    "pinyin": "Wǒ méiyǒu gēge.",
+    "vietnamese": "Tôi không có anh trai."
+   }
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèi mei",
+   "hanViet": "muội muội",
+   "vietBoi": "mấy mấy",
+   "vietnamese": "em gái",
+   "strokes": 16,
+   "tone": [
+    4,
+    5
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "妹妹",
+    "pinyin": "mèi mei",
+    "vietnamese": "em gái"
+   }
+  },
+  {
+   "hanzi": "们",
+   "pinyin": "men",
+   "hanViet": "môn",
+   "vietBoi": "men",
+   "vietnamese": "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+   "strokes": 5,
+   "tone": 5,
+   "pos": "后缀",
+   "band": 1,
+   "example": {
+    "hanzi": "们",
+    "pinyin": "men",
+    "vietnamese": "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người"
+   }
+  },
+  {
+   "hanzi": "米饭",
+   "pinyin": "mǐ fàn",
+   "hanViet": "mễ phạn",
+   "vietBoi": "mỉ phan",
+   "vietnamese": "Cơm trắng",
+   "strokes": 13,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "米饭",
+    "pinyin": "mǐ fàn",
+    "vietnamese": "Cơm trắng"
+   }
+  },
+  {
+   "hanzi": "面包",
+   "pinyin": "miàn bāo",
+   "hanViet": "diện bao",
+   "vietBoi": "mên bao",
+   "vietnamese": "Bánh mì",
+   "strokes": 14,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "面包",
+    "pinyin": "miàn bāo",
+    "vietnamese": "Bánh mì"
+   }
+  },
+  {
+   "hanzi": "面条儿",
+   "pinyin": "miàn tiáo r",
+   "hanViet": "diện điêu nhân",
+   "vietBoi": "mian thiao r",
+   "vietnamese": "Mì sợi",
+   "strokes": 18,
+   "tone": [
+    4,
+    2,
+    5
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "面条儿",
+    "pinyin": "miàn tiáo r",
+    "vietnamese": "Mì sợi"
+   }
+  },
+  {
+   "hanzi": "名字",
+   "pinyin": "míng zi",
+   "hanViet": "danh tự",
+   "vietBoi": "mính chừ",
+   "vietnamese": "Tên gọi",
+   "strokes": 12,
+   "tone": [
+    2,
+    5
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "名字",
+    "pinyin": "míng zi",
+    "vietnamese": "Tên gọi"
+   }
+  },
+  {
+   "hanzi": "明年",
+   "pinyin": "míng nián",
+   "hanViet": "minh niên",
+   "vietBoi": "mính nian",
+   "vietnamese": "năm sau",
+   "strokes": 14,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "明年",
+    "pinyin": "míng nián",
+    "vietnamese": "năm sau"
+   }
+  },
+  {
+   "hanzi": "明天",
+   "pinyin": "míng tiān",
+   "hanViet": "minh thiên",
+   "vietBoi": "mính then",
+   "vietnamese": "Ngày mai",
+   "strokes": 12,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "明天冷不冷？",
+    "pinyin": "Míngtiān lěng bu lěng?",
+    "vietnamese": "Mai có lạnh không?"
+   }
+  },
+  {
+   "hanzi": "哪",
+   "pinyin": "nǎ",
+   "hanViet": "ná",
+   "vietBoi": "nả",
+   "vietnamese": "Nào",
+   "strokes": 9,
+   "tone": 3,
+   "pos": "代",
+   "band": 1,
+   "example": {
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "vietnamese": "Nào"
+   }
+  },
+  {
+   "hanzi": "哪个",
+   "pinyin": "nǎ ge",
+   "hanViet": "ná cá",
+   "vietBoi": "ná cá",
+   "vietnamese": "nào",
+   "strokes": 12,
+   "tone": [
+    3,
+    5
+   ],
+   "pos": "代",
+   "band": 1,
+   "example": {
+    "hanzi": "哪个",
+    "pinyin": "nǎ ge",
+    "vietnamese": "nào"
+   }
+  },
+  {
+   "hanzi": "哪里",
+   "pinyin": "nǎ lǐ",
+   "hanViet": "ná lý",
+   "vietBoi": "na li",
+   "vietnamese": "ở đâu?",
+   "strokes": 16,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "代",
+   "band": 1,
+   "example": {
+    "hanzi": "哪里",
+    "pinyin": "nǎ lǐ",
+    "vietnamese": "ở đâu?"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0017_1",
+   "title": "Câu hỏi linh hoạt A 不 A",
+   "rule": "Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ.",
+   "example": {
+    "hanzi": "你去不去？",
+    "pinyin": "Nǐ qù bú qù?",
+    "vietnamese": "Bạn có đi không?"
+   }
+  }
+ ],
+ "focus": "Âm mới + nét viết + bộ thủ + từ vựng",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 2,
+ "grammar_points": [
+  "z/zh, c/ch, s/sh, an/ang, in/ing"
+ ],
+ "exercises": [
+  {
+   "id": "e_0017_1",
+   "type": "tone_listen",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn thanh điệu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “名字”",
+     "hanzi": "名字",
+     "pinyin": "míng zi",
+     "speech": "名字",
+     "options": [
+      "Tên gọi",
+      "Nhiều",
+      "ban ngày",
+      "Đắt đỏ"
+     ],
+     "answer": "Tên gọi",
+     "hint": "名字 — míng zi — Tên gọi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “们”",
+     "hanzi": "们",
+     "pinyin": "men",
+     "speech": "们",
+     "options": [
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "Nhiều",
+      "ban ngày",
+      "Đắt đỏ"
+     ],
+     "answer": "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+     "hint": "们 — men — dùng để chỉ số nhiều cho đại từ và danh từ chỉ người"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “哪里”",
+     "hanzi": "哪里",
+     "pinyin": "nǎ lǐ",
+     "speech": "哪里",
+     "options": [
+      "ở đâu?",
+      "Nhiều",
+      "ban ngày",
+      "Đắt đỏ"
+     ],
+     "answer": "ở đâu?",
+     "hint": "哪里 — nǎ lǐ — ở đâu?"
+    }
+   ]
+  },
+  {
+   "id": "e_0017_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn âm tiết bạn vừa nghe.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “哪里”",
+     "hanzi": "哪里",
+     "pinyin": "nǎ lǐ",
+     "speech": "哪里",
+     "options": [
+      "ở đâu?",
+      "Cơm trắng",
+      "Về",
+      "chữ Hán"
+     ],
+     "answer": "ở đâu?",
+     "hint": "哪里 — nǎ lǐ — ở đâu?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “猫”",
+     "hanzi": "猫",
+     "pinyin": "māo",
+     "speech": "猫",
+     "options": [
+      "Con mèo",
+      "Bánh mì",
+      "Về",
+      "chữ Hán"
+     ],
+     "answer": "Con mèo",
+     "hint": "猫 — māo — Con mèo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “没关系”",
+     "hanzi": "没关系",
+     "pinyin": "méi guān xi",
+     "speech": "没关系",
+     "options": [
+      "Không sao",
+      "Bánh mì",
+      "Về",
+      "chữ Hán"
+     ],
+     "answer": "Không sao",
+     "hint": "没关系 — méi guān xi — Không sao"
+    }
+   ]
+  },
+  {
+   "id": "e_0017_3",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu + thanh điệu thành âm tiết đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “没事”",
+     "hanzi": "没事",
+     "pinyin": "méi shì",
+     "speech": "没事",
+     "options": [
+      "không quan trọng",
+      "Rồi (trợ từ hoàn thành)",
+      "Không có chi",
+      "đến"
+     ],
+     "answer": "không quan trọng",
+     "hint": "没事 — méi shì — không quan trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “没关系”",
+     "hanzi": "没关系",
+     "pinyin": "méi guān xi",
+     "speech": "没关系",
+     "options": [
+      "Không sao",
+      "Rồi (trợ từ hoàn thành)",
+      "Không có chi",
+      "đến"
+     ],
+     "answer": "Không sao",
+     "hint": "没关系 — méi guān xi — Không sao"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “哪个”",
+     "hanzi": "哪个",
+     "pinyin": "nǎ ge",
+     "speech": "哪个",
+     "options": [
+      "nào",
+      "Rồi (trợ từ hoàn thành)",
+      "Không có chi",
+      "đến"
+     ],
+     "answer": "nào",
+     "hint": "哪个 — nǎ ge — nào"
+    }
+   ]
+  },
+  {
+   "id": "e_0017_4",
+   "type": "stroke_trace",
+   "feature_id": 32,
+   "prompt": "Viết theo đúng thứ tự nét.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “妹妹”",
+     "hanzi": "妹妹",
+     "pinyin": "mèi mei",
+     "speech": "妹妹",
+     "options": [
+      "em gái",
+      "không có",
+      "ban ngày",
+      "Của (trợ từ sở hữu)"
+     ],
+     "answer": "em gái",
+     "hint": "妹妹 — mèi mei — em gái"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “没事”",
+     "hanzi": "没事",
+     "pinyin": "méi shì",
+     "speech": "没事",
+     "options": [
+      "không quan trọng",
+      "em gái",
+      "ban ngày",
+      "Của (trợ từ sở hữu)"
+     ],
+     "answer": "không quan trọng",
+     "hint": "没事 — méi shì — không quan trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “们”",
+     "hanzi": "们",
+     "pinyin": "men",
+     "speech": "们",
+     "options": [
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "không có",
+      "ban ngày",
+      "Của (trợ từ sở hữu)"
+     ],
+     "answer": "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+     "hint": "们 — men — dùng để chỉ số nhiều cho đại từ và danh từ chỉ người"
+    }
+   ]
+  },
+  {
+   "id": "e_0017_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “没有”",
+     "hanzi": "没有",
+     "pinyin": "méi yǒu",
+     "speech": "没有",
+     "options": [
+      "không có",
+      "bên",
+      "Hôm nay",
+      "Cốc"
+     ],
+     "answer": "không có",
+     "hint": "没有 — méi yǒu — không có"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “面包”",
+     "hanzi": "面包",
+     "pinyin": "miàn bāo",
+     "speech": "面包",
+     "options": [
+      "Bánh mì",
+      "bên",
+      "Hôm nay",
+      "Cốc"
+     ],
+     "answer": "Bánh mì",
+     "hint": "面包 — miàn bāo — Bánh mì"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “面条儿”",
+     "hanzi": "面条儿",
+     "pinyin": "miàn tiáo r",
+     "speech": "面条儿",
+     "options": [
+      "Mì sợi",
+      "bên",
+      "Hôm nay",
+      "Cốc"
+     ],
+     "answer": "Mì sợi",
+     "hint": "面条儿 — miàn tiáo r — Mì sợi"
+    }
+   ]
+  },
+  {
+   "id": "e_0017_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “明年”",
+     "hanzi": "明年",
+     "pinyin": "míng nián",
+     "speech": "明年",
+     "options": [
+      "năm sau",
+      "Đồ đạc",
+      "Mua",
+      "năm nay"
+     ],
+     "answer": "năm sau",
+     "hint": "明年 — míng nián — năm sau"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “米饭”",
+     "hanzi": "米饭",
+     "pinyin": "mǐ fàn",
+     "speech": "米饭",
+     "options": [
+      "Cơm trắng",
+      "Đồ đạc",
+      "Mua",
+      "năm nay"
+     ],
+     "answer": "Cơm trắng",
+     "hint": "米饭 — mǐ fàn — Cơm trắng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “没关系”",
+     "hanzi": "没关系",
+     "pinyin": "méi guān xi",
+     "speech": "没关系",
+     "options": [
+      "Không sao",
+      "Đồ đạc",
+      "Mua",
+      "năm nay"
+     ],
+     "answer": "Không sao",
+     "hint": "没关系 — méi guān xi — Không sao"
+    }
+   ]
+  },
+  {
+   "id": "e_0017_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Ghép chữ với bộ thủ tương ứng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “哪个”",
+     "hanzi": "哪个",
+     "pinyin": "nǎ ge",
+     "speech": "哪个",
+     "options": [
+      "nào",
+      "thấy",
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "vui vẻ"
+     ],
+     "answer": "nào",
+     "hint": "哪个 — nǎ ge — nào"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “哪”",
+     "hanzi": "哪",
+     "pinyin": "nǎ",
+     "speech": "哪",
+     "options": [
+      "Nào",
+      "thấy",
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "vui vẻ"
+     ],
+     "answer": "Nào",
+     "hint": "哪 — nǎ — Nào"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “明天”",
+     "hanzi": "明天",
+     "pinyin": "míng tiān",
+     "speech": "明天",
+     "options": [
+      "Ngày mai",
+      "thấy",
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "vui vẻ"
+     ],
+     "answer": "Ngày mai",
+     "hint": "明天 — míng tiān — Ngày mai"
+    }
+   ]
+  },
+  {
+   "id": "e_0017_8",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "面包",
+     "pinyin": "miàn bāo",
+     "speech": "面包",
+     "options": [
+      "Bánh mì",
+      "Xe taxi",
+      "Ăn",
+      "chị gái"
+     ],
+     "answer": "Bánh mì",
+     "hint": "面包 — miàn bāo — Bánh mì"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "没事",
+     "pinyin": "méi shì",
+     "speech": "没事",
+     "options": [
+      "không quan trọng",
+      "Xe taxi",
+      "Ăn",
+      "chị gái"
+     ],
+     "answer": "không quan trọng",
+     "hint": "没事 — méi shì — không quan trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "猫",
+     "pinyin": "māo",
+     "speech": "猫",
+     "options": [
+      "Con mèo",
+      "Xe taxi",
+      "Ăn",
+      "chị gái"
+     ],
+     "answer": "Con mèo",
+     "hint": "猫 — māo — Con mèo"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_listen",
+  "minimal_pair",
+  "pinyin_builder",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Vai trò ngày: Từ vựng & chữ Hán. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 爱(ài)、吧(bā)、白天(bái tiān)、百(Bǎi)、半(bàn)、包子(bāo zi)、杯子(bēi zi)、本(běn)、边(biān)、病(bìng)、不客气(bù kè qi)、不要(bù yào)、菜(cài)、唱(chàng)、超市(chāo shì)、车(Chē)、吃(chī)、出租车(chū zū chē)、穿(chuān)、打电话(dǎ diàn huà)、大家(dà jiā)、大学(Dà xué)、大学生(dà xué shēng)、到(dào)、的(de)、弟弟(dì di)、第(dì)、点(diǎn)、电话(diàn huà)、电脑(diàn nǎo)、电视(diàn shì)、电影(diàn yǐng)、电影院(diàn yǐng yuàn)、店(diàn)、东西(dōng xī)、都(Dū)、读(dòu)、读书(dú shū)、对(duì)、对不起(duì bu qǐ)、多(duō)、多少(duō shǎo)、儿子(ér zi)、二(èr)、饭(fàn)、饭店(fàn diàn)、房间(fáng jiān)、飞机(fēi jī)、非常(fēi cháng)、分(fēn)、分钟(fēn zhōng)、高兴(gāo xìng)、哥哥(gē ge)、歌(gē)、个(gě)、给(gěi)、工作(gōng zuò)、公司(gōng sī)、狗(gǒu)、贵(guì)、国(Guó)、还(Huán)、孩子(hái zi)、汉语(Hàn yǔ)、汉字(hàn zì)、好吃(hǎo chī)、好看(hǎo kàn)、好听(hǎo tīng)、好玩儿(hǎo wán r)、号(háo)、和(hé)、后(Hòu)、回(huí)、会(huì)、火车(huǒ chē)、鸡蛋(jī dàn)、几(jī)、家人(jiā rén)、见(jiàn)、件(jiàn)、叫(jiào)、姐姐(jiě jie)、今年(jīn nián)、今天(jīn tiān)、觉得(jué de)、开(kāi)、开车(kāi chē)、看病(kàn bìng)、看见(kàn jiàn)、可以(kě yǐ)、课(kè)、口(kǒu)、块(kuài)、老师(lǎo shī)、了(le)、冷(Lěng)、里(lǐ)、两(liǎng)、零(líng)、六(liù)、妈妈(mā ma)、吗(má)、买(mǎi)、卖(mài)、忙(máng)、猫(māo)、没关系(méi guān xi)、没事(méi shì)、没有(méi yǒu)、妹妹(mèi mei)、们(men)、米饭(mǐ fàn)、面包(miàn bāo)、面条儿(miàn tiáo r)、名字(míng zi)、明年(míng nián)、明天(míng tiān)、哪(nǎ)、哪个(nǎ ge)、哪里(nǎ lǐ). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "猫",
+   "pinyin": "māo"
+  },
+  {
+   "hanzi": "没关系",
+   "pinyin": "méi guān xi"
+  },
+  {
+   "hanzi": "没事",
+   "pinyin": "méi shì"
+  },
+  {
+   "hanzi": "没有",
+   "pinyin": "méi yǒu"
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèi mei"
+  },
+  {
+   "hanzi": "们",
+   "pinyin": "men"
+  },
+  {
+   "hanzi": "米饭",
+   "pinyin": "mǐ fàn"
+  },
+  {
+   "hanzi": "面包",
+   "pinyin": "miàn bāo"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Vai trò ngày: Từ vựng & chữ Hán. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 2 bộ thủ; nắm: z/zh, c/ch, s/sh, an/ang, in/ing Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: Câu hỏi linh hoạt A 不 A",
+   "body": "Điểm ngữ pháp hôm nay: \"Câu hỏi linh hoạt A 不 A\". Giải thích: Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ. Ví dụ: 你去不去？ (Nǐ qù bú qù?) — Bạn có đi không?. Theo giáo trình HSK 3.0 (副词 — 否定副词): 不、没（有）、不要 Câu mẫu chuẩn: 她不是老师。 / 我没看电视。 / 她去超市了，我没有去。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "你去不去？",
+     "pinyin": "Nǐ qù bú qù?",
+     "vietnamese": "Bạn có đi không?",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "猫",
+     "pinyin": "māo",
+     "vietnamese": "Con mèo",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: miêu · bộ 犭 · 11 nét · thanh 1 · tần suất #1150"
+    },
+    {
+     "hanzi": "没关系",
+     "pinyin": "méi guān xi",
+     "vietnamese": "Không sao",
+     "note": "Hán-Việt: một quan hệ · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 20 nét · thanh 2,1,5 · tần suất #3541",
+     "example": {
+      "hanzi": "没关系。",
+      "pinyin": "Méi guānxi.",
+      "vietnamese": "Không sao."
+     }
+    },
+    {
+     "hanzi": "没事",
+     "pinyin": "méi shì",
+     "vietnamese": "không quan trọng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: một sự · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 15 nét · thanh 2,4"
+    },
+    {
+     "hanzi": "没有",
+     "pinyin": "méi yǒu",
+     "vietnamese": "không có",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: một hữu · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 13 nét · thanh 2,3 · tần suất #46",
+     "example": {
+      "hanzi": "我没有哥哥。",
+      "pinyin": "Wǒ méiyǒu gēge.",
+      "vietnamese": "Tôi không có anh trai."
+     }
+    },
+    {
+     "hanzi": "妹妹",
+     "pinyin": "mèi mei",
+     "vietnamese": "em gái",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: muội muội · bộ 女 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 16 nét · thanh 4,5 · tần suất #2093"
+    },
+    {
+     "hanzi": "们",
+     "pinyin": "men",
+     "vietnamese": "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+     "note": "Hán-Việt: môn · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 5 nét · thanh 5 · tần suất #457"
+    },
+    {
+     "hanzi": "米饭",
+     "pinyin": "mǐ fàn",
+     "vietnamese": "Cơm trắng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mễ phạn · bộ 米 · bộ 米 \"Gạo / Ngũ cốc\" — Chỉ lương thực, hạt gạo, đường, tinh túy. · 13 nét · thanh 3,4 · tần suất #10194"
+    },
+    {
+     "hanzi": "面包",
+     "pinyin": "miàn bāo",
+     "vietnamese": "Bánh mì",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: diện bao · bộ 面 · 14 nét · thanh 4,1 · tần suất #4138"
+    },
+    {
+     "hanzi": "面条儿",
+     "pinyin": "miàn tiáo r",
+     "vietnamese": "Mì sợi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: diện điêu nhân · bộ 面 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 18 nét · thanh 4,2,5 · tần suất #1000000"
+    },
+    {
+     "hanzi": "名字",
+     "pinyin": "míng zi",
+     "vietnamese": "Tên gọi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: danh tự · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 12 nét · thanh 2,5 · tần suất #829"
+    },
+    {
+     "hanzi": "明年",
+     "pinyin": "míng nián",
+     "vietnamese": "năm sau",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: minh niên · bộ 日 · bộ 衣 \"Quần áo / Trang phục\" — Chỉ quần áo, váy áo, may mặc, che phủ (lưu ý: 衤 có 2 chấm, khác 礻 có 1 chấm). · 14 nét · thanh 2,2 · tần suất #2487"
+    },
+    {
+     "hanzi": "明天",
+     "pinyin": "míng tiān",
+     "vietnamese": "Ngày mai",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: minh thiên · bộ 日 · bộ 衣 \"Quần áo / Trang phục\" — Chỉ quần áo, váy áo, may mặc, che phủ (lưu ý: 衤 có 2 chấm, khác 礻 có 1 chấm). · 12 nét · thanh 2,1 · tần suất #469",
+     "example": {
+      "hanzi": "明天冷不冷？",
+      "pinyin": "Míngtiān lěng bu lěng?",
+      "vietnamese": "Mai có lạnh không?"
+     }
+    },
+    {
+     "hanzi": "哪",
+     "pinyin": "nǎ",
+     "vietnamese": "Nào",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: ná · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 9 nét · thanh 3 · tần suất #547"
+    },
+    {
+     "hanzi": "哪个",
+     "pinyin": "nǎ ge",
+     "vietnamese": "nào",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: ná cá · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 12 nét · thanh 3,5"
+    },
+    {
+     "hanzi": "哪里",
+     "pinyin": "nǎ lǐ",
+     "vietnamese": "ở đâu?",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: ná lý · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 16 nét · thanh 3,3 · tần suất #750"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “没关系” theo âm Hán-Việt “một” rồi gắn nghĩa “Không sao” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 没关系 (méi guān xi) = Không sao [Hán-Việt: một]\n• 面条儿 (miàn tiáo r) = Mì sợi [Hán-Việt: diện]\n• 妹妹 (mèi mei) = em gái [Hán-Việt: muội]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 氵 — Nước / Chất lỏng (bên trái) Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. Mẹo nhớ: 氵 ba giọt nước bắn lên. 2. Bộ 月 — Mặt trăng / Tháng / Bộ phận cơ thể (Nhục) Chỉ mặt trăng ban đêm, các tháng, và các bộ phận nội tạng trên cơ thể người. Mẹo nhớ: 月 vầng trăng khuyết soi sáng màn đêm. 3. Bộ 女 — Nữ giới Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. Mẹo nhớ: 女 người phụ nữ ngồi khoanh tay. 4. Bộ 亻 — Con người (biến thể bên trái) Chỉ người, hành động của con người, đại từ nhân xưng. Mẹo nhớ: 亻 người đứng thẳng lưng bên trái chữ. 5. Bộ 米 — Gạo / Ngũ cốc Chỉ lương thực, hạt gạo, đường, tinh túy. Mẹo nhớ: 米 hạt gạo nằm trên bông lúa xòe 4 phía. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 没 (một)",
+   "seed": {
+    "hanzi": "没",
+    "pinyin": "méi",
+    "meaning": "Chưa; Không có; (tiền tố phủ định cho động từ) chưa; không",
+    "hanviet": "một",
+    "defEn": "not, have not, none; drown, sink",
+    "radical": "氵",
+    "strokes": 7,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "没有",
+     "pinyin": "méiyǒu",
+     "vietnamese": "không có"
+    },
+    {
+     "hanzi": "没关系",
+     "pinyin": "méi guānxi",
+     "vietnamese": "Không sao"
+    },
+    {
+     "hanzi": "没事",
+     "pinyin": "méishì",
+     "vietnamese": "it's not important"
+    },
+    {
+     "hanzi": "没事儿",
+     "pinyin": "méi shì r",
+     "vietnamese": "có thời gian rảnh"
+    },
+    {
+     "hanzi": "有没有",
+     "pinyin": "yǒu méi yǒu",
+     "vietnamese": "(trước danh từ) Có (bạn, họ, v.v.)... không?"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 没事 (méi shì) — không quan trọng 没 = một \"Chưa\" + 事 = sự \"sự việc\" Âm Hán-Việt ghép: một sự — gợi nhớ rất gần nghĩa thật. 2. 没有 (méi yǒu) — không có 没 = một \"Chưa\" + 有 = hữu \"Có\" Âm Hán-Việt ghép: một hữu — gợi nhớ rất gần nghĩa thật. 3. 米饭 (mǐ fàn) — Cơm trắng 米 = mễ \"gạo\" + 饭 = phạn \"cơm đã nấu\" Âm Hán-Việt ghép: mễ phạn — gợi nhớ rất gần nghĩa thật. 4. 面包 (miàn bāo) — Bánh mì 面 = diện \"mặt\" + 包 = bao \"che phủ\" Âm Hán-Việt ghép: diện bao — gợi nhớ rất gần nghĩa thật. 5. 名字 (míng zi) — Tên gọi 名 = danh \"tên\" + 字 = tự \"Chữ\" Âm Hán-Việt ghép: danh tự — gợi nhớ rất gần nghĩa thật. 6. 明年 (míng nián) — năm sau 明 = minh \"làm rõ\" + 年 = niên \"Năm\" Âm Hán-Việt ghép: minh niên — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 名 (tên) · 哪 (Nào) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). 2. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 3. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Tình cảm & hẹn hò (chỉ dùng chữ đã học, đọc to theo pinyin) — kèm câu luyện tập mở rộng",
+   "sentences": [
+    {
+     "hanzi": "你是对的。",
+     "pinyin": "Nǐ shì duì de.",
+     "vietnamese": "Bạn đúng."
+    },
+    {
+     "hanzi": "不客气。",
+     "pinyin": "Bú kèqi.",
+     "vietnamese": "Không có gì."
+    },
+    {
+     "hanzi": "他会看电影。",
+     "pinyin": "Tā huì kàn diànyǐng",
+     "vietnamese": "Anh ấy sẽ xem phim."
+    },
+    {
+     "hanzi": "我可以看电影吗？",
+     "pinyin": "Wǒ kěyǐ kàn diànyǐng ma",
+     "vietnamese": "Tôi có thể xem phim không?"
+    },
+    {
+     "hanzi": "我们很少看电影。",
+     "pinyin": "Wǒmen hěn shǎo kàn diànyǐng",
+     "vietnamese": "Chúng tôi ít khi xem phim."
+    },
+    {
+     "hanzi": "明天冷不冷？",
+     "pinyin": "Míngtiān lěng bu lěng?",
+     "vietnamese": "Mai có lạnh không?",
+     "lvl": 2,
+     "src": "grammar_ex",
+     "chars": [
+      "明",
+      "天",
+      "冷",
+      "不",
+      "冷"
+     ]
+    },
+    {
+     "hanzi": "明天，我们还来。",
+     "pinyin": "míng tiān ， wǒ men hái lái 。",
+     "vietnamese": "Ngày mai, chúng tôi còn đến đây.",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "明",
+      "天",
+      "我",
+      "们",
+      "还",
+      "来"
+     ]
+    },
+    {
+     "hanzi": "我没有哥哥。",
+     "pinyin": "Wǒ méiyǒu gēge.",
+     "vietnamese": "Tôi không có anh trai.",
+     "lvl": 2,
+     "src": "grammar_ex",
+     "chars": [
+      "我",
+      "没",
+      "有",
+      "哥",
+      "哥"
+     ]
+    },
+    {
+     "hanzi": "他们可以买菜吗？",
+     "pinyin": "Tāmen kěyǐ mǎi cài ma",
+     "vietnamese": "Họ có thể mua rau không?",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "他",
+      "们",
+      "可",
+      "以",
+      "买",
+      "菜",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "我们可以一起吃饭吗？",
+     "pinyin": "Wǒmen kěyǐ yìqǐ chīfàn ma",
+     "vietnamese": "Chúng tôi có thể cùng ăn cơm không?",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "们",
+      "可",
+      "以",
+      "一",
+      "起",
+      "吃",
+      "饭",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "她可以吃小吃吗？",
+     "pinyin": "Tā kěyǐ chī xiǎochī ma",
+     "vietnamese": "Chị ấy có thể ăn vặt không?",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "她",
+      "可",
+      "以",
+      "吃",
+      "小",
+      "吃",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "我可以还书吗？",
+     "pinyin": "Wǒ kěyǐ huán shū ma",
+     "vietnamese": "Tôi có thể trả sách không?",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "可",
+      "以",
+      "还",
+      "书",
+      "吗"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại chủ đề: Giày dép & phụ kiện",
+   "lines": [
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "我们可以买包吗？",
+     "pinyin": "Wǒmen kěyǐ mǎi bāo ma",
+     "vietnamese": "Chúng tôi có thể mua túi không?"
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "我很少买包。",
+     "pinyin": "Wǒ hěn shǎo mǎi bāo",
+     "vietnamese": "Tôi ít khi mua túi."
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "没关系。",
+     "pinyin": "Méi guānxi.",
+     "vietnamese": "Không sao."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "他们会买包。",
+     "pinyin": "Tāmen huì mǎi bāo",
+     "vietnamese": "Họ sẽ mua túi."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"哪里\" (nǎ lǐ)",
+     "options": [
+      "Tên gọi",
+      "ở đâu?",
+      "năm sau",
+      "Không sao"
+     ],
+     "answer": 1,
+     "explain": "\"哪里\" = ở đâu?. Ví dụ: ở đâu?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"猫\" (māo)",
+     "options": [
+      "Con mèo",
+      "em gái",
+      "nào",
+      "không có"
+     ],
+     "answer": 0,
+     "explain": "\"猫\" = Con mèo. Ví dụ: Con mèo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"没事\" (méi shì)",
+     "options": [
+      "ở đâu?",
+      "Cơm trắng",
+      "không quan trọng",
+      "Bánh mì"
+     ],
+     "answer": 2,
+     "explain": "\"没事\" = không quan trọng. Ví dụ: không quan trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"面条儿\"",
+     "options": [
+      "míng tiān",
+      "nǎ lǐ",
+      "men",
+      "miàn tiáo r"
+     ],
+     "answer": 3,
+     "explain": "\"面条儿\" đọc là miàn tiáo r = Mì sợi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"明年\"",
+     "options": [
+      "nǎ lǐ",
+      "míng zi",
+      "míng nián",
+      "nǎ ge"
+     ],
+     "answer": 2,
+     "explain": "\"明年\" đọc là míng nián = năm sau."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我可以还书吗？\" nghĩa là gì?",
+     "options": [
+      "Anh ấy sẽ xem phim",
+      "Tôi có thể trả sách không?",
+      "Ngày mai, chúng tôi còn đến đây",
+      "Họ có thể mua rau không?"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Tôi có thể trả sách không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"明天冷不冷？\" nghĩa là gì?",
+     "options": [
+      "Tôi có thể trả sách không?",
+      "Không có gì",
+      "Mai có lạnh không?",
+      "Bạn đúng"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Mai có lạnh không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你去不去？\" (ví dụ Câu hỏi linh hoạt A 不 A) nghĩa là gì?",
+     "options": [
+      "Bạn đúng",
+      "Anh ấy sẽ xem phim",
+      "Bạn có đi không?",
+      "Không có gì"
+     ],
+     "answer": 2,
+     "explain": "Đây là ví dụ của Câu hỏi linh hoạt A 不 A: Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “＿＿冷不冷？” (Mai có lạnh không?)",
+     "answer": "明天",
+     "explain": "Câu đúng: 明天冷不冷？ (Míngtiān lěng bu lěng?) — “明天” = Ngày mai."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我＿＿哥哥。” (Tôi không có anh trai.)",
+     "answer": "没有",
+     "explain": "Câu đúng: 我没有哥哥。 (Wǒ méiyǒu gēge.) — “没有” = không có."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: ＿＿。",
+     "answer": "没关系",
+     "explain": "Câu đúng: 没关系。 (Méi guānxi.) — Không sao. · \"没关系\" = Không sao."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “明天” (Ngày mai): “明天” đọc là “＿＿”",
+     "answer": "míng tiān",
+     "explain": "明天 đọc là míng tiān = Ngày mai."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"Câu hỏi linh hoạt A 不 A\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"个\" (gè) và \"哥\" (gē) chỉ khác thanh điệu. \"哥\" nghĩa là gì?",
+     "options": [
+      "anh trai",
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "không quan trọng",
+      "năm sau"
+     ],
+     "answer": 0,
+     "explain": "\"个\" = Cái · \"哥\" = anh trai — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"十\" (shí) và \"事\" (shì) chỉ khác thanh điệu. \"事\" nghĩa là gì?",
+     "options": [
+      "sự việc",
+      "Ngày mai",
+      "Nào",
+      "em gái"
+     ],
+     "answer": 0,
+     "explain": "\"十\" = Mười (10) · \"事\" = sự việc — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 电话 / 可以 / 打电话",
+     "answer": "你可以打电话吗？",
+     "explain": "Câu đúng: 你可以打电话吗？ (Nǐ kěyǐ dǎ diànhuà ma) — Bạn có thể gọi điện thoại không?"
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"里\" (Lý), tổng 7 nét, âm Hán-Việt \"lý\", pinyin bắt đầu \"l\" — là chữ gì?",
+     "answer": "里 (lǐ) — Trong",
+     "explain": "Bộ 里 (Lý) gợi nghĩa, 7 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (Câu hỏi linh hoạt A 不 A). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Bộ thủ & nét viết — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được Câu hỏi linh hoạt A 不 A.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 2 bộ thủ; nắm: z/zh, c/ch, s/sh, an/ang, in/ing"
+ ],
+ "summary": "Ngày 17: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Từ vựng & chữ Hán. 15 từ mới + 1 ngữ pháp (猫 没关系 没事 没有 妹妹) — ngày mai: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Bộ thủ & nét viết; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

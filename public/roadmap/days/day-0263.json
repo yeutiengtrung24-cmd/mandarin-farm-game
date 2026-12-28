@@ -1,0 +1,1325 @@
+{
+ "meta": {
+  "day_id": 263,
+  "day_code": "0263",
+  "theme": "Kể chuyện đã qua có trình tự — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 7 từ mới, 1 bộ thủ; nắm: 刚 / 刚才 / 终于 / 一…就…",
+  "week_topic": "Kể chuyện đã qua có trình tự",
+  "week_global": 36,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "new",
+  "phase": 3,
+  "month": 9,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "科研",
+   "pinyin": "kē yán",
+   "hanViet": "khoa nghiên nghiền nghiến nghiện",
+   "vietBoi": "khựa yan",
+   "vietnamese": "nghiên cứu (khoa học)",
+   "strokes": 18,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "科研成果转化速度加快。",
+    "pinyin": "Kēyán chéngguǒ zhuǎnhuà sùdù jiākuài.",
+    "vietnamese": "Tốc độ chuyển đổi kết quả nghiên cứu khoa học được tăng nhanh."
+   }
+  },
+  {
+   "hanzi": "颗",
+   "pinyin": "kē",
+   "hanViet": "khỏa",
+   "vietBoi": "khựa",
+   "vietnamese": "lượng từ cho vật nhỏ hình cầu, ngọc trai, hạt bắp, răng, trái tim, vệ tinh, v.v.",
+   "strokes": 14,
+   "tone": 1,
+   "pos": "量",
+   "band": 5,
+   "example": {
+    "hanzi": "颗",
+    "pinyin": "kē",
+    "vietnamese": "lượng từ cho vật nhỏ hình cầu, ngọc trai, hạt bắp, răng, trái tim, vệ tinh, v.v."
+   }
+  },
+  {
+   "hanzi": "可见",
+   "pinyin": "kě jiàn",
+   "hanViet": "khả kiến",
+   "vietBoi": "khựa chen",
+   "vietnamese": "có thể thấy rõ (rằng điều này đúng)",
+   "strokes": 9,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "连",
+   "band": 5,
+   "example": {
+    "hanzi": "可见",
+    "pinyin": "kě jiàn",
+    "vietnamese": "có thể thấy rõ (rằng điều này đúng)"
+   }
+  },
+  {
+   "hanzi": "可靠",
+   "pinyin": "kě kào",
+   "hanViet": "khả kháo",
+   "vietBoi": "khựa khao",
+   "vietnamese": "đáng tin cậy",
+   "strokes": 20,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "可靠",
+    "pinyin": "kě kào",
+    "vietnamese": "đáng tin cậy"
+   }
+  },
+  {
+   "hanzi": "可怕",
+   "pinyin": "kě pà",
+   "hanViet": "khả phạ",
+   "vietBoi": "khựa pha",
+   "vietnamese": "kinh khủng",
+   "strokes": 13,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "可怕",
+    "pinyin": "kě pà",
+    "vietnamese": "kinh khủng"
+   }
+  },
+  {
+   "hanzi": "克服",
+   "pinyin": "kè fú",
+   "hanViet": "khắc phục",
+   "vietBoi": "khựa fu",
+   "vietnamese": "chinh phục",
+   "strokes": 15,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "克服",
+    "pinyin": "kè fú",
+    "vietnamese": "chinh phục"
+   }
+  },
+  {
+   "hanzi": "客服",
+   "pinyin": "kè fú",
+   "hanViet": "khách phục",
+   "vietBoi": "khách phục",
+   "vietnamese": "dịch vụ khách hàng",
+   "strokes": 17,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "客服",
+    "pinyin": "kè fú",
+    "vietnamese": "dịch vụ khách hàng"
+   }
+  },
+  {
+   "hanzi": "客观",
+   "pinyin": "kè guān",
+   "hanViet": "khách quan",
+   "vietBoi": "khựa quan",
+   "vietnamese": "khách quan",
+   "strokes": 15,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "客观",
+    "pinyin": "kè guān",
+    "vietnamese": "khách quan"
+   }
+  },
+  {
+   "hanzi": "客户",
+   "pinyin": "kè hù",
+   "hanViet": "khách hộ",
+   "vietBoi": "khựa hu",
+   "vietnamese": "khách hàng",
+   "strokes": 13,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "我想接待客户。",
+    "pinyin": "Wǒ xiǎng jiēdài kèhù",
+    "vietnamese": "Tôi muốn tiếp khách."
+   }
+  },
+  {
+   "hanzi": "空间",
+   "pinyin": "kōng jiān",
+   "hanViet": "không gian",
+   "vietBoi": "khonc chen",
+   "vietnamese": "không gian",
+   "strokes": 15,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "空间站建设进展顺利。",
+    "pinyin": "Kōngjiānzhàn jiànshè jìnzhǎn shùnlì.",
+    "vietnamese": "Việc xây dựng trạm vũ trụ tiến triển thuận lợi."
+   }
+  },
+  {
+   "hanzi": "空中",
+   "pinyin": "kōng zhōng",
+   "hanViet": "không trung",
+   "vietBoi": "khonc trung",
+   "vietnamese": "trên bầu trời",
+   "strokes": 12,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "名、形",
+   "band": 5,
+   "example": {
+    "hanzi": "空中",
+    "pinyin": "kōng zhōng",
+    "vietnamese": "trên bầu trời"
+   }
+  },
+  {
+   "hanzi": "控制",
+   "pinyin": "kòng zhì",
+   "hanViet": "khống chế",
+   "vietBoi": "khonc thri",
+   "vietnamese": "kiểm soát",
+   "strokes": 19,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "你想控制成本。",
+    "pinyin": "Nǐ xiǎng kòngzhì chéngběn",
+    "vietnamese": "Bạn muốn kiểm soát chi phí."
+   }
+  },
+  {
+   "hanzi": "口袋",
+   "pinyin": "kǒu dài",
+   "hanViet": "khẩu đại",
+   "vietBoi": "khou thai",
+   "vietnamese": "túi",
+   "strokes": 14,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "口袋",
+    "pinyin": "kǒu dài",
+    "vietnamese": "túi"
+   }
+  },
+  {
+   "hanzi": "口味",
+   "pinyin": "kǒu wèi",
+   "hanViet": "khẩu vị",
+   "vietBoi": "khou wei",
+   "vietnamese": "sở thích của một người",
+   "strokes": 11,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "口味",
+    "pinyin": "kǒu wèi",
+    "vietnamese": "sở thích của một người"
+   }
+  },
+  {
+   "hanzi": "库",
+   "pinyin": "kù",
+   "hanViet": "khố",
+   "vietBoi": "khu",
+   "vietnamese": "nhà kho",
+   "strokes": 7,
+   "tone": 4,
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "库",
+    "pinyin": "kù",
+    "vietnamese": "nhà kho"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0263_1",
+   "title": "补语 — 形容词/心理动词+得+不得了",
+   "rule": "Động từ + 得 + Bổ ngữ. 得 nối động từ với phần mô tả mức độ hoặc kết quả của hành động.",
+   "example": {
+    "hanzi": "收到大学的录取通知书，她激动得不得了。",
+    "pinyin": "shou dao da xue de lu qu tong zhi shu ta ji dong de bu de le",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "刚 / 刚才 / 终于 / 一…就…"
+ ],
+ "exercises": [
+  {
+   "id": "e_0263_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “颗”: Tôi định tiếp khách. Các bạn sẽ tiếp khách. Tôi thích tiếp khách. Tôi thường tiếp khách.",
+     "hanzi": "我打算接待客户。你们会接待客户。我喜欢接待客户。我经常接待客户。",
+     "speech": "我打算接待客户。你们会接待客户。我喜欢接待客户。我经常接待客户。",
+     "options": [
+      "lượng từ cho vật nhỏ hình cầu, ngọc trai, hạt bắp, răng, trái tim, vệ tinh, v.v.",
+      "tinh thần",
+      "quyết tâm",
+      "càng nhiều càng tốt"
+     ],
+     "answer": "lượng từ cho vật nhỏ hình cầu, ngọc trai, hạt bắp, răng, trái tim, vệ tinh, v.v.",
+     "hint": "“颗” = lượng từ cho vật nhỏ hình cầu, ngọc trai, hạt bắp, răng, trái tim, vệ tinh, v.v."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “口袋”: Tôi định tiếp khách. Các bạn sẽ tiếp khách. Tôi thích tiếp khách. Tôi thường tiếp khách.",
+     "hanzi": "我打算接待客户。你们会接待客户。我喜欢接待客户。我经常接待客户。",
+     "speech": "我打算接待客户。你们会接待客户。我喜欢接待客户。我经常接待客户。",
+     "options": [
+      "túi",
+      "tinh thần",
+      "quyết tâm",
+      "càng nhiều càng tốt"
+     ],
+     "answer": "túi",
+     "hint": "“口袋” = túi"
+    }
+   ]
+  },
+  {
+   "id": "e_0263_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tây Vương Mẫu tặng Hậu Nghệ một viên tiên dược trường sinh bất tử làm phần thưởng.”",
+     "hanzi": "西王母送给后羿一____长生不死的仙药作为奖励。",
+     "pinyin": "Xīwángmǔ sòng gěi Hòuyì yì kē chángshēng bùsǐ de xiānyào zuòwéi jiǎnglì.",
+     "speech": "西王母送给后羿一颗长生不死的仙药作为奖励。",
+     "options": [
+      "颗",
+      "空间",
+      "将近",
+      "口袋"
+     ],
+     "answer": "颗",
+     "hint": "Đáp án: 颗 = lượng từ cho vật nhỏ hình cầu, ngọc trai, hạt bắp, răng, trái tim, vệ tinh, v.v."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tốc độ chuyển đổi kết quả nghiên cứu khoa học được tăng nhanh.”",
+     "hanzi": "____成果转化速度加快。",
+     "pinyin": "Kēyán chéngguǒ zhuǎnhuà sùdù jiākuài.",
+     "speech": "科研成果转化速度加快。",
+     "options": [
+      "科研",
+      "空间",
+      "将近",
+      "口袋"
+     ],
+     "answer": "科研",
+     "hint": "Đáp án: 科研 = nghiên cứu (khoa học)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Từ đó có thể thấy, doanh nghiệp chỉ có kiên trì đổi mới công nghệ mới đứng vững ở thế bất bại trong cạnh tranh thị trường khốc liệt.”",
+     "hanzi": "由此____，企业唯有坚持技术创新，方能在激烈的市场竞争中立于不败之地。",
+     "pinyin": "Yóu cǐ kě jiàn, qǐyè wéiyǒu jiānchí jìshù chuàngxīn, fāng néng zài jīliè de shìchǎng jìngzhēng zhōng lì yú bú bài zhī dì.",
+     "speech": "由此可见，企业唯有坚持技术创新，方能在激烈的市场竞争中立于不败之地。",
+     "options": [
+      "可见",
+      "空间",
+      "将近",
+      "口袋"
+     ],
+     "answer": "可见",
+     "hint": "Đáp án: 可见 = có thể thấy rõ (rằng điều này đúng)"
+    }
+   ]
+  },
+  {
+   "id": "e_0263_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “克服”",
+     "hanzi": "克服",
+     "pinyin": "kè fú",
+     "speech": "克服",
+     "options": [
+      "chinh phục",
+      "khai trương kinh doanh",
+      "kiểm soát",
+      "kết hợp"
+     ],
+     "answer": "chinh phục",
+     "hint": "克服 — kè fú — chinh phục"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “控制”",
+     "hanzi": "控制",
+     "pinyin": "kòng zhì",
+     "speech": "控制",
+     "options": [
+      "kiểm soát",
+      "khai trương kinh doanh",
+      "trên bầu trời",
+      "kết hợp"
+     ],
+     "answer": "kiểm soát",
+     "hint": "控制 — kòng zhì — kiểm soát"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “空间”",
+     "hanzi": "空间",
+     "pinyin": "kōng jiān",
+     "speech": "空间",
+     "options": [
+      "không gian",
+      "khai trương kinh doanh",
+      "kiểm soát",
+      "kết hợp"
+     ],
+     "answer": "không gian",
+     "hint": "空间 — kōng jiān — không gian"
+    }
+   ]
+  },
+  {
+   "id": "e_0263_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "可靠",
+     "pinyin": "kě kào",
+     "speech": "可靠",
+     "options": [
+      "đáng tin cậy",
+      "đồ điện gia dụng",
+      "thực sự",
+      "chặt"
+     ],
+     "answer": "đáng tin cậy",
+     "hint": "可靠 — kě kào — đáng tin cậy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "空中",
+     "pinyin": "kōng zhōng",
+     "speech": "空中",
+     "options": [
+      "trên bầu trời",
+      "đồ điện gia dụng",
+      "thực sự",
+      "chặt"
+     ],
+     "answer": "trên bầu trời",
+     "hint": "空中 — kōng zhōng — trên bầu trời"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "口味",
+     "pinyin": "kǒu wèi",
+     "speech": "口味",
+     "options": [
+      "sở thích của một người",
+      "đồ điện gia dụng",
+      "thực sự",
+      "chặt"
+     ],
+     "answer": "sở thích của một người",
+     "hint": "口味 — kǒu wèi — sở thích của một người"
+    }
+   ]
+  },
+  {
+   "id": "e_0263_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “口味”",
+     "hanzi": "口味",
+     "pinyin": "kǒu wèi",
+     "speech": "口味",
+     "options": [
+      "sở thích của một người",
+      "có thể thấy rõ (rằng điều này đúng)",
+      "nhà kho",
+      "kéo"
+     ],
+     "answer": "sở thích của một người",
+     "hint": "口味 — kǒu wèi — sở thích của một người"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “空间”",
+     "hanzi": "空间",
+     "pinyin": "kōng jiān",
+     "speech": "空间",
+     "options": [
+      "không gian",
+      "có thể thấy rõ (rằng điều này đúng)",
+      "nhà kho",
+      "kéo"
+     ],
+     "answer": "không gian",
+     "hint": "空间 — kōng jiān — không gian"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “客服”",
+     "hanzi": "客服",
+     "pinyin": "kè fú",
+     "speech": "客服",
+     "options": [
+      "dịch vụ khách hàng",
+      "có thể thấy rõ (rằng điều này đúng)",
+      "nhà kho",
+      "kéo"
+     ],
+     "answer": "dịch vụ khách hàng",
+     "hint": "客服 — kè fú — dịch vụ khách hàng"
+    }
+   ]
+  },
+  {
+   "id": "e_0263_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “可怕”",
+     "hanzi": "可怕",
+     "pinyin": "kě pà",
+     "speech": "可怕",
+     "options": [
+      "kinh khủng",
+      "cố gắng hết sức",
+      "nút",
+      "đầu tiên (trong danh sách, là bên trong hợp đồng, v.v.)"
+     ],
+     "answer": "kinh khủng",
+     "hint": "可怕 — kě pà — kinh khủng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “库”",
+     "hanzi": "库",
+     "pinyin": "kù",
+     "speech": "库",
+     "options": [
+      "nhà kho",
+      "cố gắng hết sức",
+      "nút",
+      "đầu tiên (trong danh sách, là bên trong hợp đồng, v.v.)"
+     ],
+     "answer": "nhà kho",
+     "hint": "库 — kù — nhà kho"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “口味”",
+     "hanzi": "口味",
+     "pinyin": "kǒu wèi",
+     "speech": "口味",
+     "options": [
+      "sở thích của một người",
+      "cố gắng hết sức",
+      "nút",
+      "đầu tiên (trong danh sách, là bên trong hợp đồng, v.v.)"
+     ],
+     "answer": "sở thích của một người",
+     "hint": "口味 — kǒu wèi — sở thích của một người"
+    }
+   ]
+  },
+  {
+   "id": "e_0263_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "空间",
+     "pinyin": "kōng jiān",
+     "speech": "空间",
+     "options": [
+      "không gian",
+      "một cách bất ngờ",
+      "túi",
+      "thiết lập"
+     ],
+     "answer": "không gian",
+     "hint": "空间 — kōng jiān — không gian"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "空中",
+     "pinyin": "kōng zhōng",
+     "speech": "空中",
+     "options": [
+      "trên bầu trời",
+      "một cách bất ngờ",
+      "túi",
+      "thiết lập"
+     ],
+     "answer": "trên bầu trời",
+     "hint": "空中 — kōng zhōng — trên bầu trời"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "控制",
+     "pinyin": "kòng zhì",
+     "speech": "控制",
+     "options": [
+      "kiểm soát",
+      "một cách bất ngờ",
+      "túi",
+      "thiết lập"
+     ],
+     "answer": "kiểm soát",
+     "hint": "控制 — kòng zhì — kiểm soát"
+    }
+   ]
+  },
+  {
+   "id": "e_0263_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Việc xây dựng trạm vũ trụ tiến triển thuận lợi.”",
+     "hanzi": "____站建设进展顺利。",
+     "pinyin": "Kōngjiānzhàn jiànshè jìnzhǎn shùnlì.",
+     "speech": "空间站建设进展顺利。",
+     "options": [
+      "空间",
+      "角色",
+      "脚步",
+      "救"
+     ],
+     "answer": "空间",
+     "hint": "Đáp án: 空间 = không gian"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn kiểm soát chi phí.”",
+     "hanzi": "你想____成本。",
+     "pinyin": "Nǐ xiǎng kòngzhì chéngběn",
+     "speech": "你想控制成本。",
+     "options": [
+      "控制",
+      "角色",
+      "脚步",
+      "救"
+     ],
+     "answer": "控制",
+     "hint": "Đáp án: 控制 = kiểm soát"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tây Vương Mẫu tặng Hậu Nghệ một viên tiên dược trường sinh bất tử làm phần thưởng.”",
+     "hanzi": "西王母送给后羿一____长生不死的仙药作为奖励。",
+     "pinyin": "Xīwángmǔ sòng gěi Hòuyì yì kē chángshēng bùsǐ de xiānyào zuòwéi jiǎnglì.",
+     "speech": "西王母送给后羿一颗长生不死的仙药作为奖励。",
+     "options": [
+      "颗",
+      "角色",
+      "脚步",
+      "救"
+     ],
+     "answer": "颗",
+     "hint": "Đáp án: 颗 = lượng từ cho vật nhỏ hình cầu, ngọc trai, hạt bắp, răng, trái tim, vệ tinh, v.v."
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Kể chuyện đã qua có trình tự. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 加速(jiā sù)、家电(jiā diàn)、家务(jiā wù)、嘉宾(jiā bīn)、甲(jiǎ)、假如(jiǎ rú)、驾驶(jià shǐ)、驾照(jià zhào)、架(jià)、坚强(jiān qiáng)、艰苦(jiān kǔ)、减肥(jiǎn féi)、剪(Jiǎn)、剪刀(jiǎn dāo)、简历(jiǎn lì)、简直(jiǎn zhí)、建(jiàn)、建立(jiàn lì)、建设(jiàn shè)、建造(jiàn zào)、建筑(jiàn zhù)、渐渐(jiàn jiàn)、键(jiàn)、键盘(jiàn pán)、将近(jiāng jìn)、讲话(jiǎng huà)、讲究(jiǎng jiu)、讲述(jiǎng shù)、讲座(jiǎng zuò)、奖励(jiǎng lì)、降水(jiàng shuǐ)、交换(jiāo huàn)、交往(jiāo wǎng)、交易(jiāo yì)、浇(jiāo)、角度(jiǎo dù)、脚步(jiǎo bù)、较(jiào)、教材(jiào cái)、阶段(jiē duàn)、接触(jiē chù)、接待(jiē dài)、接近(jiē jìn)、接收(jiē shōu)、节省(jié shěng)、结(jiē)、结构(jié gòu)、结合(jié hé)、结论(jié lùn)、届(jiè)、今日(jīn rì)、尽快(jǐn kuài)、尽量(jǐn liàng)、紧(jǐn)、紧急(jǐn jí)、紧密(jǐn mì)、谨慎(jǐn shèn)、尽力(jìn lì)、进步(jìn bù)、进口(jìn kǒu)、进一步(jìn yī bù)、近代(jìn dài)、近年来(jìn nián lái)、近期(jìn qī)、近日(jìn rì)、经典(jīng diǎn)、经营(jīng yíng)、惊喜(jīng xǐ)、精力(jīng lì)、精神(jīng shén)、静(jìng)、久远(jiǔ yuǎn)、酒吧(jiǔ bā)、救(jiù)、救护车(jiù hù chē)、就业(jiù yè)、居民(jū mín)、居然(jū rán)、居住(jū zhù)、橘子(jú zi)、巨大(jù dà)、具备(jù bèi)、具体(jù tǐ)、具有(jù yǒu)、剧场(jù chǎng)、据(jù)、据说(jù shuō)、距(jù)、捐(juān)、决赛(jué sài)、决心(jué xīn)、角色(jué sè)、绝对(jué duì)、开发(kāi fā)、开放(kāi fàng)、开幕(kāi mù)、开幕式(kāi mù shì)、开水(kāi shuǐ)、开通(kāi tōng)、开业(kāi yè)、开展(kāi zhǎn)、看望(kàn wàng)、看作(kàn zuò)、靠(kào)、靠近(kào jìn)、科研(kē yán)、颗(kē)、可见(kě jiàn)、可靠(kě kào)、可怕(kě pà)、克服(kè fú)、客服(kè fú)、客观(kè guān)、客户(kè hù)、空间(kōng jiān)、空中(kōng zhōng)、控制(kòng zhì)、口袋(kǒu dài)、口味(kǒu wèi)、库(kù). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "科研",
+   "pinyin": "kē yán"
+  },
+  {
+   "hanzi": "颗",
+   "pinyin": "kē"
+  },
+  {
+   "hanzi": "可见",
+   "pinyin": "kě jiàn"
+  },
+  {
+   "hanzi": "可靠",
+   "pinyin": "kě kào"
+  },
+  {
+   "hanzi": "可怕",
+   "pinyin": "kě pà"
+  },
+  {
+   "hanzi": "克服",
+   "pinyin": "kè fú"
+  },
+  {
+   "hanzi": "客服",
+   "pinyin": "kè fú"
+  },
+  {
+   "hanzi": "客观",
+   "pinyin": "kè guān"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Kể chuyện đã qua có trình tự. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Kể chuyện đã qua có trình tự. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 7 từ mới, 1 bộ thủ; nắm: 刚 / 刚才 / 终于 / 一…就… Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 补语 — 形容词/心理动词+得+不得了",
+   "body": "\"补语 — 形容词/心理动词+得+不得了\" thuộc nhóm bổ ngữ (补语). Bổ ngữ bổ sung ý nghĩa cho động từ/tính từ đứng TRƯỚC nó — trả lời \"như thế nào\", \"bao nhiêu\", \"ở đâu\". Ba loại chính: bổ ngữ mức độ (V + 得 + adj: 跑得很快), bổ ngữ kết quả (V + 到/完/懂: 看懂), bổ ngữ khả năng (V + 得/不 + complement: 看得懂/看不懂). Mẫu câu: Động từ/Tính từ + Bổ ngữ → \"[V/Adj] + 得/到/完 + [bổ ngữ]\". Giải thích: Động từ + 得 + Bổ ngữ. 得 nối động từ với phần mô tả mức độ hoặc kết quả của hành động. Ví dụ: 收到大学的录取通知书，她激动得不得了。 (shou dao da xue de lu qu tong zhi shu ta ji dong de bu de le) — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (补语 — 程度补语2): 形容词/心理动词+得+不得了 Câu mẫu chuẩn: 收到大学的录取通知书，她激动得不得了。 / 听到父亲被送去急诊的消息，她担心得不得了。 ⚠️ Lỗi kinh điển: quên 得 — \"他跑很快\" sai, phải \"他跑得很快\". Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "收到大学的录取通知书，她激动得不得了。",
+     "pinyin": "shou dao da xue de lu qu tong zhi shu ta ji dong de bu de le",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "科研",
+     "pinyin": "kē yán",
+     "vietnamese": "nghiên cứu (khoa học)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khoa nghiên nghiền nghiến nghiện · bộ 禾 · bộ 禾 \"Cây lúa / Mùa màng\" — Chỉ cây lúa, mùa vụ, thời tiết nông nghiệp, sự hài hòa. · 18 nét · thanh 1,2 · tần suất #9732",
+     "example": {
+      "hanzi": "科研成果转化速度加快。",
+      "pinyin": "Kēyán chéngguǒ zhuǎnhuà sùdù jiākuài.",
+      "vietnamese": "Tốc độ chuyển đổi kết quả nghiên cứu khoa học được tăng nhanh."
+     }
+    },
+    {
+     "hanzi": "颗",
+     "pinyin": "kē",
+     "vietnamese": "lượng từ cho vật nhỏ hình cầu, ngọc trai, hạt bắp, răng, trái tim, vệ tinh, v.v.",
+     "pos": "lượng từ",
+     "note": "lượng từ — Đơn vị đếm — đứng giữa số từ và danh từ: 三本书. · Hán-Việt: khỏa · bộ 页 · bộ 页 \"Đầu người / Trang giấy\" — Chỉ phần đầu, khuôn mặt, cổ, suy nghĩ hoặc trang sách. · 14 nét · thanh 1 · tần suất #1392"
+    },
+    {
+     "hanzi": "可见",
+     "pinyin": "kě jiàn",
+     "vietnamese": "có thể thấy rõ (rằng điều này đúng)",
+     "pos": "liên từ",
+     "note": "liên từ — Nối hai thành phần — luôn đứng giữa hai vế. · Hán-Việt: khả kiến · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 9 nét · thanh 3,4 · tần suất #8748"
+    },
+    {
+     "hanzi": "可靠",
+     "pinyin": "kě kào",
+     "vietnamese": "đáng tin cậy",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: khả kháo · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 20 nét · thanh 3,4 · tần suất #4079"
+    },
+    {
+     "hanzi": "可怕",
+     "pinyin": "kě pà",
+     "vietnamese": "kinh khủng",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: khả phạ · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 13 nét · thanh 3,4 · tần suất #2006"
+    },
+    {
+     "hanzi": "克服",
+     "pinyin": "kè fú",
+     "vietnamese": "chinh phục",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khắc phục · bộ 儿 · bộ 月 \"Mặt trăng / Tháng / Bộ phận cơ thể (Nhục)\" — Chỉ mặt trăng ban đêm, các tháng, và các bộ phận nội tạng trên cơ thể người. · 15 nét · thanh 4,2 · tần suất #4119"
+    },
+    {
+     "hanzi": "客服",
+     "pinyin": "kè fú",
+     "vietnamese": "dịch vụ khách hàng",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: khách phục · bộ 十 · bộ 月 \"Mặt trăng / Tháng / Bộ phận cơ thể (Nhục)\" — Chỉ mặt trăng ban đêm, các tháng, và các bộ phận nội tạng trên cơ thể người. · 17 nét · thanh 4,2"
+    },
+    {
+     "hanzi": "客观",
+     "pinyin": "kè guān",
+     "vietnamese": "khách quan",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: khách quan · bộ 宀 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 15 nét · thanh 4,1 · tần suất #5447"
+    },
+    {
+     "hanzi": "客户",
+     "pinyin": "kè hù",
+     "vietnamese": "khách hàng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khách hộ · bộ 宀 · 13 nét · thanh 4,4 · tần suất #1095",
+     "example": {
+      "hanzi": "我想接待客户。",
+      "pinyin": "Wǒ xiǎng jiēdài kèhù",
+      "vietnamese": "Tôi muốn tiếp khách."
+     }
+    },
+    {
+     "hanzi": "空间",
+     "pinyin": "kōng jiān",
+     "vietnamese": "không gian",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: không gian · bộ 穴 · bộ 门 \"Cánh cửa / Cổng vào\" — Chỉ cửa ra vào, hỏi han, khoảng cách giữa hai cánh cửa. · 15 nét · thanh 1,1 · tần suất #1306",
+     "example": {
+      "hanzi": "空间站建设进展顺利。",
+      "pinyin": "Kōngjiānzhàn jiànshè jìnzhǎn shùnlì.",
+      "vietnamese": "Việc xây dựng trạm vũ trụ tiến triển thuận lợi."
+     }
+    },
+    {
+     "hanzi": "空中",
+     "pinyin": "kōng zhōng",
+     "vietnamese": "trên bầu trời",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: không trung · bộ 穴 · 12 nét · thanh 1,1 · tần suất #3417"
+    },
+    {
+     "hanzi": "控制",
+     "pinyin": "kòng zhì",
+     "vietnamese": "kiểm soát",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khống chế · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 19 nét · thanh 4,4 · tần suất #569",
+     "example": {
+      "hanzi": "你想控制成本。",
+      "pinyin": "Nǐ xiǎng kòngzhì chéngběn",
+      "vietnamese": "Bạn muốn kiểm soát chi phí."
+     }
+    },
+    {
+     "hanzi": "口袋",
+     "pinyin": "kǒu dài",
+     "vietnamese": "túi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khẩu đại · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 14 nét · thanh 3,4 · tần suất #4512"
+    },
+    {
+     "hanzi": "口味",
+     "pinyin": "kǒu wèi",
+     "vietnamese": "sở thích của một người",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khẩu vị · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 11 nét · thanh 3,4 · tần suất #4455"
+    },
+    {
+     "hanzi": "库",
+     "pinyin": "kù",
+     "vietnamese": "nhà kho",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khố · bộ 广 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 7 nét · thanh 4 · tần suất #2737"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “可靠” theo âm Hán-Việt “khả” rồi gắn nghĩa “đáng tin cậy” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 可靠 (kě kào) = đáng tin cậy [Hán-Việt: khả]\n• 控制 (kòng zhì) = kiểm soát [Hán-Việt: khống]\n• 科研 (kē yán) = nghiên cứu (khoa học) [Hán-Việt: khoa]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 可 (khả)",
+   "seed": {
+    "hanzi": "可",
+    "pinyin": "kě",
+    "meaning": "(tiền tố) có thể; được; có khả năng; -được",
+    "hanviet": "khả",
+    "defEn": "may, can, -able; possibly",
+    "radical": "口",
+    "strokes": 5,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "可怕",
+     "pinyin": "kěpà",
+     "vietnamese": "kinh khủng"
+    },
+    {
+     "hanzi": "可靠",
+     "pinyin": "kěkào",
+     "vietnamese": "đáng tin cậy"
+    },
+    {
+     "hanzi": "可见",
+     "pinyin": "kějiàn",
+     "vietnamese": "có thể thấy rõ (rằng điều này đúng)"
+    },
+    {
+     "hanzi": "可以",
+     "pinyin": "kěyǐ",
+     "vietnamese": "Có thể"
+    },
+    {
+     "hanzi": "可能",
+     "pinyin": "kěnéng",
+     "vietnamese": "có thể (xảy ra)"
+    },
+    {
+     "hanzi": "可是",
+     "pinyin": "kěshì",
+     "vietnamese": "nhưng"
+    },
+    {
+     "hanzi": "可爱",
+     "pinyin": "kě’ài",
+     "vietnamese": "đáng yêu"
+    },
+    {
+     "hanzi": "可乐",
+     "pinyin": "kě lè",
+     "vietnamese": "vui"
+    },
+    {
+     "hanzi": "可惜",
+     "pinyin": "kěxī",
+     "vietnamese": "thật đáng tiếc"
+    },
+    {
+     "hanzi": "尽可能",
+     "pinyin": "jǐn kě néng",
+     "vietnamese": "càng nhiều càng tốt"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 可见 (kě jiàn) — có thể thấy rõ (rằng điều này đúng) 可 = khả \"có thể\" + 见 = kiến \"thấy\" Âm Hán-Việt ghép: khả kiến — gợi nhớ rất gần nghĩa thật. 2. 可靠 (kě kào) — đáng tin cậy 可 = khả \"có thể\" + 靠 = kháo \"dựa vào\" Âm Hán-Việt ghép: khả kháo — gợi nhớ rất gần nghĩa thật. 3. 可怕 (kě pà) — kinh khủng 可 = khả \"có thể\" + 怕 = phạ \"sợ\" Âm Hán-Việt ghép: khả phạ — gợi nhớ rất gần nghĩa thật. 4. 克服 (kè fú) — chinh phục 克 = khắc \"có thể\" + 服 = phục \"quần áo\" Âm Hán-Việt ghép: khắc phục — gợi nhớ rất gần nghĩa thật. 5. 客服 (kè fú) — dịch vụ khách hàng 客 = khách \"khách hàng\" + 服 = phục \"quần áo\" Âm Hán-Việt ghép: khách phục — gợi nhớ rất gần nghĩa thật. 6. 客观 (kè guān) — khách quan 客 = khách \"khách hàng\" + 观 = quan \"bi quan\" Âm Hán-Việt ghép: khách quan — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 可 (có thể) · 口 (miệng) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 书面语 vs 口语 trong đề thi: phần nghe dùng khẩu ngữ ( gonna→要), phần đọc dùng thư ngữ — luyện tai với 2 tốc độ khác nhau. 2. Thành ngữ 成语: đừng học nghĩa đen — \"画蛇添足\" (vẽ rắn thêm chân) nghĩa là \"thừa thãi\". Học kèm 1 ví dụ duy nhất. 3. 被 động văn viết: 被 chỉ dùng khi thật sự bị động tiêu cực — đừng dịch mọi câu \"bị\" sang 被. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Khởi nghiệp & kinh doanh (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "咱们喜欢写商业计划。",
+     "pinyin": "Zánmen xǐhuan xiě shāngyè jìhuà",
+     "vietnamese": "Chúng mình thích viết kế hoạch kinh doanh."
+    },
+    {
+     "hanzi": "你喜欢控制成本。",
+     "pinyin": "Nǐ xǐhuan kòngzhì chéngběn",
+     "vietnamese": "Bạn thích kiểm soát chi phí."
+    },
+    {
+     "hanzi": "他们喜欢开发客户。",
+     "pinyin": "Tāmen xǐhuan kāifā kèhù",
+     "vietnamese": "Họ thích phát triển khách hàng."
+    },
+    {
+     "hanzi": "我不喜欢创业。",
+     "pinyin": "Wǒ bù xǐhuan chuàngyè",
+     "vietnamese": "Tôi không thích khởi nghiệp."
+    },
+    {
+     "hanzi": "你们不喜欢找合伙人。",
+     "pinyin": "Nǐmen bù xǐhuan zhǎo héhuǒrén",
+     "vietnamese": "Các bạn không thích tìm đối tác."
+    },
+    {
+     "hanzi": "他不喜欢写商业计划。",
+     "pinyin": "Tā bù xǐhuan xiě shāngyè jìhuà",
+     "vietnamese": "Anh ấy không thích viết kế hoạch kinh doanh."
+    },
+    {
+     "hanzi": "我们不喜欢控制成本。",
+     "pinyin": "Wǒmen bù xǐhuan kòngzhì chéngběn",
+     "vietnamese": "Chúng tôi không thích kiểm soát chi phí."
+    },
+    {
+     "hanzi": "你不喜欢开发客户。",
+     "pinyin": "Nǐ bù xǐhuan kāifā kèhù",
+     "vietnamese": "Bạn không thích phát triển khách hàng."
+    },
+    {
+     "hanzi": "她经常创业。",
+     "pinyin": "Tā jīngcháng chuàngyè",
+     "vietnamese": "Chị ấy thường khởi nghiệp."
+    },
+    {
+     "hanzi": "我经常找合伙人。",
+     "pinyin": "Wǒ jīngcháng zhǎo héhuǒrén",
+     "vietnamese": "Tôi thường tìm đối tác."
+    },
+    {
+     "hanzi": "你们经常写商业计划。",
+     "pinyin": "Nǐmen jīngcháng xiě shāngyè jìhuà",
+     "vietnamese": "Các bạn thường viết kế hoạch kinh doanh."
+    },
+    {
+     "hanzi": "咱们经常控制成本。",
+     "pinyin": "Zánmen jīngcháng kòngzhì chéngběn",
+     "vietnamese": "Chúng mình thường kiểm soát chi phí."
+    },
+    {
+     "hanzi": "我们经常开发客户。",
+     "pinyin": "Wǒmen jīngcháng kāifā kèhù",
+     "vietnamese": "Chúng tôi thường phát triển khách hàng."
+    },
+    {
+     "hanzi": "他们很少创业。",
+     "pinyin": "Tāmen hěn shǎo chuàngyè",
+     "vietnamese": "Họ ít khi khởi nghiệp."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Sân Bay & Thủ Tục Check-in",
+   "lines": [
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "您好，请出示您的护照和机票。",
+     "pinyin": "Nín hǎo, qǐng chūshì nín de hùzhào hé jīpiào.",
+     "vietnamese": "Xin chào, xin vui lòng xuất trình hộ chiếu và vé máy bay của bạn."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "这是我的护照，我想选一个靠窗的座位。",
+     "pinyin": "Zhè shì wǒ de hùzhào, wǒ xiǎng xuǎn yí gè kào chuāng de zuòwèi.",
+     "vietnamese": "Đây là hộ chiếu của tôi, tôi muốn chọn một chỗ ngồi cạnh cửa sổ."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "好的，给您登机牌。登机口在12号，请提前半小时登机。",
+     "pinyin": "Hǎo de, gěi nín dēngjīpái. Dēngjīkǒu zài shí’èr hào, qǐng tíqián bàn xiǎoshí dēngjī.",
+     "vietnamese": "Dạ được, gửi bạn thẻ lên máy bay. Cổng lên số 12, vui lòng đến trước 30 phút nhé."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "好的，非常感谢！祝你工作顺利。",
+     "pinyin": "Hǎo de, fēicháng gǎnxiè! Zhù nǐ gōngzuò shùnlì.",
+     "vietnamese": "Vâng, cảm ơn bạn rất nhiều! Chúc bạn công việc thuận lợi."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"客服\" (kè fú)",
+     "options": [
+      "kinh khủng",
+      "sở thích của một người",
+      "dịch vụ khách hàng",
+      "nhà kho"
+     ],
+     "answer": 2,
+     "explain": "\"客服\" = dịch vụ khách hàng. Ví dụ: dịch vụ khách hàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"客户\" (kè hù)",
+     "options": [
+      "khách hàng",
+      "khách quan",
+      "chinh phục",
+      "kinh khủng"
+     ],
+     "answer": 0,
+     "explain": "\"客户\" = khách hàng. Ví dụ: Tôi muốn tiếp khách."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"口味\" (kǒu wèi)",
+     "options": [
+      "túi",
+      "đáng tin cậy",
+      "sở thích của một người",
+      "khách hàng"
+     ],
+     "answer": 2,
+     "explain": "\"口味\" = sở thích của một người. Ví dụ: sở thích của một người"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"客观\"",
+     "options": [
+      "kē",
+      "kē yán",
+      "kè guān",
+      "kè fú"
+     ],
+     "answer": 2,
+     "explain": "\"客观\" đọc là kè guān = khách quan."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"空间\"",
+     "options": [
+      "kè guān",
+      "kǒu wèi",
+      "kù",
+      "kōng jiān"
+     ],
+     "answer": 3,
+     "explain": "\"空间\" đọc là kōng jiān = không gian."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你们经常写商业计划。\" nghĩa là gì?",
+     "options": [
+      "Chị ấy thường khởi nghiệp",
+      "Các bạn thường viết kế hoạch kinh doanh",
+      "Chúng mình thích viết kế hoạch kinh doanh",
+      "Bạn thích kiểm soát chi phí"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Các bạn thường viết kế hoạch kinh doanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"她经常创业。\" nghĩa là gì?",
+     "options": [
+      "Bạn thích kiểm soát chi phí",
+      "Chúng mình thường kiểm soát chi phí",
+      "Chúng tôi không thích kiểm soát chi phí",
+      "Chị ấy thường khởi nghiệp"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Chị ấy thường khởi nghiệp."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你想＿＿成本。” (Bạn muốn kiểm soát chi phí.)",
+     "answer": "控制",
+     "explain": "Câu đúng: 你想控制成本。 (Nǐ xiǎng kòngzhì chéngběn) — “控制” = kiểm soát."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我想接待＿＿。” (Tôi muốn tiếp khách.)",
+     "answer": "客户",
+     "explain": "Câu đúng: 我想接待客户。 (Wǒ xiǎng jiēdài kèhù) — “客户” = khách hàng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “＿＿成果转化速度加快。” (Tốc độ chuyển đổi kết quả nghiên cứu khoa học được tăng nhanh.)",
+     "answer": "科研",
+     "explain": "Câu đúng: 科研成果转化速度加快。 (Kēyán chéngguǒ zhuǎnhuà sùdù jiākuài.) — “科研” = nghiên cứu (khoa học)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “控制” (kiểm soát): “控制” đọc là “＿＿”",
+     "answer": "kòng zhì",
+     "explain": "控制 đọc là kòng zhì = kiểm soát."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"补语 — 形容词/心理动词+得+不得了\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + 得 + Bổ ngữ. 得 nối động từ với phần mô tả mức độ hoặc kết quả của hành động.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"回报\" (huíbào) và \"汇报\" (huìbào) chỉ khác thanh điệu. \"汇报\" nghĩa là gì?",
+     "options": [
+      "khách hàng",
+      "dịch vụ khách hàng",
+      "khách quan",
+      "báo cáo"
+     ],
+     "answer": 3,
+     "explain": "\"回报\" = (để) đáp lại · \"汇报\" = báo cáo — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"千\" (qiān) và \"钱\" (qián) chỉ khác thanh điệu. \"钱\" nghĩa là gì?",
+     "options": [
+      "Tiền bạc",
+      "lượng từ cho vật nhỏ hình cầu",
+      "khách hàng",
+      "sở thích của một người"
+     ],
+     "answer": 0,
+     "explain": "\"千\" = Nghìn · \"钱\" = Tiền bạc — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: ＿＿站建设进展顺利。",
+     "options": [
+      "客户",
+      "可靠",
+      "控制",
+      "空间"
+     ],
+     "answer": 3,
+     "explain": "Câu đúng: 空间站建设进展顺利。 (Kōngjiānzhàn jiànshè jìnzhǎn shùnlì.) — Việc xây dựng trạm vũ trụ tiến triển thuận lợi. · \"空间\" = không gian."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: ＿＿成果转化速度加快。",
+     "options": [
+      "客服",
+      "口味",
+      "控制",
+      "科研"
+     ],
+     "answer": 3,
+     "explain": "Câu đúng: 科研成果转化速度加快。 (Kēyán chéngguǒ zhuǎnhuà sùdù jiākuài.) — Tốc độ chuyển đổi kết quả nghiên cứu khoa học được tăng nhanh. · \"科研\" = nghiên cứu (khoa học)."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 。 / 惊喜 / 咱们喜欢给朋友",
+     "answer": "咱们喜欢给朋友惊喜。",
+     "explain": "Câu đúng: 咱们喜欢给朋友惊喜。 (Zánmen xǐhuan gěi péngyou jīngxǐ) — Chúng mình thích gây bất ngờ cho bạn."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (补语 — 形容词/心理动词+得+不得了). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Kể chuyện đã qua có trình tự — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 补语 — 形容词/心理动词+得+不得了.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 7 từ mới, 1 bộ thủ; nắm: 刚 / 刚才 / 终于 / 一…就…"
+ ],
+ "summary": "Ngày 263: Kể chuyện đã qua có trình tự — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (科研 颗 可见 可靠 可怕) — ngày mai: Kể chuyện đã qua có trình tự — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

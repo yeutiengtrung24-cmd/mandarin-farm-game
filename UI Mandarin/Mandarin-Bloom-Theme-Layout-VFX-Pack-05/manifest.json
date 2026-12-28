@@ -1,0 +1,72 @@
+{
+  "package": "Mandarin Bloom Theme, Layout & VFX Pack 05",
+  "version": "1.0.0",
+  "themes": [
+    "spring-garden",
+    "peach-tea",
+    "sky-library",
+    "matcha-study",
+    "lavender-dusk",
+    "ink-and-paper",
+    "lantern-festival",
+    "moon-mid-autumn",
+    "winter-cocoa",
+    "summer-citrus",
+    "rose-valentine",
+    "midnight-focus"
+  ],
+  "theme_count": 12,
+  "layouts": [
+    "dashboard",
+    "lesson-reader",
+    "lesson-focus",
+    "flashcard-study",
+    "quiz-arena",
+    "speaking-studio",
+    "writing-practice",
+    "vocabulary-garden",
+    "calendar-planner",
+    "journey-map",
+    "achievement-gallery",
+    "progress-report",
+    "course-catalog",
+    "story-chapter",
+    "profile-studio",
+    "festival-home"
+  ],
+  "layout_count": 16,
+  "vfx": [
+    "mb-vfx-blossom-corner",
+    "mb-vfx-blossom-trail",
+    "mb-vfx-golden-halo",
+    "mb-vfx-study-stars",
+    "mb-vfx-paper-sparkles",
+    "mb-vfx-cloud-puffs",
+    "mb-vfx-bamboo-frame",
+    "mb-vfx-lantern-glow",
+    "mb-vfx-moon-window",
+    "mb-vfx-rainy-window",
+    "mb-vfx-leaf-cascade",
+    "mb-vfx-citrus-pop",
+    "mb-vfx-confetti-ribbons",
+    "mb-vfx-warm-bokeh",
+    "mb-vfx-magic-dust",
+    "mb-vfx-jade-wave",
+    "mb-vfx-book-glimmer",
+    "mb-vfx-heart-bloom",
+    "mb-vfx-streak-flame",
+    "mb-vfx-celebration-rays"
+  ],
+  "vfx_count": 20,
+  "entrypoints": [
+    "themes/mandarin-bloom-themes.css",
+    "layouts/mandarin-bloom-layouts.css",
+    "react/ThemeRoot.tsx",
+    "react/PageShell.tsx"
+  ],
+  "notes": [
+    "Theme is switched by setting data-theme on a root element.",
+    "Layout recipes are structural CSS patterns; connect app data and routing in the existing project.",
+    "SVG VFX are independent decorative overlays and should be lazy-loaded when below the fold."
+  ]
+}

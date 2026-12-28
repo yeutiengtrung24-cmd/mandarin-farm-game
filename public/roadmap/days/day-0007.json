@@ -1,0 +1,542 @@
+{
+ "meta": {
+  "day_id": 7,
+  "day_code": "0007",
+  "theme": "Ngày xả hơi: Văn hóa Trung Quốc & game nhẹ",
+  "target_goals": "Giữ chuỗi ngày (streak) không áp lực; nghe lại âm đã học; làm quen 3 từ văn hóa (không chấm điểm); chơi 2 mini-game",
+  "week_topic": "Thanh điệu & thanh mẫu: 4 thanh, 6 vận mẫu đơn, b p m f · d t n l · g k h · j q x · zh ch sh r · z c s",
+  "week_global": 1,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "relax",
+  "phase": 1,
+  "month": 1,
+  "week": 1,
+  "total_minutes": 25,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 5,
+  "items_count": 8,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "中国",
+   "pinyin": "Zhōngguó",
+   "hanViet": "Trung Quốc",
+   "vietBoi": "Trung cúc",
+   "vietnamese": "Trung Quốc",
+   "strokes": 12,
+   "tone": 1,
+   "example": {
+    "hanzi": "中国",
+    "pinyin": "Zhōngguó",
+    "vietnamese": "Trung Quốc"
+   },
+   "bonus": true
+  },
+  {
+   "hanzi": "熊猫",
+   "pinyin": "xióngmāo",
+   "hanViet": "hùng miêu",
+   "vietBoi": "xống mao",
+   "vietnamese": "gấu trúc",
+   "strokes": 25,
+   "tone": 2,
+   "example": {
+    "hanzi": "熊猫",
+    "pinyin": "xióngmāo",
+    "vietnamese": "gấu trúc"
+   },
+   "bonus": true
+  },
+  {
+   "hanzi": "饺子",
+   "pinyin": "jiǎozi",
+   "hanViet": "giảo tử",
+   "vietBoi": "chéo chư",
+   "vietnamese": "sủi cảo",
+   "strokes": 12,
+   "tone": 3,
+   "example": {
+    "hanzi": "饺子",
+    "pinyin": "jiǎozi",
+    "vietnamese": "sủi cảo"
+   },
+   "bonus": true
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Nền tảng: thanh điệu, vận mẫu, nét viết",
+ "vocab_quota": 3,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0007_1",
+   "type": "match_pairs",
+   "feature_id": 52,
+   "prompt": "Lật thẻ tìm cặp (chế độ thư giãn, không giới hạn thời gian).",
+   "pairs": [
+    {
+     "hanzi": "妈",
+     "pinyin": "mā"
+    },
+    {
+     "hanzi": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "hanzi": "很",
+     "pinyin": "hěn"
+    },
+    {
+     "hanzi": "家",
+     "pinyin": "jiā"
+    },
+    {
+     "hanzi": "茶",
+     "pinyin": "chá"
+    },
+    {
+     "hanzi": "中国",
+     "pinyin": "Zhōngguó"
+    }
+   ],
+   "timed": false,
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “饺子”",
+     "hanzi": "饺子",
+     "pinyin": "jiǎozi",
+     "speech": "饺子",
+     "options": [
+      "sủi cảo",
+      "gấu trúc",
+      "Trung Quốc",
+      "áp suất cao"
+     ],
+     "answer": "sủi cảo",
+     "hint": "饺子 — jiǎozi — sủi cảo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “中国”",
+     "hanzi": "中国",
+     "pinyin": "Zhōngguó",
+     "speech": "中国",
+     "options": [
+      "Trung Quốc",
+      "sủi cảo",
+      "gấu trúc",
+      "thu hút"
+     ],
+     "answer": "Trung Quốc",
+     "hint": "中国 — Zhōngguó — Trung Quốc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “熊猫”",
+     "hanzi": "熊猫",
+     "pinyin": "xióngmāo",
+     "speech": "熊猫",
+     "options": [
+      "gấu trúc",
+      "sủi cảo",
+      "Trung Quốc",
+      "vinh dự và vinh quang"
+     ],
+     "answer": "gấu trúc",
+     "hint": "熊猫 — xióngmāo — gấu trúc"
+    }
+   ]
+  },
+  {
+   "id": "e_0007_2",
+   "type": "fish_shooter",
+   "feature_id": 52,
+   "prompt": "Bắn cá nhẹ nhàng: 60 giây, không trừ điểm khi sai.",
+   "vocab_pool": [
+    "妈",
+    "人",
+    "马",
+    "爸",
+    "八",
+    "好",
+    "你",
+    "他",
+    "她",
+    "不",
+    "大",
+    "来",
+    "我",
+    "哥",
+    "喝",
+    "看",
+    "很",
+    "高",
+    "九",
+    "七",
+    "小",
+    "谢",
+    "家",
+    "去",
+    "是",
+    "四",
+    "十",
+    "中",
+    "茶",
+    "日"
+   ],
+   "round_seconds": 60,
+   "penalty": false,
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “饺子”",
+     "hanzi": "饺子",
+     "pinyin": "jiǎozi",
+     "speech": "饺子",
+     "options": [
+      "sủi cảo",
+      "gấu trúc",
+      "Trung Quốc",
+      "áp suất cao"
+     ],
+     "answer": "sủi cảo",
+     "hint": "饺子 — jiǎozi — sủi cảo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “熊猫”",
+     "hanzi": "熊猫",
+     "pinyin": "xióngmāo",
+     "speech": "熊猫",
+     "options": [
+      "gấu trúc",
+      "sủi cảo",
+      "Trung Quốc",
+      "thu hút"
+     ],
+     "answer": "gấu trúc",
+     "hint": "熊猫 — xióngmāo — gấu trúc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “中国”",
+     "hanzi": "中国",
+     "pinyin": "Zhōngguó",
+     "speech": "中国",
+     "options": [
+      "Trung Quốc",
+      "sủi cảo",
+      "gấu trúc",
+      "vinh dự và vinh quang"
+     ],
+     "answer": "Trung Quốc",
+     "hint": "中国 — Zhōngguó — Trung Quốc"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "match_pairs",
+  "fish_shooter"
+ ],
+ "dialogue_ai_prompt": "Bạn là 小明 trò chuyện thoải mái cuối tuần với người học mới học 1 tuần. CHỈ dùng 30 chữ đã học + 熊猫 中国 饺子 và chunk 吗. Câu tối đa 5 chữ, luôn kèm pinyin. Hỏi 3 câu nhẹ nhàng: 你好吗？ 你喝茶吗？ 你看熊猫吗？ Khen mỗi câu trả lời, KHÔNG sửa lỗi phát âm (ngày xả hơi), chỉ kết thúc bằng lời hẹn gặp lại ngày mai.",
+ "speaking_targets": [
+  {
+   "hanzi": "中国",
+   "pinyin": "Zhōngguó"
+  },
+  {
+   "hanzi": "我很好",
+   "pinyin": "wǒ hěn hǎo"
+  }
+ ],
+ "prompt_brief": "Ôn 3 từ nền tảng và các điểm ngữ pháp của ngày.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Vì sao tiếng Trung có thanh điệu — và vì sao bạn đã quen sẵn",
+   "body": "Tiếng Việt cũng là ngôn ngữ thanh điệu (6 thanh), nên bạn có lợi thế lớn hơn người học phương Tây — họ phải tập tai hoàn toàn mới, còn bạn chỉ cần “đổi map” từ 6 thanh Việt sang 4 thanh Trung. Tiếng Trung phổ thông (普通话 Pǔtōnghuà) chỉ có 4 thanh + thanh nhẹ. Mỗi âm tiết bắt buộc mang thanh — không có “âm trung tính” như tiếng Anh. Đây là lý do sai thanh = sai từ: mā/má/mǎ/mà là 4 từ khác nhau. Phương ngữ Trung Quốc (Quảng Đông, Mân, v.v.) còn nhiều thanh hơn — phổ thông được chuẩn hóa để cả nước nói chung một chuẩn, giống cách tiếng Việt chuẩn dựa trên giọng Bắc. Điều thú vị: thanh điệu là di sản hàng nghìn năm — chữ Hán tượng hình không ghi âm, nên thanh điệu đóng vai trò “dấu phụ” giúp phân biệt từ đồng âm. Người xưa phải đọc to, rõ thanh để người nghe hiểu.",
+   "examples": [
+    {
+     "hanzi": "妈",
+     "pinyin": "mā",
+     "vietnamese": "mẹ — thanh 1",
+     "note": "cùng “ma”, 4 thanh = 4 nghĩa"
+    },
+    {
+     "hanzi": "马",
+     "pinyin": "mǎ",
+     "vietnamese": "ngựa — thanh 3",
+     "note": "thanh điệu quyết định nghĩa"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ba từ thưởng văn hóa — nghe & làm quen, chưa cần thuộc",
+   "body": "Hôm nay không học từ mới bắt buộc — chỉ làm quen 3 từ “quốc dân” để bạn có cảm giác thành tựu sớm: 中国 Zhōngguó — Trung Quốc. 中 = giữa/Trung, 国 = nước. “Nước ở giữa” — cách gọi của người Hán với đất nước mình, giống “Trung Quốc” trong tiếng Việt.\n熊猫 xióngmāo — gấu trúc. Quốc bảo của Trung Quốc, biểu tượng hòa bình; xuất hiện trên mọi tem, áo, quảng cáo.\n饺子 jiǎozi — sủi cảo. Món không thể thiếu dịp Tết Nguyên đán; người Trung tin số sủi cảo ăn trong năm mới = số may mắn năm đó. Đọc to 3 từ này vài lần để nghe quen âm điệu — chưa cần nhớ nghĩa chính xác, chỉ cần khi gặp lại không bị “ngơ”.",
+   "examples": [
+    {
+     "hanzi": "中国",
+     "pinyin": "Zhōngguó",
+     "vietnamese": "Trung Quốc",
+     "note": "中=giữa + 国=nước"
+    },
+    {
+     "hanzi": "熊猫",
+     "pinyin": "xióngmāo",
+     "vietnamese": "gấu trúc",
+     "note": "quốc bảo Trung Quốc"
+    },
+    {
+     "hanzi": "饺子",
+     "pinyin": "jiǎozi",
+     "vietnamese": "sủi cảo",
+     "note": "món Tết không thể thiếu"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ thưởng — làm quen, không tính vào SRS",
+   "items": [
+    {
+     "hanzi": "中国",
+     "pinyin": "Zhōngguó",
+     "vietnamese": "Trung Quốc",
+     "note": "bonus — nghe & nhận diện · Hán-Việt: trung quốc · bộ 囗 \"Bao vây / Bức tường thành\" · tần suất #729 · bộ 囗 \"Bao vây / Bức tường thành\" · 12 nét · bộ 囗 \"Bao vây / Bức tường thành\"",
+     "example": {
+      "hanzi": "他不是中国人。",
+      "pinyin": "Tā bú shì Zhōngguó rén.",
+      "vietnamese": "Anh ấy không phải người Trung Quốc."
+     }
+    },
+    {
+     "hanzi": "熊猫",
+     "pinyin": "xióngmāo",
+     "vietnamese": "gấu trúc",
+     "note": "bonus — biểu tượng quốc gia · Hán-Việt: hùng miêu · 11 nét · tần suất #7123",
+     "example": {
+      "hanzi": "熊猫很可爱。",
+      "pinyin": "Xióngmāo hěn kě'ài.",
+      "vietnamese": "Gấu trúc rất đáng yêu. (可爱 học sau)"
+     }
+    },
+    {
+     "hanzi": "饺子",
+     "pinyin": "jiǎozi",
+     "vietnamese": "sủi cảo",
+     "note": "bonus — món Tết · Hán-Việt: giáo tử · bộ 子 \"Con cái / Hạt giống\" · 9 nét · tần suất #11834 · bộ 子 \"Con cái / Hạt giống\" · bộ 子 \"Con cái / Hạt giống\"",
+     "example": {
+      "hanzi": "吃饺子。",
+      "pinyin": "Chī jiǎozi.",
+      "vietnamese": "Ăn sủi cảo. (吃 học sau)"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc nhẹ — câu văn hóa đầu tiên",
+   "sentences": [
+    {
+     "hanzi": "你好。",
+     "pinyin": "Nǐ hǎo. → ní hǎo",
+     "vietnamese": "Xin chào."
+    },
+    {
+     "hanzi": "他是中国人。",
+     "pinyin": "Tā shì Zhōngguó rén.",
+     "vietnamese": "Anh ấy là người Trung Quốc."
+    },
+    {
+     "hanzi": "他不是中国人。",
+     "pinyin": "Tā bú shì Zhōngguó rén.",
+     "vietnamese": "Anh ấy không phải người Trung Quốc. (bú — biến điệu)"
+    },
+    {
+     "hanzi": "我是中国人。",
+     "pinyin": "Wǒ shì Zhōngguó rén. → wó shì…",
+     "vietnamese": "Tôi là người Trung Quốc."
+    },
+    {
+     "hanzi": "中国很好。",
+     "pinyin": "Zhōngguó hěn hǎo. → zhōngguó hén hǎo",
+     "vietnamese": "Trung Quốc rất đẹp/tốt."
+    },
+    {
+     "hanzi": "熊猫可爱。",
+     "pinyin": "Xióngmāo kě'ài.",
+     "vietnamese": "Gấu trúc đáng yêu. (可爱 học sau)"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập nhẹ — không áp lực",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "“中国” nghĩa là gì?",
+     "options": [
+      "gấu trúc",
+      "Trung Quốc",
+      "sủi cảo",
+      "ngựa"
+     ],
+     "answer": 1,
+     "explain": "中国 = Trung Quốc — 中(giữa) + 国(nước)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Quốc bảo của Trung Quốc là con gì?",
+     "options": [
+      "长城 (Vạn Lý Trường Thành)",
+      "熊猫 (gấu trúc)",
+      "龙 (rồng)",
+      "虎 (hổ)"
+     ],
+     "answer": 1,
+     "explain": "熊猫 xióngmāo là biểu tượng quốc gia trên tem, áo, quảng cáo."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Vì sao người Việt có lợi thế khi học thanh điệu tiếng Trung?",
+     "options": [
+      "Vì tiếng Việt giống hệt",
+      "Vì tiếng Việt cũng có thanh điệu",
+      "Vì người Việt phát âm giỏi",
+      "Không có lợi thế"
+     ],
+     "answer": 1,
+     "explain": "Tiếng Việt có 6 thanh — não đã quen phân biệt cao độ, chỉ cần map sang 4 thanh Trung."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền chữ Hán: “gấu trúc” = xióngmāo.",
+     "answer": "熊猫",
+     "explain": "熊 (hùng) + 猫 (miêu) — gấu + mèo = gấu trúc."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đọc to 3 từ thưởng (Zhōngguó, xióngmāo, jiǎozi) mỗi từ 3 lần, rồi tự nói: bạn thấy âm nào khó đọc nhất?",
+     "answer": "Gợi ý: chú ý thanh của từng âm tiết — Zhōngguó có guó thanh 2, xióngmāo có xióng thanh 2 + māo thanh 1, jiǎozi có jiǎo thanh 3 + zi nhẹ.",
+     "explain": "Không cần thuộc — chỉ cần nghe quen. Tuần sau quay lại với từ vựng thật."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. j/q/x + ü: sau j/q/x đọc \"ü\" không tròn môi — \"jū\" không phải \"ju\". 2. Lỗi 是 thừa: \"我是很高兴\" SAI — sau 是 không dùng 很. 3. Lượng từ: không phải danh từ nào cũng 用 个 — 一本书, 一张桌子, 一杯水. Đây là các lỗi đặc trưng của người Việt. Mỗi ngày 3 lỗi — ôn lại trong đầu, khi nói chú ý không lặp lại. 1. 中国 (Zhōngguó) — Trung Quốc 中 = trung \"Trung Quốc\" + 国 = quốc \"quốc gia\" Âm Hán-Việt ghép: trung quốc — gợi nhớ rất gần nghĩa thật. 2. 熊猫 (xióngmāo) — gấu trúc 熊 = hùng \"gấu\" + 猫 = miêu \"Con mèo\" Âm Hán-Việt ghép: hùng miêu — gợi nhớ rất gần nghĩa thật. 3. 饺子 (jiǎozi) — sủi cảo 饺 = giáo \"Bánh sủi cảo\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: giáo tử — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại nghe nhẹ: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "他不是中国人。",
+     "pinyin": "Tā bú shì Zhōngguó rén.",
+     "vietnamese": "Anh ấy không phải người Trung Quốc."
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "谢谢你。",
+     "pinyin": "Xièxie nǐ.",
+     "vietnamese": "Cảm ơn bạn."
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "你去不去？",
+     "pinyin": "Nǐ qù bú qù?",
+     "vietnamese": "Bạn có đi không?"
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "我很好。",
+     "pinyin": "Wǒ hěn hǎo.",
+     "vietnamese": "Mình khỏe."
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "他很高。",
+     "pinyin": "Tā hěn gāo.",
+     "vietnamese": "Anh ấy cao."
+    }
+   ]
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 中",
+   "seed": {
+    "hanzi": "中",
+    "pinyin": "zhōng",
+    "meaning": "(hình thức kết hợp) Trung Quốc; tiếng Trung; họ [Zhong1]; bên trong",
+    "hanviet": "trung",
+    "defEn": "central; center, middle; in the midst of; hit; attain",
+    "radical": "丨",
+    "strokes": 4,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "中国",
+     "pinyin": "Zhōngguó",
+     "vietnamese": "Trung Quốc"
+    },
+    {
+     "hanzi": "高中",
+     "pinyin": "gāozhōng",
+     "vietnamese": "trường trung học phổ thông"
+    },
+    {
+     "hanzi": "看中",
+     "pinyin": "kànzhòng",
+     "vietnamese": "thích"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Lỗi người Việt hay mắc — tự sửa trước khi sai thành thói quen",
+   "body": "1. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 3. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 中国 (Zhōngguó) — Trung Quốc 中 = trung \"Trung Quốc\" + 国 = quốc \"quốc gia\" Âm Hán-Việt ghép: trung quốc — gợi nhớ rất gần nghĩa thật. 2. 熊猫 (xióngmāo) — gấu trúc 熊 = hùng \"gấu\" + 猫 = miêu \"Con mèo\" Âm Hán-Việt ghép: hùng miêu — gợi nhớ rất gần nghĩa thật. 3. 饺子 (jiǎozi) — sủi cảo 饺 = giáo \"Bánh sủi cảo\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: giáo tử — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  }
+ ],
+ "objectives": [
+  "Nghỉ ngơi và hấp thụ văn hóa: vì sao tiếng Trung có thanh điệu.",
+  "Làm quen 3 từ thưởng văn hóa: 中国 · 熊猫 · 饺子.",
+  "Ôn nhẹ nhàng không áp lực — ngày relax 25 phút."
+ ],
+ "summary": "Ngày xả hơi: bạn đã hoàn thành tuần nền tảng pinyin đầu tiên — 21 thanh mẫu, 6 vận mẫu đơn, 4 thanh điệu, 2 quy tắc biến điệu, 8 nét, 10 bộ thủ, 30 từ. Hôm nay chỉ làm quen văn hóa: vì sao tiếng Trung có thanh điệu (và vì sao người Việt có lợi thế), 3 từ thưởng 中国/熊猫/饺子. Nghỉ ngơi, uống trà — tuần sau bắt đầu vận mẫu đôi và từ vựng thật sự phong phú.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

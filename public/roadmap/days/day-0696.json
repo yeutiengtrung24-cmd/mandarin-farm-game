@@ -1,0 +1,902 @@
+{
+ "meta": {
+  "day_id": 696,
+  "day_code": "0696",
+  "theme": "Tổng ôn tuần 93: Đọc hiểu 500 chữ nhiều thể loại",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Đọc hiểu 500 chữ nhiều thể loại",
+  "week_global": 93,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 5,
+  "month": 24,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0696_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “化身”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "hoá thân",
+      "chậm",
+      "cả phòng cười ầm lên (thành ngữ)",
+      "nằm ngang"
+     ],
+     "answer": "hoá thân",
+     "hint": "“化身” = hoá thân"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “核查”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "kiểm tra",
+      "nền (của bức tranh)",
+      "nổ",
+      "ném bom"
+     ],
+     "answer": "kiểm tra",
+     "hint": "“核查” = kiểm tra"
+    }
+   ]
+  },
+  {
+   "id": "e_0696_2",
+   "type": "chengyu_fill",
+   "feature_id": 25,
+   "prompt": "Điền thành ngữ vào câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “欢呼”",
+     "hanzi": "欢呼",
+     "pinyin": "huān hū",
+     "speech": "欢呼",
+     "options": [
+      "cổ vũ cho",
+      "rực rỡ",
+      "hoa và cây cảnh",
+      "nằm ngang"
+     ],
+     "answer": "cổ vũ cho",
+     "hint": "欢呼 — huān hū — cổ vũ cho"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “呼救”",
+     "hanzi": "呼救",
+     "pinyin": "hū jiù",
+     "speech": "呼救",
+     "options": [
+      "kêu cứu",
+      "Hoa kiều",
+      "nụ",
+      "nằm ngang"
+     ],
+     "answer": "kêu cứu",
+     "hint": "呼救 — hū jiù — kêu cứu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “后裔”",
+     "hanzi": "后裔",
+     "pinyin": "hòu yì",
+     "speech": "后裔",
+     "options": [
+      "hậu duệ",
+      "Hoa kiều",
+      "nụ",
+      "nằm ngang"
+     ],
+     "answer": "hậu duệ",
+     "hint": "后裔 — hòu yì — hậu duệ"
+    }
+   ]
+  },
+  {
+   "id": "e_0696_3",
+   "type": "word_analysis",
+   "feature_id": 25,
+   "prompt": "Phân tích cấu tạo từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “划算”",
+     "hanzi": "划算",
+     "pinyin": "huá suàn",
+     "speech": "划算",
+     "options": [
+      "tính toán",
+      "ôm ấp",
+      "thư hoặc tin nhắn chúc mừng",
+      "quả óc chó"
+     ],
+     "answer": "tính toán",
+     "hint": "划算 — huá suàn — tính toán"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “后顾之忧”",
+     "hanzi": "后顾之忧",
+     "pinyin": "hòu gù zhī yōu",
+     "speech": "后顾之忧",
+     "options": [
+      "nỗi lo lắng phía sau (thành ngữ)",
+      "ôm ấp",
+      "thư hoặc tin nhắn chúc mừng",
+      "quả óc chó"
+     ],
+     "answer": "nỗi lo lắng phía sau (thành ngữ)",
+     "hint": "后顾之忧 — hòu gù zhī yōu — nỗi lo lắng phía sau (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “缓”",
+     "hanzi": "缓",
+     "pinyin": "huǎn",
+     "speech": "缓",
+     "options": [
+      "chậm",
+      "từ ngữ",
+      "thư hoặc tin nhắn chúc mừng",
+      "quả óc chó"
+     ],
+     "answer": "chậm",
+     "hint": "缓 — huǎn — chậm"
+    }
+   ]
+  },
+  {
+   "id": "e_0696_4",
+   "type": "error_correction",
+   "feature_id": 25,
+   "prompt": "Tìm và sửa lỗi sai trong câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “胡乱”",
+     "hanzi": "胡乱",
+     "pinyin": "hú luàn",
+     "speech": "胡乱",
+     "options": [
+      "cẩu thả",
+      "hỗ trợ",
+      "cảm thấy hoài niệm",
+      "vẽ rồng thêm mắt (thành ngữ)"
+     ],
+     "answer": "cẩu thả",
+     "hint": "胡乱 — hú luàn — cẩu thả"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “何况”",
+     "hanzi": "何况",
+     "pinyin": "hé kuàng",
+     "speech": "何况",
+     "options": [
+      "huống hồ",
+      "nỗi lo lắng phía sau (thành ngữ)",
+      "cảm thấy hoài niệm",
+      "vẽ rồng thêm mắt (thành ngữ)"
+     ],
+     "answer": "huống hồ",
+     "hint": "何况 — hé kuàng — huống hồ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “红薯”",
+     "hanzi": "红薯",
+     "pinyin": "hóng shǔ",
+     "speech": "红薯",
+     "options": [
+      "khoai lang",
+      "nỗi lo lắng phía sau (thành ngữ)",
+      "cảm thấy hoài niệm",
+      "vẽ rồng thêm mắt (thành ngữ)"
+     ],
+     "answer": "khoai lang",
+     "hint": "红薯 — hóng shǔ — khoai lang"
+    }
+   ]
+  },
+  {
+   "id": "e_0696_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “欢聚”",
+     "hanzi": "欢聚",
+     "pinyin": "huān jù",
+     "speech": "欢聚",
+     "options": [
+      "tụ họp giao lưu",
+      "mẫu",
+      "tập tranh",
+      "kiểm tra"
+     ],
+     "answer": "tụ họp giao lưu",
+     "hint": "欢聚 — huān jù — tụ họp giao lưu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “后台”",
+     "hanzi": "后台",
+     "pinyin": "hòu tái",
+     "speech": "后台",
+     "options": [
+      "khu vực hậu trường",
+      "không đáng",
+      "vẽ rồng thêm mắt (thành ngữ)",
+      "kiểm tra"
+     ],
+     "answer": "khu vực hậu trường",
+     "hint": "后台 — hòu tái — khu vực hậu trường"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “黑马”",
+     "hanzi": "黑马",
+     "pinyin": "hēi mǎ",
+     "speech": "黑马",
+     "options": [
+      "ngựa ô",
+      "không đáng",
+      "vẽ rồng thêm mắt (thành ngữ)",
+      "kiểm tra"
+     ],
+     "answer": "ngựa ô",
+     "hint": "黑马 — hēi mǎ — ngựa ô"
+    }
+   ]
+  },
+  {
+   "id": "e_0696_6",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "胡乱",
+     "pinyin": "hú luàn",
+     "speech": "胡乱",
+     "options": [
+      "cẩu thả",
+      "khoai lang",
+      "hồng hào",
+      "kêu gọi (ai đó làm gì)"
+     ],
+     "answer": "cẩu thả",
+     "hint": "胡乱 — hú luàn — cẩu thả"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "划不来",
+     "pinyin": "huá bu lái",
+     "speech": "划不来",
+     "options": [
+      "không đáng",
+      "khoai lang",
+      "hồng hào",
+      "kêu gọi (ai đó làm gì)"
+     ],
+     "answer": "không đáng",
+     "hint": "划不来 — huá bu lái — không đáng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "华裔",
+     "pinyin": "Huá yì",
+     "speech": "华裔",
+     "options": [
+      "người Hoa",
+      "khoai lang",
+      "hồng hào",
+      "kêu gọi (ai đó làm gì)"
+     ],
+     "answer": "người Hoa",
+     "hint": "华裔 — Huá yì — người Hoa"
+    }
+   ]
+  },
+  {
+   "id": "e_0696_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "红润",
+     "pinyin": "hóng rùn",
+     "speech": "红润",
+     "options": [
+      "hồng hào",
+      "đỏ",
+      "lớn lao",
+      "thân thiện"
+     ],
+     "answer": "hồng hào",
+     "hint": "红润 — hóng rùn — hồng hào"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "画龙点睛",
+     "pinyin": "huà lóng diǎn jīng",
+     "speech": "画龙点睛",
+     "options": [
+      "vẽ rồng thêm mắt (thành ngữ)",
+      "đỏ",
+      "vĩ mô",
+      "thân thiện"
+     ],
+     "answer": "vẽ rồng thêm mắt (thành ngữ)",
+     "hint": "画龙点睛 — huà lóng diǎn jīng — vẽ rồng thêm mắt (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "核查",
+     "pinyin": "hé chá",
+     "speech": "核查",
+     "options": [
+      "kiểm tra",
+      "lớn lao",
+      "tụ họp giao lưu",
+      "vũ khí hạt nhân"
+     ],
+     "answer": "kiểm tra",
+     "hint": "核查 — hé chá — kiểm tra"
+    }
+   ]
+  },
+  {
+   "id": "e_0696_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đường đi vạn dặm khởi đầu từ bước chân đầu tiên, bất kỳ mục tiêu to lớn nào cũng phải bắt đầu từ những chi tiết nhỏ.”",
+     "hanzi": "千里之行，始于足下，任何____的目标都要从细节做起。",
+     "pinyin": "Qiān lǐ zhī xíng, shǐ yú zú xià, rènhé hóngwěi de mùbiāo dōu yào cóng xìjié zuò qǐ.",
+     "speech": "千里之行，始于足下，任何宏伟的目标都要从细节做起。",
+     "options": [
+      "宏伟",
+      "华裔",
+      "互补",
+      "贺电"
+     ],
+     "answer": "宏伟",
+     "hint": "Đáp án: 宏伟 = lớn lao"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ mua mỹ phẩm dưỡng da.”",
+     "hanzi": "你会买____肤品。",
+     "pinyin": "Nǐ huì mǎi hùfū pǐn",
+     "speech": "你会买护肤品。",
+     "options": [
+      "护",
+      "华裔",
+      "糊涂",
+      "贺电"
+     ],
+     "answer": "护",
+     "hint": "Đáp án: 护 = bảo vệ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Sự giao tiếp tốt đẹp có thể hóa giải mâu thuẫn một cách hiệu quả, gia tăng sự tin cậy giữa người với người.”",
+     "hanzi": "良好的沟通能够有效____矛盾，增进人与人之间的信任。",
+     "pinyin": "Liánghǎo de gōutōng nénggòu yǒuxiào huàjiě máodùn, zēngjìn rén yǔ rén zhījiān de xìnrèn.",
+     "speech": "良好的沟通能够有效化解矛盾，增进人与人之间的信任。",
+     "options": [
+      "化解",
+      "华人",
+      "糊涂",
+      "贺电"
+     ],
+     "answer": "化解",
+     "hint": "Đáp án: 化解 = hoá giải"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "chengyu_fill",
+  "word_analysis",
+  "error_correction",
+  "meaning_choice",
+  "listen_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Đọc hiểu 500 chữ nhiều thể loại. CHỈ dùng các từ trong danh sách được phép: 何况(hé kuàng)、何止(hé zhǐ)、和蔼(hé ǎi)、和好(hé hǎo)、和解(hé jiě)、和睦(hé mù)、和平共处(hé píng gòng chǔ)、和气(hé qi)、和尚(hé shang)、河畔(hé pàn)、荷花(hé huā)、核(hé)、核查(hé chá)、核电站(hé diàn zhàn)、核对(hé duì)、核能(hé néng)、核实(hé shí)、核桃(hé tao)、核武器(hé wǔ qì)、贺电(hè diàn)、贺信(hè xìn)、喝彩(hè cǎi)、赫然(hè rán)、鹤立鸡群(hè lì jī qún)、黑客(hēi kè)、黑马(hēi mǎ)、黑名单(hēi míng dān)、恨不得(hèn bu de)、哼(hēng)、恒星(héng xīng)、横向(héng xiàng)、轰(hōng)、轰动(hōng dòng)、轰炸(hōng zhà)、哄堂大笑(hōng táng dà xiào)、烘(hōng)、烘焙(hōng bèi)、烘干(hōng gān)、烘托(hōng tuō)、弘扬(hóng yáng)、红火(hóng huǒ)、红利(hóng lì)、红扑扑(hóng pū pū)、红润(hóng rùn)、红薯(hóng shǔ)、宏观(hóng guān)、宏伟(hóng wěi)、洪亮(hóng liàng)、哄(hōng)、喉咙(hóu lóng)、吼(hǒu)、后备(hòu bèi)、后备箱(hòu bèi xiāng)、后盾(hòu dùn)、后顾之忧(hòu gù zhī yōu)、后勤(hòu qín)、后世(hòu shì)、后台(hòu tái)、后续(hòu xù)、后遗症(hòu yí zhèng)、后裔(hòu yì)、厚道(hòu dao)、候选人(hòu xuǎn rén)、呼(hū)、呼唤(hū huàn)、呼救(hū jiù)、呼声(hū shēng)、呼应(hū yìng)、呼吁(hū yù)、忽悠(hū you)、狐狸(hú li)、胡乱(hú luàn)、胡闹(hú nào)、胡说(hú shuō)、胡思乱想(hú sī luàn xiǎng)、湖泊(hú pō)、糊(hú)、糊涂(hú tu)、互补(hù bǔ)、护(hù)、护理(hù lǐ)、花瓣(huā bàn)、花卉(huā huì)、花蕾(huā lěi)、花纹(huā wén)、花样(huā yàng)、划不来(huá bu lái)、划得来(huá de lái)、划算(huá suàn)、华丽(huá lì)、华侨(Huá qiáo)、华人(Huá rén)、华裔(Huá yì)、哗然(huá rán)、滑稽(huá jī)、化肥(huà féi)、化解(huà jiě)、化身(huà shēn)、化险为夷(huà xiǎn wéi yí)、化验(huà yàn)、划时代(huà shí dài)、画册(huà cè)、画龙点睛(huà lóng diǎn jīng)、画蛇添足(huà shé tiān zú)、话语(huà yǔ)、怀抱(huái bào)、怀旧(huái jiù)、槐树(huái shù)、欢呼(huān hū)、欢聚(huān jù)、欢快(huān kuài)、欢声笑语(huān shēng xiào yǔ)、环比(huán bǐ)、环球(huán qiú)、环绕(huán rào)、缓(huǎn)、缓和(huǎn hé)、幻觉(huàn jué)、幻影(huàn yǐng)、换取(huàn qǔ). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "何况",
+   "pinyin": "hé kuàng"
+  },
+  {
+   "hanzi": "何止",
+   "pinyin": "hé zhǐ"
+  },
+  {
+   "hanzi": "和蔼",
+   "pinyin": "hé ǎi"
+  },
+  {
+   "hanzi": "和好",
+   "pinyin": "hé hǎo"
+  },
+  {
+   "hanzi": "和解",
+   "pinyin": "hé jiě"
+  },
+  {
+   "hanzi": "和睦",
+   "pinyin": "hé mù"
+  },
+  {
+   "hanzi": "和平共处",
+   "pinyin": "hé píng gòng chǔ"
+  },
+  {
+   "hanzi": "和气",
+   "pinyin": "hé qi"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Đọc hiểu 500 chữ nhiều thể loại.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 691, 692, 693, 694, 695). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "胡闹",
+     "pinyin": "hú nào",
+     "vietnamese": "hành động tùy tiện và gây náo loạn",
+     "note": "Hán-Việt: hồ nháo"
+    },
+    {
+     "hanzi": "呼吁",
+     "pinyin": "hū yù",
+     "vietnamese": "kêu gọi (ai đó làm gì)",
+     "note": "Hán-Việt: hô hu"
+    },
+    {
+     "hanzi": "宏观",
+     "pinyin": "hóng guān",
+     "vietnamese": "vĩ mô",
+     "note": "Hán-Việt: hoành quan"
+    },
+    {
+     "hanzi": "换取",
+     "pinyin": "huàn qǔ",
+     "vietnamese": "để đạt được (cái gì đó) bằng cách trao đổi",
+     "note": "Hán-Việt: hoán thủ"
+    },
+    {
+     "hanzi": "哗然",
+     "pinyin": "huá rán",
+     "vietnamese": "náo động",
+     "note": "Hán-Việt: hoa nhiên"
+    },
+    {
+     "hanzi": "呼救",
+     "pinyin": "hū jiù",
+     "vietnamese": "kêu cứu",
+     "note": "Hán-Việt: hô cứu"
+    },
+    {
+     "hanzi": "欢呼",
+     "pinyin": "huān hū",
+     "vietnamese": "cổ vũ cho",
+     "note": "Hán-Việt: hoan hô"
+    },
+    {
+     "hanzi": "糊",
+     "pinyin": "hú",
+     "vietnamese": "mơ hồ",
+     "note": "Hán-Việt: hồ"
+    },
+    {
+     "hanzi": "后备箱",
+     "pinyin": "hòu bèi xiāng",
+     "vietnamese": "cốp xe",
+     "note": "Hán-Việt: hậu bị tương"
+    },
+    {
+     "hanzi": "后勤",
+     "pinyin": "hòu qín",
+     "vietnamese": "hậu cần",
+     "note": "Hán-Việt: hậu cần"
+    },
+    {
+     "hanzi": "狐狸",
+     "pinyin": "hú li",
+     "vietnamese": "con cáo",
+     "note": "Hán-Việt: hồ li",
+     "example": {
+      "hanzi": "老虎以为动物们真的害怕狐狸。",
+      "pinyin": "Lǎohǔ yǐwéi dòngwùmen zhēn de hàipà húli.",
+      "vietnamese": "Hổ tưởng rằng các con vật thật sự sợ con cáo."
+     }
+    },
+    {
+     "hanzi": "怀抱",
+     "pinyin": "huái bào",
+     "vietnamese": "ôm ấp",
+     "note": "Hán-Việt: hoài bão"
+    },
+    {
+     "hanzi": "华裔",
+     "pinyin": "Huá yì",
+     "vietnamese": "người Hoa",
+     "note": "Hán-Việt: hoa duệ"
+    },
+    {
+     "hanzi": "欢声笑语",
+     "pinyin": "huān shēng xiào yǔ",
+     "vietnamese": "tiếng cười vui vẻ",
+     "note": "Hán-Việt: hoan thanh tiếu ngữ"
+    },
+    {
+     "hanzi": "华人",
+     "pinyin": "Huá rén",
+     "vietnamese": "người Hoa hoặc người gốc Hoa",
+     "note": "Hán-Việt: hoa nhân"
+    },
+    {
+     "hanzi": "槐树",
+     "pinyin": "huái shù",
+     "vietnamese": "cây hoè",
+     "note": "Hán-Việt: hòe thụ"
+    },
+    {
+     "hanzi": "湖泊",
+     "pinyin": "hú pō",
+     "vietnamese": "hồ",
+     "note": "Hán-Việt: hồ bạc"
+    },
+    {
+     "hanzi": "护",
+     "pinyin": "hù",
+     "vietnamese": "bảo vệ",
+     "note": "Hán-Việt: hộ",
+     "example": {
+      "hanzi": "你会买护肤品。",
+      "pinyin": "Nǐ huì mǎi hùfū pǐn",
+      "vietnamese": "Bạn sẽ mua mỹ phẩm dưỡng da."
+     }
+    },
+    {
+     "hanzi": "花瓣",
+     "pinyin": "huā bàn",
+     "vietnamese": "cánh hoa",
+     "note": "Hán-Việt: hoa biện"
+    },
+    {
+     "hanzi": "滑稽",
+     "pinyin": "huá jī",
+     "vietnamese": "hài hước",
+     "note": "Hán-Việt: hoạt kê"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “欢声笑语” theo âm Hán-Việt “hoan” rồi gắn nghĩa “tiếng cười vui vẻ” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 欢声笑语 (huān shēng xiào yǔ) = tiếng cười vui vẻ [Hán-Việt: hoan]\n• 后备箱 (hòu bèi xiāng) = cốp xe [Hán-Việt: hậu]\n• 滑稽 (huá jī) = hài hước [Hán-Việt: hoạt]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 主语 — 主谓短语作主语\n2. 定语 — 多项定语\n3. 补语 — 动词+到/住/走/上\n4. 补语 — 趋向补语的引申用法：表示结果意义：动词+出/起/下\n5. 补语 — 趋向补语的引申用法：表示动作行为的开始：动词+上/起来 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Ngụ ngôn: 狐假虎威",
+   "sentences": [
+    {
+     "hanzi": "在森林里，一只老虎抓住了一只狐狸。",
+     "pinyin": "Zài sēnlín lǐ, yī zhī lǎohǔ zhuāzhù le yī zhī húli.",
+     "vietnamese": "Trong khu rừng, một con hổ bắt được một con cáo."
+    },
+    {
+     "hanzi": "老虎饿极了，张开嘴想吃掉狐狸。",
+     "pinyin": "Lǎohǔ è jí le, zhāngkāi zuǐ xiǎng chī diào húli.",
+     "vietnamese": "Con hổ đói lắm, há miệng ra định ăn thịt con cáo."
+    },
+    {
+     "hanzi": "狐狸心里很害怕，但它想出了一个办法。",
+     "pinyin": "Húli xīnlǐ hěn hàipà, dàn tā xiǎng chū le yí gè bànfǎ.",
+     "vietnamese": "Cáo trong lòng rất sợ, nhưng nó nghĩ ra một mưu kế."
+    },
+    {
+     "hanzi": "狐狸说：我是上天派来的兽王，你不敢吃我。",
+     "pinyin": "Húli shuō: Wǒ shì shàngtiān pài lái de shòuwáng, nǐ bù gǎn chī wǒ.",
+     "vietnamese": "Cáo nói: Tôi là chúa thú do trời phái xuống, ngươi không dám ăn tôi."
+    },
+    {
+     "hanzi": "老虎不信，狐狸又说：不信你就跟在我后面走。",
+     "pinyin": "Lǎohǔ bù xìn, húli yòu shuō: Bù xìn nǐ jiù gēn zài wǒ hòumiàn zǒu.",
+     "vietnamese": "Hổ không tin, cáo lại nói: Không tin thì ngươi cứ đi theo sau tôi."
+    },
+    {
+     "hanzi": "老虎决定跟在狐狸后面，到森林里去看一看。",
+     "pinyin": "Lǎohǔ juédìng gēn zài húli hòumiàn, dào sēnlín lǐ qù kàn yí kàn.",
+     "vietnamese": "Hổ quyết định đi theo sau cáo, vào trong rừng xem thử."
+    },
+    {
+     "hanzi": "狐狸大摇大摆地走在前面，老虎跟在后面。",
+     "pinyin": "Húli dàyáodàbǎi de zǒu zài qiánmiàn, lǎohǔ gēn zài hòumiàn.",
+     "vietnamese": "Cáo đắc ý vênh váo đi phía trước, hổ đi theo phía sau."
+    },
+    {
+     "hanzi": "森林里的小动物看见老虎，都吓得四散逃跑。",
+     "pinyin": "Sēnlín lǐ de xiǎo dòngwù kànjiàn lǎohǔ, dōu xià de sìsàn táopǎo.",
+     "vietnamese": "Các con vật nhỏ trong rừng nhìn thấy con hổ, đều sợ hãi chạy tán loạn."
+    },
+    {
+     "hanzi": "老虎以为动物们真的害怕狐狸。",
+     "pinyin": "Lǎohǔ yǐwéi dòngwùmen zhēn de hàipà húli.",
+     "vietnamese": "Hổ tưởng rằng các con vật thật sự sợ con cáo."
+    },
+    {
+     "hanzi": "其实动物们害怕的是狐狸后面的老虎自己。",
+     "pinyin": "Qíshí dòngwùmen hàipà de shì húli hòumiàn de lǎohǔ zìjǐ.",
+     "vietnamese": "Thật ra loài vật sợ chính là con hổ đi phía sau cáo."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "你经常约朋友出去。",
+     "pinyin": "Nǐ jīngcháng yuē péngyou chūqù",
+     "vietnamese": "Bạn thường rủ bạn đi chơi."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "他们经常帮朋友忙。",
+     "pinyin": "Tāmen jīngcháng bāng péngyou máng",
+     "vietnamese": "Họ thường giúp bạn."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "她经常和朋友聊天。",
+     "pinyin": "Tā jīngcháng hé péngyou liáotiān",
+     "vietnamese": "Chị ấy thường trò chuyện với bạn."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "我想念老朋友吗？",
+     "pinyin": "Wǒ xiǎngniàn lǎo péngyou ma",
+     "vietnamese": "Tôi nhớ bạn cũ không?"
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "你们经常给朋友惊喜。",
+     "pinyin": "Nǐmen jīngcháng gěi péngyou jīngxǐ",
+     "vietnamese": "Các bạn thường gây bất ngờ cho bạn."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "他一直担心会和朋友吵架。",
+     "pinyin": "Tā yìzhí dānxīn huì hé péngyou chǎojià",
+     "vietnamese": "Anh ấy luôn lo sẽ cãi nhau với bạn."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 宏观 (hóng guān) — vĩ mô 宏 = hoành \"lớn\" + 观 = quan \"bi quan\" Âm Hán-Việt ghép: hoành quan — gợi nhớ rất gần nghĩa thật. 2. 宏伟 (hóng wěi) — lớn lao 宏 = hoành \"lớn\" + 伟 = vĩ \"to\" Âm Hán-Việt ghép: hoành vĩ — gợi nhớ rất gần nghĩa thật. 3. 洪亮 (hóng liàng) — to và rõ 洪 = hồng \"to và rõ\" + 亮 = lượng \"sáng\" Âm Hán-Việt ghép: hồng lượng — gợi nhớ rất gần nghĩa thật. 4. 喉咙 (hóu lóng) — cổ họng 喉 = hầu \"cổ họng\" + 咙 = lung \"\" Âm Hán-Việt ghép: hầu lung — gợi nhớ rất gần nghĩa thật. 5. 后备 (hòu bèi) — dự bị 后 = hậu \"hoàng hậu\" + 备 = bị \"\" Âm Hán-Việt ghép: hậu bị — gợi nhớ rất gần nghĩa thật. 6. 后盾 (hòu dùn) — hỗ trợ 后 = hậu \"hoàng hậu\" + 盾 = thuẫn \"hỗ trợ\" Âm Hán-Việt ghép: hậu thuẫn — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 心 — Trái tim / Tâm trí (biến thể 忄) 观 · 忽 () · 悠 () · 想 (Muốn) 2. Bộ 氵 — Nước / Chất lỏng (bên trái) 洪 (to và rõ) · 湖 (hồ) · 泊 (hồ) · 涂 (bôi (sơn) 3. Bộ 口 — Miệng / Khẩu 哄 (ồn ào) · 喉 (cổ họng) · 咙 () · 吼 (gầm) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 2. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 3. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"华裔\"?",
+     "options": [
+      "người Hoa",
+      "nói nhảm",
+      "ôm ấp",
+      "phân bón"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: người Hoa."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"呼吁\"?",
+     "options": [
+      "kêu gọi (ai đó làm gì)",
+      "chăm sóc",
+      "gọi",
+      "bao quanh"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: kêu gọi (ai đó làm gì)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"宏观\"?",
+     "options": [
+      "vĩ mô",
+      "cười ầm (tượng thanh)",
+      "giai đoạn so với giai đoạn trước (tức là \"tháng so với tháng\" hoặc \"quý so với quý\" v.v.",
+      "dự bị"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: vĩ mô."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"怀抱\"?",
+     "options": [
+      "phân bón",
+      "ôm ấp",
+      "vĩ mô",
+      "ảnh hưởng còn sót lại"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: ôm ấp."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"狐狸\"?",
+     "options": [
+      "huā bàn",
+      "hú li",
+      "huán rào",
+      "hū shēng"
+     ],
+     "answer": 1,
+     "explain": "狐狸 = hú li."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"槐树\"?",
+     "options": [
+      "huái shù",
+      "huà yǔ",
+      "huà lóng diǎn jīng",
+      "hū jiù"
+     ],
+     "answer": 0,
+     "explain": "槐树 = huái shù."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"后勤\"?",
+     "options": [
+      "hú tu",
+      "huā lěi",
+      "hòu qín",
+      "hú shuō"
+     ],
+     "answer": 2,
+     "explain": "后勤 = hòu qín."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 老虎饿极了，张开嘴想吃掉＿＿。",
+     "options": [
+      "厚道",
+      "宏伟",
+      "后备",
+      "狐狸"
+     ],
+     "answer": 3,
+     "explain": "Câu đúng: 老虎饿极了，张开嘴想吃掉狐狸。 (Lǎohǔ è jí le, zhāngkāi zuǐ xiǎng chī diào húli.) — Con hổ đói lắm, há miệng ra định ăn thịt con cáo. · \"狐狸\" = con cáo."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"又\" (Hựu), tổng 8 nét, âm Hán-Việt \"thủ\", pinyin bắt đầu \"q\" — là chữ gì?",
+     "answer": "取 (qǔ) — lấy",
+     "explain": "Bộ 又 (Hựu) gợi nghĩa, 8 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: hồ",
+     "answer": "湖泊",
+     "explain": "Đáp án: 湖泊 (hú pō) = hồ."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 狐狸 / 老虎不信， / 又说：不信你就跟在我后面走。",
+     "answer": "老虎不信，狐狸又说：不信你就跟在我后面走。",
+     "explain": "Câu đúng: 老虎不信，狐狸又说：不信你就跟在我后面走。 (Lǎohǔ bù xìn, húli yòu shuō: Bù xìn nǐ jiù gēn zài wǒ hòumiàn zǒu.) — Hổ không tin, cáo lại nói: Không tin thì ngươi cứ đi theo sau tôi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 691, 692, 693, 694, 695. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 691, 692, 693, 694, 695.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 696: ôn 5 ngày trước, 20 từ mẫu. 5 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

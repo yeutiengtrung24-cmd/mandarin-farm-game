@@ -1,0 +1,1291 @@
+{
+ "meta": {
+  "day_id": 64,
+  "day_code": "0064",
+  "theme": "Lịch sinh hoạt: thói quen, tần suất — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 6 từ mới, 1 bộ thủ; nắm: 刻",
+  "week_topic": "Lịch sinh hoạt: thói quen, tần suất",
+  "week_global": 9,
+  "level": "HSK 3.0 · Band 3",
+  "day_type": "new",
+  "phase": 2,
+  "month": 3,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "耳机",
+   "pinyin": "ěr jī",
+   "hanViet": "nhĩ ky",
+   "vietBoi": "ở chi",
+   "vietnamese": "tai nghe",
+   "strokes": 12,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "耳机",
+    "pinyin": "ěr jī",
+    "vietnamese": "tai nghe"
+   }
+  },
+  {
+   "hanzi": "发",
+   "pinyin": "fā",
+   "hanViet": "phát",
+   "vietBoi": "fa",
+   "vietnamese": "gửi đi",
+   "strokes": 5,
+   "tone": 1,
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "发",
+    "pinyin": "fā",
+    "vietnamese": "gửi đi"
+   }
+  },
+  {
+   "hanzi": "发烧",
+   "pinyin": "fā shāo",
+   "hanViet": "phát thiêu",
+   "vietBoi": "pha sao",
+   "vietnamese": "Phát sốt",
+   "strokes": 15,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "我们差点发烧。",
+    "pinyin": "Wǒmen chàdiǎn fāshāo",
+    "vietnamese": "Chúng tôi suýt sốt."
+   }
+  },
+  {
+   "hanzi": "发生",
+   "pinyin": "fā shēng",
+   "hanViet": "phát sanh",
+   "vietBoi": "fa sơng",
+   "vietnamese": "xảy ra",
+   "strokes": 10,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "发生",
+    "pinyin": "fā shēng",
+    "vietnamese": "xảy ra"
+   }
+  },
+  {
+   "hanzi": "发现",
+   "pinyin": "fā xiàn",
+   "hanViet": "phát hiện",
+   "vietBoi": "fa xian",
+   "vietnamese": "để ý",
+   "strokes": 13,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "发现",
+    "pinyin": "fā xiàn",
+    "vietnamese": "để ý"
+   }
+  },
+  {
+   "hanzi": "发展",
+   "pinyin": "fā zhǎn",
+   "hanViet": "phát triển",
+   "vietBoi": "pha trản",
+   "vietnamese": "Phát triển",
+   "strokes": 15,
+   "tone": [
+    1,
+    3
+   ],
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "发展",
+    "pinyin": "fā zhǎn",
+    "vietnamese": "Phát triển"
+   }
+  },
+  {
+   "hanzi": "方便",
+   "pinyin": "fāng biàn",
+   "hanViet": "phương tiện",
+   "vietBoi": "phang pen",
+   "vietnamese": "Thuận tiện",
+   "strokes": 13,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "形",
+   "band": 3,
+   "example": {
+    "hanzi": "方便",
+    "pinyin": "fāng biàn",
+    "vietnamese": "Thuận tiện"
+   }
+  },
+  {
+   "hanzi": "方便面",
+   "pinyin": "fāng biàn miàn",
+   "hanViet": "phương tiện diện",
+   "vietBoi": "fanc phian mian",
+   "vietnamese": "mì ăn liền",
+   "strokes": 22,
+   "tone": [
+    1,
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "方便面",
+    "pinyin": "fāng biàn miàn",
+    "vietnamese": "mì ăn liền"
+   }
+  },
+  {
+   "hanzi": "方法",
+   "pinyin": "fāng fǎ",
+   "hanViet": "phương pháp",
+   "vietBoi": "fanc fa",
+   "vietnamese": "phương pháp",
+   "strokes": 12,
+   "tone": [
+    1,
+    3
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "在学习方面，他很有方法。",
+    "pinyin": "Zài xuéxí fāngmiàn, tā hěn yǒu fāngfǎ.",
+    "vietnamese": "Về việc học, anh ấy rất có phương pháp."
+   }
+  },
+  {
+   "hanzi": "方向",
+   "pinyin": "fāng xiàng",
+   "hanViet": "phương hướng",
+   "vietBoi": "fanc xianc",
+   "vietnamese": "hướng",
+   "strokes": 10,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "方向",
+    "pinyin": "fāng xiàng",
+    "vietnamese": "hướng"
+   }
+  },
+  {
+   "hanzi": "房子",
+   "pinyin": "fáng zi",
+   "hanViet": "phòng tử",
+   "vietBoi": "fanc chừ",
+   "vietnamese": "nhà",
+   "strokes": 11,
+   "tone": [
+    2,
+    5
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "房子",
+    "pinyin": "fáng zi",
+    "vietnamese": "nhà"
+   }
+  },
+  {
+   "hanzi": "放",
+   "pinyin": "fàng",
+   "hanViet": "phóng",
+   "vietBoi": "fanc",
+   "vietnamese": "đặt",
+   "strokes": 8,
+   "tone": 4,
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "他没把书放在桌子上。",
+    "pinyin": "Tā méi bǎ shū fàng zài zhuōzi shàng.",
+    "vietnamese": "Anh ấy không đặt sách lên bàn."
+   }
+  },
+  {
+   "hanzi": "放假",
+   "pinyin": "fàng jià",
+   "hanViet": "phóng giả",
+   "vietBoi": "fanc che",
+   "vietnamese": "nghỉ lễ hoặc kỳ nghỉ",
+   "strokes": 19,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "放假",
+    "pinyin": "fàng jià",
+    "vietnamese": "nghỉ lễ hoặc kỳ nghỉ"
+   }
+  },
+  {
+   "hanzi": "放心",
+   "pinyin": "fàng xīn",
+   "hanViet": "phóng tâm",
+   "vietBoi": "fanc xin",
+   "vietnamese": "cảm thấy nhẹ nhõm",
+   "strokes": 12,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "放心",
+    "pinyin": "fàng xīn",
+    "vietnamese": "cảm thấy nhẹ nhõm"
+   }
+  },
+  {
+   "hanzi": "放学",
+   "pinyin": "fàng xué",
+   "hanViet": "phóng học",
+   "vietBoi": "fanc xuế",
+   "vietnamese": "tan học",
+   "strokes": 16,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "放学",
+    "pinyin": "fàng xué",
+    "vietnamese": "tan học"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0064_1",
+   "title": "代词 — 疑问代词的非疑问用法：任指用法：①疑问代词+都…… ②疑问代词+疑问代词",
+   "rule": "无论 + Điều kiện, 都 + Kết quả. Dù bất kỳ trường hợp nào thì kết quả không đổi.",
+   "example": {
+    "hanzi": "这次旅行谁都可以参加。",
+    "pinyin": "zhe ci lu xing shei du ke yi can jia",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "刻"
+ ],
+ "exercises": [
+  {
+   "id": "e_0064_1",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “房子”",
+     "hanzi": "房子",
+     "pinyin": "fáng zi",
+     "speech": "房子",
+     "options": [
+      "nhà",
+      "sổ tay (văn phòng phẩm)",
+      "không lâu (sau)",
+      "thường xuyên"
+     ],
+     "answer": "nhà",
+     "hint": "房子 — fáng zi — nhà"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “放假”",
+     "hanzi": "放假",
+     "pinyin": "fàng jià",
+     "speech": "放假",
+     "options": [
+      "nghỉ lễ hoặc kỳ nghỉ",
+      "sổ tay (văn phòng phẩm)",
+      "không lâu (sau)",
+      "thường xuyên"
+     ],
+     "answer": "nghỉ lễ hoặc kỳ nghỉ",
+     "hint": "放假 — fàng jià — nghỉ lễ hoặc kỳ nghỉ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “放”",
+     "hanzi": "放",
+     "pinyin": "fàng",
+     "speech": "放",
+     "options": [
+      "đặt",
+      "sổ tay (văn phòng phẩm)",
+      "không lâu (sau)",
+      "thường xuyên"
+     ],
+     "answer": "đặt",
+     "hint": "放 — fàng — đặt"
+    }
+   ]
+  },
+  {
+   "id": "e_0064_2",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "放假",
+     "pinyin": "fàng jià",
+     "speech": "放假",
+     "options": [
+      "nghỉ lễ hoặc kỳ nghỉ",
+      "kem",
+      "sách điện tử",
+      "cỏ"
+     ],
+     "answer": "nghỉ lễ hoặc kỳ nghỉ",
+     "hint": "放假 — fàng jià — nghỉ lễ hoặc kỳ nghỉ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "发",
+     "pinyin": "fā",
+     "speech": "发",
+     "options": [
+      "gửi đi",
+      "kem",
+      "sách điện tử",
+      "cỏ"
+     ],
+     "answer": "gửi đi",
+     "hint": "发 — fā — gửi đi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "放学",
+     "pinyin": "fàng xué",
+     "speech": "放学",
+     "options": [
+      "tan học",
+      "kem",
+      "sách điện tử",
+      "cỏ"
+     ],
+     "answer": "tan học",
+     "hint": "放学 — fàng xué — tan học"
+    }
+   ]
+  },
+  {
+   "id": "e_0064_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “放”",
+     "hanzi": "放",
+     "pinyin": "fàng",
+     "speech": "放",
+     "options": [
+      "đặt",
+      "đến muộn",
+      "từ điển",
+      "Thuyền"
+     ],
+     "answer": "đặt",
+     "hint": "放 — fàng — đặt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “发现”",
+     "hanzi": "发现",
+     "pinyin": "fā xiàn",
+     "speech": "发现",
+     "options": [
+      "để ý",
+      "đến muộn",
+      "từ điển",
+      "Thuyền"
+     ],
+     "answer": "để ý",
+     "hint": "发现 — fā xiàn — để ý"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “方便”",
+     "hanzi": "方便",
+     "pinyin": "fāng biàn",
+     "speech": "方便",
+     "options": [
+      "Thuận tiện",
+      "đến muộn",
+      "từ điển",
+      "Thuyền"
+     ],
+     "answer": "Thuận tiện",
+     "hint": "方便 — fāng biàn — Thuận tiện"
+    }
+   ]
+  },
+  {
+   "id": "e_0064_4",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Sản xuất thông minh trở thành hướng phát triển.”",
+     "hanzi": "智能制造成为发展____。",
+     "pinyin": "Zhìnéng zhìzào chéngwéi fāzhǎn fāngxiàng.",
+     "speech": "智能制造成为发展方向。",
+     "options": [
+      "方向",
+      "发",
+      "得到",
+      "冰箱"
+     ],
+     "answer": "方向",
+     "hint": "Đáp án: 方向 = hướng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Căn nhà bị bán mất rồi.”",
+     "hanzi": "____被卖掉了。",
+     "pinyin": "Fángzi bèi mài diào le.",
+     "speech": "房子被卖掉了。",
+     "options": [
+      "房子",
+      "发",
+      "得到",
+      "冰箱"
+     ],
+     "answer": "房子",
+     "hint": "Đáp án: 房子 = nhà"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Theo sự phát triển của Internet, mua sắm trực tuyến ngày càng phổ biến.”",
+     "hanzi": "随着互联网的____，网上购物越来越普遍。",
+     "pinyin": "Suízhe hùliánwǎng de fāzhǎn, wǎngshang gòuwù yuè lái yuè pǔbiàn.",
+     "speech": "随着互联网的发展，网上购物越来越普遍。",
+     "options": [
+      "发展",
+      "发",
+      "得到",
+      "冰箱"
+     ],
+     "answer": "发展",
+     "hint": "Đáp án: 发展 = Phát triển"
+    }
+   ]
+  },
+  {
+   "id": "e_0064_5",
+   "type": "shadowing",
+   "feature_id": 25,
+   "prompt": "Nhại theo audio, bắt chước ngữ điệu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “发”",
+     "hanzi": "发",
+     "pinyin": "fā",
+     "speech": "发",
+     "options": [
+      "gửi đi",
+      "ngắn",
+      "đặt",
+      "Trận đấu"
+     ],
+     "answer": "gửi đi",
+     "hint": "发 — fā — gửi đi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “放假”",
+     "hanzi": "放假",
+     "pinyin": "fàng jià",
+     "speech": "放假",
+     "options": [
+      "nghỉ lễ hoặc kỳ nghỉ",
+      "ngắn",
+      "nhà",
+      "Trận đấu"
+     ],
+     "answer": "nghỉ lễ hoặc kỳ nghỉ",
+     "hint": "放假 — fàng jià — nghỉ lễ hoặc kỳ nghỉ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “方向”",
+     "hanzi": "方向",
+     "pinyin": "fāng xiàng",
+     "speech": "方向",
+     "options": [
+      "hướng",
+      "ngắn",
+      "đặt",
+      "Trận đấu"
+     ],
+     "answer": "hướng",
+     "hint": "方向 — fāng xiàng — hướng"
+    }
+   ]
+  },
+  {
+   "id": "e_0064_6",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "放学",
+     "pinyin": "fàng xué",
+     "speech": "放学",
+     "options": [
+      "tan học",
+      "Mà còn",
+      "tủ lạnh",
+      "Thuyền"
+     ],
+     "answer": "tan học",
+     "hint": "放学 — fàng xué — tan học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "发",
+     "pinyin": "fā",
+     "speech": "发",
+     "options": [
+      "gửi đi",
+      "Mà còn",
+      "tủ lạnh",
+      "Thuyền"
+     ],
+     "answer": "gửi đi",
+     "hint": "发 — fā — gửi đi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "放心",
+     "pinyin": "fàng xīn",
+     "speech": "放心",
+     "options": [
+      "cảm thấy nhẹ nhõm",
+      "Mà còn",
+      "tủ lạnh",
+      "Thuyền"
+     ],
+     "answer": "cảm thấy nhẹ nhõm",
+     "hint": "放心 — fàng xīn — cảm thấy nhẹ nhõm"
+    }
+   ]
+  },
+  {
+   "id": "e_0064_7",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Anh ấy không đặt sách lên bàn.”",
+     "hanzi": "他没把书____在桌子上。",
+     "pinyin": "Tā méi bǎ shū fàng zài zhuōzi shàng.",
+     "speech": "他没把书放在桌子上。",
+     "options": [
+      "放",
+      "电",
+      "迟到",
+      "冰箱"
+     ],
+     "answer": "放",
+     "hint": "Đáp án: 放 = đặt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn gửi email.”",
+     "hanzi": "你想____邮件。",
+     "pinyin": "Nǐ xiǎng fā yóujiàn",
+     "speech": "你想发邮件。",
+     "options": [
+      "发",
+      "电",
+      "迟到",
+      "冰箱"
+     ],
+     "answer": "发",
+     "hint": "Đáp án: 发 = gửi đi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Về việc học, anh ấy rất có phương pháp.”",
+     "hanzi": "在学习方面，他很有____。",
+     "pinyin": "Zài xuéxí fāngmiàn, tā hěn yǒu fāngfǎ.",
+     "speech": "在学习方面，他很有方法。",
+     "options": [
+      "方法",
+      "电",
+      "迟到",
+      "冰箱"
+     ],
+     "answer": "方法",
+     "hint": "Đáp án: 方法 = phương pháp"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "meaning_choice",
+  "listen_choice",
+  "sentence_builder",
+  "fill_blank",
+  "shadowing",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Lịch sinh hoạt: thói quen, tần suất. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 安静(ān jìng)、安全(ān quán)、把(bǎ)、班级(bān jí)、搬(bān)、搬家(bān jiā)、办(bàn)、办法(bàn fǎ)、办公室(bàn gōng shì)、半天(bàn tiān)、帮助(bāng zhù)、饱(bǎo)、报纸(bào zhǐ)、北(běi)、北方(běi fāng)、被(bèi)、比较(bǐ jiào)、比如(bǐ rú)、比赛(bǐ sài)、笔记(bǐ jì)、笔记本(bǐ jì běn)、必须(bì xū)、变(biàn)、变成(biàn chéng)、变化(biàn huà)、遍(biàn)、表演(biǎo yǎn)、别的(bié de)、别人(bié ren)、宾馆(bīn guǎn)、冰(bīng)、冰激凌(bīng jī líng)、冰箱(bīng xiāng)、病人(bìng rén)、不但(bù dàn)、不见(bù jiàn)、不久(bù jiǔ)、不同(bù tóng)、不行(bù xíng)、不用(bù yòng)、才(cái)、菜单(cài dān)、参加(cān jiā)、草(cǎo)、草地(cǎo dì)、层(céng)、查(Zhā)、差(chā)、差不多(chà bu duō)、尝(cháng)、常(Cháng)、常常(cháng cháng)、常见(cháng jiàn)、常用(cháng yòng)、衬衫(chèn shān)、成绩(chéng jì)、城市(chéng shì)、迟到(chí dào)、出发(chū fā)、出生(chū shēng)、出院(chū yuàn)、初中(chū zhōng)、除了(chú le)、船(chuán)、春天(chūn tiān)、词典(cí diǎn)、聪明(cōng ming)、打扫(dǎ sǎo)、打算(dǎ suàn)、大概(dà gài)、大人(dà ren)、大小(dà xiǎo)、大熊猫(dà xióng māo)、大衣(dà yī)、带(dài)、担心(dān xīn)、蛋糕(dàn gāo)、当然(dāng rán)、到处(dào chù)、得到(dé dào)、得分(dé fēn)、的话(de huà)、灯(dēng)、地点(dì diǎn)、地方(dì fāng)、地图(dì tú)、电(diàn)、电子书(diàn zǐ shū)、丢(diū)、东(Dōng)、东北(Dōng běi)、东方(Dōng fāng)、东南(dōng nán)、冬天(dōng tiān)、懂得(dǒng de)、动物(dòng wù)、动物园(dòng wù yuán)、短(duǎn)、短裤(duǎn kù)、段(Duàn)、锻炼(duàn liàn)、对话(duì huà)、饿(è)、而且(ér qiě)、耳朵(ěr duo)、耳机(ěr jī)、发(fā)、发烧(fā shāo)、发生(fā shēng)、发现(fā xiàn)、发展(fā zhǎn)、方便(fāng biàn)、方便面(fāng biàn miàn)、方法(fāng fǎ)、方向(fāng xiàng)、房子(fáng zi)、放(fàng)、放假(fàng jià)、放心(fàng xīn)、放学(fàng xué). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "耳机",
+   "pinyin": "ěr jī"
+  },
+  {
+   "hanzi": "发",
+   "pinyin": "fā"
+  },
+  {
+   "hanzi": "发烧",
+   "pinyin": "fā shāo"
+  },
+  {
+   "hanzi": "发生",
+   "pinyin": "fā shēng"
+  },
+  {
+   "hanzi": "发现",
+   "pinyin": "fā xiàn"
+  },
+  {
+   "hanzi": "发展",
+   "pinyin": "fā zhǎn"
+  },
+  {
+   "hanzi": "方便",
+   "pinyin": "fāng biàn"
+  },
+  {
+   "hanzi": "方便面",
+   "pinyin": "fāng biàn miàn"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Lịch sinh hoạt: thói quen, tần suất. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Lịch sinh hoạt: thói quen, tần suất. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 1 bộ thủ; nắm: 刻 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 代词 — 疑问代词的非疑问用法：任指用法：①疑问代词+都…… ②疑问代词+疑问代词",
+   "body": "\"代词 — 疑问代词的非疑问用法：任指用法：①疑问代词+都…… ②疑问代词+疑问代词\" thuộc nhóm đại từ (代词). Đại từ thay thế danh từ chỉ người/vật. Tiếng Trung phân biệt ngôi và số rất chặt: 我 (tôi), 你 (bạn), 您 (bạn — lịch sự), 他/她/它 (anh ấy/cô ấy/nó), 咱们 (chúng ta — gồm cả người nghe). Đại từ nghi vấn (谁/什么/哪/怎么) đặt đúng vị trí của từ mà nó thay thế — không đảo như tiếng Việt. Mẫu câu: Đại từ đứng đúng vị trí danh từ nó thay thế. Giải thích: 无论 + Điều kiện, 都 + Kết quả. Dù bất kỳ trường hợp nào thì kết quả không đổi. Ví dụ: 这次旅行谁都可以参加。 — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (代词 — 疑问代词): 疑问代词的非疑问用法：任指用法：①疑问代词+都…… ②疑问代词+疑问代词 Câu mẫu chuẩn: 这次旅行谁都可以参加。 / 我最近感冒了，哪儿都没去。 / 谁感兴趣谁就去参加。 ⚠️ Lỗi kinh điển: 您 là \"bạn\" lịch sự — dùng sai với người thân/bạn bè sẽ nghe xa cách. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "这次旅行谁都可以参加。",
+     "pinyin": "zhe ci lu xing shei du ke yi can jia",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "耳机",
+     "pinyin": "ěr jī",
+     "vietnamese": "tai nghe",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nhĩ ky · bộ 耳 · 12 nét · thanh 3,1 · tần suất #7196"
+    },
+    {
+     "hanzi": "发",
+     "pinyin": "fā",
+     "vietnamese": "gửi đi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phát · bộ 又 · 5 nét · thanh 1 · tần suất #400"
+    },
+    {
+     "hanzi": "发烧",
+     "pinyin": "fā shāo",
+     "vietnamese": "Phát sốt",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phát thiêu · bộ 又 · bộ 火 \"Lửa / Nhiệt (biến thể 灬 bốn chấm hỏa)\" — Chỉ sức nóng, nấu nướng, lửa cháy, nhiệt độ cao. · 15 nét · thanh 1,1 · tần suất #5836",
+     "example": {
+      "hanzi": "我们差点发烧。",
+      "pinyin": "Wǒmen chàdiǎn fāshāo",
+      "vietnamese": "Chúng tôi suýt sốt."
+     }
+    },
+    {
+     "hanzi": "发生",
+     "pinyin": "fā shēng",
+     "vietnamese": "xảy ra",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phát sanh · bộ 又 · 10 nét · thanh 1,1 · tần suất #211"
+    },
+    {
+     "hanzi": "发现",
+     "pinyin": "fā xiàn",
+     "vietnamese": "để ý",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phát hiện · bộ 又 · bộ 衣 \"Quần áo / Trang phục\" — Chỉ quần áo, váy áo, may mặc, che phủ (lưu ý: 衤 có 2 chấm, khác 礻 có 1 chấm). · 13 nét · thanh 1,4 · tần suất #189"
+    },
+    {
+     "hanzi": "发展",
+     "pinyin": "fā zhǎn",
+     "vietnamese": "Phát triển",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phát triển · bộ 又 · 15 nét · thanh 1,3 · tần suất #859"
+    },
+    {
+     "hanzi": "方便",
+     "pinyin": "fāng biàn",
+     "vietnamese": "Thuận tiện",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: phương tiện · bộ 方 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 13 nét · thanh 1,4 · tần suất #2014"
+    },
+    {
+     "hanzi": "方便面",
+     "pinyin": "fāng biàn miàn",
+     "vietnamese": "mì ăn liền",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phương tiện diện · bộ 方 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 22 nét · thanh 1,4,4 · tần suất #16225"
+    },
+    {
+     "hanzi": "方法",
+     "pinyin": "fāng fǎ",
+     "vietnamese": "phương pháp",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phương pháp · bộ 方 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 12 nét · thanh 1,3 · tần suất #577",
+     "example": {
+      "hanzi": "在学习方面，他很有方法。",
+      "pinyin": "Zài xuéxí fāngmiàn, tā hěn yǒu fāngfǎ.",
+      "vietnamese": "Về việc học, anh ấy rất có phương pháp."
+     }
+    },
+    {
+     "hanzi": "方向",
+     "pinyin": "fāng xiàng",
+     "vietnamese": "hướng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phương hướng · bộ 方 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 10 nét · thanh 1,4 · tần suất #1183"
+    },
+    {
+     "hanzi": "房子",
+     "pinyin": "fáng zi",
+     "vietnamese": "nhà",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phòng tử · bộ 户 · bộ 疒 \"Bệnh tật / Đau ốm\" — Hễ thấy mái che có hai chấm bên trái này đều liên quan đến bệnh tật, chữa trị. · 11 nét · thanh 2,5 · tần suất #1027"
+    },
+    {
+     "hanzi": "放",
+     "pinyin": "fàng",
+     "vietnamese": "đặt",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phóng · bộ 攵 · 8 nét · thanh 4 · tần suất #280",
+     "example": {
+      "hanzi": "他没把书放在桌子上。",
+      "pinyin": "Tā méi bǎ shū fàng zài zhuōzi shàng.",
+      "vietnamese": "Anh ấy không đặt sách lên bàn."
+     }
+    },
+    {
+     "hanzi": "放假",
+     "pinyin": "fàng jià",
+     "vietnamese": "nghỉ lễ hoặc kỳ nghỉ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phóng giả · bộ 攵 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 19 nét · thanh 4,4 · tần suất #6177"
+    },
+    {
+     "hanzi": "放心",
+     "pinyin": "fàng xīn",
+     "vietnamese": "cảm thấy nhẹ nhõm",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phóng tâm · bộ 攵 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 12 nét · thanh 4,1 · tần suất #2458"
+    },
+    {
+     "hanzi": "放学",
+     "pinyin": "fàng xué",
+     "vietnamese": "tan học",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phóng học · bộ 攵 · bộ 子 \"Con cái / Hạt giống\" — Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. · 16 nét · thanh 4,2 · tần suất #7209"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “方便面” theo âm Hán-Việt “phương” rồi gắn nghĩa “mì ăn liền” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 方便面 (fāng biàn miàn) = mì ăn liền [Hán-Việt: phương]\n• 放假 (fàng jià) = nghỉ lễ hoặc kỳ nghỉ [Hán-Việt: phóng]\n• 放学 (fàng xué) = tan học [Hán-Việt: phóng]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 火 — Lửa / Nhiệt (biến thể 灬 bốn chấm hỏa) Chỉ sức nóng, nấu nướng, lửa cháy, nhiệt độ cao. Mẹo nhớ: 火 ngọn lửa bùng cháy bốc khói lên trời. 2. Bộ 衣 — Quần áo / Trang phục Chỉ quần áo, váy áo, may mặc, che phủ (lưu ý: 衤 có 2 chấm, khác 礻 có 1 chấm). Mẹo nhớ: 衣 cổ áo chữ V và hai vạt áo buông dài. 3. Bộ 亻 — Con người (biến thể bên trái) Chỉ người, hành động của con người, đại từ nhân xưng. Mẹo nhớ: 亻 người đứng thẳng lưng bên trái chữ. 4. Bộ 氵 — Nước / Chất lỏng (bên trái) Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. Mẹo nhớ: 氵 ba giọt nước bắn lên. 5. Bộ 口 — Miệng / Khẩu Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. Mẹo nhớ: 口 trông giống cái miệng đang mở vuông vắn. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 发 (phát)",
+   "seed": {
+    "hanzi": "发",
+    "pinyin": "fā",
+    "meaning": "gửi đi; bộc lộ (cảm xúc của một người); phát hành; phát triển",
+    "hanviet": "phát",
+    "defEn": "issue, dispatch, send out; hair",
+    "radical": "又",
+    "strokes": 5,
+    "level": 3
+   },
+   "items": [
+    {
+     "hanzi": "发现",
+     "pinyin": "fāxiàn",
+     "vietnamese": "để ý"
+    },
+    {
+     "hanzi": "发生",
+     "pinyin": "fāshēng",
+     "vietnamese": "xảy ra"
+    },
+    {
+     "hanzi": "发展",
+     "pinyin": "fāzhǎn",
+     "vietnamese": "Phát triển"
+    },
+    {
+     "hanzi": "发烧",
+     "pinyin": "fāshāo",
+     "vietnamese": "Phát sốt"
+    },
+    {
+     "hanzi": "头发",
+     "pinyin": "tóufa",
+     "vietnamese": "tóc (trên đầu)"
+    },
+    {
+     "hanzi": "出发",
+     "pinyin": "chūfā",
+     "vietnamese": "khởi hành"
+    },
+    {
+     "hanzi": "发出",
+     "pinyin": "fāchū",
+     "vietnamese": "ban hành (mệnh lệnh, sắc lệnh, v.v.)"
+    },
+    {
+     "hanzi": "发送",
+     "pinyin": "fāsòng",
+     "vietnamese": "truyền đi"
+    },
+    {
+     "hanzi": "发表",
+     "pinyin": "fābiǎo",
+     "vietnamese": "phát hành"
+    },
+    {
+     "hanzi": "开发",
+     "pinyin": "kāifā",
+     "vietnamese": "khai thác (tài nguyên)"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 耳机 (ěr jī) — tai nghe 耳 = nhĩ \"chói tai\" + 机 = ky \"nắm bắt cơ hội\" Âm Hán-Việt ghép: nhĩ ky — gợi nhớ rất gần nghĩa thật. 2. 发烧 (fā shāo) — Phát sốt 发 = phát \"gửi đi\" + 烧 = thiêu \"đốt\" Âm Hán-Việt ghép: phát thiêu — gợi nhớ rất gần nghĩa thật. 3. 发生 (fā shēng) — xảy ra 发 = phát \"gửi đi\" + 生 = sanh \"được sinh\" Âm Hán-Việt ghép: phát sanh — gợi nhớ rất gần nghĩa thật. 4. 发现 (fā xiàn) — để ý 发 = phát \"gửi đi\" + 现 = hiện \"thể hiện\" Âm Hán-Việt ghép: phát hiện — gợi nhớ rất gần nghĩa thật. 5. 发展 (fā zhǎn) — Phát triển 发 = phát \"gửi đi\" + 展 = triển \"\" Âm Hán-Việt ghép: phát triển — gợi nhớ rất gần nghĩa thật. 6. 方便 (fāng biàn) — Thuận tiện 方 = phương \"vuông\" + 便 = tiện \"đơn giản\" Âm Hán-Việt ghép: phương tiện — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) 便 (đơn giản) · 假 (giả) 2. Bộ 子 — Con cái / Hạt giống 子 · 学 (học) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 会/能/可以: 会 = biết kỹ năng (我会说汉语), 能 = khả năng lúc này (我能去), 可以 = được phép (我可以去). Người Việt dịch đều là \"có thể\" → sai sắc thái. 2. 再/才: 再 = thêm/lần nữa (再来一杯), 才 = mới chỉ (他才来). Đừng nhầm khi nói thời gian và số lượng. 3. 的/得/地 — bộ ba khó nhất: 的+noun, 地+verb (trạng từ), 得+verb+bổ ngữ (mức độ). Người Việt gần như không phân biệt được vì tiếng Việt không có hệ này. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Cảm cúm & nhiệt độ (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "对不起，我迟到了。",
+     "pinyin": "Duìbuqǐ, wǒ chídào le.",
+     "vietnamese": "Xin lỗi, tôi đến trễ."
+    },
+    {
+     "hanzi": "当然可以。",
+     "pinyin": "Dāngrán kěyǐ.",
+     "vietnamese": "Tất nhiên được."
+    },
+    {
+     "hanzi": "我们昨天发烧了。",
+     "pinyin": "Wǒmen zuótiān fāshāo le",
+     "vietnamese": "Chúng tôi hôm qua đã sốt."
+    },
+    {
+     "hanzi": "我想休息。",
+     "pinyin": "Wǒ xiǎng xiūxi",
+     "vietnamese": "Tôi muốn nghỉ ngơi."
+    },
+    {
+     "hanzi": "你们想多喝水。",
+     "pinyin": "Nǐmen xiǎng duō hē shuǐ",
+     "vietnamese": "Các bạn muốn uống nhiều nước."
+    },
+    {
+     "hanzi": "她现在想休息。",
+     "pinyin": "Tā xiànzài xiǎng xiūxi",
+     "vietnamese": "Chị ấy bây giờ muốn nghỉ ngơi."
+    },
+    {
+     "hanzi": "我现在想多喝水。",
+     "pinyin": "Wǒ xiànzài xiǎng duō hē shuǐ",
+     "vietnamese": "Tôi bây giờ muốn uống nhiều nước."
+    },
+    {
+     "hanzi": "他差点发烧。",
+     "pinyin": "Tā chàdiǎn fāshāo",
+     "vietnamese": "Anh ấy suýt sốt."
+    },
+    {
+     "hanzi": "他们打算休息。",
+     "pinyin": "Tāmen dǎsuàn xiūxi",
+     "vietnamese": "Họ định nghỉ ngơi."
+    },
+    {
+     "hanzi": "她打算多喝水。",
+     "pinyin": "Tā dǎsuàn duō hē shuǐ",
+     "vietnamese": "Chị ấy định uống nhiều nước."
+    },
+    {
+     "hanzi": "你们以前常常发烧。",
+     "pinyin": "Nǐmen yǐqián chángcháng fāshāo",
+     "vietnamese": "Các bạn trước đây thường sốt."
+    },
+    {
+     "hanzi": "你会休息。",
+     "pinyin": "Nǐ huì xiūxi",
+     "vietnamese": "Bạn sẽ nghỉ ngơi."
+    },
+    {
+     "hanzi": "他们会多喝水。",
+     "pinyin": "Tāmen huì duō hē shuǐ",
+     "vietnamese": "Họ sẽ uống nhiều nước."
+    },
+    {
+     "hanzi": "我不想再发烧了。",
+     "pinyin": "Wǒ bù xiǎng zài fāshāo le",
+     "vietnamese": "Tôi không muốn sốt nữa."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "我们正在回电话。",
+     "pinyin": "Wǒmen zhèngzài huí diànhuà",
+     "vietnamese": "Chúng tôi đang gọi lại."
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "你别再打错电话了。",
+     "pinyin": "Nǐ bié zài dǎ cuò diànhuà le",
+     "vietnamese": "Bạn đừng gọi nhầm số nữa."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "她已经打电话了。",
+     "pinyin": "Tā yǐjīng dǎ diànhuà le",
+     "vietnamese": "Chị ấy đã gọi điện thoại rồi."
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "我们这次打错电话了。",
+     "pinyin": "Wǒmen zhècì dǎ cuò diànhuà le",
+     "vietnamese": "Chúng tôi lần này đã gọi nhầm số."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "他们昨天打电话了。",
+     "pinyin": "Tāmen zuótiān dǎ diànhuà le",
+     "vietnamese": "Họ hôm qua đã gọi điện thoại."
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "他昨天回电话了。",
+     "pinyin": "Tā zuótiān huí diànhuà le",
+     "vietnamese": "Anh ấy hôm qua đã gọi lại."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"放学\" (fàng xué)",
+     "options": [
+      "Thuận tiện",
+      "tan học",
+      "xảy ra",
+      "mì ăn liền"
+     ],
+     "answer": 1,
+     "explain": "\"放学\" = tan học. Ví dụ: tan học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"放\" (fàng)",
+     "options": [
+      "đặt",
+      "tan học",
+      "Thuận tiện",
+      "tai nghe"
+     ],
+     "answer": 0,
+     "explain": "\"放\" = đặt. Ví dụ: Anh ấy không đặt sách lên bàn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"耳机\" (ěr jī)",
+     "options": [
+      "tai nghe",
+      "xảy ra",
+      "Thuận tiện",
+      "đặt"
+     ],
+     "answer": 0,
+     "explain": "\"耳机\" = tai nghe. Ví dụ: tai nghe"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"放假\"",
+     "options": [
+      "fā",
+      "fàng jià",
+      "fàng xīn",
+      "fāng biàn"
+     ],
+     "answer": 1,
+     "explain": "\"放假\" đọc là fàng jià = nghỉ lễ hoặc kỳ nghỉ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"发\"",
+     "options": [
+      "ěr jī",
+      "fā",
+      "fāng biàn",
+      "fāng fǎ"
+     ],
+     "answer": 1,
+     "explain": "\"发\" đọc là fā = gửi đi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你会休息。\" nghĩa là gì?",
+     "options": [
+      "Tôi muốn nghỉ ngơi",
+      "Các bạn trước đây thường sốt",
+      "Chúng tôi hôm qua đã sốt",
+      "Bạn sẽ nghỉ ngơi"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Bạn sẽ nghỉ ngơi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他差点发烧。\" nghĩa là gì?",
+     "options": [
+      "Các bạn muốn uống nhiều nước",
+      "Chúng tôi hôm qua đã sốt",
+      "Anh ấy suýt sốt",
+      "Các bạn trước đây thường sốt"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Anh ấy suýt sốt."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我们差点＿＿。” (Chúng tôi suýt sốt.)",
+     "answer": "发烧",
+     "explain": "Câu đúng: 我们差点发烧。 (Wǒmen chàdiǎn fāshāo) — “发烧” = Phát sốt."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “他没把书＿＿在桌子上。” (Anh ấy không đặt sách lên bàn.)",
+     "answer": "放",
+     "explain": "Câu đúng: 他没把书放在桌子上。 (Tā méi bǎ shū fàng zài zhuōzi shàng.) — “放” = đặt."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “在学习方面，他很有＿＿。” (Về việc học, anh ấy rất có phương pháp.)",
+     "answer": "方法",
+     "explain": "Câu đúng: 在学习方面，他很有方法。 (Zài xuéxí fāngmiàn, tā hěn yǒu fāngfǎ.) — “方法” = phương pháp."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “放假” (nghỉ lễ hoặc kỳ nghỉ): “放假” đọc là “＿＿”",
+     "answer": "fàng jià",
+     "explain": "放假 đọc là fàng jià = nghỉ lễ hoặc kỳ nghỉ."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"代词 — 疑问代词的非疑问用法：任指用法：①疑问代词+都…… ②疑问代词+疑问代词\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: 无论 + Điều kiện, 都 + Kết quả. Dù bất kỳ trường hợp nào thì kết quả không đổi.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"想\" (xiǎng) và \"箱\" (xiāng) chỉ khác thanh điệu. \"箱\" nghĩa là gì?",
+     "options": [
+      "nghỉ lễ hoặc kỳ nghỉ",
+      "để ý",
+      "hộp",
+      "xảy ra"
+     ],
+     "answer": 2,
+     "explain": "\"想\" = Muốn · \"箱\" = hộp — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"哪儿\" (nǎr) và \"那儿\" (nàr) chỉ khác thanh điệu. \"那儿\" nghĩa là gì?",
+     "options": [
+      "ở đó",
+      "nhà",
+      "phương pháp",
+      "nghỉ lễ hoặc kỳ nghỉ"
+     ],
+     "answer": 0,
+     "explain": "\"哪儿\" = Ở đâu · \"那儿\" = ở đó — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 比赛 / 参加 / 打算",
+     "answer": "他打算参加比赛。",
+     "explain": "Câu đúng: 他打算参加比赛。 (Tā dǎsuàn cānjiā bǐsài) — Anh ấy định tham gia giải."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"子\" (Con cái / Hạt giống), tổng 3 nét, âm Hán-Việt \"tử\", pinyin bắt đầu \"z\" — là chữ gì?",
+     "answer": "子 (zǐ) — con trai",
+     "explain": "Bộ 子 (Con cái / Hạt giống) gợi nghĩa, 3 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ghi âm lại giọng mình đọc 3 câu ví dụ bất kỳ, so sánh với audio mẫu — chú ý thanh điệu và bật hơi.",
+     "answer": "Tự đánh giá: thanh điệu đúng ≥ 80% là đạt.",
+     "explain": "Phát âm đúng sớm quan trọng hơn thuộc nhiều từ — sai âm phải sửa lại rất tốn thời gian."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (代词 — 疑问代词的非疑问用法：任指用法：①疑问代词+都…… ②疑问代词+疑问代词). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Lịch sinh hoạt: thói quen, tần suất — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 代词 — 疑问代词的非疑问用法：任指用法：①疑问代词+都…… ②疑问代词+疑问代词.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 1 bộ thủ; nắm: 刻"
+ ],
+ "summary": "Ngày 64: Lịch sinh hoạt: thói quen, tần suất — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (耳机 发 发烧 发生 发现) — ngày mai: Lịch sinh hoạt: thói quen, tần suất — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   3
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

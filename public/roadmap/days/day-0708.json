@@ -1,0 +1,1332 @@
+{
+ "meta": {
+  "day_id": 708,
+  "day_code": "0708",
+  "theme": "Viết 300 chữ & tóm tắt đoạn văn — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 13 từ mới, 2 thành ngữ; nắm: liên kết đoạn",
+  "week_topic": "Viết 300 chữ & tóm tắt đoạn văn",
+  "week_global": 95,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 5,
+  "month": 24,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "急剧",
+   "pinyin": "jí jù",
+   "hanViet": "cấp kịch",
+   "vietBoi": "chi xhu",
+   "vietnamese": "nhanh chóng",
+   "strokes": 19,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "急剧",
+    "pinyin": "jí jù",
+    "vietnamese": "nhanh chóng"
+   }
+  },
+  {
+   "hanzi": "急迫",
+   "pinyin": "jí pò",
+   "hanViet": "cấp bách",
+   "vietBoi": "chi pho",
+   "vietnamese": "khẩn cấp",
+   "strokes": 17,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "急迫",
+    "pinyin": "jí pò",
+    "vietnamese": "khẩn cấp"
+   }
+  },
+  {
+   "hanzi": "急性",
+   "pinyin": "jí xìng",
+   "hanViet": "cấp tính",
+   "vietBoi": "chi xinc",
+   "vietnamese": "cấp tính",
+   "strokes": 17,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "急性",
+    "pinyin": "jí xìng",
+    "vietnamese": "cấp tính"
+   }
+  },
+  {
+   "hanzi": "急于",
+   "pinyin": "jí yú",
+   "hanViet": "cấp vu",
+   "vietBoi": "chi yu",
+   "vietnamese": "nóng lòng",
+   "strokes": 12,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "急于",
+    "pinyin": "jí yú",
+    "vietnamese": "nóng lòng"
+   }
+  },
+  {
+   "hanzi": "急于求成",
+   "pinyin": "jí yú qiú chéng",
+   "hanViet": "cấp vu cầu thành",
+   "vietBoi": "chi yu xhiu trấng",
+   "vietnamese": "nóng vội đạt kết quả (thành ngữ)",
+   "strokes": 25,
+   "tone": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "pos": "Động từ",
+   "band": 7,
+   "example": {
+    "hanzi": "急于求成",
+    "pinyin": "jí yú qiú chéng",
+    "vietnamese": "nóng vội đạt kết quả (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "急躁",
+   "pinyin": "jí zào",
+   "hanViet": "cấp táo",
+   "vietBoi": "chi xhao",
+   "vietnamese": "cáu kỉnh",
+   "strokes": 29,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "急躁",
+    "pinyin": "jí zào",
+    "vietnamese": "cáu kỉnh"
+   }
+  },
+  {
+   "hanzi": "棘手",
+   "pinyin": "jí shǒu",
+   "hanViet": "cức thủ",
+   "vietBoi": "chi sou",
+   "vietnamese": "nan giải (vấn đề)",
+   "strokes": 16,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "棘手",
+    "pinyin": "jí shǒu",
+    "vietnamese": "nan giải (vấn đề)"
+   }
+  },
+  {
+   "hanzi": "集会",
+   "pinyin": "jí huì",
+   "hanViet": "tập hội",
+   "vietBoi": "chi hui",
+   "vietnamese": "tập hợp",
+   "strokes": 18,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动、名",
+   "band": 7,
+   "example": {
+    "hanzi": "集会",
+    "pinyin": "jí huì",
+    "vietnamese": "tập hợp"
+   }
+  },
+  {
+   "hanzi": "集市",
+   "pinyin": "jí shì",
+   "hanViet": "tập thị",
+   "vietBoi": "tập thị",
+   "vietnamese": "chợ; hội chợ",
+   "strokes": 17,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "集市",
+    "pinyin": "jí shì",
+    "vietnamese": "chợ; hội chợ"
+   }
+  },
+  {
+   "hanzi": "集装箱",
+   "pinyin": "jí zhuāng xiāng",
+   "hanViet": "tập trang tương",
+   "vietBoi": "chi thruanc xianc",
+   "vietnamese": "container (vận chuyển)",
+   "strokes": 39,
+   "tone": [
+    2,
+    1,
+    1
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "集装箱",
+    "pinyin": "jí zhuāng xiāng",
+    "vietnamese": "container (vận chuyển)"
+   }
+  },
+  {
+   "hanzi": "集资",
+   "pinyin": "jí zī",
+   "hanViet": "tập tư",
+   "vietBoi": "chi chừ",
+   "vietnamese": "gây quỹ",
+   "strokes": 22,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "集资",
+    "pinyin": "jí zī",
+    "vietnamese": "gây quỹ"
+   }
+  },
+  {
+   "hanzi": "嫉妒",
+   "pinyin": "jí dù",
+   "hanViet": "tật đố",
+   "vietBoi": "chi thu",
+   "vietnamese": "ghen tị với",
+   "strokes": 20,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "嫉妒",
+    "pinyin": "jí dù",
+    "vietnamese": "ghen tị với"
+   }
+  },
+  {
+   "hanzi": "籍贯",
+   "pinyin": "jí guàn",
+   "hanViet": "tịch quán",
+   "vietBoi": "chi quan",
+   "vietnamese": "nguyên quán",
+   "strokes": 28,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "籍贯",
+    "pinyin": "jí guàn",
+    "vietnamese": "nguyên quán"
+   }
+  },
+  {
+   "hanzi": "挤压",
+   "pinyin": "jǐ yā",
+   "hanViet": "tễ áp",
+   "vietBoi": "chi ya",
+   "vietnamese": "bóp",
+   "strokes": 15,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "挤压",
+    "pinyin": "jǐ yā",
+    "vietnamese": "bóp"
+   }
+  },
+  {
+   "hanzi": "脊梁",
+   "pinyin": "jǐ liáng",
+   "hanViet": "tích lương",
+   "vietBoi": "chi lianc",
+   "vietnamese": "xương sống",
+   "strokes": 21,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "脊梁",
+    "pinyin": "jǐ liáng",
+    "vietnamese": "xương sống"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0708_1",
+   "title": "特殊句型 — 主语+把+宾语1+动词（+给）+宾语2",
+   "rule": "Chủ ngữ + 给 + Người + Vật. 给 đưa vật cho người; cũng dùng trong 给我打电话.",
+   "example": {
+    "hanzi": "他给我一本书。",
+    "pinyin": "Tā gěi wǒ yì běn shū.",
+    "vietnamese": "Anh ấy cho tôi một cuốn sách."
+   }
+  }
+ ],
+ "focus": "Đọc bài báo/truyện ngắn (~500 chữ) + từ mới",
+ "vocab_quota": 15,
+ "idiom_quota": 2,
+ "radical_quota": 0,
+ "grammar_points": [
+  "liên kết đoạn"
+ ],
+ "exercises": [
+  {
+   "id": "e_0708_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “急于”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。",
+     "options": [
+      "nóng lòng",
+      "giăm bông",
+      "nóng vội đạt kết quả (thành ngữ)",
+      "làm lóa mắt"
+     ],
+     "answer": "nóng lòng",
+     "hint": "“急于” = nóng lòng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “急迫”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。",
+     "options": [
+      "khẩn cấp",
+      "sinh động và đầy màu sắc (thành ngữ)",
+      "mất ý thức",
+      "thức ăn"
+     ],
+     "answer": "khẩn cấp",
+     "hint": "“急迫” = khẩn cấp"
+    }
+   ]
+  },
+  {
+   "id": "e_0708_2",
+   "type": "chengyu_fill",
+   "feature_id": 25,
+   "prompt": "Điền thành ngữ vào câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “集资”",
+     "hanzi": "集资",
+     "pinyin": "jí zī",
+     "speech": "集资",
+     "options": [
+      "gây quỹ",
+      "tương đương với 就可以",
+      "giăm bông",
+      "núi lửa"
+     ],
+     "answer": "gây quỹ",
+     "hint": "集资 — jí zī — gây quỹ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “急躁”",
+     "hanzi": "急躁",
+     "pinyin": "jí zào",
+     "speech": "急躁",
+     "options": [
+      "cáu kỉnh",
+      "tương đương với 就可以",
+      "giăm bông",
+      "núi lửa"
+     ],
+     "answer": "cáu kỉnh",
+     "hint": "急躁 — jí zào — cáu kỉnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “脊梁”",
+     "hanzi": "脊梁",
+     "pinyin": "jǐ liáng",
+     "speech": "脊梁",
+     "options": [
+      "xương sống",
+      "tương đương với 就可以",
+      "giăm bông",
+      "núi lửa"
+     ],
+     "answer": "xương sống",
+     "hint": "脊梁 — jǐ liáng — xương sống"
+    }
+   ]
+  },
+  {
+   "id": "e_0708_3",
+   "type": "word_analysis",
+   "feature_id": 25,
+   "prompt": "Phân tích cấu tạo từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “集市”",
+     "hanzi": "集市",
+     "pinyin": "jí shì",
+     "speech": "集市",
+     "options": [
+      "chợ; hội chợ",
+      "nhanh trí",
+      "rút ra; lấy được; hấp thụ",
+      "kỹ năng cơ bản"
+     ],
+     "answer": "chợ; hội chợ",
+     "hint": "集市 — jí shì — chợ; hội chợ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “急躁”",
+     "hanzi": "急躁",
+     "pinyin": "jí zào",
+     "speech": "急躁",
+     "options": [
+      "cáu kỉnh",
+      "nhanh trí",
+      "rút ra; lấy được; hấp thụ",
+      "kỹ năng cơ bản"
+     ],
+     "answer": "cáu kỉnh",
+     "hint": "急躁 — jí zào — cáu kỉnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “急迫”",
+     "hanzi": "急迫",
+     "pinyin": "jí pò",
+     "speech": "急迫",
+     "options": [
+      "khẩn cấp",
+      "tốc độ cao",
+      "nóng bỏng",
+      "linh vật"
+     ],
+     "answer": "khẩn cấp",
+     "hint": "急迫 — jí pò — khẩn cấp"
+    }
+   ]
+  },
+  {
+   "id": "e_0708_4",
+   "type": "error_correction",
+   "feature_id": 25,
+   "prompt": "Tìm và sửa lỗi sai trong câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “急迫”",
+     "hanzi": "急迫",
+     "pinyin": "jí pò",
+     "speech": "急迫",
+     "options": [
+      "khẩn cấp",
+      "nhanh trí",
+      "phản hồi",
+      "xứng đáng"
+     ],
+     "answer": "khẩn cấp",
+     "hint": "急迫 — jí pò — khẩn cấp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “急性”",
+     "hanzi": "急性",
+     "pinyin": "jí xìng",
+     "speech": "急性",
+     "options": [
+      "cấp tính",
+      "phá hủy",
+      "cơ chế",
+      "tài khoản séc"
+     ],
+     "answer": "cấp tính",
+     "hint": "急性 — jí xìng — cấp tính"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “急于求成”",
+     "hanzi": "急于求成",
+     "pinyin": "jí yú qiú chéng",
+     "speech": "急于求成",
+     "options": [
+      "nóng vội đạt kết quả (thành ngữ)",
+      "phá hủy",
+      "cơ chế",
+      "tài khoản séc"
+     ],
+     "answer": "nóng vội đạt kết quả (thành ngữ)",
+     "hint": "急于求成 — jí yú qiú chéng — nóng vội đạt kết quả (thành ngữ)"
+    }
+   ]
+  },
+  {
+   "id": "e_0708_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “急迫”",
+     "hanzi": "急迫",
+     "pinyin": "jí pò",
+     "speech": "急迫",
+     "options": [
+      "khẩn cấp",
+      "tia lửa",
+      "tiết kiệm dần dần",
+      "rực rỡ"
+     ],
+     "answer": "khẩn cấp",
+     "hint": "急迫 — jí pò — khẩn cấp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “集会”",
+     "hanzi": "集会",
+     "pinyin": "jí huì",
+     "speech": "集会",
+     "options": [
+      "tập hợp",
+      "bí mật",
+      "thảm họa",
+      "lạc quan"
+     ],
+     "answer": "tập hợp",
+     "hint": "集会 — jí huì — tập hợp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “集装箱”",
+     "hanzi": "集装箱",
+     "pinyin": "jí zhuāng xiāng",
+     "speech": "集装箱",
+     "options": [
+      "container (vận chuyển)",
+      "bí mật",
+      "thảm họa",
+      "lạc quan"
+     ],
+     "answer": "container (vận chuyển)",
+     "hint": "集装箱 — jí zhuāng xiāng — container (vận chuyển)"
+    }
+   ]
+  },
+  {
+   "id": "e_0708_6",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "嫉妒",
+     "pinyin": "jí dù",
+     "speech": "嫉妒",
+     "options": [
+      "ghen tị với",
+      "khắp người",
+      "thu thập",
+      "mê muội"
+     ],
+     "answer": "ghen tị với",
+     "hint": "嫉妒 — jí dù — ghen tị với"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "籍贯",
+     "pinyin": "jí guàn",
+     "speech": "籍贯",
+     "options": [
+      "nguyên quán",
+      "khắp người",
+      "thu thập",
+      "mê muội"
+     ],
+     "answer": "nguyên quán",
+     "hint": "籍贯 — jí guàn — nguyên quán"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "集资",
+     "pinyin": "jí zī",
+     "speech": "集资",
+     "options": [
+      "gây quỹ",
+      "khắp người",
+      "thu thập",
+      "mê muội"
+     ],
+     "answer": "gây quỹ",
+     "hint": "集资 — jí zī — gây quỹ"
+    }
+   ]
+  },
+  {
+   "id": "e_0708_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "棘手",
+     "pinyin": "jí shǒu",
+     "speech": "棘手",
+     "options": [
+      "nan giải (vấn đề)",
+      "công trình xây dựng cơ bản",
+      "làm trầm trọng hơn",
+      "vận chuyển hàng hóa"
+     ],
+     "answer": "nan giải (vấn đề)",
+     "hint": "棘手 — jí shǒu — nan giải (vấn đề)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "集市",
+     "pinyin": "jí shì",
+     "speech": "集市",
+     "options": [
+      "chợ; hội chợ",
+      "công trình xây dựng cơ bản",
+      "làm trầm trọng hơn",
+      "vận chuyển hàng hóa"
+     ],
+     "answer": "chợ; hội chợ",
+     "hint": "集市 — jí shì — chợ; hội chợ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "挤压",
+     "pinyin": "jǐ yā",
+     "speech": "挤压",
+     "options": [
+      "bóp",
+      "công trình xây dựng cơ bản",
+      "làm trầm trọng hơn",
+      "vận chuyển hàng hóa"
+     ],
+     "answer": "bóp",
+     "hint": "挤压 — jǐ yā — bóp"
+    }
+   ]
+  },
+  {
+   "id": "e_0708_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “急剧”",
+     "hanzi": "急剧",
+     "pinyin": "jí jù",
+     "speech": "急剧",
+     "options": [
+      "nhanh chóng",
+      "da",
+      "khắp người",
+      "đuốc (đang cháy)"
+     ],
+     "answer": "nhanh chóng",
+     "hint": "急剧 — jí jù — nhanh chóng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “急躁”",
+     "hanzi": "急躁",
+     "pinyin": "jí zào",
+     "speech": "急躁",
+     "options": [
+      "cáu kỉnh",
+      "da",
+      "khắp người",
+      "đuốc (đang cháy)"
+     ],
+     "answer": "cáu kỉnh",
+     "hint": "急躁 — jí zào — cáu kỉnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “集会”",
+     "hanzi": "集会",
+     "pinyin": "jí huì",
+     "speech": "集会",
+     "options": [
+      "tập hợp",
+      "da",
+      "khắp người",
+      "đuốc (đang cháy)"
+     ],
+     "answer": "tập hợp",
+     "hint": "集会 — jí huì — tập hợp"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "chengyu_fill",
+  "word_analysis",
+  "error_correction",
+  "meaning_choice",
+  "listen_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Viết 300 chữ & tóm tắt đoạn văn. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 皇室(huáng shì)、黄昏(huáng hūn)、恍然大悟(huǎng rán dà wù)、晃(huǎng)、谎话(huǎng huà)、谎言(huǎng yán)、晃荡(huàng dang)、挥霍(huī huò)、挥舞(huī wǔ)、辉煌(huī huáng)、回避(huí bì)、回归(huí guī)、回合(huí hé)、回馈(huí kuì)、回落(huí luò)、回升(huí shēng)、回首(huí shǒu)、回味(huí wèi)、回想(huí xiǎng)、回忆录(huí yì lù)、回应(huí yìng)、悔恨(huǐ hèn)、毁(huǐ)、毁坏(huǐ huài)、毁灭(huǐ miè)、汇合(huì hé)、汇集(huì jí)、汇聚(huì jù)、会场(huì chǎng)、会面(huì miàn)、会谈(huì tán)、会晤(huì wù)、会意(huì yì)、会诊(huì zhěn)、绘声绘色(huì shēng huì sè)、绘制(huì zhì)、贿赂(huì lù)、昏(hūn)、昏迷(hūn mí)、荤(hūn)、婚纱(hūn shā)、浑身(hún shēn)、混淆(hùn xiáo)、混浊(hùn zhuó)、豁(huá)、豁出去(huō chu qu)、活该(huó gāi)、活期(huó qī)、火爆(huǒ bào)、火候(huǒ hou)、火花(huǒ huā)、火箭(huǒ jiàn)、火炬(huǒ jù)、火辣辣(huǒ là là)、火热(huǒ rè)、火山(huǒ shān)、火速(huǒ sù)、火腿(huǒ tuǐ)、火焰(huǒ yàn)、伙食(huǒ shí)、或多或少(huò duō huò shǎo)、货运(huò yùn)、获悉(huò xī)、祸害(huò hài)、豁达(huò dá)、讥笑(jī xiào)、机动(jī dòng)、机关(jī guān)、机灵(jī ling)、机密(jī mì)、机智(jī zhì)、肌肤(jī fū)、积(jī)、积淀(jī diàn)、积蓄(jī xù)、积攒(jī zǎn)、基本功(jī běn gōng)、基层(jī céng)、基建(jī jiàn)、基金会(jī jīn huì)、基于(jī yú)、基准(jī zhǔn)、畸形(jī xíng)、激荡(jī dàng)、激光(jī guāng)、激化(jī huà)、激活(jī huó)、激起(jī qǐ)、激素(jī sù)、激增(jī zēng)、及早(jí zǎo)、吉利(Jí lì)、吉他(jí tā)、吉祥物(jí xiáng wù)、汲取(jí qǔ)、级别(jí bié)、极度(jí dù)、极力(jí lì)、极限(jí xiàn)、即(jí)、即可(jí kě)、即日(jí rì)、即时(jí shí)、急促(jí cù)、急功近利(jí gōng jìn lì)、急剧(jí jù)、急迫(jí pò)、急性(jí xìng)、急于(jí yú)、急于求成(jí yú qiú chéng)、急躁(jí zào)、棘手(jí shǒu)、集会(jí huì)、集市(jí shì)、集装箱(jí zhuāng xiāng)、集资(jí zī)、嫉妒(jí dù)、籍贯(jí guàn)、挤压(jǐ yā)、脊梁(jǐ liáng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "急剧",
+   "pinyin": "jí jù"
+  },
+  {
+   "hanzi": "急迫",
+   "pinyin": "jí pò"
+  },
+  {
+   "hanzi": "急性",
+   "pinyin": "jí xìng"
+  },
+  {
+   "hanzi": "急于",
+   "pinyin": "jí yú"
+  },
+  {
+   "hanzi": "急于求成",
+   "pinyin": "jí yú qiú chéng"
+  },
+  {
+   "hanzi": "急躁",
+   "pinyin": "jí zào"
+  },
+  {
+   "hanzi": "棘手",
+   "pinyin": "jí shǒu"
+  },
+  {
+   "hanzi": "集会",
+   "pinyin": "jí huì"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Viết 300 chữ & tóm tắt đoạn văn. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Viết 300 chữ & tóm tắt đoạn văn. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 13 từ mới, 2 thành ngữ; nắm: liên kết đoạn Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 特殊句型 — 主语+把+宾语1+动词（+给）+宾语2",
+   "body": "\"特殊句型 — 主语+把+宾语1+动词（+给）+宾语2\" thuộc nhóm điểm ngữ pháp (特殊句型). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 主语+把+宾语1+动词（+给）+宾语2. Giải thích: Chủ ngữ + 给 + Người + Vật. 给 đưa vật cho người; cũng dùng trong 给我打电话. Ví dụ: 他给我一本书。 (Tā gěi wǒ yì běn shū.) — Anh ấy cho tôi một cuốn sách. Theo giáo trình HSK 3.0 (特殊句型 — 比较句5): A+形容词+于/过+B Câu mẫu chuẩn: 新型钛合金门窗不仅美观大方，而且在使用寿命方面也远远优于铁窗和铝合金门窗。 / 对她这种锦衣玉食的富家小姐而言，面子往往胜于一切。 / 我可不相信这世界上还有厨艺高过您的人。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "他给我一本书。",
+     "pinyin": "Tā gěi wǒ yì běn shū.",
+     "vietnamese": "Anh ấy cho tôi một cuốn sách.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 学而时习之 (Học và ôn tập đúng lúc) (《论语·学而》 (Luận Ngữ)):\n子曰：“学而时习之，不亦说乎？有朋自远方来，不亦乐乎？温故而知新，可以为师矣。”\nZǐ yuē: \"Xué ér shí xí zhī, bú yì yuè hū? Yǒu péng zì yuǎnfāng lái, bú yì lè hū? Wēn gù ér zhī xīn, kěyǐ wéi shī yǐ.\"\nKhổng Tử nói: \"Học rồi thường xuyên ôn tập lại, chẳng phải rất vui sao? Có bạn bè từ phương xa tới, chẳng phải rất hoan hỉ sao? Ôn lại cái cũ mà hiểu ra cái mới, đã có thể làm thầy được rồi.\" Thành ngữ hôm nay — 三人成虎 (sān rén chéng hǔ): ba người nói làm thành hổ (thành ngữ); lời đồn lặp lại nhiều sẽ thành sự thật Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "急剧",
+     "pinyin": "jí jù",
+     "vietnamese": "nhanh chóng",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: cấp kịch · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 19 nét · thanh 2,4 · tần suất #13117"
+    },
+    {
+     "hanzi": "急迫",
+     "pinyin": "jí pò",
+     "vietnamese": "khẩn cấp",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: cấp bách · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 17 nét · thanh 2,4 · tần suất #29873"
+    },
+    {
+     "hanzi": "急性",
+     "pinyin": "jí xìng",
+     "vietnamese": "cấp tính",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: cấp tính · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 17 nét · thanh 2,4 · tần suất #8564"
+    },
+    {
+     "hanzi": "急于",
+     "pinyin": "jí yú",
+     "vietnamese": "nóng lòng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cấp vu · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 12 nét · thanh 2,2 · tần suất #11107"
+    },
+    {
+     "hanzi": "急于求成",
+     "pinyin": "jí yú qiú chéng",
+     "vietnamese": "nóng vội đạt kết quả (thành ngữ)",
+     "note": "Hán-Việt: cấp vu cầu thành · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 25 nét · thanh 2,2,2,2 · tần suất #41579"
+    },
+    {
+     "hanzi": "急躁",
+     "pinyin": "jí zào",
+     "vietnamese": "cáu kỉnh",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: cấp táo · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 29 nét · thanh 2,4 · tần suất #16250"
+    },
+    {
+     "hanzi": "棘手",
+     "pinyin": "jí shǒu",
+     "vietnamese": "nan giải (vấn đề)",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: cức thủ · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 16 nét · thanh 2,3 · tần suất #11249"
+    },
+    {
+     "hanzi": "集会",
+     "pinyin": "jí huì",
+     "vietnamese": "tập hợp",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tập hội · bộ 隹 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 18 nét · thanh 2,4 · tần suất #7482"
+    },
+    {
+     "hanzi": "集市",
+     "pinyin": "jí shì",
+     "vietnamese": "chợ; hội chợ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tập thị · bộ 隹 · 17 nét · thanh 2,4"
+    },
+    {
+     "hanzi": "集装箱",
+     "pinyin": "jí zhuāng xiāng",
+     "vietnamese": "container (vận chuyển)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tập trang tương · bộ 隹 · bộ 衣 \"Quần áo / Trang phục\" — Chỉ quần áo, váy áo, may mặc, che phủ (lưu ý: 衤 có 2 chấm, khác 礻 có 1 chấm). · 39 nét · thanh 2,1,1 · tần suất #9507"
+    },
+    {
+     "hanzi": "集资",
+     "pinyin": "jí zī",
+     "vietnamese": "gây quỹ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tập tư · bộ 隹 · 22 nét · thanh 2,1 · tần suất #17748"
+    },
+    {
+     "hanzi": "嫉妒",
+     "pinyin": "jí dù",
+     "vietnamese": "ghen tị với",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tật đố · bộ 女 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 20 nét · thanh 2,4 · tần suất #4056"
+    },
+    {
+     "hanzi": "籍贯",
+     "pinyin": "jí guàn",
+     "vietnamese": "nguyên quán",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tịch quán · bộ ⺮ · bộ 囗 \"Bao vây / Bức tường thành\" — Chỉ ranh giới, quốc gia, khu vườn, bao quanh. · 28 nét · thanh 2,4 · tần suất #37051"
+    },
+    {
+     "hanzi": "挤压",
+     "pinyin": "jǐ yā",
+     "vietnamese": "bóp",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tễ áp · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 15 nét · thanh 3,1 · tần suất #13189"
+    },
+    {
+     "hanzi": "脊梁",
+     "pinyin": "jǐ liáng",
+     "vietnamese": "xương sống",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tích lương · bộ ⺼ · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 21 nét · thanh 3,2 · tần suất #28720"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “集装箱” theo âm Hán-Việt “tập” rồi gắn nghĩa “container (vận chuyển)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 集装箱 (jí zhuāng xiāng) = container (vận chuyển) [Hán-Việt: tập]\n• 急于求成 (jí yú qiú chéng) = nóng vội đạt kết quả (thành ngữ) [Hán-Việt: cấp]\n• 急躁 (jí zào) = cáu kỉnh [Hán-Việt: cấp]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 急 (cấp)",
+   "seed": {
+    "hanzi": "急",
+    "pinyin": "jí",
+    "meaning": "khẩn cấp; cấp bách; nhanh; vội",
+    "hanviet": "cấp",
+    "defEn": "quick, quickly; urgent, pressing",
+    "radical": "心",
+    "strokes": 9,
+    "level": 3
+   },
+   "items": [
+    {
+     "hanzi": "急性",
+     "pinyin": "jíxìng",
+     "vietnamese": "cấp tính"
+    },
+    {
+     "hanzi": "急于",
+     "pinyin": "jíyú",
+     "vietnamese": "nóng lòng"
+    },
+    {
+     "hanzi": "急剧",
+     "pinyin": "jíjù",
+     "vietnamese": "nhanh chóng"
+    },
+    {
+     "hanzi": "急躁",
+     "pinyin": "jízào",
+     "vietnamese": "cáu kỉnh"
+    },
+    {
+     "hanzi": "急迫",
+     "pinyin": "jípò",
+     "vietnamese": "khẩn cấp"
+    },
+    {
+     "hanzi": "急于求成",
+     "pinyin": "jíyú-qiúchéng",
+     "vietnamese": "nóng vội đạt kết quả (thành ngữ)"
+    },
+    {
+     "hanzi": "着急",
+     "pinyin": "zháojí",
+     "vietnamese": "Lo lắng"
+    },
+    {
+     "hanzi": "紧急",
+     "pinyin": "jǐnjí",
+     "vietnamese": "khẩn cấp"
+    },
+    {
+     "hanzi": "急需",
+     "pinyin": "jíxū",
+     "vietnamese": "cần gấp"
+    },
+    {
+     "hanzi": "急诊",
+     "pinyin": "jízhěn",
+     "vietnamese": "cấp cứu hoặc nhận điều trị y tế khẩn cấp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 急剧 (jí jù) — nhanh chóng 急 = cấp \"khẩn cấp\" + 剧 = kịch \"cấp tính\" Âm Hán-Việt ghép: cấp kịch — gợi nhớ rất gần nghĩa thật. 2. 急迫 (jí pò) — khẩn cấp 急 = cấp \"khẩn cấp\" + 迫 = bách \"\" Âm Hán-Việt ghép: cấp bách — gợi nhớ rất gần nghĩa thật. 3. 急性 (jí xìng) — cấp tính 急 = cấp \"khẩn cấp\" + 性 = tính \"bản chất\" Âm Hán-Việt ghép: cấp tính — gợi nhớ rất gần nghĩa thật. 4. 急于 (jí yú) — nóng lòng 急 = cấp \"khẩn cấp\" + 于 = vu \"đi\" Âm Hán-Việt ghép: cấp vu — gợi nhớ rất gần nghĩa thật. 5. 急躁 (jí zào) — cáu kỉnh 急 = cấp \"khẩn cấp\" + 躁 = táo \"nóng nảy\" Âm Hán-Việt ghép: cấp táo — gợi nhớ rất gần nghĩa thật. 6. 棘手 (jí shǒu) — nan giải (vấn đề) 棘 = cức \"khó xử\" + 手 = thủ \"tay\" Âm Hán-Việt ghép: cức thủ — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 木 — Cây cối / Gỗ 棘 (khó xử) · 梁 (xà nhà) 2. Bộ 女 — Nữ giới 嫉 (ghen tuông) · 妒 () Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 2. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 3. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Hành lý & valise (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "他们想行李超重。",
+     "pinyin": "Tāmen xiǎng xíngli chāozhòng",
+     "vietnamese": "Họ muốn hành lý quá cân."
+    },
+    {
+     "hanzi": "她想找行李架。",
+     "pinyin": "Tā xiǎng zhǎo xíngli jià",
+     "vietnamese": "Chị ấy muốn tìm giá hành lý."
+    },
+    {
+     "hanzi": "我想拿错行李。",
+     "pinyin": "Wǒ xiǎng ná cuò xíngli",
+     "vietnamese": "Tôi muốn lấy nhầm hành lý."
+    },
+    {
+     "hanzi": "你们想打包衣服。",
+     "pinyin": "Nǐmen xiǎng dǎbāo yīfu",
+     "vietnamese": "Các bạn muốn đóng gói quần áo."
+    },
+    {
+     "hanzi": "他想带转换插头。",
+     "pinyin": "Tā xiǎng dài zhuǎnhuàn chātóu",
+     "vietnamese": "Anh ấy muốn mang adapter."
+    },
+    {
+     "hanzi": "他现在想收拾行李。",
+     "pinyin": "Tā xiànzài xiǎng shōushi xíngli",
+     "vietnamese": "Anh ấy bây giờ muốn dọn hành lý."
+    },
+    {
+     "hanzi": "咱们现在想拉箱子。",
+     "pinyin": "Zánmen xiànzài xiǎng lā xiāngzi",
+     "vietnamese": "Chúng mình bây giờ muốn kéo valise."
+    },
+    {
+     "hanzi": "我们现在想寄存行李。",
+     "pinyin": "Wǒmen xiànzài xiǎng jìcún xíngli",
+     "vietnamese": "Chúng tôi bây giờ muốn gửi hành lý."
+    },
+    {
+     "hanzi": "你现在想行李超重。",
+     "pinyin": "Nǐ xiànzài xiǎng xíngli chāozhòng",
+     "vietnamese": "Bạn bây giờ muốn hành lý quá cân."
+    },
+    {
+     "hanzi": "他们现在想找行李架。",
+     "pinyin": "Tāmen xiànzài xiǎng zhǎo xíngli jià",
+     "vietnamese": "Họ bây giờ muốn tìm giá hành lý."
+    },
+    {
+     "hanzi": "她现在想拿错行李。",
+     "pinyin": "Tā xiànzài xiǎng ná cuò xíngli",
+     "vietnamese": "Chị ấy bây giờ muốn lấy nhầm hành lý."
+    },
+    {
+     "hanzi": "我现在想打包衣服。",
+     "pinyin": "Wǒ xiànzài xiǎng dǎbāo yīfu",
+     "vietnamese": "Tôi bây giờ muốn đóng gói quần áo."
+    },
+    {
+     "hanzi": "你们现在想带转换插头。",
+     "pinyin": "Nǐmen xiànzài xiǎng dài zhuǎnhuàn chātóu",
+     "vietnamese": "Các bạn bây giờ muốn mang adapter."
+    },
+    {
+     "hanzi": "你们打算收拾行李。",
+     "pinyin": "Nǐmen dǎsuàn shōushi xíngli",
+     "vietnamese": "Các bạn định dọn hành lý."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "咱们正在叫维修工。",
+     "pinyin": "Zánmen zhèngzài jiào wéixiū gōng",
+     "vietnamese": "Chúng mình đang gọi thợ sửa."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "我们正在预约上门。",
+     "pinyin": "Wǒmen zhèngzài yùyuē shàngmén",
+     "vietnamese": "Chúng tôi đang đặt lịch đến nhà."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "你正在问报价。",
+     "pinyin": "Nǐ zhèngzài wèn bàojià",
+     "vietnamese": "Bạn đang hỏi báo giá."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "他们正在换零件。",
+     "pinyin": "Tāmen zhèngzài huàn língjiàn",
+     "vietnamese": "Họ đang thay linh kiện."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "她正在检查电路。",
+     "pinyin": "Tā zhèngzài jiǎnchá diànlù",
+     "vietnamese": "Chị ấy đang kiểm tra điện."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "我正在感谢帮忙。",
+     "pinyin": "Wǒ zhèngzài gǎnxiè bāngmáng",
+     "vietnamese": "Tôi đang cảm ơn giúp đỡ."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"集装箱\" (jí zhuāng xiāng)",
+     "options": [
+      "bóp",
+      "container (vận chuyển)",
+      "tập hợp",
+      "chợ"
+     ],
+     "answer": 1,
+     "explain": "\"集装箱\" = container (vận chuyển). Ví dụ: container (vận chuyển)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"棘手\" (jí shǒu)",
+     "options": [
+      "nguyên quán",
+      "ghen tị với",
+      "nan giải (vấn đề)",
+      "xương sống"
+     ],
+     "answer": 2,
+     "explain": "\"棘手\" = nan giải (vấn đề). Ví dụ: nan giải (vấn đề)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"集资\" (jí zī)",
+     "options": [
+      "gây quỹ",
+      "nóng lòng",
+      "nguyên quán",
+      "ghen tị với"
+     ],
+     "answer": 0,
+     "explain": "\"集资\" = gây quỹ. Ví dụ: gây quỹ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"急于求成\"",
+     "options": [
+      "jí zī",
+      "jí yú",
+      "jí guàn",
+      "jí yú qiú chéng"
+     ],
+     "answer": 3,
+     "explain": "\"急于求成\" đọc là jí yú qiú chéng = nóng vội đạt kết quả (thành ngữ)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"棘手\"",
+     "options": [
+      "jí xìng",
+      "jí shǒu",
+      "jí zào",
+      "jí guàn"
+     ],
+     "answer": 1,
+     "explain": "\"棘手\" đọc là jí shǒu = nan giải (vấn đề)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们现在想找行李架。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy muốn mang adapter",
+      "Tôi muốn lấy nhầm hành lý",
+      "Họ bây giờ muốn tìm giá hành lý",
+      "Tôi bây giờ muốn đóng gói quần áo"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Họ bây giờ muốn tìm giá hành lý."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我想拿错行李。\" nghĩa là gì?",
+     "options": [
+      "Các bạn bây giờ muốn mang adapter",
+      "Chúng tôi bây giờ muốn gửi hành lý",
+      "Tôi muốn lấy nhầm hành lý",
+      "Chị ấy muốn tìm giá hành lý"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Tôi muốn lấy nhầm hành lý."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他给我一本书。\" (ví dụ 特殊句型 — 主语+把+宾语1+动词（+给）+宾语2) nghĩa là gì?",
+     "options": [
+      "Tôi muốn lấy nhầm hành lý",
+      "Anh ấy cho tôi một cuốn sách",
+      "Chị ấy muốn tìm giá hành lý",
+      "Họ muốn hành lý quá cân"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 特殊句型 — 主语+把+宾语1+动词（+给）+宾语2: Chủ ngữ + 给 + Người + Vật. 给 đưa vật cho người; cũng dùng trong 给我打电话."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: khẩn cấp",
+     "answer": "急迫",
+     "explain": "Đáp án: 急迫 (jí pò) = khẩn cấp."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: cấp tính",
+     "answer": "急性",
+     "explain": "Đáp án: 急性 (jí xìng) = cấp tính."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: container (vận chuyển)",
+     "answer": "集装箱",
+     "explain": "Đáp án: 集装箱 (jí zhuāng xiāng) = container (vận chuyển)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “急剧” (nhanh chóng): “急剧” đọc là “＿＿”",
+     "answer": "jí jù",
+     "explain": "急剧 đọc là jí jù = nhanh chóng."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"特殊句型 — 主语+把+宾语1+动词（+给）+宾语2\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Chủ ngữ + 给 + Người + Vật. 给 đưa vật cho người; cũng dùng trong 给我打电话.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"哪儿\" (nǎr) và \"那儿\" (nàr) chỉ khác thanh điệu. \"那儿\" nghĩa là gì?",
+     "options": [
+      "ở đó",
+      "xương sống",
+      "container (vận chuyển)",
+      "ghen tị với"
+     ],
+     "answer": 0,
+     "explain": "\"哪儿\" = Ở đâu · \"那儿\" = ở đó — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"或\" (huò) và \"豁\" (huō) chỉ khác thanh điệu. \"豁\" nghĩa là gì?",
+     "options": [
+      "nguyên quán",
+      "chơi trò đoán số ngón tay kiểu Trung Quốc",
+      "bóp",
+      "nan giải (vấn đề)"
+     ],
+     "answer": 1,
+     "explain": "\"或\" = có thể · \"豁\" = chơi trò đoán số ngón tay kiểu Trung Quốc — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 有成千的人来参加今天的＿＿。",
+     "options": [
+      "集会",
+      "急剧",
+      "脊梁",
+      "棘手"
+     ],
+     "answer": 0,
+     "explain": "Câu đúng: 有成千的人来参加今天的集会。 (yǒu chéng qiān de rén lái cān jiā jīn tiān de jí huì 。) — Hàng nghìn người đến dự cuộc mít tinh hôm nay. · \"集会\" = tập hợp."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 在错综复杂的国际局势下，坚持合作共赢是 / 分歧的最佳途径。 / 化解",
+     "answer": "在错综复杂的国际局势下，坚持合作共赢是化解分歧的最佳途径。",
+     "explain": "Câu đúng: 在错综复杂的国际局势下，坚持合作共赢是化解分歧的最佳途径。 (Zài cuòzōng-fùzá de guójì júshì xià, jiānchí hézuò gòngyíng shì huàjiě fēnqí de zuì jiā tújìng.) — Dưới cục diện quốc tế đan xen phức tạp, kiên trì hợp tác cùng có lợi là con đường tối ưu để hóa giải mọi bất đồng."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (特殊句型 — 主语+把+宾语1+动词（+给）+宾语2). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Viết 300 chữ & tóm tắt đoạn văn — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 特殊句型 — 主语+把+宾语1+动词（+给）+宾语2.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 13 từ mới, 2 thành ngữ; nắm: liên kết đoạn"
+ ],
+ "summary": "Ngày 708: Viết 300 chữ & tóm tắt đoạn văn — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (急剧 急迫 急性 急于 急于求成) — ngày mai: Viết 300 chữ & tóm tắt đoạn văn — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

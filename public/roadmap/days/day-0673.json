@@ -1,0 +1,907 @@
+{
+ "meta": {
+  "day_id": 673,
+  "day_code": "0673",
+  "theme": "Tổng ôn tuần 90: Ngôn ngữ miêu tả & tu từ",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Ngôn ngữ miêu tả & tu từ",
+  "week_global": 90,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 5,
+  "month": 23,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0673_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “共和国”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "nước cộng hòa",
+      "bóng",
+      "trở về",
+      "sự cộng hưởng"
+     ],
+     "answer": "nước cộng hòa",
+     "hint": "“共和国” = nước cộng hòa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “鼓动”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "thúc giục (một hoạt động có thể có lợi, có hại hoặc trung lập)",
+      "bóng",
+      "trở về",
+      "nước cộng hòa"
+     ],
+     "answer": "thúc giục (một hoạt động có thể có lợi, có hại hoặc trung lập)",
+     "hint": "“鼓动” = thúc giục (một hoạt động có thể có lợi, có hại hoặc trung lập)"
+    }
+   ]
+  },
+  {
+   "id": "e_0673_2",
+   "type": "chengyu_fill",
+   "feature_id": 25,
+   "prompt": "Điền thành ngữ vào câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “归属”",
+     "hanzi": "归属",
+     "pinyin": "guī shǔ",
+     "speech": "归属",
+     "options": [
+      "thuộc về",
+      "quan sát",
+      "móc",
+      "kết nối"
+     ],
+     "answer": "thuộc về",
+     "hint": "归属 — guī shǔ — thuộc về"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “攻势”",
+     "hanzi": "攻势",
+     "pinyin": "gōng shì",
+     "speech": "攻势",
+     "options": [
+      "(quân sự) tấn công",
+      "ấn tượng",
+      "xây dựng (cái gì đó trừu tượng)",
+      "quen với"
+     ],
+     "answer": "(quân sự) tấn công",
+     "hint": "攻势 — gōng shì — (quân sự) tấn công"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “光顾”",
+     "hanzi": "光顾",
+     "pinyin": "guāng gù",
+     "speech": "光顾",
+     "options": [
+      "đến thăm (với tư cách khách hàng)",
+      "quan sát",
+      "móc",
+      "kết nối"
+     ],
+     "answer": "đến thăm (với tư cách khách hàng)",
+     "hint": "光顾 — guāng gù — đến thăm (với tư cách khách hàng)"
+    }
+   ]
+  },
+  {
+   "id": "e_0673_3",
+   "type": "word_analysis",
+   "feature_id": 25,
+   "prompt": "Phân tích cấu tạo từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “攻势”",
+     "hanzi": "攻势",
+     "pinyin": "gōng shì",
+     "speech": "攻势",
+     "options": [
+      "(quân sự) tấn công",
+      "phân chia",
+      "sự cộng hưởng",
+      "triều đình (của vua hoặc hoàng đế)"
+     ],
+     "answer": "(quân sự) tấn công",
+     "hint": "攻势 — gōng shì — (quân sự) tấn công"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “固有”",
+     "hanzi": "固有",
+     "pinyin": "gù yǒu",
+     "speech": "固有",
+     "options": [
+      "vốn có",
+      "phân chia",
+      "nước cộng hòa",
+      "cung điện"
+     ],
+     "answer": "vốn có",
+     "hint": "固有 — gù yǒu — vốn có"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “观感”",
+     "hanzi": "观感",
+     "pinyin": "guān gǎn",
+     "speech": "观感",
+     "options": [
+      "ấn tượng",
+      "người thuê lao động",
+      "nước cộng hòa",
+      "cung điện"
+     ],
+     "answer": "ấn tượng",
+     "hint": "观感 — guān gǎn — ấn tượng"
+    }
+   ]
+  },
+  {
+   "id": "e_0673_4",
+   "type": "error_correction",
+   "feature_id": 25,
+   "prompt": "Tìm và sửa lỗi sai trong câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “观望”",
+     "hanzi": "观望",
+     "pinyin": "guān wàng",
+     "speech": "观望",
+     "options": [
+      "chờ và xem",
+      "xem xét đại cục (thành ngữ)",
+      "nhân viên",
+      "nhà đầu tư chứng khoán"
+     ],
+     "answer": "chờ và xem",
+     "hint": "观望 — guān wàng — chờ và xem"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “股份”",
+     "hanzi": "股份",
+     "pinyin": "gǔ fèn",
+     "speech": "股份",
+     "options": [
+      "cổ phần (trong công ty)",
+      "thuê",
+      "người thuê lao động",
+      "đoạn giữa của xương dài"
+     ],
+     "answer": "cổ phần (trong công ty)",
+     "hint": "股份 — gǔ fèn — cổ phần (trong công ty)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “罐头”",
+     "hanzi": "罐头",
+     "pinyin": "guàn tou",
+     "speech": "罐头",
+     "options": [
+      "hộp thiếc",
+      "xem xét đại cục (thành ngữ)",
+      "nhân viên",
+      "nhà đầu tư chứng khoán"
+     ],
+     "answer": "hộp thiếc",
+     "hint": "罐头 — guàn tou — hộp thiếc"
+    }
+   ]
+  },
+  {
+   "id": "e_0673_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “惯例”",
+     "hanzi": "惯例",
+     "pinyin": "guàn lì",
+     "speech": "惯例",
+     "options": [
+      "quy ước",
+      "cung cấp hệ thống sưởi (trong toà nhà)",
+      "vinh dự và vinh quang",
+      "cộng đồng"
+     ],
+     "answer": "quy ước",
+     "hint": "惯例 — guàn lì — quy ước"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “古今中外”",
+     "hanzi": "古今中外",
+     "pinyin": "gǔ jīn zhōng wài",
+     "speech": "古今中外",
+     "options": [
+      "mọi thời đại và mọi nơi (thành ngữ)",
+      "cung cấp hệ thống sưởi (trong toà nhà)",
+      "vinh dự và vinh quang",
+      "cộng đồng"
+     ],
+     "answer": "mọi thời đại và mọi nơi (thành ngữ)",
+     "hint": "古今中外 — gǔ jīn zhōng wài — mọi thời đại và mọi nơi (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “雇主”",
+     "hanzi": "雇主",
+     "pinyin": "gù zhǔ",
+     "speech": "雇主",
+     "options": [
+      "người thuê lao động",
+      "cung cấp hệ thống sưởi (trong toà nhà)",
+      "vinh dự và vinh quang",
+      "cộng đồng"
+     ],
+     "answer": "người thuê lao động",
+     "hint": "雇主 — gù zhǔ — người thuê lao động"
+    }
+   ]
+  },
+  {
+   "id": "e_0673_6",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "供奉",
+     "pinyin": "gòng fèng",
+     "speech": "供奉",
+     "options": [
+      "cúng tế",
+      "thực hiện",
+      "cung và cầu (kinh tế)",
+      "quản lý"
+     ],
+     "answer": "cúng tế",
+     "hint": "供奉 — gòng fèng — cúng tế"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "拐杖",
+     "pinyin": "guǎi zhàng",
+     "speech": "拐杖",
+     "options": [
+      "nạng",
+      "thực hiện",
+      "cung và cầu (kinh tế)",
+      "quản lý"
+     ],
+     "answer": "nạng",
+     "hint": "拐杖 — guǎi zhàng — nạng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "攻关",
+     "pinyin": "gōng guān",
+     "speech": "攻关",
+     "options": [
+      "tấn công cửa ải chiến lược",
+      "thực hiện",
+      "cung và cầu",
+      "quản lý"
+     ],
+     "answer": "tấn công cửa ải chiến lược",
+     "hint": "攻关 — gōng guān — tấn công cửa ải chiến lược"
+    }
+   ]
+  },
+  {
+   "id": "e_0673_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "顾全大局",
+     "pinyin": "gù quán dà jú",
+     "speech": "顾全大局",
+     "options": [
+      "xem xét đại cục (thành ngữ)",
+      "kỷ luật",
+      "tóm lại",
+      "kỳ lạ"
+     ],
+     "answer": "xem xét đại cục (thành ngữ)",
+     "hint": "顾全大局 — gù quán dà jú — xem xét đại cục (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "关节",
+     "pinyin": "guān jié",
+     "speech": "关节",
+     "options": [
+      "khớp (sinh lý)",
+      "kỷ luật",
+      "tóm lại",
+      "kỳ lạ"
+     ],
+     "answer": "khớp (sinh lý)",
+     "hint": "关节 — guān jié — khớp (sinh lý)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "供",
+     "pinyin": "gōng",
+     "speech": "供",
+     "options": [
+      "cung cấp",
+      "nước cộng hòa",
+      "người thuê lao động",
+      "hiệu quả"
+     ],
+     "answer": "cung cấp",
+     "hint": "供 — gōng — cung cấp"
+    }
+   ]
+  },
+  {
+   "id": "e_0673_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bông hoa vàng nhỏ trong câu chuyện”",
+     "hanzi": "____事的小黄花",
+     "pinyin": "Gùshì de xiǎohuánghuā",
+     "speech": "故事的小黄花",
+     "options": [
+      "故",
+      "拱",
+      "管用",
+      "勾"
+     ],
+     "answer": "故",
+     "hint": "Đáp án: 故 = sự việc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tóm lại, nghiên cứu này đã cung cấp cứ liệu mới cho lĩnh vực AI.”",
+     "hanzi": "综上所述，该研究为人工智能提____了新依据。",
+     "pinyin": "Zōngshàng suǒshù, gāi yánjiū wèi réngōng zhìnéng tígōng le xīn yījù.",
+     "speech": "综上所述，该研究为人工智能提供了新依据。",
+     "options": [
+      "供",
+      "共和国",
+      "管用",
+      "勾结"
+     ],
+     "answer": "供",
+     "hint": "Đáp án: 供 = cung cấp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Nét bút ấy vẽ nên xưa và nay”",
+     "hanzi": "那一笔____出古今",
+     "pinyin": "Nà yī bǐ gōulè chū gǔjīn",
+     "speech": "那一笔勾勒出古今",
+     "options": [
+      "勾勒",
+      "拱",
+      "管用",
+      "勾"
+     ],
+     "answer": "勾勒",
+     "hint": "Đáp án: 勾勒 = vẽ phác thảo"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "chengyu_fill",
+  "word_analysis",
+  "error_correction",
+  "meaning_choice",
+  "listen_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Ngôn ngữ miêu tả & tu từ. CHỈ dùng các từ trong danh sách được phép: 攻关(gōng guān)、攻克(gōng kè)、攻势(gōng shì)、供(gōng)、供不应求(gōng bù yìng qiú)、供暖(gōng nuǎn)、供求(gōng qiú)、供需(gōng xū)、供养(gōng yǎng)、供应链(gōngyì n g liàn)、宫殿(gōng diàn)、宫廷(gōng tíng)、恭敬(gōng jìng)、恭维(gōng wei)、拱(gǒng)、共和国(gòng hé guó)、共鸣(gòng míng)、共识(gòng shí)、共同体(gòng tóng tǐ)、共性(gòng xìng)、供奉(gòng fèng)、勾(Gōu)、勾结(gōu jié)、勾勒(gōu lè)、钩(gōu)、构建(gòu jiàn)、构思(gòu sī)、构想(gòu xiǎng)、够呛(gòu qiàng)、估算(gū suàn)、孤单(gū dān)、孤儿(gū ér)、孤立(gū lì)、孤零零(gū líng líng)、孤陋寡闻(gū lòu guǎ wén)、姑且(gū qiě)、辜负(gū fù)、古董(gǔ dǒng)、古怪(gǔ guài)、古籍(gǔ jí)、古今中外(gǔ jīn zhōng wài)、古朴(gǔ pǔ)、谷物(gǔ wù)、股(gǔ)、股东(gǔ dōng)、股份(gǔ fèn)、股民(gǔ mín)、骨干(gǔ gàn)、骨骼(gǔ gé)、骨架(gǔ jià)、骨气(gǔ qì)、骨折(gǔ zhé)、鼓动(gǔ dòng)、固化(gù huà)、固然(gù rán)、固有(gù yǒu)、固执(gù zhí)、故(gù)、顾及(gù jí)、顾虑(gù lǜ)、顾全大局(gù quán dà jú)、雇(gù)、雇员(gù yuán)、雇主(gù zhǔ)、瓜分(guā fēn)、瓜子(guā zǐ)、寡妇(guǎ fu)、挂钩(guà gōu)、挂念(guà niàn)、挂失(guà shī)、乖(guāi)、乖巧(guāi qiǎo)、拐杖(guǎi zhàng)、怪不得(guài bu de)、怪物(guài wu)、怪异(guài yì)、关节(guān jié)、关切(guān qiè)、关税(guān shuì)、关头(guān tóu)、关照(guān zhào)、观测(guān cè)、观感(guān gǎn)、观摩(guān mó)、观望(guān wàng)、官兵(guān bīng)、官吏(guān lì)、官僚(guān liáo)、官司(guān si)、棺材(guān cai)、管家(guǎn jiā)、管教(guǎn jiào)、管辖(guǎn xiá)、管用(guǎn yòng)、贯彻(guàn chè)、贯穿(guàn chuān)、贯通(guàn tōng)、惯(guàn)、惯例(guàn lì)、惯性(guàn xìng)、灌(guàn)、灌输(guàn shū)、罐头(guàn tou)、光彩(guāng cǎi)、光顾(guāng gù)、光滑(guāng huá)、光环(guāng huán)、光辉(guāng huī)、光缆(guāng lǎn)、光芒(guāng máng)、光明磊落(guāng míng lěi luò)、光盘(guāng pán)、光荣(guāng róng)、光泽(Guāng zé)、广义(guǎng yì)、归根到底(guī gēn dào dǐ)、归结(guī jié)、归来(guī lái)、归纳(guī nà)、归属(guī shǔ). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "攻关",
+   "pinyin": "gōng guān"
+  },
+  {
+   "hanzi": "攻克",
+   "pinyin": "gōng kè"
+  },
+  {
+   "hanzi": "攻势",
+   "pinyin": "gōng shì"
+  },
+  {
+   "hanzi": "供",
+   "pinyin": "gōng"
+  },
+  {
+   "hanzi": "供不应求",
+   "pinyin": "gōng bù yìng qiú"
+  },
+  {
+   "hanzi": "供暖",
+   "pinyin": "gōng nuǎn"
+  },
+  {
+   "hanzi": "供求",
+   "pinyin": "gōng qiú"
+  },
+  {
+   "hanzi": "供需",
+   "pinyin": "gōng xū"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Ngôn ngữ miêu tả & tu từ.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 668, 669, 670, 671, 672). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "雇",
+     "pinyin": "gù",
+     "vietnamese": "thuê",
+     "note": "Hán-Việt: cố"
+    },
+    {
+     "hanzi": "固有",
+     "pinyin": "gù yǒu",
+     "vietnamese": "vốn có",
+     "note": "Hán-Việt: cố hữu"
+    },
+    {
+     "hanzi": "归来",
+     "pinyin": "guī lái",
+     "vietnamese": "trở về",
+     "note": "Hán-Việt: quy lai"
+    },
+    {
+     "hanzi": "贯通",
+     "pinyin": "guàn tōng",
+     "vietnamese": "kết nối",
+     "note": "Hán-Việt: quán thông"
+    },
+    {
+     "hanzi": "顾及",
+     "pinyin": "gù jí",
+     "vietnamese": "đưa vào xem xét",
+     "note": "Hán-Việt: cố cập"
+    },
+    {
+     "hanzi": "怪异",
+     "pinyin": "guài yì",
+     "vietnamese": "quái dị",
+     "note": "Hán-Việt: quái di"
+    },
+    {
+     "hanzi": "固执",
+     "pinyin": "gù zhí",
+     "vietnamese": "bướng bỉnh",
+     "note": "Hán-Việt: cố chấp"
+    },
+    {
+     "hanzi": "观测",
+     "pinyin": "guān cè",
+     "vietnamese": "quan sát",
+     "note": "Hán-Việt: quan trắc"
+    },
+    {
+     "hanzi": "光缆",
+     "pinyin": "guāng lǎn",
+     "vietnamese": "cáp quang",
+     "note": "Hán-Việt: quang lãm"
+    },
+    {
+     "hanzi": "固然",
+     "pinyin": "gù rán",
+     "vietnamese": "thừa nhận (đúng là...)",
+     "note": "Hán-Việt: cố nhiên"
+    },
+    {
+     "hanzi": "官司",
+     "pinyin": "guān si",
+     "vietnamese": "vụ kiện",
+     "note": "Hán-Việt: quan ti"
+    },
+    {
+     "hanzi": "关税",
+     "pinyin": "guān shuì",
+     "vietnamese": "thuế hải quan",
+     "note": "Hán-Việt: quan thuế"
+    },
+    {
+     "hanzi": "光彩",
+     "pinyin": "guāng cǎi",
+     "vietnamese": "độ bóng",
+     "note": "Hán-Việt: quang thải"
+    },
+    {
+     "hanzi": "观感",
+     "pinyin": "guān gǎn",
+     "vietnamese": "ấn tượng",
+     "note": "Hán-Việt: quan cảm"
+    },
+    {
+     "hanzi": "瓜子",
+     "pinyin": "guā zǐ",
+     "vietnamese": "hạt dưa",
+     "note": "Hán-Việt: qua tử"
+    },
+    {
+     "hanzi": "雇主",
+     "pinyin": "gù zhǔ",
+     "vietnamese": "người thuê lao động",
+     "note": "Hán-Việt: cố chủ"
+    },
+    {
+     "hanzi": "归根到底",
+     "pinyin": "guī gēn dào dǐ",
+     "vietnamese": "sau cùng",
+     "note": "Hán-Việt: quy căn đáo để"
+    },
+    {
+     "hanzi": "官兵",
+     "pinyin": "guān bīng",
+     "vietnamese": "sĩ quan và binh lính",
+     "note": "Hán-Việt: quan binh"
+    },
+    {
+     "hanzi": "关头",
+     "pinyin": "guān tóu",
+     "vietnamese": "thời điểm",
+     "note": "Hán-Việt: quan đầu"
+    },
+    {
+     "hanzi": "股份",
+     "pinyin": "gǔ fèn",
+     "vietnamese": "cổ phần (trong công ty)",
+     "note": "Hán-Việt: cổ phân"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “归根到底” theo âm Hán-Việt “quy” rồi gắn nghĩa “sau cùng” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 归根到底 (guī gēn dào dǐ) = sau cùng [Hán-Việt: quy]\n• 固然 (gù rán) = thừa nhận (đúng là...) [Hán-Việt: cố]\n• 观感 (guān gǎn) = ấn tượng [Hán-Việt: quan]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 固定短语 — 看起来\n2. 固定短语 — 看上去\n3. 固定短语 — 一般来说\n4. 固定格式 — 除了 ……（以外），……还/也/都…… Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Từ vựng & tra cứu",
+   "sentences": [
+    {
+     "hanzi": "我经常查单词。",
+     "pinyin": "Wǒ jīngcháng chá dāncí",
+     "vietnamese": "Tôi thường tra từ."
+    },
+    {
+     "hanzi": "你们经常记意思。",
+     "pinyin": "Nǐmen jīngcháng jì yìsi",
+     "vietnamese": "Các bạn thường nhớ nghĩa."
+    },
+    {
+     "hanzi": "他经常造句。",
+     "pinyin": "Tā jīngcháng zào jù",
+     "vietnamese": "Anh ấy thường đặt câu."
+    },
+    {
+     "hanzi": "咱们经常听发音。",
+     "pinyin": "Zánmen jīngcháng tīng fāyīn",
+     "vietnamese": "Chúng mình thường nghe phát âm."
+    },
+    {
+     "hanzi": "我们经常收藏单词。",
+     "pinyin": "Wǒmen jīngcháng shōucáng dāncí",
+     "vietnamese": "Chúng tôi thường lưu từ."
+    },
+    {
+     "hanzi": "你经常复习生词。",
+     "pinyin": "Nǐ jīngcháng fùxí shēngcí",
+     "vietnamese": "Bạn thường ôn từ mới."
+    },
+    {
+     "hanzi": "他们经常用词造句。",
+     "pinyin": "Tāmen jīngcháng yòng cí zào jù",
+     "vietnamese": "Họ thường dùng từ đặt câu."
+    },
+    {
+     "hanzi": "她经常区分近义词。",
+     "pinyin": "Tā jīngcháng qūfēn jìnhìcí",
+     "vietnamese": "Chị ấy thường phân biệt từ đồng nghĩa."
+    },
+    {
+     "hanzi": "她很少查单词。",
+     "pinyin": "Tā hěn shǎo chá dāncí",
+     "vietnamese": "Chị ấy ít khi tra từ."
+    },
+    {
+     "hanzi": "我很少记意思。",
+     "pinyin": "Wǒ hěn shǎo jì yìsi",
+     "vietnamese": "Tôi ít khi nhớ nghĩa."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại chủ đề: Thói quen & sở thích",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我可以种花吗？",
+     "pinyin": "Wǒ kěyǐ zhòng huā ma",
+     "vietnamese": "Tôi có thể trồng hoa không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你们喜欢培养习惯。",
+     "pinyin": "Nǐmen xǐhuan péiyǎng xíguàn",
+     "vietnamese": "Các bạn thích hình thành thói quen."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "他可以培养习惯吗？",
+     "pinyin": "Tā kěyǐ péiyǎng xíguàn ma",
+     "vietnamese": "Anh ấy có thể hình thành thói quen không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "我们一直喜欢读书。",
+     "pinyin": "Wǒmen yìzhí xǐhuan dúshū",
+     "vietnamese": "Chúng tôi luôn thích đọc sách."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你们可以养成了习惯吗？",
+     "pinyin": "Nǐmen kěyǐ yǎngchéng le xíguàn ma",
+     "vietnamese": "Các bạn có thể đã hình thành thói quen không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你一直爱运动。",
+     "pinyin": "Nǐ yìzhí ài yùndòng",
+     "vietnamese": "Bạn luôn thích thể thao."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "咱们可以坚持早起吗？",
+     "pinyin": "Zánmen kěyǐ jiānchí zǎoqǐ ma",
+     "vietnamese": "Chúng mình có thể kiên trì dậy sớm không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他喜欢坚持早起。",
+     "pinyin": "Tā xǐhuan jiānchí zǎoqǐ",
+     "vietnamese": "Anh ấy thích kiên trì dậy sớm."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "他们可以学画画吗？",
+     "pinyin": "Tāmen kěyǐ xué huàhuà ma",
+     "vietnamese": "Họ có thể học vẽ không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "咱们也喜欢读书。",
+     "pinyin": "Zánmen yě xǐhuan dúshū",
+     "vietnamese": "Chúng mình cũng thích đọc sách."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 股份 (gǔ fèn) — cổ phần (trong công ty) 股 = cổ \"đùi\" + 份 = phân \"\" Âm Hán-Việt ghép: cổ phân — gợi nhớ rất gần nghĩa thật. 2. 股民 (gǔ mín) — nhà đầu tư chứng khoán 股 = cổ \"đùi\" + 民 = dân \"công dân\" Âm Hán-Việt ghép: cổ dân — gợi nhớ rất gần nghĩa thật. 3. 骨干 (gǔ gàn) — đoạn giữa của xương dài 骨 = cốt \"thấu xương\" + 干 = can \"khô\" Âm Hán-Việt ghép: cốt can — gợi nhớ rất gần nghĩa thật. 4. 骨骼 (gǔ gé) — xương 骨 = cốt \"thấu xương\" + 骼 = cách \"Chữ Hán mở rộng\" Âm Hán-Việt ghép: cốt cách — gợi nhớ rất gần nghĩa thật. 5. 骨架 (gǔ jià) — kết cấu 骨 = cốt \"thấu xương\" + 架 = giá \"chống đỡ\" Âm Hán-Việt ghép: cốt giá — gợi nhớ rất gần nghĩa thật. 6. 骨气 (gǔ qì) — phẩm chất kiên cường 骨 = cốt \"thấu xương\" + 气 = khí \"khí\" Âm Hán-Việt ghép: cốt khí — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 木 — Cây cối / Gỗ 架 (chống đỡ) · 固 (cứng) · 棺 (quan tài) · 材 (liệu) 2. Bộ 扌 — Bàn tay (bên trái) 折 (bẻ) · 挂 · 拐 (bắt cóc) · 摩 (mát-xa) 3. Bộ 心 — Trái tim / Tâm trí (biến thể 忄) 然 (chắc chắn) · 念 (đọc) · 观 · 感 (cảm thấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 2. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 3. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"顾及\"?",
+     "options": [
+      "đưa vào xem xét",
+      "quái vật",
+      "kết cấu",
+      "thuế hải quan"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: đưa vào xem xét."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"固有\"?",
+     "options": [
+      "thông minh",
+      "nhà đầu tư chứng khoán",
+      "vốn có",
+      "vinh dự và vinh quang"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: vốn có."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"关头\"?",
+     "options": [
+      "mối băn khoăn",
+      "quan liêu",
+      "thời điểm"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: thời điểm."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"雇主\"?",
+     "options": [
+      "quan sát và học hỏi",
+      "xương",
+      "thuê",
+      "người thuê lao động"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: người thuê lao động."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"官司\"?",
+     "options": [
+      "guān si",
+      "gù huà",
+      "guǎ fu",
+      "gǔ qì"
+     ],
+     "answer": 0,
+     "explain": "官司 = guān si."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"怪异\"?",
+     "options": [
+      "gù huà",
+      "guān jié",
+      "guāng lǎn",
+      "guài yì"
+     ],
+     "answer": 3,
+     "explain": "怪异 = guài yì."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"观测\"?",
+     "options": [
+      "Guāng zé",
+      "guān cè",
+      "guī nà",
+      "gǔ dòng"
+     ],
+     "answer": 1,
+     "explain": "观测 = guān cè."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"忄\" (Tâm trạng / Cảm xúc (bên trái)), tổng 8 nét, âm Hán-Việt \"quái\", pinyin bắt đầu \"g\" — là chữ gì?",
+     "answer": "怪 (guài) — kỳ quái",
+     "explain": "Bộ 忄 (Tâm trạng / Cảm xúc (bên trái)) gợi nghĩa, 8 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: vụ kiện",
+     "answer": "官司",
+     "explain": "Đáp án: 官司 (guān si) = vụ kiện."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các chữ thành câu đúng: 我 / 昨 / 问 / 金 / 奖 / 。 / 了 / 天",
+     "answer": "我昨天问奖金了。",
+     "explain": "Câu đúng: 我昨天问奖金了。 (Wǒ zuótiān wèn jiǎngjīn le) — Tôi hôm qua đã hỏi thưởng."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 668, 669, 670, 671, 672. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 668, 669, 670, 671, 672.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 673: ôn 5 ngày trước, 20 từ mẫu. 4 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

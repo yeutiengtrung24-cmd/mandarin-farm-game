@@ -1,0 +1,1467 @@
+{
+  "package": "Mandarin Bloom Complete Icon, Decoration & Effects Pack 06",
+  "version": "1.0.0",
+  "counts": {
+    "icons": 132,
+    "decorations": 34,
+    "vfx": 30,
+    "css_effect_classes": 14,
+    "animation_blueprints": 6
+  },
+  "icons": [
+    {
+      "id": "mb-home",
+      "name": "home",
+      "category": "navigation",
+      "path": "icons/navigation/mb-home.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-dashboard",
+      "name": "dashboard",
+      "category": "navigation",
+      "path": "icons/navigation/mb-dashboard.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-calendar",
+      "name": "calendar",
+      "category": "navigation",
+      "path": "icons/navigation/mb-calendar.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-calendar-check",
+      "name": "calendar-check",
+      "category": "navigation",
+      "path": "icons/navigation/mb-calendar-check.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-map-journey",
+      "name": "map-journey",
+      "category": "navigation",
+      "path": "icons/navigation/mb-map-journey.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-book-open",
+      "name": "book-open",
+      "category": "navigation",
+      "path": "icons/navigation/mb-book-open.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-library",
+      "name": "library",
+      "category": "navigation",
+      "path": "icons/navigation/mb-library.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-search",
+      "name": "search",
+      "category": "navigation",
+      "path": "icons/navigation/mb-search.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-menu",
+      "name": "menu",
+      "category": "navigation",
+      "path": "icons/navigation/mb-menu.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-close",
+      "name": "close",
+      "category": "navigation",
+      "path": "icons/navigation/mb-close.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-chevron-left",
+      "name": "chevron-left",
+      "category": "navigation",
+      "path": "icons/navigation/mb-chevron-left.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-chevron-right",
+      "name": "chevron-right",
+      "category": "navigation",
+      "path": "icons/navigation/mb-chevron-right.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-arrow-up",
+      "name": "arrow-up",
+      "category": "navigation",
+      "path": "icons/navigation/mb-arrow-up.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-arrow-down",
+      "name": "arrow-down",
+      "category": "navigation",
+      "path": "icons/navigation/mb-arrow-down.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-external-link",
+      "name": "external-link",
+      "category": "navigation",
+      "path": "icons/navigation/mb-external-link.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-settings",
+      "name": "settings",
+      "category": "navigation",
+      "path": "icons/navigation/mb-settings.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-user",
+      "name": "user",
+      "category": "navigation",
+      "path": "icons/navigation/mb-user.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-users",
+      "name": "users",
+      "category": "navigation",
+      "path": "icons/navigation/mb-users.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-bell",
+      "name": "bell",
+      "category": "navigation",
+      "path": "icons/navigation/mb-bell.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-help-circle",
+      "name": "help-circle",
+      "category": "navigation",
+      "path": "icons/navigation/mb-help-circle.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-logout",
+      "name": "logout",
+      "category": "navigation",
+      "path": "icons/navigation/mb-logout.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-globe",
+      "name": "globe",
+      "category": "navigation",
+      "path": "icons/navigation/mb-globe.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-sun",
+      "name": "sun",
+      "category": "navigation",
+      "path": "icons/navigation/mb-sun.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-moon",
+      "name": "moon",
+      "category": "navigation",
+      "path": "icons/navigation/mb-moon.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-hanzi",
+      "name": "hanzi",
+      "category": "learning",
+      "path": "icons/learning/mb-hanzi.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-pinyin",
+      "name": "pinyin",
+      "category": "learning",
+      "path": "icons/learning/mb-pinyin.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-vocabulary",
+      "name": "vocabulary",
+      "category": "learning",
+      "path": "icons/learning/mb-vocabulary.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-flashcard",
+      "name": "flashcard",
+      "category": "learning",
+      "path": "icons/learning/mb-flashcard.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-grammar",
+      "name": "grammar",
+      "category": "learning",
+      "path": "icons/learning/mb-grammar.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-listening",
+      "name": "listening",
+      "category": "learning",
+      "path": "icons/learning/mb-listening.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-speaking",
+      "name": "speaking",
+      "category": "learning",
+      "path": "icons/learning/mb-speaking.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-reading",
+      "name": "reading",
+      "category": "learning",
+      "path": "icons/learning/mb-reading.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-writing",
+      "name": "writing",
+      "category": "learning",
+      "path": "icons/learning/mb-writing.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-headphones",
+      "name": "headphones",
+      "category": "learning",
+      "path": "icons/learning/mb-headphones.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-microphone",
+      "name": "microphone",
+      "category": "learning",
+      "path": "icons/learning/mb-microphone.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-volume",
+      "name": "volume",
+      "category": "learning",
+      "path": "icons/learning/mb-volume.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-volume-muted",
+      "name": "volume-muted",
+      "category": "learning",
+      "path": "icons/learning/mb-volume-muted.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-play-audio",
+      "name": "play-audio",
+      "category": "learning",
+      "path": "icons/learning/mb-play-audio.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-repeat-audio",
+      "name": "repeat-audio",
+      "category": "learning",
+      "path": "icons/learning/mb-repeat-audio.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-slow-audio",
+      "name": "slow-audio",
+      "category": "learning",
+      "path": "icons/learning/mb-slow-audio.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-translation",
+      "name": "translation",
+      "category": "learning",
+      "path": "icons/learning/mb-translation.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-dictionary",
+      "name": "dictionary",
+      "category": "learning",
+      "path": "icons/learning/mb-dictionary.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-sentence",
+      "name": "sentence",
+      "category": "learning",
+      "path": "icons/learning/mb-sentence.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-dialogue",
+      "name": "dialogue",
+      "category": "learning",
+      "path": "icons/learning/mb-dialogue.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-bookmark-word",
+      "name": "bookmark-word",
+      "category": "learning",
+      "path": "icons/learning/mb-bookmark-word.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-practice",
+      "name": "practice",
+      "category": "learning",
+      "path": "icons/learning/mb-practice.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-lesson",
+      "name": "lesson",
+      "category": "learning",
+      "path": "icons/learning/mb-lesson.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-course",
+      "name": "course",
+      "category": "learning",
+      "path": "icons/learning/mb-course.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-quiz",
+      "name": "quiz",
+      "category": "learning",
+      "path": "icons/learning/mb-quiz.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-pencil",
+      "name": "pencil",
+      "category": "learning",
+      "path": "icons/learning/mb-pencil.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-pronunciation",
+      "name": "pronunciation",
+      "category": "learning",
+      "path": "icons/learning/mb-pronunciation.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-tone",
+      "name": "tone",
+      "category": "learning",
+      "path": "icons/learning/mb-tone.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-stroke-order",
+      "name": "stroke-order",
+      "category": "learning",
+      "path": "icons/learning/mb-stroke-order.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-character-radical",
+      "name": "character-radical",
+      "category": "learning",
+      "path": "icons/learning/mb-character-radical.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-review",
+      "name": "review",
+      "category": "learning",
+      "path": "icons/learning/mb-review.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-daily-goal",
+      "name": "daily-goal",
+      "category": "learning",
+      "path": "icons/learning/mb-daily-goal.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-check",
+      "name": "check",
+      "category": "interface",
+      "path": "icons/interface/mb-check.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-check-circle",
+      "name": "check-circle",
+      "category": "interface",
+      "path": "icons/interface/mb-check-circle.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-x-circle",
+      "name": "x-circle",
+      "category": "interface",
+      "path": "icons/interface/mb-x-circle.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-alert-circle",
+      "name": "alert-circle",
+      "category": "interface",
+      "path": "icons/interface/mb-alert-circle.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-info",
+      "name": "info",
+      "category": "interface",
+      "path": "icons/interface/mb-info.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-sparkles",
+      "name": "sparkles",
+      "category": "interface",
+      "path": "icons/interface/mb-sparkles.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-filter",
+      "name": "filter",
+      "category": "interface",
+      "path": "icons/interface/mb-filter.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-sort",
+      "name": "sort",
+      "category": "interface",
+      "path": "icons/interface/mb-sort.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-grid",
+      "name": "grid",
+      "category": "interface",
+      "path": "icons/interface/mb-grid.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-list",
+      "name": "list",
+      "category": "interface",
+      "path": "icons/interface/mb-list.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-clock",
+      "name": "clock",
+      "category": "interface",
+      "path": "icons/interface/mb-clock.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-timer",
+      "name": "timer",
+      "category": "interface",
+      "path": "icons/interface/mb-timer.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-lock",
+      "name": "lock",
+      "category": "interface",
+      "path": "icons/interface/mb-lock.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-unlock",
+      "name": "unlock",
+      "category": "interface",
+      "path": "icons/interface/mb-unlock.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-download",
+      "name": "download",
+      "category": "interface",
+      "path": "icons/interface/mb-download.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-upload",
+      "name": "upload",
+      "category": "interface",
+      "path": "icons/interface/mb-upload.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-share",
+      "name": "share",
+      "category": "interface",
+      "path": "icons/interface/mb-share.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-copy",
+      "name": "copy",
+      "category": "interface",
+      "path": "icons/interface/mb-copy.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-edit",
+      "name": "edit",
+      "category": "interface",
+      "path": "icons/interface/mb-edit.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-trash",
+      "name": "trash",
+      "category": "interface",
+      "path": "icons/interface/mb-trash.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-refresh",
+      "name": "refresh",
+      "category": "interface",
+      "path": "icons/interface/mb-refresh.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-more-horizontal",
+      "name": "more-horizontal",
+      "category": "interface",
+      "path": "icons/interface/mb-more-horizontal.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-more-vertical",
+      "name": "more-vertical",
+      "category": "interface",
+      "path": "icons/interface/mb-more-vertical.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-eye",
+      "name": "eye",
+      "category": "interface",
+      "path": "icons/interface/mb-eye.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-eye-off",
+      "name": "eye-off",
+      "category": "interface",
+      "path": "icons/interface/mb-eye-off.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-chevron-down",
+      "name": "chevron-down",
+      "category": "interface",
+      "path": "icons/interface/mb-chevron-down.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-plus",
+      "name": "plus",
+      "category": "interface",
+      "path": "icons/interface/mb-plus.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-minus",
+      "name": "minus",
+      "category": "interface",
+      "path": "icons/interface/mb-minus.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-volume-high",
+      "name": "volume-high",
+      "category": "interface",
+      "path": "icons/interface/mb-volume-high.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-wifi",
+      "name": "wifi",
+      "category": "interface",
+      "path": "icons/interface/mb-wifi.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-offline",
+      "name": "offline",
+      "category": "interface",
+      "path": "icons/interface/mb-offline.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-device-mobile",
+      "name": "device-mobile",
+      "category": "interface",
+      "path": "icons/interface/mb-device-mobile.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-star",
+      "name": "star",
+      "category": "gamification",
+      "path": "icons/gamification/mb-star.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-star-filled",
+      "name": "star-filled",
+      "category": "gamification",
+      "path": "icons/gamification/mb-star-filled.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-trophy",
+      "name": "trophy",
+      "category": "gamification",
+      "path": "icons/gamification/mb-trophy.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-medal",
+      "name": "medal",
+      "category": "gamification",
+      "path": "icons/gamification/mb-medal.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-badge",
+      "name": "badge",
+      "category": "gamification",
+      "path": "icons/gamification/mb-badge.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-crown",
+      "name": "crown",
+      "category": "gamification",
+      "path": "icons/gamification/mb-crown.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-flame-streak",
+      "name": "flame-streak",
+      "category": "gamification",
+      "path": "icons/gamification/mb-flame-streak.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-heart",
+      "name": "heart",
+      "category": "gamification",
+      "path": "icons/gamification/mb-heart.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-heart-filled",
+      "name": "heart-filled",
+      "category": "gamification",
+      "path": "icons/gamification/mb-heart-filled.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-gem",
+      "name": "gem",
+      "category": "gamification",
+      "path": "icons/gamification/mb-gem.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-gift",
+      "name": "gift",
+      "category": "gamification",
+      "path": "icons/gamification/mb-gift.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-chest",
+      "name": "chest",
+      "category": "gamification",
+      "path": "icons/gamification/mb-chest.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-coin",
+      "name": "coin",
+      "category": "gamification",
+      "path": "icons/gamification/mb-coin.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-xp",
+      "name": "xp",
+      "category": "gamification",
+      "path": "icons/gamification/mb-xp.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-level-up",
+      "name": "level-up",
+      "category": "gamification",
+      "path": "icons/gamification/mb-level-up.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-target",
+      "name": "target",
+      "category": "gamification",
+      "path": "icons/gamification/mb-target.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-flag",
+      "name": "flag",
+      "category": "gamification",
+      "path": "icons/gamification/mb-flag.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-calendar-streak",
+      "name": "calendar-streak",
+      "category": "gamification",
+      "path": "icons/gamification/mb-calendar-streak.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-progress",
+      "name": "progress",
+      "category": "gamification",
+      "path": "icons/gamification/mb-progress.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-lightning",
+      "name": "lightning",
+      "category": "gamification",
+      "path": "icons/gamification/mb-lightning.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-plant-sprout",
+      "name": "plant-sprout",
+      "category": "gamification",
+      "path": "icons/gamification/mb-plant-sprout.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-flower-reward",
+      "name": "flower-reward",
+      "category": "gamification",
+      "path": "icons/gamification/mb-flower-reward.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-ribbon",
+      "name": "ribbon",
+      "category": "gamification",
+      "path": "icons/gamification/mb-ribbon.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-confetti",
+      "name": "confetti",
+      "category": "gamification",
+      "path": "icons/gamification/mb-confetti.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-lantern",
+      "name": "lantern",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-lantern.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-moon",
+      "name": "moon",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-moon.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-rabbit",
+      "name": "rabbit",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-rabbit.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-plum-blossom",
+      "name": "plum-blossom",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-plum-blossom.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-peony",
+      "name": "peony",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-peony.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-bamboo",
+      "name": "bamboo",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-bamboo.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-fan",
+      "name": "fan",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-fan.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-tea-cup",
+      "name": "tea-cup",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-tea-cup.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-dumpling",
+      "name": "dumpling",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-dumpling.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-red-envelope",
+      "name": "red-envelope",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-red-envelope.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-firework",
+      "name": "firework",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-firework.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-snowflake",
+      "name": "snowflake",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-snowflake.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-pumpkin",
+      "name": "pumpkin",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-pumpkin.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-ghost-cute",
+      "name": "ghost-cute",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-ghost-cute.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-heart-bow",
+      "name": "heart-bow",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-heart-bow.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-christmas-tree",
+      "name": "christmas-tree",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-christmas-tree.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-gift-box",
+      "name": "gift-box",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-gift-box.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-sunflower",
+      "name": "sunflower",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-sunflower.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-citrus",
+      "name": "citrus",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-citrus.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "id": "mb-leaf-fall",
+      "name": "leaf-fall",
+      "category": "seasonal",
+      "path": "icons/seasonal/mb-leaf-fall.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24"
+    }
+  ],
+  "decorations": [
+    {
+      "id": "mb-deco-petal-cluster",
+      "category": "floral",
+      "path": "decorations/floral/mb-deco-petal-cluster.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-blossom-branch",
+      "category": "floral",
+      "path": "decorations/floral/mb-deco-blossom-branch.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-flower-corner",
+      "category": "floral",
+      "path": "decorations/floral/mb-deco-flower-corner.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-leaf-sprig",
+      "category": "floral",
+      "path": "decorations/floral/mb-deco-leaf-sprig.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-petal-border",
+      "category": "floral",
+      "path": "decorations/floral/mb-deco-petal-border.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-tiny-daisy",
+      "category": "floral",
+      "path": "decorations/floral/mb-deco-tiny-daisy.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-peony-bloom",
+      "category": "floral",
+      "path": "decorations/floral/mb-deco-peony-bloom.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-falling-petals",
+      "category": "floral",
+      "path": "decorations/floral/mb-deco-falling-petals.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-paper-fan",
+      "category": "chinese-culture",
+      "path": "decorations/chinese-culture/mb-deco-paper-fan.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-hanging-lantern",
+      "category": "chinese-culture",
+      "path": "decorations/chinese-culture/mb-deco-hanging-lantern.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-bamboo-stalk",
+      "category": "chinese-culture",
+      "path": "decorations/chinese-culture/mb-deco-bamboo-stalk.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-cloud-scroll",
+      "category": "chinese-culture",
+      "path": "decorations/chinese-culture/mb-deco-cloud-scroll.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-pagoda-silhouette",
+      "category": "chinese-culture",
+      "path": "decorations/chinese-culture/mb-deco-pagoda-silhouette.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-tea-set",
+      "category": "chinese-culture",
+      "path": "decorations/chinese-culture/mb-deco-tea-set.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-ink-brush",
+      "category": "chinese-culture",
+      "path": "decorations/chinese-culture/mb-deco-ink-brush.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-red-envelope",
+      "category": "chinese-culture",
+      "path": "decorations/chinese-culture/mb-deco-red-envelope.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-jade-knot",
+      "category": "chinese-culture",
+      "path": "decorations/chinese-culture/mb-deco-jade-knot.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-moon-gate",
+      "category": "chinese-culture",
+      "path": "decorations/chinese-culture/mb-deco-moon-gate.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-cream-card-frame",
+      "category": "frames",
+      "path": "decorations/frames/mb-deco-cream-card-frame.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-storybook-window",
+      "category": "frames",
+      "path": "decorations/frames/mb-deco-storybook-window.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-rounded-scroll-frame",
+      "category": "frames",
+      "path": "decorations/frames/mb-deco-rounded-scroll-frame.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-ribbon-label",
+      "category": "frames",
+      "path": "decorations/frames/mb-deco-ribbon-label.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-lesson-panel-corner",
+      "category": "frames",
+      "path": "decorations/frames/mb-deco-lesson-panel-corner.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-achievement-wreath",
+      "category": "frames",
+      "path": "decorations/frames/mb-deco-achievement-wreath.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-dialogue-bubble",
+      "category": "frames",
+      "path": "decorations/frames/mb-deco-dialogue-bubble.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-chapter-divider",
+      "category": "frames",
+      "path": "decorations/frames/mb-deco-chapter-divider.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-open-book",
+      "category": "objects",
+      "path": "decorations/objects/mb-deco-open-book.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-pencil-bundle",
+      "category": "objects",
+      "path": "decorations/objects/mb-deco-pencil-bundle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-tea-cup",
+      "category": "objects",
+      "path": "decorations/objects/mb-deco-tea-cup.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-school-bag",
+      "category": "objects",
+      "path": "decorations/objects/mb-deco-school-bag.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-camera",
+      "category": "objects",
+      "path": "decorations/objects/mb-deco-camera.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-paper-note",
+      "category": "objects",
+      "path": "decorations/objects/mb-deco-paper-note.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-bookmark-ribbon",
+      "category": "objects",
+      "path": "decorations/objects/mb-deco-bookmark-ribbon.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-deco-wooden-sign",
+      "category": "objects",
+      "path": "decorations/objects/mb-deco-wooden-sign.svg",
+      "format": "svg"
+    }
+  ],
+  "vfx": [
+    {
+      "id": "mb-vfx-soft-sparkle",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-soft-sparkle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-golden-dust",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-golden-dust.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-pink-petal-drift",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-pink-petal-drift.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-green-leaf-drift",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-green-leaf-drift.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-success-burst",
+      "category": "celebration",
+      "path": "vfx/celebration/mb-vfx-success-burst.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-levelup-rays",
+      "category": "celebration",
+      "path": "vfx/celebration/mb-vfx-levelup-rays.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-magic-orbit",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-magic-orbit.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-soft-glow",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-soft-glow.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-warm-bokeh",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-warm-bokeh.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-stardust-trail",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-stardust-trail.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-confetti-pop",
+      "category": "celebration",
+      "path": "vfx/celebration/mb-vfx-confetti-pop.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-tiny-hearts",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-tiny-hearts.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-firefly-dots",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-firefly-dots.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-rainbow-arc",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-rainbow-arc.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-page-turn-glint",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-page-turn-glint.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-focus-ring-glow",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-focus-ring-glow.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-correct-answer-rays",
+      "category": "celebration",
+      "path": "vfx/celebration/mb-vfx-correct-answer-rays.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-incorrect-wobble-marks",
+      "category": "celebration",
+      "path": "vfx/celebration/mb-vfx-incorrect-wobble-marks.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-streak-flame-aura",
+      "category": "celebration",
+      "path": "vfx/celebration/mb-vfx-streak-flame-aura.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-achievement-shine",
+      "category": "celebration",
+      "path": "vfx/celebration/mb-vfx-achievement-shine.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-lantern-float",
+      "category": "seasonal",
+      "path": "vfx/seasonal/mb-vfx-lantern-float.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-moonlight-glimmer",
+      "category": "seasonal",
+      "path": "vfx/seasonal/mb-vfx-moonlight-glimmer.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-snowfall",
+      "category": "seasonal",
+      "path": "vfx/seasonal/mb-vfx-snowfall.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-autumn-leaves",
+      "category": "seasonal",
+      "path": "vfx/seasonal/mb-vfx-autumn-leaves.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-firework-bloom",
+      "category": "seasonal",
+      "path": "vfx/seasonal/mb-vfx-firework-bloom.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-spring-pollen",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-spring-pollen.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-summer-sun-dust",
+      "category": "particles",
+      "path": "vfx/particles/mb-vfx-summer-sun-dust.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-valentine-hearts",
+      "category": "seasonal",
+      "path": "vfx/seasonal/mb-vfx-valentine-hearts.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-halloween-spark",
+      "category": "seasonal",
+      "path": "vfx/seasonal/mb-vfx-halloween-spark.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mb-vfx-christmas-twinkle",
+      "category": "seasonal",
+      "path": "vfx/seasonal/mb-vfx-christmas-twinkle.svg",
+      "format": "svg"
+    }
+  ],
+  "entrypoints": [
+    "effects/css/mandarin-bloom-effects.css",
+    "react/MandarinBloomIcon.tsx"
+  ],
+  "integration_notes": [
+    "SVG icons use currentColor and a consistent 24x24 viewBox.",
+    "Decorations and VFX are separate transparent SVG layers.",
+    "Use CSS classes sparingly and respect prefers-reduced-motion.",
+    "Lazy-load decorative assets below the fold; do not load all 1,095 lesson assets at once."
+  ]
+}

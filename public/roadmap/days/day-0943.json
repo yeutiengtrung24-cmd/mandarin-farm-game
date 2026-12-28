@@ -1,0 +1,898 @@
+{
+ "meta": {
+  "day_id": 943,
+  "day_code": "0943",
+  "theme": "Tổng ôn tuần 126: Văn xuôi hiện đại: tản văn, tiểu thuyết",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Văn xuôi hiện đại: tản văn, tiểu thuyết",
+  "week_global": 126,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 6,
+  "month": 32,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0943_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “完毕”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "hoàn thành",
+      "những năm cuối đời",
+      "người dùng web",
+      "hình dáng"
+     ],
+     "answer": "hoàn thành",
+     "hint": "“完毕” = hoàn thành"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “玩耍”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "chơi đùa (như trẻ con)",
+      "những năm cuối đời",
+      "người dùng web",
+      "hình dáng"
+     ],
+     "answer": "chơi đùa (như trẻ con)",
+     "hint": "“玩耍” = chơi đùa (như trẻ con)"
+    }
+   ]
+  },
+  {
+   "id": "e_0943_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "请给我一杯热水，谢谢！",
+     "options": [
+      "Làm ơn cho tôi một ly nước ấm, cảm ơn!",
+      "vi mô-",
+      "tình huống nguy cấp",
+      "tuyệt đối"
+     ],
+     "answer": "Làm ơn cho tôi một ly nước ấm, cảm ơn!",
+     "hint": "请给我一杯热水，谢谢！"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我早上八点去上班。",
+     "options": [
+      "Buổi sáng tôi đi làm lúc 8 giờ.",
+      "vi mô-",
+      "tình huống nguy cấp",
+      "tuyệt đối"
+     ],
+     "answer": "Buổi sáng tôi đi làm lúc 8 giờ.",
+     "hint": "我早上八点去上班。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他是我的好朋友，也是我的同学。",
+     "options": [
+      "Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.",
+      "vi mô-",
+      "tình huống nguy cấp",
+      "tuyệt đối"
+     ],
+     "answer": "Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.",
+     "hint": "他是我的好朋友，也是我的同学。"
+    }
+   ]
+  },
+  {
+   "id": "e_0943_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Buổi sáng tôi đi làm lúc 8 giờ.”",
+     "options": [
+      "我早上八点去上班。",
+      "你的汉语老师非常漂亮。",
+      "请给我一杯热水，谢谢！",
+      "他是我的好朋友，也是我的同学。"
+     ],
+     "answer": "我早上八点去上班。",
+     "hint": "我早上八点去上班。 — Wǒ zǎoshang bā diǎn qù shàngbān."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Làm ơn cho tôi một ly nước ấm, cảm ơn!”",
+     "options": [
+      "请给我一杯热水，谢谢！",
+      "你的汉语老师非常漂亮。",
+      "他是我的好朋友，也是我的同学。",
+      "我早上八点去上班。"
+     ],
+     "answer": "请给我一杯热水，谢谢！",
+     "hint": "请给我一杯热水，谢谢！ — Qǐng gěi wǒ yì bēi rèshuǐ, xièxie!"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.”",
+     "options": [
+      "他是我的好朋友，也是我的同学。",
+      "你的汉语老师非常漂亮。",
+      "请给我一杯热水，谢谢！",
+      "我早上八点去上班。"
+     ],
+     "answer": "他是我的好朋友，也是我的同学。",
+     "hint": "他是我的好朋友，也是我的同学。 — Tā shì wǒ de hǎo péngyou, yě shì wǒ de tóngxué."
+    }
+   ]
+  },
+  {
+   "id": "e_0943_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Mỉm cười nhẹ, giấc mơ thuở nhỏ tôi đều biết”",
+     "hanzi": "____笑小时候的梦我知道",
+     "pinyin": "Wēiwēi xiào xiǎoshíhou de mèng wǒ zhīdào",
+     "speech": "微微笑小时候的梦我知道",
+     "options": [
+      "微微",
+      "瓦解",
+      "椭圆",
+      "外向"
+     ],
+     "answer": "微微",
+     "hint": "Đáp án: 微微 = nhẹ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Nữ Oa thông minh hoạt bát, thích nhất là ra biển Đông chơi.”",
+     "hanzi": "女娃聪明活泼，最喜欢到东海边去____。",
+     "pinyin": "Nǚwá cōngming huópō, zuì xǐhuān dào dōnghǎi biān qù wánshuǎ.",
+     "speech": "女娃聪明活泼，最喜欢到东海边去玩耍。",
+     "options": [
+      "玩耍",
+      "瓦解",
+      "椭圆",
+      "外向"
+     ],
+     "answer": "玩耍",
+     "hint": "Đáp án: 玩耍 = chơi đùa (như trẻ con)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng tôi muốn đặt biệt danh.”",
+     "hanzi": "我们想取____。",
+     "pinyin": "Wǒmen xiǎng qǔ wàihào",
+     "speech": "我们想取外号。",
+     "options": [
+      "外号",
+      "瓦解",
+      "椭圆",
+      "外星人"
+     ],
+     "answer": "外号",
+     "hint": "Đáp án: 外号 = biệt danh"
+    }
+   ]
+  },
+  {
+   "id": "e_0943_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “外籍”",
+     "hanzi": "外籍",
+     "pinyin": "wài jí",
+     "speech": "外籍",
+     "options": [
+      "nước ngoài (tức có quốc tịch nước ngoài)",
+      "mở rộng (nguồn khách hàng, tầm nhìn, v.v.)",
+      "viện trợ nước ngoài",
+      "hình bầu dục"
+     ],
+     "answer": "nước ngoài (tức có quốc tịch nước ngoài)",
+     "hint": "外籍 — wài jí — nước ngoài (tức có quốc tịch nước ngoài)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “威力”",
+     "hanzi": "威力",
+     "pinyin": "wēi lì",
+     "speech": "威力",
+     "options": [
+      "sức mạnh",
+      "mở rộng (nguồn khách hàng, tầm nhìn, v.v.)",
+      "người ngoài hành tinh",
+      "hình bầu dục"
+     ],
+     "answer": "sức mạnh",
+     "hint": "威力 — wēi lì — sức mạnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “顽皮”",
+     "hanzi": "顽皮",
+     "pinyin": "wán pí",
+     "speech": "顽皮",
+     "options": [
+      "nghịch ngợm",
+      "mở rộng (nguồn khách hàng, tầm nhìn, v.v.)",
+      "người ngoài hành tinh",
+      "hình bầu dục"
+     ],
+     "answer": "nghịch ngợm",
+     "hint": "顽皮 — wán pí — nghịch ngợm"
+    }
+   ]
+  },
+  {
+   "id": "e_0943_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “外在”",
+     "hanzi": "外在",
+     "pinyin": "wài zài",
+     "speech": "外在",
+     "options": [
+      "bên ngoài",
+      "lò vi sóng",
+      "trao đổi ngoại tệ",
+      "thích hợp"
+     ],
+     "answer": "bên ngoài",
+     "hint": "外在 — wài zài — bên ngoài"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “旺盛”",
+     "hanzi": "旺盛",
+     "pinyin": "wàng shèng",
+     "speech": "旺盛",
+     "options": [
+      "mãnh liệt",
+      "lò vi sóng",
+      "trao đổi ngoại tệ",
+      "thích hợp"
+     ],
+     "answer": "mãnh liệt",
+     "hint": "旺盛 — wàng shèng — mãnh liệt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “旺”",
+     "hanzi": "旺",
+     "pinyin": "wàng",
+     "speech": "旺",
+     "options": [
+      "thịnh vượng",
+      "lò vi sóng",
+      "trao đổi ngoại tệ",
+      "thích hợp"
+     ],
+     "answer": "thịnh vượng",
+     "hint": "旺 — wàng — thịnh vượng"
+    }
+   ]
+  },
+  {
+   "id": "e_0943_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "王朝",
+     "pinyin": "wáng cháo",
+     "speech": "王朝",
+     "options": [
+      "triều đại",
+      "nghĩa đen: sửa chuồng sau khi cừu bị mất (thành ngữ)",
+      "thoái hóa",
+      "hình bầu dục"
+     ],
+     "answer": "triều đại",
+     "hint": "王朝 — wáng cháo — triều đại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "妄想",
+     "pinyin": "wàng xiǎng",
+     "speech": "妄想",
+     "options": [
+      "cố gắng vô ích",
+      "nghĩa đen: sửa chuồng sau khi cừu bị mất (thành ngữ)",
+      "thoái hóa",
+      "hình bầu dục"
+     ],
+     "answer": "cố gắng vô ích",
+     "hint": "妄想 — wàng xiǎng — cố gắng vô ích"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "外在",
+     "pinyin": "wài zài",
+     "speech": "外在",
+     "options": [
+      "bên ngoài",
+      "triều đại",
+      "thoái hóa",
+      "hình bầu dục"
+     ],
+     "answer": "bên ngoài",
+     "hint": "外在 — wài zài — bên ngoài"
+    }
+   ]
+  },
+  {
+   "id": "e_0943_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "网民",
+     "pinyin": "wǎng mín",
+     "speech": "网民",
+     "options": [
+      "người dùng web",
+      "vi sinh vật",
+      "đề cao",
+      "thịnh vượng"
+     ],
+     "answer": "người dùng web",
+     "hint": "网民 — wǎng mín — người dùng web"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "脱口而出",
+     "pinyin": "tuō kǒu ér chū",
+     "speech": "脱口而出",
+     "options": [
+      "lỡ lời (một nhận xét không thận trọng)",
+      "vi sinh vật",
+      "đề cao",
+      "thịnh vượng"
+     ],
+     "answer": "lỡ lời (một nhận xét không thận trọng)",
+     "hint": "脱口而出 — tuō kǒu ér chū — lỡ lời (một nhận xét không thận trọng)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "唾弃",
+     "pinyin": "tuò qì",
+     "speech": "唾弃",
+     "options": [
+      "khinh miệt",
+      "vi sinh vật",
+      "đề cao",
+      "thịnh vượng"
+     ],
+     "answer": "khinh miệt",
+     "hint": "唾弃 — tuò qì — khinh miệt"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Văn xuôi hiện đại: tản văn, tiểu thuyết. CHỈ dùng các từ trong danh sách được phép: 团伙(tuán huǒ)、团聚(tuán jù)、团员(tuán yuán)、推崇(tuī chóng)、推辞(tuī cí)、推断(tuī duàn)、推翻(tuī fān)、推理(tuī lǐ)、推论(tuī lùn)、推敲(tuī qiāo)、推算(tuī suàn)、推卸(tuī xiè)、推选(tuī xuǎn)、推移(tuī yí)、颓废(tuí fèi)、退步(tuì bù)、退化(tuì huà)、退回(tuì huí)、退却(tuì què)、退让(tuì ràng)、退缩(tuì suō)、退役(tuì yì)、吞吞吐吐(tūn tūn tǔ tǔ)、臀(tún)、托(tuō)、托付(tuō fù)、拖累(tuō lěi)、拖欠(tuō qiàn)、脱节(tuō jié)、脱口而出(tuō kǒu ér chū)、脱离(tuō lí)、脱落(tuō luò)、脱身(tuō shēn)、脱颖而出(tuō yǐng ér chū)、驮(tuó)、妥(tuǒ)、妥当(tuǒ dang)、妥善(tuǒ shàn)、妥协(tuǒ xié)、椭圆(tuǒ yuán)、拓宽(tuò kuān)、拓展(tuò zhǎn)、唾弃(tuò qì)、唾液(tuò yè)、挖掘(wā jué)、挖苦(wā kǔ)、瓦(wǎ)、瓦解(wǎ jiě)、歪曲(wāi qū)、外币(wài bì)、外行(wài háng)、外号(wài hào)、外汇(wài huì)、外籍(wài jí)、外贸(wài mào)、外貌(wài mào)、外向(wài xiàng)、外星人(wài xīng rén)、外援(wài yuán)、外在(wài zài)、外资(wài zī)、丸(wán)、丸子(wán zi)、完备(wán bèi)、完毕(wán bì)、完好(wán hǎo)、玩弄(wán nòng)、玩耍(wán shuǎ)、玩意儿(wán yì r)、顽固(wán gù)、顽皮(wán pí)、挽(wǎn)、挽回(wǎn huí)、挽救(wǎn jiù)、晚年(wǎn nián)、晚期(wǎn qī)、晚霞(wǎn xiá)、惋惜(wǎn xī)、万分(wàn fēn)、万能(wàn néng)、万万(wàn wàn)、万无一失(wàn wú yī shī)、汪洋(wāng yáng)、亡羊补牢(wáng yáng bǔ láo)、王朝(wáng cháo)、王国(wáng guó)、王牌(wáng pái)、网点(wǎng diǎn)、网民(wǎng mín)、往常(wǎng cháng)、往日(wǎng rì)、往事(wǎng shì)、妄想(wàng xiǎng)、旺(wàng)、旺季(wàng jì)、旺盛(wàng shèng)、望远镜(wàng yuǎn jìng)、危及(wēi jí)、危急(wēi jí)、威风(wēi fēng)、威力(wēi lì)、威慑(wēi shè)、威望(wēi wàng)、威信(Wēi xìn)、微(wēi)、微波炉(wēi bō lú)、微不足道(wēi bù zú dào)、微观(wēi guān)、微妙(wēi miào)、微弱(wēi ruò)、微生物(wēi shēng wù)、微微(wēi wēi)、微型(wēi xíng)、为人(wéi rén)、违背(wéi bèi)、违约(wéi yuē)、违章(wéi zhāng)、围观(wéi guān)、围墙(wéi qiáng)、唯(wéi). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "团伙",
+   "pinyin": "tuán huǒ"
+  },
+  {
+   "hanzi": "团聚",
+   "pinyin": "tuán jù"
+  },
+  {
+   "hanzi": "团员",
+   "pinyin": "tuán yuán"
+  },
+  {
+   "hanzi": "推崇",
+   "pinyin": "tuī chóng"
+  },
+  {
+   "hanzi": "推辞",
+   "pinyin": "tuī cí"
+  },
+  {
+   "hanzi": "推断",
+   "pinyin": "tuī duàn"
+  },
+  {
+   "hanzi": "推翻",
+   "pinyin": "tuī fān"
+  },
+  {
+   "hanzi": "推理",
+   "pinyin": "tuī lǐ"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Văn xuôi hiện đại: tản văn, tiểu thuyết.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 72 từ của 5 ngày trước (ngày 938, 939, 940, 941, 942). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "微微",
+     "pinyin": "wēi wēi",
+     "vietnamese": "nhẹ",
+     "note": "Hán-Việt: vi vi",
+     "example": {
+      "hanzi": "微微笑小时候的梦我知道",
+      "pinyin": "Wēiwēi xiào xiǎoshíhou de mèng wǒ zhīdào",
+      "vietnamese": "Mỉm cười nhẹ, giấc mơ thuở nhỏ tôi đều biết"
+     }
+    },
+    {
+     "hanzi": "歪曲",
+     "pinyin": "wāi qū",
+     "vietnamese": "xuyên tạc",
+     "note": "Hán-Việt: oai khúc"
+    },
+    {
+     "hanzi": "旺盛",
+     "pinyin": "wàng shèng",
+     "vietnamese": "mãnh liệt",
+     "note": "Hán-Việt: vượng thịnh"
+    },
+    {
+     "hanzi": "惋惜",
+     "pinyin": "wǎn xī",
+     "vietnamese": "hối tiếc",
+     "note": "Hán-Việt: oản tích"
+    },
+    {
+     "hanzi": "顽皮",
+     "pinyin": "wán pí",
+     "vietnamese": "nghịch ngợm",
+     "note": "Hán-Việt: ngoan bì"
+    },
+    {
+     "hanzi": "微型",
+     "pinyin": "wēi xíng",
+     "vietnamese": "thu nhỏ",
+     "note": "Hán-Việt: vi hình"
+    },
+    {
+     "hanzi": "危急",
+     "pinyin": "wēi jí",
+     "vietnamese": "tình huống nguy cấp",
+     "note": "Hán-Việt: nguy cấp"
+    },
+    {
+     "hanzi": "外汇",
+     "pinyin": "wài huì",
+     "vietnamese": "trao đổi ngoại tệ",
+     "note": "Hán-Việt: ngoại hối"
+    },
+    {
+     "hanzi": "万能",
+     "pinyin": "wàn néng",
+     "vietnamese": "toàn năng",
+     "note": "Hán-Việt: vạn năng"
+    },
+    {
+     "hanzi": "违章",
+     "pinyin": "wéi zhāng",
+     "vietnamese": "vi phạm quy định",
+     "note": "Hán-Việt: vi chương"
+    },
+    {
+     "hanzi": "外号",
+     "pinyin": "wài hào",
+     "vietnamese": "biệt danh",
+     "note": "Hán-Việt: ngoại hiệu",
+     "example": {
+      "hanzi": "我们想取外号。",
+      "pinyin": "Wǒmen xiǎng qǔ wàihào",
+      "vietnamese": "Chúng tôi muốn đặt biệt danh."
+     }
+    },
+    {
+     "hanzi": "王朝",
+     "pinyin": "wáng cháo",
+     "vietnamese": "triều đại",
+     "note": "Hán-Việt: vương triêu"
+    },
+    {
+     "hanzi": "网点",
+     "pinyin": "wǎng diǎn",
+     "vietnamese": "chi nhánh",
+     "note": "Hán-Việt: võng điểm"
+    },
+    {
+     "hanzi": "微波炉",
+     "pinyin": "wēi bō lú",
+     "vietnamese": "lò vi sóng",
+     "note": "Hán-Việt: vi ba lô"
+    },
+    {
+     "hanzi": "王国",
+     "pinyin": "wáng guó",
+     "vietnamese": "vương quốc",
+     "note": "Hán-Việt: vương quốc"
+    },
+    {
+     "hanzi": "威慑",
+     "pinyin": "wēi shè",
+     "vietnamese": "răn đe",
+     "note": "Hán-Việt: uy nhiếp"
+    },
+    {
+     "hanzi": "外星人",
+     "pinyin": "wài xīng rén",
+     "vietnamese": "người ngoài hành tinh",
+     "note": "Hán-Việt: ngoại tinh nhân"
+    },
+    {
+     "hanzi": "威望",
+     "pinyin": "wēi wàng",
+     "vietnamese": "uy tín",
+     "note": "Hán-Việt: uy vọng"
+    },
+    {
+     "hanzi": "围观",
+     "pinyin": "wéi guān",
+     "vietnamese": "đứng thành vòng tròn và xem",
+     "note": "Hán-Việt: vi quan",
+     "example": {
+      "hanzi": "围观的人越来越多，大家听得直摇头。",
+      "pinyin": "Wéiguān de rén yuè lái yuè duō, dàjiā tīng de zhí yáotóu.",
+      "vietnamese": "Người vây xem ngày càng đông, mọi người nghe xong chỉ lắc đầu."
+     }
+    },
+    {
+     "hanzi": "玩耍",
+     "pinyin": "wán shuǎ",
+     "vietnamese": "chơi đùa (như trẻ con)",
+     "note": "Hán-Việt: ngoạn sái",
+     "example": {
+      "hanzi": "女娃聪明活泼，最喜欢到东海边去玩耍。",
+      "pinyin": "Nǚwá cōngming huópō, zuì xǐhuān dào dōnghǎi biān qù wánshuǎ.",
+      "vietnamese": "Nữ Oa thông minh hoạt bát, thích nhất là ra biển Đông chơi."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “微波炉” theo âm Hán-Việt “vi” rồi gắn nghĩa “lò vi sóng” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 微波炉 (wēi bō lú) = lò vi sóng [Hán-Việt: vi]\n• 微微 (wēi wēi) = nhẹ [Hán-Việt: vi]\n• 惋惜 (wǎn xī) = hối tiếc [Hán-Việt: oản]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 时间表示法 — 钟点表示法 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Biên giới & thủ tục",
+   "sentences": [
+    {
+     "hanzi": "我们打算兑换外币。",
+     "pinyin": "Wǒmen dǎsuàn duìhuàn wàibì",
+     "vietnamese": "Chúng tôi định đổi ngoại tệ."
+    },
+    {
+     "hanzi": "你打算遵守规定。",
+     "pinyin": "Nǐ dǎsuàn zūnshǒu guīdìng",
+     "vietnamese": "Bạn định tuân thủ quy định."
+    },
+    {
+     "hanzi": "你会办签证。",
+     "pinyin": "Nǐ huì bàn qiānzhèng",
+     "vietnamese": "Bạn sẽ làm thị thực."
+    },
+    {
+     "hanzi": "他们会过海关。",
+     "pinyin": "Tāmen huì guò hǎiguān",
+     "vietnamese": "Họ sẽ qua hải quan."
+    },
+    {
+     "hanzi": "她会填表。",
+     "pinyin": "Tā huì tián biǎo",
+     "vietnamese": "Chị ấy sẽ điền tờ khai."
+    },
+    {
+     "hanzi": "我会出示护照。",
+     "pinyin": "Wǒ huì chūshì hùzhào",
+     "vietnamese": "Tôi sẽ xuất trình hộ chiếu."
+    },
+    {
+     "hanzi": "你们会问停留时间。",
+     "pinyin": "Nǐmen huì wèn tíngliú shíjiān",
+     "vietnamese": "Các bạn sẽ hỏi thời gian lưu trú."
+    },
+    {
+     "hanzi": "他会申报物品。",
+     "pinyin": "Tā huì shēnbào wùpǐn",
+     "vietnamese": "Anh ấy sẽ khai báo đồ."
+    },
+    {
+     "hanzi": "咱们会兑换外币。",
+     "pinyin": "Zánmen huì duìhuàn wàibì",
+     "vietnamese": "Chúng mình sẽ đổi ngoại tệ."
+    },
+    {
+     "hanzi": "我们会遵守规定。",
+     "pinyin": "Wǒmen huì zūnshǒu guīdìng",
+     "vietnamese": "Chúng tôi sẽ tuân thủ quy định."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你们现在想连WiFi。",
+     "pinyin": "Nǐmen xiànzài xiǎng lián WiFi",
+     "vietnamese": "Các bạn bây giờ muốn kết nối WiFi."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他现在想搜网址。",
+     "pinyin": "Tā xiànzài xiǎng sōu wǎngzhǐ",
+     "vietnamese": "Anh ấy bây giờ muốn tìm địa chỉ web."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "咱们现在想发朋友圈。",
+     "pinyin": "Zánmen xiànzài xiǎng fā péngyouquān",
+     "vietnamese": "Chúng mình bây giờ muốn đăng lên mạng xã hội."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "我们现在想点赞。",
+     "pinyin": "Wǒmen xiànzài xiǎng diǎn zàn",
+     "vietnamese": "Chúng tôi bây giờ muốn thích."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你现在想关注账号。",
+     "pinyin": "Nǐ xiànzài xiǎng guānzhù zhànghào",
+     "vietnamese": "Bạn bây giờ muốn theo dõi tài khoản."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他们现在想发评论。",
+     "pinyin": "Tāmen xiànzài xiǎng fā pínglùn",
+     "vietnamese": "Họ bây giờ muốn bình luận."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 歪曲 (wāi qū) — xuyên tạc 歪 = oai \"lệch\" + 曲 = khúc \"cong\" Âm Hán-Việt ghép: oai khúc — gợi nhớ rất gần nghĩa thật. 2. 外币 (wài bì) — ngoại tệ 外 = ngoại \"Bên ngoài\" + 币 = tệ \"tiền\" Âm Hán-Việt ghép: ngoại tệ — gợi nhớ rất gần nghĩa thật. 3. 外行 (wài háng) — người ngoại đạo 外 = ngoại \"Bên ngoài\" + 行 = hành \"hàng\" Âm Hán-Việt ghép: ngoại hành — gợi nhớ rất gần nghĩa thật. 4. 外号 (wài hào) — biệt danh 外 = ngoại \"Bên ngoài\" + 号 = hiệu \"gầm\" Âm Hán-Việt ghép: ngoại hiệu — gợi nhớ rất gần nghĩa thật. 5. 外汇 (wài huì) — trao đổi ngoại tệ 外 = ngoại \"Bên ngoài\" + 汇 = hối \"chuyển tiền\" Âm Hán-Việt ghép: ngoại hối — gợi nhớ rất gần nghĩa thật. 6. 外籍 (wài jí) — nước ngoài (tức có quốc tịch nước ngoài) 外 = ngoại \"Bên ngoài\" + 籍 = tịch \"quốc tịch\" Âm Hán-Việt ghép: ngoại tịch — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 囗 — Bao vây / Bức tường thành 籍 (quốc tịch) · 回 (Về) · 国 (quốc gia) · 围 2. Bộ 女 — Nữ giới 好 (Tốt) · 妄 (hoang đường) · 慑 (kinh hãi) · 妙 (khéo léo) 3. Bộ 口 — Miệng / Khẩu 号 (gầm) · 向 (hướng) · 唯 (chỉ) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 2. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 3. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"歪曲\"?",
+     "options": [
+      "xuyên tạc",
+      "sự kiện trong quá khứ",
+      "người ngoài hành tinh",
+      "chơi đùa với"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: xuyên tạc."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"外汇\"?",
+     "options": [
+      "tình huống nguy cấp",
+      "sức mạnh",
+      "đồ chơi",
+      "trao đổi ngoại tệ"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: trao đổi ngoại tệ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"微微\"?",
+     "options": [
+      "những năm cuối đời",
+      "nhẹ",
+      "mùa bận rộn",
+      "cố gắng vô ích"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: nhẹ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"万能\"?",
+     "options": [
+      "cư xử",
+      "cứng đầu",
+      "quả cầu",
+      "toàn năng"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: toàn năng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"威望\"?",
+     "options": [
+      "wǎng shì",
+      "wēi wàng",
+      "wài hào",
+      "wéi bèi"
+     ],
+     "answer": 1,
+     "explain": "威望 = wēi wàng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"网点\"?",
+     "options": [
+      "wǎng diǎn",
+      "wēi lì",
+      "wēi miào",
+      "wéi zhāng"
+     ],
+     "answer": 0,
+     "explain": "网点 = wǎng diǎn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"王国\"?",
+     "options": [
+      "wán",
+      "wēi fēng",
+      "wáng guó",
+      "wáng yáng bǔ láo"
+     ],
+     "answer": 2,
+     "explain": "王国 = wáng guó."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 教授＿＿笑了笑。",
+     "options": [
+      "外貌",
+      "外向",
+      "外在",
+      "微微"
+     ],
+     "answer": 3,
+     "explain": "Câu đúng: 教授微微笑了笑。 (jiào shòu wēi wēi xiào le xiào 。) — Ông giáo sư mỉm cười. · \"微微\" = nhẹ."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"心\" (Trái tim / Tâm trí (biến thể 忄)), tổng 6 nét, âm Hán-Việt \"quan\", pinyin bắt đầu \"g\" — là chữ gì?",
+     "answer": "观 (guān) — bi quan",
+     "explain": "Bộ 心 (Trái tim / Tâm trí (biến thể 忄)) gợi nghĩa, 6 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: uy tín",
+     "answer": "威望",
+     "explain": "Đáp án: 威望 (wēi wàng) = uy tín."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 。 / 有一天，织女和姐妹们偷偷下凡，到河里洗澡 / 玩耍",
+     "answer": "有一天，织女和姐妹们偷偷下凡，到河里洗澡玩耍。",
+     "explain": "Câu đúng: 有一天，织女和姐妹们偷偷下凡，到河里洗澡玩耍。 (Yǒu yì tiān, Zhīnǚ hé jiěmèimen tōutōu xiàfán, dào hé lǐ xǐzǎo wánshuǎ.) — Một hôm, Chức Nữ cùng các chị em lén xuống trần gian, xuống sông tắm chơi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 938, 939, 940, 941, 942. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 938, 939, 940, 941, 942.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 943: ôn 5 ngày trước, 20 từ mẫu. 1 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   6,
+   "7-9"
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

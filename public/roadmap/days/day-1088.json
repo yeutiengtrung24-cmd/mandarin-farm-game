@@ -1,0 +1,829 @@
+{
+ "meta": {
+  "day_id": 1088,
+  "day_code": "1088",
+  "theme": "Xem lại câu sai đề 2",
+  "target_goals": "Xem lại câu sai đề 2",
+  "week_topic": "Nước rút",
+  "week_global": null,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "sprint",
+  "phase": 6,
+  "month": 36,
+  "week": null,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_1088_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “总额”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "tổng (số lượng hoặc giá trị)",
+      "hạt giống",
+      "trẻ em",
+      "đạn"
+     ],
+     "answer": "tổng (số lượng hoặc giá trị)",
+     "hint": "“总额” = tổng (số lượng hoặc giá trị)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “资讯”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "thông tin",
+      "tự ti",
+      "con cháu",
+      "trẻ em"
+     ],
+     "answer": "thông tin",
+     "hint": "“资讯” = thông tin"
+    }
+   ]
+  },
+  {
+   "id": "e_1088_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "请给我一杯热水，谢谢！",
+     "options": [
+      "Làm ơn cho tôi một ly nước ấm, cảm ơn!",
+      "nóng cháy",
+      "dấu chân",
+      "đạn"
+     ],
+     "answer": "Làm ơn cho tôi một ly nước ấm, cảm ơn!",
+     "hint": "请给我一杯热水，谢谢！"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我早上八点去上班。",
+     "options": [
+      "Buổi sáng tôi đi làm lúc 8 giờ.",
+      "nóng cháy",
+      "dấu chân",
+      "đạn"
+     ],
+     "answer": "Buổi sáng tôi đi làm lúc 8 giờ.",
+     "hint": "我早上八点去上班。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他是我的好朋友，也是我的同学。",
+     "options": [
+      "Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.",
+      "nóng cháy",
+      "dấu chân",
+      "đạn"
+     ],
+     "answer": "Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.",
+     "hint": "他是我的好朋友，也是我的同学。"
+    }
+   ]
+  },
+  {
+   "id": "e_1088_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.”",
+     "options": [
+      "他是我的好朋友，也是我的同学。",
+      "我早上八点去上班。",
+      "请给我一杯热水，谢谢！",
+      "你的汉语老师非常漂亮。"
+     ],
+     "answer": "他是我的好朋友，也是我的同学。",
+     "hint": "他是我的好朋友，也是我的同学。 — Tā shì wǒ de hǎo péngyou, yě shì wǒ de tóngxué."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Làm ơn cho tôi một ly nước ấm, cảm ơn!”",
+     "options": [
+      "请给我一杯热水，谢谢！",
+      "我早上八点去上班。",
+      "他是我的好朋友，也是我的同学。",
+      "你的汉语老师非常漂亮。"
+     ],
+     "answer": "请给我一杯热水，谢谢！",
+     "hint": "请给我一杯热水，谢谢！ — Qǐng gěi wǒ yì bēi rèshuǐ, xièxie!"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Buổi sáng tôi đi làm lúc 8 giờ.”",
+     "options": [
+      "我早上八点去上班。",
+      "他是我的好朋友，也是我的同学。",
+      "请给我一杯热水，谢谢！",
+      "你的汉语老师非常漂亮。"
+     ],
+     "answer": "我早上八点去上班。",
+     "hint": "我早上八点去上班。 — Wǒ zǎoshang bā diǎn qù shàngbān."
+    }
+   ]
+  },
+  {
+   "id": "e_1088_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Cháu chắt nối đời này sang đời khác, còn núi thì không thể cao thêm nữa.”",
+     "hanzi": "子____孙一代接一代，可是山不会再长高啊。",
+     "pinyin": "Zǐzǐ sūnsūn yí dài jiē yí dài, kěshì shān bú huì zài zhǎng gāo a.",
+     "speech": "子子孙孙一代接一代，可是山不会再长高啊。",
+     "options": [
+      "子孙",
+      "遵照",
+      "捉迷藏",
+      "钻空子"
+     ],
+     "answer": "子孙",
+     "hint": "Đáp án: 子孙 = con cháu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Nếu như thuở thiếu niên anh tài giỏi không tự ti”",
+     "hanzi": "假如我年少有为不____",
+     "pinyin": "Jiǎrú wǒ niánshào yǒuwéi bù zìbēi",
+     "speech": "假如我年少有为不自卑",
+     "options": [
+      "自卑",
+      "遵照",
+      "捉迷藏",
+      "钻空子"
+     ],
+     "answer": "自卑",
+     "hint": "Đáp án: 自卑 = tự ti"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Phim Trung Quốc vươn ra thị trường quốc tế.”",
+     "hanzi": "中国电影____国际市场。",
+     "pinyin": "Zhōngguó diànyǐng zǒuxiàng guójì shìchǎng.",
+     "speech": "中国电影走向国际市场。",
+     "options": [
+      "走向",
+      "遵照",
+      "捉迷藏",
+      "钻空子"
+     ],
+     "answer": "走向",
+     "hint": "Đáp án: 走向 = hướng"
+    }
+   ]
+  },
+  {
+   "id": "e_1088_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “综艺”",
+     "hanzi": "综艺",
+     "pinyin": "zōng yì",
+     "speech": "综艺",
+     "options": [
+      "hình thức giải trí tổng hợp",
+      "truyền lại từ tổ tiên",
+      "làm chứng",
+      "thảo luận không chính thức"
+     ],
+     "answer": "hình thức giải trí tổng hợp",
+     "hint": "综艺 — zōng yì — hình thức giải trí tổng hợp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自卫”",
+     "hanzi": "自卫",
+     "pinyin": "zì wèi",
+     "speech": "自卫",
+     "options": [
+      "tự vệ",
+      "truyền lại từ tổ tiên",
+      "làm chứng",
+      "thảo luận không chính thức"
+     ],
+     "answer": "tự vệ",
+     "hint": "自卫 — zì wèi — tự vệ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “尊贵”",
+     "hanzi": "尊贵",
+     "pinyin": "zūn guì",
+     "speech": "尊贵",
+     "options": [
+      "đáng kính",
+      "lắp ráp",
+      "làm chứng",
+      "thảo luận không chính thức"
+     ],
+     "answer": "đáng kính",
+     "hint": "尊贵 — zūn guì — đáng kính"
+    }
+   ]
+  },
+  {
+   "id": "e_1088_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “走势”",
+     "hanzi": "走势",
+     "pinyin": "zǒu shì",
+     "speech": "走势",
+     "options": [
+      "xu hướng",
+      "làm chứng",
+      "tổ tiên",
+      "phong cách"
+     ],
+     "answer": "xu hướng",
+     "hint": "走势 — zǒu shì — xu hướng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自力更生”",
+     "hanzi": "自力更生",
+     "pinyin": "zì lì gēng shēng",
+     "speech": "自力更生",
+     "options": [
+      "tái sinh nhờ nỗ lực của chính mình (thành ngữ)",
+      "làm chứng",
+      "tổ tiên",
+      "phong cách"
+     ],
+     "answer": "tái sinh nhờ nỗ lực của chính mình (thành ngữ)",
+     "hint": "自力更生 — zì lì gēng shēng — tái sinh nhờ nỗ lực của chính mình (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自强不息”",
+     "hanzi": "自强不息",
+     "pinyin": "zì qiáng bù xī",
+     "speech": "自强不息",
+     "options": [
+      "không ngừng phấn đấu",
+      "làm chứng",
+      "tổ tiên",
+      "phong cách"
+     ],
+     "answer": "không ngừng phấn đấu",
+     "hint": "自强不息 — zì qiáng bù xī — không ngừng phấn đấu"
+    }
+   ]
+  },
+  {
+   "id": "e_1088_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "纵然",
+     "pinyin": "zòng rán",
+     "speech": "纵然",
+     "options": [
+      "dù cho",
+      "cách diễn đạt",
+      "thảo luận không chính thức",
+      "rơi; rớt"
+     ],
+     "answer": "dù cho",
+     "hint": "纵然 — zòng rán — dù cho"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "滋生",
+     "pinyin": "zī shēng",
+     "speech": "滋生",
+     "options": [
+      "sinh sôi",
+      "trường phái",
+      "thảo luận không chính thức",
+      "rơi; rớt"
+     ],
+     "answer": "sinh sôi",
+     "hint": "滋生 — zī shēng — sinh sôi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "作战",
+     "pinyin": "zuò zhàn",
+     "speech": "作战",
+     "options": [
+      "chiến đấu",
+      "cách diễn đạt",
+      "thảo luận không chính thức",
+      "rơi; rớt"
+     ],
+     "answer": "chiến đấu",
+     "hint": "作战 — zuò zhàn — chiến đấu"
+    }
+   ]
+  },
+  {
+   "id": "e_1088_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "宗教",
+     "pinyin": "zōng jiào",
+     "speech": "宗教",
+     "options": [
+      "tôn giáo",
+      "buôn lậu",
+      "ích kỷ",
+      "làm chứng"
+     ],
+     "answer": "tôn giáo",
+     "hint": "宗教 — zōng jiào — tôn giáo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "兹",
+     "pinyin": "zī",
+     "speech": "兹",
+     "options": [
+      "bây giờ",
+      "buôn lậu",
+      "tự vệ",
+      "làm chứng"
+     ],
+     "answer": "bây giờ",
+     "hint": "兹 — zī — bây giờ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "作息",
+     "pinyin": "zuò xī",
+     "speech": "作息",
+     "options": [
+      "làm việc và nghỉ ngơi",
+      "xu hướng",
+      "ích kỷ",
+      "làm chứng"
+     ],
+     "answer": "làm việc và nghỉ ngơi",
+     "hint": "作息 — zuò xī — làm việc và nghỉ ngơi"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Xem lại câu sai đề 2 CHỈ dùng các từ trong danh sách được phép: 坠(zhuì)、坠落(zhuì luò)、准许(zhǔn xǔ)、准则(zhǔn zé)、拙劣(zhuō liè)、捉迷藏(zhuō mí cáng)、灼热(zhuó rè)、茁壮(zhuó zhuàng)、卓越(zhuó yuè)、酌情(zhuó qíng)、着力(zhuó lì)、着落(zhuó luò)、着实(zhuó shí)、着手(zhuó shǒu)、着想(zhuó xiǎng)、着眼(zhuó yǎn)、着重(zhuó zhòng)、姿态(zī tài)、兹(zī)、资本主义(zī běn zhǔ yì)、资历(zī lì)、资深(zī shēn)、资讯(zī xùn)、资质(zī zhì)、资助(zī zhù)、滋润(zī rùn)、滋生(zī shēng)、滋味(zī wèi)、子弹(zǐ dàn)、子弟(zǐ dì)、子孙(zǐ sūn)、籽(zǐ)、自卑(zì bēi)、自称(zì chēng)、自发(zì fā)、自费(zì fèi)、自负(zì fù)、自理(zì lǐ)、自力更生(zì lì gēng shēng)、自立(zì lì)、自满(zì mǎn)、自强不息(zì qiáng bù xī)、自然而然(zì rán ér rán)、自然界(zì rán jiè)、自如(zì rú)、自始至终(zì shǐ zhì zhōng)、自首(zì shǒu)、自私(zì sī)、自卫(zì wèi)、自相矛盾(zì xiāng máo dùn)、自行(zì xíng)、自以为是(zì yǐ wéi shì)、自在(zì zai)、自责(zì zé)、自治区(zì zhì qū)、自主(zì zhǔ)、自尊(zì zūn)、字迹(zì jì)、字体(zì tǐ)、字眼(zì yǎn)、宗(Zōng)、宗教(zōng jiào)、宗旨(zōng zhǐ)、综艺(zōng yì)、踪迹(zōng jì)、总额(zǒng é)、总而言之(zǒng ér yán zhī)、总和(zǒng hé)、纵观(zòng guān)、纵横(zòng héng)、纵然(zòng rán)、纵容(zòng róng)、纵深(zòng shēn)、走过场(zǒu guò chǎng)、走漏(zǒu lòu)、走势(zǒu shì)、走私(zǒu sī)、走投无路(zǒu tóu wú lù)、走向(zǒu xiàng)、奏效(zòu xiào)、租赁(zū lìn)、足不出户(zú bù chū hù)、足迹(zú jì)、足智多谋(zú zhì duō móu)、阻拦(zǔ lán)、阻力(zǔ lì)、阻挠(zǔ náo)、组建(zǔ jiàn)、组装(zǔ zhuāng)、祖传(zǔ chuán)、祖父(zǔ fù)、祖籍(zǔ jí)、祖母(zǔ mǔ)、祖宗(zǔ zōng)、钻空子(zuān kòng zi)、钻研(zuān yán)、钻石(zuàn shí)、嘴唇(zuǐ chún)、罪犯(zuì fàn)、罪魁祸首(zuì kuí huò shǒu)、尊贵(zūn guì)、尊严(zūn yán)、遵循(zūn xún)、遵照(zūn zhào)、琢磨(zhuó mó)、左顾右盼(zuǒ gù yòu pàn)、作弊(zuò bì)、作对(zuò duì)、作废(zuò fèi)、作风(zuò fēng)、作客(zuò kè)、作料(zuò liao)、作物(zuò wù)、作息(zuò xī)、作战(zuò zhàn)、坐落(zuò luò)、座谈(zuò tán)、座右铭(zuò yòu míng)、做证(zuò zhèng)、做主(zuò zhǔ). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "坠",
+   "pinyin": "zhuì"
+  },
+  {
+   "hanzi": "坠落",
+   "pinyin": "zhuì luò"
+  },
+  {
+   "hanzi": "准许",
+   "pinyin": "zhǔn xǔ"
+  },
+  {
+   "hanzi": "准则",
+   "pinyin": "zhǔn zé"
+  },
+  {
+   "hanzi": "拙劣",
+   "pinyin": "zhuō liè"
+  },
+  {
+   "hanzi": "捉迷藏",
+   "pinyin": "zhuō mí cáng"
+  },
+  {
+   "hanzi": "灼热",
+   "pinyin": "zhuó rè"
+  },
+  {
+   "hanzi": "茁壮",
+   "pinyin": "zhuó zhuàng"
+  }
+ ],
+ "prompt_brief": "Xem lại câu sai đề 2",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Mục tiêu ngày hôm nay",
+   "body": "Xem lại câu sai đề 2 Xem lại câu sai đề 2 Đây là ngày đặc biệt trong lộ trình — tập trung vào mục tiêu, kết hợp ôn tập từ vựng, không cần học từ mới."
+  },
+  {
+   "kind": "words",
+   "title": "Từ vựng ôn tập (14 ngày gần nhất)",
+   "items": [
+    {
+     "hanzi": "罪魁祸首",
+     "pinyin": "zuì kuí huò shǒu",
+     "vietnamese": "tên tội phạm cầm đầu"
+    },
+    {
+     "hanzi": "祖宗",
+     "pinyin": "zǔ zōng",
+     "vietnamese": "tổ tiên"
+    },
+    {
+     "hanzi": "嘴唇",
+     "pinyin": "zuǐ chún",
+     "vietnamese": "môi"
+    },
+    {
+     "hanzi": "作废",
+     "pinyin": "zuò fèi",
+     "vietnamese": "trở nên không hiệu lực"
+    },
+    {
+     "hanzi": "遵循",
+     "pinyin": "zūn xún",
+     "vietnamese": "tuân theo"
+    },
+    {
+     "hanzi": "坐落",
+     "pinyin": "zuò luò",
+     "vietnamese": "toạ lạc"
+    },
+    {
+     "hanzi": "作对",
+     "pinyin": "zuò duì",
+     "vietnamese": "đối đầu"
+    },
+    {
+     "hanzi": "作弊",
+     "pinyin": "zuò bì",
+     "vietnamese": "thực hành gian lận"
+    },
+    {
+     "hanzi": "祖籍",
+     "pinyin": "zǔ jí",
+     "vietnamese": "quê quán tổ tiên"
+    },
+    {
+     "hanzi": "钻空子",
+     "pinyin": "zuān kòng zi",
+     "vietnamese": "tận dụng kẽ hở"
+    },
+    {
+     "hanzi": "尊贵",
+     "pinyin": "zūn guì",
+     "vietnamese": "đáng kính"
+    },
+    {
+     "hanzi": "作风",
+     "pinyin": "zuò fēng",
+     "vietnamese": "phong cách"
+    },
+    {
+     "hanzi": "作物",
+     "pinyin": "zuò wù",
+     "vietnamese": "cây trồng"
+    },
+    {
+     "hanzi": "钻研",
+     "pinyin": "zuān yán",
+     "vietnamese": "nghiên cứu tỉ mỉ"
+    },
+    {
+     "hanzi": "作息",
+     "pinyin": "zuò xī",
+     "vietnamese": "làm việc và nghỉ ngơi"
+    },
+    {
+     "hanzi": "左顾右盼",
+     "pinyin": "zuǒ gù yòu pàn",
+     "vietnamese": "liếc trái liếc phải (thành ngữ)"
+    },
+    {
+     "hanzi": "遵照",
+     "pinyin": "zūn zhào",
+     "vietnamese": "theo đúng"
+    },
+    {
+     "hanzi": "作战",
+     "pinyin": "zuò zhàn",
+     "vietnamese": "chiến đấu"
+    },
+    {
+     "hanzi": "作客",
+     "pinyin": "zuò kè",
+     "vietnamese": "sống ở đâu đó như một vị khách"
+    },
+    {
+     "hanzi": "尊严",
+     "pinyin": "zūn yán",
+     "vietnamese": "phẩm giá"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “罪魁祸首” theo âm Hán-Việt “tội” rồi gắn nghĩa “tên tội phạm cầm đầu” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 罪魁祸首 (zuì kuí huò shǒu) = tên tội phạm cầm đầu [Hán-Việt: tội]\n• 左顾右盼 (zuǒ gù yòu pàn) = liếc trái liếc phải (thành ngữ) [Hán-Việt: tả]\n• 祖籍 (zǔ jí) = quê quán tổ tiên [Hán-Việt: tổ]"
+  },
+  {
+   "kind": "reading",
+   "title": "Câu luyện tập",
+   "sentences": [
+    {
+     "hanzi": "他们已经等红灯了。",
+     "pinyin": "Tāmen yǐjīng děng hóngdēng le",
+     "vietnamese": "Họ đã đợi đèn đỏ rồi."
+    },
+    {
+     "hanzi": "她已经交通事故了。",
+     "pinyin": "Tā yǐjīng jiāotōng shìgù le",
+     "vietnamese": "Chị ấy đã tai nạn giao thông rồi."
+    },
+    {
+     "hanzi": "我已经变道了。",
+     "pinyin": "Wǒ yǐjīng biàn dào le",
+     "vietnamese": "Tôi đã chuyển làn rồi."
+    },
+    {
+     "hanzi": "你们已经开导航了。",
+     "pinyin": "Nǐmen yǐjīng kāi dǎoháng le",
+     "vietnamese": "Các bạn đã bật dẫn đường rồi."
+    },
+    {
+     "hanzi": "他已经注意安全了。",
+     "pinyin": "Tā yǐjīng zhùyì ānquán le",
+     "vietnamese": "Anh ấy đã chú ý an toàn rồi."
+    },
+    {
+     "hanzi": "他希望不要再堵车了。",
+     "pinyin": "Tā xīwàng búyào zài dǔ chē le",
+     "vietnamese": "Anh ấy hy vọng đừng kẹt xe rồi nữa."
+    },
+    {
+     "hanzi": "咱们昨天赶时间了。",
+     "pinyin": "Zánmen zuótiān gǎn shíjiān le",
+     "vietnamese": "Chúng mình hôm qua đã vội thời gian."
+    },
+    {
+     "hanzi": "我们昨天绕路走了。",
+     "pinyin": "Wǒmen zuótiān rào lù zǒu le",
+     "vietnamese": "Chúng tôi hôm qua đã đi đường vòng."
+    },
+    {
+     "hanzi": "你昨天等红灯了。",
+     "pinyin": "Nǐ zuótiān děng hóngdēng le",
+     "vietnamese": "Bạn hôm qua đã đợi đèn đỏ."
+    },
+    {
+     "hanzi": "他们昨天交通事故了。",
+     "pinyin": "Tāmen zuótiān jiāotōng shìgù le",
+     "vietnamese": "Họ hôm qua đã tai nạn giao thông."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "她可以问老师问题吗？",
+     "pinyin": "Tā kěyǐ wèn lǎoshī wèntí ma",
+     "vietnamese": "Chị ấy có thể hỏi thầy cô không?"
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "她喜欢学拼音。",
+     "pinyin": "Tā xǐhuan xué pīnyīn",
+     "vietnamese": "Chị ấy thích học pinyin."
+    },
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "我喜欢练发音。",
+     "pinyin": "Wǒ xǐhuan liàn fāyīn",
+     "vietnamese": "Tôi thích luyện phát âm."
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "你们喜欢背单词。",
+     "pinyin": "Nǐmen xǐhuan bèi dāncí",
+     "vietnamese": "Các bạn thích học thuộc từ vựng."
+    },
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "他喜欢写汉字。",
+     "pinyin": "Tā xǐhuan xiě hànzì",
+     "vietnamese": "Anh ấy thích viết chữ Hán."
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "咱们喜欢练听力。",
+     "pinyin": "Zánmen xǐhuan liàn tīnglì",
+     "vietnamese": "Chúng mình thích luyện nghe."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 祖宗 (zǔ zōng) — tổ tiên 祖 = tổ \"\" + 宗 = tông \"trường phái\" Âm Hán-Việt ghép: tổ tông — gợi nhớ rất gần nghĩa thật. 2. 嘴唇 (zuǐ chún) — môi 嘴 = chủy \"miệng\" + 唇 = thần \"môi\" Âm Hán-Việt ghép: chủy thần — gợi nhớ rất gần nghĩa thật. 3. 作废 (zuò fèi) — trở nên không hiệu lực 作 = tác \"công nhân\" + 废 = phế \"bãi bỏ\" Âm Hán-Việt ghép: tác phế — gợi nhớ rất gần nghĩa thật. 4. 遵循 (zūn xún) — tuân theo 遵 = tuân \"tuân thủ\" + 循 = tuần \"tuân theo\" Âm Hán-Việt ghép: tuân tuần — gợi nhớ rất gần nghĩa thật. 5. 坐落 (zuò luò) — toạ lạc 坐 = tọa \"Ngồi\" + 落 = lạc \"bỏ sót\" Âm Hán-Việt ghép: tọa lạc — gợi nhớ rất gần nghĩa thật. 6. 作对 (zuò duì) — đối đầu 作 = tác \"công nhân\" + 对 = đối \"đúng\" Âm Hán-Việt ghép: tác đối — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 嘴 (miệng) · 唇 (môi) · 右 (bên phải) 2. Bộ 十 — Thập 物 (bảo tàng) · 客 (khách hàng) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 2. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 3. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"罪魁祸首\"?",
+     "options": [
+      "sống ở đâu đó như một vị khách",
+      "tên tội phạm cầm đầu",
+      "tận dụng kẽ hở",
+      "môi"
+     ],
+     "answer": 1,
+     "explain": "tên tội phạm cầm đầu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"祖宗\"?",
+     "options": [
+      "tổ tiên",
+      "trở nên không hiệu lực",
+      "sống ở đâu đó như một vị khách",
+      "nghiên cứu tỉ mỉ"
+     ],
+     "answer": 0,
+     "explain": "tổ tiên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"嘴唇\"?",
+     "options": [
+      "làm việc và nghỉ ngơi",
+      "tuân theo",
+      "cây trồng",
+      "môi"
+     ],
+     "answer": 3,
+     "explain": "môi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"作废\"?",
+     "options": [
+      "liếc trái liếc phải (thành ngữ)",
+      "tận dụng kẽ hở",
+      "trở nên không hiệu lực",
+      "theo đúng"
+     ],
+     "answer": 2,
+     "explain": "trở nên không hiệu lực"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"遵循\"?",
+     "options": [
+      "zuò fēng",
+      "zuǐ chún",
+      "zūn xún",
+      "zǔ zōng"
+     ],
+     "answer": 2,
+     "explain": "遵循 = zūn xún."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"坐落\"?",
+     "options": [
+      "zūn guì",
+      "zuǐ chún",
+      "zuò luò",
+      "zūn zhào"
+     ],
+     "answer": 2,
+     "explain": "坐落 = zuò luò."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"冫\" (Băng), tổng 9 nét, âm Hán-Việt \"chiến\", pinyin bắt đầu \"z\" — là chữ gì?",
+     "answer": "战 (zhàn) — chiến đấu",
+     "explain": "Bộ 冫 (Băng) gợi nghĩa, 9 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: sống ở đâu đó như một vị khách",
+     "answer": "作客",
+     "explain": "Đáp án: 作客 (zuò kè) = sống ở đâu đó như một vị khách."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 钻空子 / 。 / 我们不能让对方",
+     "answer": "我们不能让对方钻空子。",
+     "explain": "Câu đúng: 我们不能让对方钻空子。 (wǒ men bù néng ràng duì fāng zuān kòng zi 。) — Chúng ta không thể để đối phương thừa cơ được."
+    },
+    {
+     "kind": "self",
+     "prompt": "Xem lại câu sai đề 2",
+     "answer": "Tự đánh giá theo mục tiêu.",
+     "explain": "Ngày đặc biệt — hoàn thành nhiệm vụ chính."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Hoàn thành ngày đặc biệt — tiếp tục lộ trình."
+  }
+ ],
+ "objectives": [
+  "Xem lại câu sai đề 2",
+  "Hoàn thành hoạt động chính của ngày.",
+  "Ôn 20 từ vựng 14 ngày gần nhất."
+ ],
+ "summary": "sprint ngày 1088: Xem lại câu sai đề 2 — kèm ôn 20 từ.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   6,
+   "7-9"
+  ],
+  "note": "Chỉ ôn, không từ mới"
+ }
+}

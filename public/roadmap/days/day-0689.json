@@ -1,0 +1,853 @@
+{
+ "meta": {
+  "day_id": 689,
+  "day_code": "0689",
+  "theme": "Tổng ôn tháng 23: Văn học & truyện ngắn",
+  "target_goals": "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+  "week_topic": "Tổng ôn tháng",
+  "week_global": null,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "month_review",
+  "phase": 5,
+  "month": 23,
+  "week": 5,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tháng, không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 1,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0689_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “红薯”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "khoai lang",
+      "cảm thấy rất áy náy",
+      "quả óc chó",
+      "Vịnh (Ba Tư)"
+     ],
+     "answer": "khoai lang",
+     "hint": "“红薯” = khoai lang"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “过问”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "bày tỏ sự quan tâm",
+      "thỏa mãn cơn thèm",
+      "vũ khí hạt nhân",
+      "eo biển"
+     ],
+     "answer": "bày tỏ sự quan tâm",
+     "hint": "“过问” = bày tỏ sự quan tâm"
+    }
+   ]
+  },
+  {
+   "id": "e_0689_2",
+   "type": "chengyu_fill",
+   "feature_id": 25,
+   "prompt": "Điền thành ngữ vào câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “海藻”",
+     "hanzi": "海藻",
+     "pinyin": "hǎi zǎo",
+     "speech": "海藻",
+     "options": [
+      "rong biển",
+      "thịnh vượng",
+      "sốc",
+      "hiền lành"
+     ],
+     "answer": "rong biển",
+     "hint": "海藻 — hǎi zǎo — rong biển"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “和平共处”",
+     "hanzi": "和平共处",
+     "pinyin": "hé píng gòng chǔ",
+     "speech": "和平共处",
+     "options": [
+      "chung sống hòa bình giữa các quốc gia, xã hội, v.v.",
+      "thịnh vượng",
+      "rong biển",
+      "còn hơn cả"
+     ],
+     "answer": "chung sống hòa bình giữa các quốc gia, xã hội, v.v.",
+     "hint": "和平共处 — hé píng gòng chǔ — chung sống hòa bình giữa các quốc gia, xã hội, v.v."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “河畔”",
+     "hanzi": "河畔",
+     "pinyin": "hé pàn",
+     "speech": "河畔",
+     "options": [
+      "bờ sông",
+      "thịnh vượng",
+      "rong biển",
+      "còn hơn cả"
+     ],
+     "answer": "bờ sông",
+     "hint": "河畔 — hé pàn — bờ sông"
+    }
+   ]
+  },
+  {
+   "id": "e_0689_3",
+   "type": "word_analysis",
+   "feature_id": 25,
+   "prompt": "Phân tích cấu tạo từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “涵盖”",
+     "hanzi": "涵盖",
+     "pinyin": "hán gài",
+     "speech": "涵盖",
+     "options": [
+      "bao phủ",
+      "giải quyết (tranh chấp ngoài tòa)",
+      "thân thiện",
+      "quả óc chó"
+     ],
+     "answer": "bao phủ",
+     "hint": "涵盖 — hán gài — bao phủ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “航运”",
+     "hanzi": "航运",
+     "pinyin": "háng yùn",
+     "speech": "航运",
+     "options": [
+      "vận tải hàng hải",
+      "giải quyết (tranh chấp ngoài tòa)",
+      "thân thiện",
+      "quả óc chó"
+     ],
+     "answer": "vận tải hàng hải",
+     "hint": "航运 — háng yùn — vận tải hàng hải"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “恨不得”",
+     "hanzi": "恨不得",
+     "pinyin": "hèn bu de",
+     "speech": "恨不得",
+     "options": [
+      "ước gì có thể làm gì đó",
+      "hòa giải; quan hệ tốt với nhau",
+      "chung sống hòa bình giữa các quốc gia, xã hội, v.v.",
+      "xác minh"
+     ],
+     "answer": "ước gì có thể làm gì đó",
+     "hint": "恨不得 — hèn bu de — ước gì có thể làm gì đó"
+    }
+   ]
+  },
+  {
+   "id": "e_0689_4",
+   "type": "error_correction",
+   "feature_id": 25,
+   "prompt": "Tìm và sửa lỗi sai trong câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “核查”",
+     "hanzi": "核查",
+     "pinyin": "hé chá",
+     "speech": "核查",
+     "options": [
+      "kiểm tra",
+      "cá heo",
+      "ngủ say",
+      "bảo vệ"
+     ],
+     "answer": "kiểm tra",
+     "hint": "核查 — hé chá — kiểm tra"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “何苦”",
+     "hanzi": "何苦",
+     "pinyin": "hé kǔ",
+     "speech": "何苦",
+     "options": [
+      "hà cớ gì phải bận tâm?",
+      "rong biển",
+      "táo bạo",
+      "xác minh"
+     ],
+     "answer": "hà cớ gì phải bận tâm?",
+     "hint": "何苦 — hé kǔ — hà cớ gì phải bận tâm?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “贺电”",
+     "hanzi": "贺电",
+     "pinyin": "hè diàn",
+     "speech": "贺电",
+     "options": [
+      "điện mừng",
+      "rong biển",
+      "táo bạo",
+      "năng lượng hạt nhân"
+     ],
+     "answer": "điện mừng",
+     "hint": "贺电 — hè diàn — điện mừng"
+    }
+   ]
+  },
+  {
+   "id": "e_0689_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “核电站”",
+     "hanzi": "核电站",
+     "pinyin": "hé diàn zhàn",
+     "speech": "核电站",
+     "options": [
+      "nhà máy điện hạt nhân",
+      "ý tốt",
+      "chân chất và thật thà",
+      "côn trùng gây hại"
+     ],
+     "answer": "nhà máy điện hạt nhân",
+     "hint": "核电站 — hé diàn zhàn — nhà máy điện hạt nhân"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “耗费”",
+     "hanzi": "耗费",
+     "pinyin": "hào fèi",
+     "speech": "耗费",
+     "options": [
+      "lãng phí",
+      "một cách kinh ngạc",
+      "thở ra",
+      "bờ biển"
+     ],
+     "answer": "lãng phí",
+     "hint": "耗费 — hào fèi — lãng phí"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “弘扬”",
+     "hanzi": "弘扬",
+     "pinyin": "hóng yáng",
+     "speech": "弘扬",
+     "options": [
+      "nâng cao",
+      "ý tốt",
+      "chân chất và thật thà",
+      "côn trùng gây hại"
+     ],
+     "answer": "nâng cao",
+     "hint": "弘扬 — hóng yáng — nâng cao"
+    }
+   ]
+  },
+  {
+   "id": "e_0689_6",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "鹤立鸡群",
+     "pinyin": "hè lì jī qún",
+     "speech": "鹤立鸡群",
+     "options": [
+      "hạc đứng giữa bầy gà (thành ngữ)",
+      "rên",
+      "kiểm tra",
+      "lỗi"
+     ],
+     "answer": "hạc đứng giữa bầy gà (thành ngữ)",
+     "hint": "鹤立鸡群 — hè lì jī qún — hạc đứng giữa bầy gà (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "行情",
+     "pinyin": "háng qíng",
+     "speech": "行情",
+     "options": [
+      "giá thị trường",
+      "rên",
+      "nhà máy điện hạt nhân",
+      "lỗi"
+     ],
+     "answer": "giá thị trường",
+     "hint": "行情 — háng qíng — giá thị trường"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "何",
+     "pinyin": "hé",
+     "speech": "何",
+     "options": [
+      "họ",
+      "rên",
+      "nhà máy điện hạt nhân",
+      "lỗi"
+     ],
+     "answer": "họ",
+     "hint": "何 — hé — họ"
+    }
+   ]
+  },
+  {
+   "id": "e_0689_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "核实",
+     "pinyin": "hé shí",
+     "speech": "核实",
+     "options": [
+      "xác minh",
+      "Vịnh (Ba Tư)",
+      "hoan hô",
+      "hồng hào"
+     ],
+     "answer": "xác minh",
+     "hint": "核实 — hé shí — xác minh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "海滨",
+     "pinyin": "hǎi bīn",
+     "speech": "海滨",
+     "options": [
+      "bờ biển",
+      "eo biển",
+      "hoan hô",
+      "hồng hào"
+     ],
+     "answer": "bờ biển",
+     "hint": "海滨 — hǎi bīn — bờ biển"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "和蔼",
+     "pinyin": "hé ǎi",
+     "speech": "和蔼",
+     "options": [
+      "hiền lành",
+      "Vịnh (Ba Tư)",
+      "hoan hô",
+      "hồng hào"
+     ],
+     "answer": "hiền lành",
+     "hint": "和蔼 — hé ǎi — hiền lành"
+    }
+   ]
+  },
+  {
+   "id": "e_0689_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ánh trăng trắng nhạt khúc khuỷu níu giữ những chuyện cũ”",
+     "hanzi": "惨白的月弯弯勾住____",
+     "pinyin": "Cǎnbái de yuè wānwān gōu zhù guòwǎng",
+     "speech": "惨白的月弯弯勾住过往",
+     "options": [
+      "过往",
+      "哼",
+      "黑马",
+      "酣睡"
+     ],
+     "answer": "过往",
+     "hint": "Đáp án: 过往 = đi qua lại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Cùng hát theo nhịp điệu, tự nhiên bồi đắp phản xạ và năng lực nghe hiểu”",
+     "hanzi": "跟着节奏轻声____唱，自然提升语感与听力",
+     "pinyin": "Gēnzhe jiézòu qīngshēng hēngchàng, zìrán tíshēng yǔgǎn yǔ tīnglì",
+     "speech": "跟着节奏轻声哼唱，自然提升语感与听力",
+     "options": [
+      "哼",
+      "恨不得",
+      "黑客",
+      "酣畅"
+     ],
+     "answer": "哼",
+     "hint": "Đáp án: 哼 = rên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ngày ngày chàng ta ra bờ ruộng ngắm, luôn thấy cây lúa lớn quá chậm.”",
+     "hanzi": "他天天到田边去看，总觉得____长得太慢了。",
+     "pinyin": "Tā tiāntiān dào tián biān qù kàn, zǒng juéde hémiáo zhǎng de tài màn le.",
+     "speech": "他天天到田边去看，总觉得禾苗长得太慢了。",
+     "options": [
+      "禾苗",
+      "哼",
+      "黑马",
+      "酣畅"
+     ],
+     "answer": "禾苗",
+     "hint": "Đáp án: 禾苗 = cây mạ (lúa hoặc ngũ cốc khác)"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "chengyu_fill",
+  "word_analysis",
+  "error_correction",
+  "meaning_choice",
+  "listen_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Ôn tổng hợp tháng 23: Đọc truyện ngắn ~500 chữ; viết cảm nhận 300 chữ CHỈ dùng các từ trong danh sách được phép: 过奖(guò jiǎng)、过境(guò jìng)、过量(guò liàng)、过滤(guò lǜ)、过剩(guò shèng)、过失(guò shī)、过头(guò tóu)、过往(guò wǎng)、过问(guò wèn)、过意不去(guò yì bù qù)、过瘾(guò yǐn)、过硬(guò yìng)、海报(hǎi bào)、海滨(hǎi bīn)、海盗(hǎi dào)、海军(hǎi jūn)、海量(hǎi liàng)、海绵(hǎi mián)、海滩(hǎi tān)、海豚(hǎi tún)、海湾(Hǎi wān)、海峡(hǎi xiá)、海运(hǎi yùn)、海藻(hǎi zǎo)、骇人听闻(hài rén tīng wén)、害虫(hài chóng)、酣畅(hān chàng)、酣睡(hān shuì)、憨厚(hān hòu)、含糊(hán hu)、含蓄(hán xù)、函(hán)、涵盖(hán gài)、寒带(hán dài)、寒暄(hán xuān)、汉服(Hàn fú)、捍卫(hàn wèi)、行家(háng jiā)、行列(háng liè)、行情(háng qíng)、航海(háng hǎi)、航天(háng tiān)、航天员(háng tiān yuán)、航行(háng xíng)、航运(háng yùn)、豪华(háo huá)、豪迈(háo mài)、好比(hǎo bǐ)、好歹(hǎo dǎi)、好受(hǎo shòu)、好说(hǎo shuō)、好似(hǎo sì)、好心(hǎo xīn)、好意(hǎo yì)、好在(hǎo zài)、号称(hào chēng)、好胜(hào shèng)、耗(hào)、耗费(hào fèi)、耗时(hào shí)、浩瀚(hào hàn)、浩劫(hào jié)、呵(ā)、呵护(hē hù)、禾苗(hé miáo)、合唱(hé chàng)、合乎(hé hū)、合伙(hé huǒ)、合计(hé jì)、合约(hé yuē)、合资(hé zī)、何(hé)、何必(hé bì)、何等(hé děng)、何苦(hé kǔ)、何况(hé kuàng)、何止(hé zhǐ)、和蔼(hé ǎi)、和好(hé hǎo)、和解(hé jiě)、和睦(hé mù)、和平共处(hé píng gòng chǔ)、和气(hé qi)、和尚(hé shang)、河畔(hé pàn)、荷花(hé huā)、核(hé)、核查(hé chá)、核电站(hé diàn zhàn)、核对(hé duì)、核能(hé néng)、核实(hé shí)、核桃(hé tao)、核武器(hé wǔ qì)、贺电(hè diàn)、贺信(hè xìn)、喝彩(hè cǎi)、赫然(hè rán)、鹤立鸡群(hè lì jī qún)、黑客(hēi kè)、黑马(hēi mǎ)、黑名单(hēi míng dān)、恨不得(hèn bu de)、哼(hēng)、恒星(héng xīng)、横向(héng xiàng)、轰(hōng)、轰动(hōng dòng)、轰炸(hōng zhà)、哄堂大笑(hōng táng dà xiào)、烘(hōng)、烘焙(hōng bèi)、烘干(hōng gān)、烘托(hōng tuō)、弘扬(hóng yáng)、红火(hóng huǒ)、红利(hóng lì)、红扑扑(hóng pū pū)、红润(hóng rùn)、红薯(hóng shǔ). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "过奖",
+   "pinyin": "guò jiǎng"
+  },
+  {
+   "hanzi": "过境",
+   "pinyin": "guò jìng"
+  },
+  {
+   "hanzi": "过量",
+   "pinyin": "guò liàng"
+  },
+  {
+   "hanzi": "过滤",
+   "pinyin": "guò lǜ"
+  },
+  {
+   "hanzi": "过剩",
+   "pinyin": "guò shèng"
+  },
+  {
+   "hanzi": "过失",
+   "pinyin": "guò shī"
+  },
+  {
+   "hanzi": "过头",
+   "pinyin": "guò tóu"
+  },
+  {
+   "hanzi": "过往",
+   "pinyin": "guò wǎng"
+  }
+ ],
+ "prompt_brief": "Ôn tổng hợp tháng 23: Đọc truyện ngắn ~500 chữ; viết cảm nhận 300 chữ",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Mục tiêu ngày hôm nay",
+   "body": "Tổng ôn tháng 23: Văn học & truyện ngắn Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight Đây là ngày đặc biệt trong lộ trình — tập trung vào mục tiêu, kết hợp ôn tập từ vựng, không cần học từ mới."
+  },
+  {
+   "kind": "words",
+   "title": "Từ vựng ôn tập (từ vựng tháng 23)",
+   "items": [
+    {
+     "hanzi": "好似",
+     "pinyin": "hǎo sì",
+     "vietnamese": "dường như"
+    },
+    {
+     "hanzi": "古朴",
+     "pinyin": "gǔ pǔ",
+     "vietnamese": "đơn giản và không trang trí cầu kỳ (về nghệ thuật"
+    },
+    {
+     "hanzi": "雇主",
+     "pinyin": "gù zhǔ",
+     "vietnamese": "người thuê lao động"
+    },
+    {
+     "hanzi": "官僚",
+     "pinyin": "guān liáo",
+     "vietnamese": "quan liêu"
+    },
+    {
+     "hanzi": "宫殿",
+     "pinyin": "gōng diàn",
+     "vietnamese": "cung điện"
+    },
+    {
+     "hanzi": "灌",
+     "pinyin": "guàn",
+     "vietnamese": "tưới"
+    },
+    {
+     "hanzi": "好比",
+     "pinyin": "hǎo bǐ",
+     "vietnamese": "giống như"
+    },
+    {
+     "hanzi": "光辉",
+     "pinyin": "guāng huī",
+     "vietnamese": "rực rỡ"
+    },
+    {
+     "hanzi": "轰",
+     "pinyin": "hōng",
+     "vietnamese": "nổ"
+    },
+    {
+     "hanzi": "钩",
+     "pinyin": "gōu",
+     "vietnamese": "móc"
+    },
+    {
+     "hanzi": "官兵",
+     "pinyin": "guān bīng",
+     "vietnamese": "sĩ quan và binh lính"
+    },
+    {
+     "hanzi": "光环",
+     "pinyin": "guāng huán",
+     "vietnamese": "vòng ánh sáng"
+    },
+    {
+     "hanzi": "供奉",
+     "pinyin": "gòng fèng",
+     "vietnamese": "cúng tế"
+    },
+    {
+     "hanzi": "古籍",
+     "pinyin": "gǔ jí",
+     "vietnamese": "văn bản cổ"
+    },
+    {
+     "hanzi": "核电站",
+     "pinyin": "hé diàn zhàn",
+     "vietnamese": "nhà máy điện hạt nhân"
+    },
+    {
+     "hanzi": "果真",
+     "pinyin": "guǒ zhēn",
+     "vietnamese": "thật",
+     "example": {
+      "hanzi": "如果真的有一天，爱情理想会实现",
+      "pinyin": "Rúguǒ zhēnde yǒu yì tiān, àiqíng lǐxiǎng huì shíxiàn",
+      "vietnamese": "Nếu như thực sự có một ngày, giấc mơ tình yêu trở thành hiện thực"
+     }
+    },
+    {
+     "hanzi": "关头",
+     "pinyin": "guān tóu",
+     "vietnamese": "thời điểm"
+    },
+    {
+     "hanzi": "骨架",
+     "pinyin": "gǔ jià",
+     "vietnamese": "kết cấu"
+    },
+    {
+     "hanzi": "航天",
+     "pinyin": "háng tiān",
+     "vietnamese": "chuyến bay vào không gian",
+     "example": {
+      "hanzi": "航天技术达到世界先进水平。",
+      "pinyin": "Hángtiān jìshù dádào shìjiè xiānjìn shuǐpíng.",
+      "vietnamese": "Công nghệ hàng không đạt mức độ tiên tiến thế giới."
+     }
+    },
+    {
+     "hanzi": "过错",
+     "pinyin": "guò cuò",
+     "vietnamese": "lỗi"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “核电站” theo âm Hán-Việt “hạch” rồi gắn nghĩa “nhà máy điện hạt nhân” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 核电站 (hé diàn zhàn) = nhà máy điện hạt nhân [Hán-Việt: hạch]\n• 古籍 (gǔ jí) = văn bản cổ [Hán-Việt: cổ]\n• 官僚 (guān liáo) = quan liêu [Hán-Việt: quan]"
+  },
+  {
+   "kind": "reading",
+   "title": "Câu luyện tập",
+   "sentences": [
+    {
+     "hanzi": "他们想买电影票。",
+     "pinyin": "Tāmen xiǎng mǎi diànyǐng piào",
+     "vietnamese": "Họ muốn mua vé phim."
+    },
+    {
+     "hanzi": "她想选座位。",
+     "pinyin": "Tā xiǎng xuǎn zuòwèi",
+     "vietnamese": "Chị ấy muốn chọn ghế."
+    },
+    {
+     "hanzi": "你们想开会员。",
+     "pinyin": "Nǐmen xiǎng kāi huìyuán",
+     "vietnamese": "Các bạn muốn mở gói thành viên."
+    },
+    {
+     "hanzi": "他想下载视频。",
+     "pinyin": "Tā xiǎng xiàzài shìpín",
+     "vietnamese": "Anh ấy muốn tải video."
+    },
+    {
+     "hanzi": "咱们想调字幕。",
+     "pinyin": "Zánmen xiǎng tiáo zìmù",
+     "vietnamese": "Chúng mình muốn chỉnh phụ đề."
+    },
+    {
+     "hanzi": "咱们现在想看电影。",
+     "pinyin": "Zánmen xiànzài xiǎng kàn diànyǐng",
+     "vietnamese": "Chúng mình bây giờ muốn xem phim."
+    },
+    {
+     "hanzi": "我们现在想追剧。",
+     "pinyin": "Wǒmen xiànzài xiǎng zhuī jù",
+     "vietnamese": "Chúng tôi bây giờ muốn xem series."
+    },
+    {
+     "hanzi": "你现在想买电影票。",
+     "pinyin": "Nǐ xiànzài xiǎng mǎi diànyǐng piào",
+     "vietnamese": "Bạn bây giờ muốn mua vé phim."
+    },
+    {
+     "hanzi": "他们现在想选座位。",
+     "pinyin": "Tāmen xiànzài xiǎng xuǎn zuòwèi",
+     "vietnamese": "Họ bây giờ muốn chọn ghế."
+    },
+    {
+     "hanzi": "我现在想开会员。",
+     "pinyin": "Wǒ xiànzài xiǎng kāi huìyuán",
+     "vietnamese": "Tôi bây giờ muốn mở gói thành viên."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "她可以保价吗？",
+     "pinyin": "Tā kěyǐ bǎojià ma",
+     "vietnamese": "Chị ấy có thể khai giá trị không?"
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "我可以取件吗？",
+     "pinyin": "Wǒ kěyǐ qǔ jiàn ma",
+     "vietnamese": "Tôi có thể lấy hàng không?"
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "我喜欢寄包裹。",
+     "pinyin": "Wǒ xǐhuan jì bāoguǒ",
+     "vietnamese": "Tôi thích gửi bưu kiện."
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "你们喜欢买邮票。",
+     "pinyin": "Nǐmen xǐhuan mǎi yóupiào",
+     "vietnamese": "Các bạn thích mua tem."
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "他喜欢写地址。",
+     "pinyin": "Tā xǐhuan xiě dìzhǐ",
+     "vietnamese": "Anh ấy thích viết địa chỉ."
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "咱们喜欢查快递。",
+     "pinyin": "Zánmen xǐhuan chá kuàidì",
+     "vietnamese": "Chúng mình thích tra cứu bưu gửi."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 好似 (hǎo sì) — dường như 好 = hảo \"Tốt\" + 似 = tự \"\" Âm Hán-Việt ghép: hảo tự — gợi nhớ rất gần nghĩa thật. 2. 古朴 (gǔ pǔ) — đơn giản và không trang trí cầu kỳ (về nghệ thuật, kiến trúc, v.v.) 古 = cổ \"cổ\" + 朴 = phác \"\" Âm Hán-Việt ghép: cổ phác — gợi nhớ rất gần nghĩa thật. 3. 雇主 (gù zhǔ) — người thuê lao động 雇 = cố \"thuê\" + 主 = chủ \"chủ\" Âm Hán-Việt ghép: cố chủ — gợi nhớ rất gần nghĩa thật. 4. 官僚 (guān liáo) — quan liêu 官 = quan \"quan chức\" + 僚 = liêu \"\" Âm Hán-Việt ghép: quan liêu — gợi nhớ rất gần nghĩa thật. 5. 宫殿 (gōng diàn) — cung điện 宫 = cung \"cung điện\" + 殿 = điện \"cung điện\" Âm Hán-Việt ghép: cung điện — gợi nhớ rất gần nghĩa thật. 6. 好比 (hǎo bǐ) — giống như 好 = hảo \"Tốt\" + 比 = bỉ \"Bỉ\" Âm Hán-Việt ghép: hảo bỉ — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 宀 — Mái nhà che chở 官 (quan chức) · 僚 () · 宫 (cung điện) 2. Bộ 大 — To lớn / Vĩ đại 奉 (dâng (cống phẩm)) · 头 (đầu) · 天 (ngày) 3. Bộ 女 — Nữ giới 好 (Tốt) · 似 () Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. 2. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 3. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"好似\"?",
+     "options": [
+      "nhà máy điện hạt nhân",
+      "cung điện",
+      "tưới",
+      "dường như"
+     ],
+     "answer": 3,
+     "explain": "dường như"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"古朴\"?",
+     "options": [
+      "văn bản cổ",
+      "chuyến bay vào không gian",
+      "đơn giản và không trang trí cầu kỳ (về nghệ thuật",
+      "tưới"
+     ],
+     "answer": 2,
+     "explain": "đơn giản và không trang trí cầu kỳ (về nghệ thuật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"雇主\"?",
+     "options": [
+      "cung điện",
+      "người thuê lao động",
+      "dường như",
+      "quan liêu"
+     ],
+     "answer": 1,
+     "explain": "người thuê lao động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"官僚\"?",
+     "options": [
+      "rực rỡ",
+      "quan liêu",
+      "dường như",
+      "lỗi"
+     ],
+     "answer": 1,
+     "explain": "quan liêu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"宫殿\"?",
+     "options": [
+      "gōng diàn",
+      "guān liáo",
+      "guāng huán",
+      "guàn"
+     ],
+     "answer": 0,
+     "explain": "宫殿 = gōng diàn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"灌\"?",
+     "options": [
+      "gù zhǔ",
+      "guàn",
+      "hé diàn zhàn",
+      "háng tiān"
+     ],
+     "answer": 1,
+     "explain": "灌 = guàn."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"亻\" (Con người (biến thể bên trái)), tổng 8 nét, âm Hán-Việt \"cung\", pinyin bắt đầu \"g\" — là chữ gì?",
+     "answer": "供 (gōng) — cung cấp",
+     "explain": "Bộ 亻 (Con người (biến thể bên trái)) gợi nghĩa, 8 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: văn bản cổ",
+     "answer": "古籍",
+     "explain": "Đáp án: 古籍 (gǔ jí) = văn bản cổ."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các chữ thành câu đúng: 我 / 。 / 们 / 能 / 检 / 体",
+     "answer": "我们能体检。",
+     "explain": "Câu đúng: 我们能体检。 (Wǒmen néng tǐjiǎn) — Chúng tôi có thể khám tổng quát."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+     "answer": "Tự đánh giá theo mục tiêu.",
+     "explain": "Ngày đặc biệt — hoàn thành nhiệm vụ chính."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Hoàn thành ngày đặc biệt — tiếp tục lộ trình."
+  }
+ ],
+ "objectives": [
+  "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+  "Hoàn thành hoạt động chính của ngày.",
+  "Ôn 20 từ vựng từ vựng tháng 23."
+ ],
+ "summary": "month_review ngày 689: Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight — kèm ôn 20 từ.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Chỉ ôn, không từ mới"
+ }
+}

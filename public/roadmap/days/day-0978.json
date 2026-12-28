@@ -1,0 +1,1263 @@
+{
+ "meta": {
+  "day_id": 978,
+  "day_code": "0978",
+  "theme": "Môi trường & năng lượng — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 12 từ mới; nắm: số liệu & xu hướng",
+  "week_topic": "Môi trường & năng lượng",
+  "week_global": 131,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 33,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "行政",
+   "pinyin": "xíng zhèng",
+   "hanViet": "hành chánh",
+   "vietBoi": "xinc threnc",
+   "vietnamese": "hành chính",
+   "strokes": 15,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动、名",
+   "band": 7,
+   "example": {
+    "hanzi": "行政",
+    "pinyin": "xíng zhèng",
+    "vietnamese": "hành chính"
+   }
+  },
+  {
+   "hanzi": "形形色色",
+   "pinyin": "xíng xíng sè sè",
+   "hanViet": "hình hình sắc sắc",
+   "vietBoi": "xinc xinc se se",
+   "vietnamese": "đủ loại",
+   "strokes": 26,
+   "tone": [
+    2,
+    2,
+    4,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "形形色色",
+    "pinyin": "xíng xíng sè sè",
+    "vietnamese": "đủ loại"
+   }
+  },
+  {
+   "hanzi": "形影不离",
+   "pinyin": "xíng yǐng bù lí",
+   "hanViet": "hình ảnh bất ly",
+   "vietBoi": "xinc yinc bú li",
+   "vietnamese": "không thể tách rời (như hình với bóng)",
+   "strokes": 36,
+   "tone": [
+    2,
+    3,
+    4,
+    2
+   ],
+   "pos": "Động từ",
+   "band": 7,
+   "example": {
+    "hanzi": "形影不离",
+    "pinyin": "xíng yǐng bù lí",
+    "vietnamese": "không thể tách rời (như hình với bóng)"
+   }
+  },
+  {
+   "hanzi": "醒目",
+   "pinyin": "xǐng mù",
+   "hanViet": "tỉnh mục",
+   "vietBoi": "xinc mu",
+   "vietnamese": "bắt mắt (tiêu đề)",
+   "strokes": 21,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "醒目",
+    "pinyin": "xǐng mù",
+    "vietnamese": "bắt mắt (tiêu đề)"
+   }
+  },
+  {
+   "hanzi": "醒悟",
+   "pinyin": "xǐng wù",
+   "hanViet": "tỉnh ngộ",
+   "vietBoi": "xinc wu",
+   "vietnamese": "tỉnh ngộ",
+   "strokes": 26,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "醒悟",
+    "pinyin": "xǐng wù",
+    "vietnamese": "tỉnh ngộ"
+   }
+  },
+  {
+   "hanzi": "兴高采烈",
+   "pinyin": "xìng gāo cǎi liè",
+   "hanViet": "hưng cao thải liệt",
+   "vietBoi": "xinc cao xai lie",
+   "vietnamese": "vui vẻ và phấn khích (thành ngữ)",
+   "strokes": 34,
+   "tone": [
+    4,
+    1,
+    3,
+    4
+   ],
+   "pos": "Thành ngữ / Cụm từ cố định",
+   "band": 7,
+   "example": {
+    "hanzi": "兴高采烈",
+    "pinyin": "xìng gāo cǎi liè",
+    "vietnamese": "vui vẻ và phấn khích (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "兴致",
+   "pinyin": "xìng zhì",
+   "hanViet": "hưng trí",
+   "vietBoi": "xinc thri",
+   "vietnamese": "tâm trạng",
+   "strokes": 16,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "兴致",
+    "pinyin": "xìng zhì",
+    "vietnamese": "tâm trạng"
+   }
+  },
+  {
+   "hanzi": "幸存",
+   "pinyin": "xìng cún",
+   "hanViet": "hạnh tồn",
+   "vietBoi": "xinc xun",
+   "vietnamese": "sống sót (sau thảm họa)",
+   "strokes": 14,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "幸存",
+    "pinyin": "xìng cún",
+    "vietnamese": "sống sót (sau thảm họa)"
+   }
+  },
+  {
+   "hanzi": "幸好",
+   "pinyin": "xìng hǎo",
+   "hanViet": "hạnh hảo",
+   "vietBoi": "xinc hảo",
+   "vietnamese": "may mắn thay",
+   "strokes": 14,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "副",
+   "band": 7,
+   "example": {
+    "hanzi": "幸好",
+    "pinyin": "xìng hǎo",
+    "vietnamese": "may mắn thay"
+   }
+  },
+  {
+   "hanzi": "幸亏",
+   "pinyin": "xìng kuī",
+   "hanViet": "hạnh khuy",
+   "vietBoi": "xinc khui",
+   "vietnamese": "may mắn",
+   "strokes": 11,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "副",
+   "band": 7,
+   "example": {
+    "hanzi": "幸亏",
+    "pinyin": "xìng kuī",
+    "vietnamese": "may mắn"
+   }
+  },
+  {
+   "hanzi": "幸免",
+   "pinyin": "xìng miǎn",
+   "hanViet": "hạnh miễn",
+   "vietBoi": "xinc mian",
+   "vietnamese": "tránh được (một số phận không may)",
+   "strokes": 15,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "幸免",
+    "pinyin": "xìng miǎn",
+    "vietnamese": "tránh được (một số phận không may)"
+   }
+  },
+  {
+   "hanzi": "性感",
+   "pinyin": "xìng gǎn",
+   "hanViet": "tính cảm",
+   "vietBoi": "xinc can",
+   "vietnamese": "sự quyến rũ",
+   "strokes": 21,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "性感",
+    "pinyin": "xìng gǎn",
+    "vietnamese": "sự quyến rũ"
+   }
+  },
+  {
+   "hanzi": "性命",
+   "pinyin": "xìng mìng",
+   "hanViet": "tính mệnh",
+   "vietBoi": "xinc mính",
+   "vietnamese": "sinh mệnh",
+   "strokes": 16,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。",
+    "pinyin": "Sàiwēng de érzi yīnwèi tuǐ qué, bú yòng dāngbīng, fùzǐ liǎ bǎozhù le xìngmìng.",
+    "vietnamese": "Con trai Tại Ông vì chân bị khập khiễng không phải đi lính, cha con đều giữ được tính mạng."
+   }
+  },
+  {
+   "hanzi": "性情",
+   "pinyin": "xìng qíng",
+   "hanViet": "tính tình",
+   "vietBoi": "xinc chỉnh",
+   "vietnamese": "bản chất",
+   "strokes": 19,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "性情",
+    "pinyin": "xìng qíng",
+    "vietnamese": "bản chất"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0978_1",
+   "title": "时间表示法 — 钟点表示法",
+   "rule": "Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+   "example": {
+    "hanzi": "我学了三年中文。",
+    "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+    "vietnamese": "Tôi học tiếng Trung ba năm."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 14,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "số liệu & xu hướng"
+ ],
+ "exercises": [
+  {
+   "id": "e_0978_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “醒悟”: Con trai Tại Ông vì chân bị khập khiễng không phải đi lính, cha con đều giữ được tính mạng",
+     "hanzi": "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "speech": "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "tỉnh ngộ",
+      "may mắn",
+      "tâm trí",
+      "thể hiện lòng hiếu thảo"
+     ],
+     "answer": "tỉnh ngộ",
+     "hint": "“醒悟” = tỉnh ngộ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “形影不离”: Con trai Tại Ông vì chân bị khập khiễng không phải đi lính, cha con đều giữ được tính mạng",
+     "hanzi": "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "speech": "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "không thể tách rời (như hình với bóng)",
+      "may mắn",
+      "tâm trí",
+      "thể hiện lòng hiếu thảo"
+     ],
+     "answer": "không thể tách rời (như hình với bóng)",
+     "hint": "“形影不离” = không thể tách rời (như hình với bóng)"
+    }
+   ]
+  },
+  {
+   "id": "e_0978_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。",
+     "options": [
+      "Con trai Tại Ông vì chân bị khập khiễng không phải đi lính, cha con đều giữ được tính mạng.",
+      "suy nghĩ",
+      "hiếu thảo",
+      "tự tin và thanh thản"
+     ],
+     "answer": "Con trai Tại Ông vì chân bị khập khiễng không phải đi lính, cha con đều giữ được tính mạng.",
+     "hint": "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+      "suy nghĩ",
+      "hiếu thảo",
+      "tự tin và thanh thản"
+     ],
+     "answer": "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+     "hint": "服务员，买单！请问可以微信或者支付宝支付吗？"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "明天晚上我要去电影院看新上映的电影。",
+     "options": [
+      "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+      "suy nghĩ",
+      "hiếu thảo",
+      "tự tin và thanh thản"
+     ],
+     "answer": "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+     "hint": "明天晚上我要去电影院看新上映的电影。"
+    }
+   ]
+  },
+  {
+   "id": "e_0978_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?”",
+     "options": [
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "明天晚上我要去电影院看新上映的电影。",
+      "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。",
+      "离这里不远有一家非常正宗的中国饭馆。"
+     ],
+     "answer": "服务员，买单！请问可以微信或者支付宝支付吗？",
+     "hint": "服务员，买单！请问可以微信或者支付宝支付吗？ — Fúwùyuán, mǎidān! Qǐngwèn kěyǐ Wēixìn huòzhě Zhīfùbǎo zhīfù ma?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.”",
+     "options": [
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。",
+      "明天晚上我要去电影院看新上映的电影。"
+     ],
+     "answer": "离这里不远有一家非常正宗的中国饭馆。",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。 — Lí zhèlǐ bù yuǎn yǒu yì jiā fēicháng zhèngzhōng de Zhōngguó fànguǎn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.”",
+     "options": [
+      "明天晚上我要去电影院看新上映的电影。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。",
+      "离这里不远有一家非常正宗的中国饭馆。"
+     ],
+     "answer": "明天晚上我要去电影院看新上映的电影。",
+     "hint": "明天晚上我要去电影院看新上映的电影。 — Míngtiān wǎnshang wǒ yào qù diànyǐngyuàn kàn xīn shàngyìng de diànyǐng."
+    }
+   ]
+  },
+  {
+   "id": "e_0978_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Con trai Tại Ông vì chân bị khập khiễng không phải đi lính, cha con đều giữ được tính mạng.”",
+     "hanzi": "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了____。",
+     "pinyin": "Sàiwēng de érzi yīnwèi tuǐ qué, bú yòng dāngbīng, fùzǐ liǎ bǎozhù le xìngmìng.",
+     "speech": "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。",
+     "options": [
+      "性命",
+      "欣欣向荣",
+      "兴旺",
+      "详尽"
+     ],
+     "answer": "性命",
+     "hint": "Đáp án: 性命 = sinh mệnh"
+    }
+   ]
+  },
+  {
+   "id": "e_0978_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “醒目”",
+     "hanzi": "醒目",
+     "pinyin": "xǐng mù",
+     "speech": "醒目",
+     "options": [
+      "bắt mắt (tiêu đề)",
+      "tỉnh ngộ",
+      "những gì người ta học được (qua kinh nghiệm, đọc sách, v.v.)",
+      "nghĩ ra mọi phương pháp có thể (thành ngữ)"
+     ],
+     "answer": "bắt mắt (tiêu đề)",
+     "hint": "醒目 — xǐng mù — bắt mắt (tiêu đề)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “醒悟”",
+     "hanzi": "醒悟",
+     "pinyin": "xǐng wù",
+     "speech": "醒悟",
+     "options": [
+      "tỉnh ngộ",
+      "bắt mắt (tiêu đề)",
+      "những gì người ta học được (qua kinh nghiệm, đọc sách, v.v.)",
+      "nghĩ ra mọi phương pháp có thể (thành ngữ)"
+     ],
+     "answer": "tỉnh ngộ",
+     "hint": "醒悟 — xǐng wù — tỉnh ngộ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “形影不离”",
+     "hanzi": "形影不离",
+     "pinyin": "xíng yǐng bù lí",
+     "speech": "形影不离",
+     "options": [
+      "không thể tách rời (như hình với bóng)",
+      "tỉnh ngộ",
+      "những gì người ta học được (qua kinh nghiệm, đọc sách, v.v.)",
+      "nghĩ ra mọi phương pháp có thể (thành ngữ)"
+     ],
+     "answer": "không thể tách rời (như hình với bóng)",
+     "hint": "形影不离 — xíng yǐng bù lí — không thể tách rời (như hình với bóng)"
+    }
+   ]
+  },
+  {
+   "id": "e_0978_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “醒悟”",
+     "hanzi": "醒悟",
+     "pinyin": "xǐng wù",
+     "speech": "醒悟",
+     "options": [
+      "tỉnh ngộ",
+      "ma quỷ",
+      "thịnh vượng",
+      "giảm bớt"
+     ],
+     "answer": "tỉnh ngộ",
+     "hint": "醒悟 — xǐng wù — tỉnh ngộ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “醒目”",
+     "hanzi": "醒目",
+     "pinyin": "xǐng mù",
+     "speech": "醒目",
+     "options": [
+      "bắt mắt (tiêu đề)",
+      "ma quỷ",
+      "thịnh vượng",
+      "giảm bớt"
+     ],
+     "answer": "bắt mắt (tiêu đề)",
+     "hint": "醒目 — xǐng mù — bắt mắt (tiêu đề)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “性感”",
+     "hanzi": "性感",
+     "pinyin": "xìng gǎn",
+     "speech": "性感",
+     "options": [
+      "sự quyến rũ",
+      "ma quỷ",
+      "thịnh vượng",
+      "giảm bớt"
+     ],
+     "answer": "sự quyến rũ",
+     "hint": "性感 — xìng gǎn — sự quyến rũ"
+    }
+   ]
+  },
+  {
+   "id": "e_0978_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "性命",
+     "pinyin": "xìng mìng",
+     "speech": "性命",
+     "options": [
+      "sinh mệnh",
+      "thấu đáo và chi tiết",
+      "thưởng thức (tức là có quyền sử dụng hoặc hưởng lợi)",
+      "may mắn thay"
+     ],
+     "answer": "sinh mệnh",
+     "hint": "性命 — xìng mìng — sinh mệnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "兴高采烈",
+     "pinyin": "xìng gāo cǎi liè",
+     "speech": "兴高采烈",
+     "options": [
+      "vui vẻ và phấn khích (thành ngữ)",
+      "thấu đáo và chi tiết",
+      "thưởng thức (tức là có quyền sử dụng hoặc hưởng lợi)",
+      "may mắn"
+     ],
+     "answer": "vui vẻ và phấn khích (thành ngữ)",
+     "hint": "兴高采烈 — xìng gāo cǎi liè — vui vẻ và phấn khích (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "醒悟",
+     "pinyin": "xǐng wù",
+     "speech": "醒悟",
+     "options": [
+      "tỉnh ngộ",
+      "thấu đáo và chi tiết",
+      "thưởng thức (tức là có quyền sử dụng hoặc hưởng lợi)",
+      "may mắn"
+     ],
+     "answer": "tỉnh ngộ",
+     "hint": "醒悟 — xǐng wù — tỉnh ngộ"
+    }
+   ]
+  },
+  {
+   "id": "e_0978_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "行政",
+     "pinyin": "xíng zhèng",
+     "speech": "行政",
+     "options": [
+      "hành chính",
+      "làm lộ bí mật",
+      "chảy ra nhanh",
+      "tin vào (tôn giáo)"
+     ],
+     "answer": "hành chính",
+     "hint": "行政 — xíng zhèng — hành chính"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "性情",
+     "pinyin": "xìng qíng",
+     "speech": "性情",
+     "options": [
+      "bản chất",
+      "làm lộ bí mật",
+      "chảy ra nhanh",
+      "tin vào (tôn giáo)"
+     ],
+     "answer": "bản chất",
+     "hint": "性情 — xìng qíng — bản chất"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "性命",
+     "pinyin": "xìng mìng",
+     "speech": "性命",
+     "options": [
+      "sinh mệnh",
+      "làm lộ bí mật",
+      "chảy ra nhanh",
+      "tin vào (tôn giáo)"
+     ],
+     "answer": "sinh mệnh",
+     "hint": "性命 — xìng mìng — sinh mệnh"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Môi trường & năng lượng. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 详尽(xiáng jìn)、祥和(xiáng hé)、享(xiǎng)、享用(xiǎng yòng)、享有(xiǎng yǒu)、响亮(xiǎng liàng)、响应(xiǎng yìng)、想方设法(xiǎng fāng shè fǎ)、向导(xiàng dǎo)、向来(xiàng lái)、巷(xiàng)、相貌(xiàng mào)、像样(xiàng yàng)、橡胶(xiàng jiāo)、削(xiāo)、消(xiāo)、消沉(xiāo chén)、消磨(xiāo mó)、消遣(xiāo qiǎn)、萧条(xiāo tiáo)、销(xiāo)、销毁(xiāo huǐ)、潇洒(xiāo sǎ)、嚣张(xiāo zhāng)、小丑(xiǎo chǒu)、小费(xiǎo fèi)、小看(xiǎo kàn)、小康(Xiǎo kāng)、小品(xiǎo pǐn)、小人(xiǎo rén)、小提琴(xiǎo tí qín)、小心翼翼(xiǎo xīn yì yì)、孝敬(xiào jìng)、孝顺(xiào shùn)、肖像(xiào xiàng)、效仿(xiào fǎng)、效力(xiào lì)、效益(xiào yì)、协定(xié dìng)、协商(xié shāng)、协同(xié tóng)、协作(xié zuò)、邪(xié)、邪恶(xié è)、挟持(xié chí)、携手(xié shǒu)、写照(xiě zhào)、泄(xiè)、泄漏(xiè lòu)、泄露(xiè lù)、泄密(xiè mì)、泄气(xiè qì)、泻(xiè)、卸(xiè)、卸任(xiè rèn)、卸载(xiè zài)、谢绝(xiè jué)、心安理得(xīn ān lǐ dé)、心病(xīn bìng)、心肠(xīn cháng)、心得(xīn dé)、心慌(xīn huāng)、心急如焚(xīn jí rú fén)、心灵手巧(xīn líng shǒu qiǎo)、心声(xīn shēng)、心事(xīn shì)、心思(xīn si)、心酸(xīn suān)、心想事成(xīn xiǎng shì chéng)、心胸(xīn xiōng)、心血(xīn xuè)、心眼儿(xīn yǎn r)、心意(xīn yì)、芯片(xīn piàn)、辛勤(xīn qín)、辛酸(xīn suān)、欣慰(xīn wèi)、欣喜(xīn xǐ)、欣欣向荣(xīn xīn xiàng róng)、新潮(xīn cháo)、新陈代谢(xīn chén dài xiè)、新春(xīn chūn)、新奇(xīn qí)、新生(xīn shēng)、新式(xīn shì)、新手(xīn shǒu)、薪酬(xīn chóu)、信贷(xìn dài)、信件(xìn jiàn)、信仰(xìn yǎng)、信誉(xìn yù)、兴奋剂(xīng fèn jì)、兴建(xīng jiàn)、兴隆(Xīng lóng)、兴盛(xīng shèng)、兴旺(xīng wàng)、星级(xīng jí)、星球(xīng qiú)、星系(xīng xì)、星座(xīng zuò)、猩猩(xīng xing)、腥(xīng)、刑法(xíng fǎ)、刑事(xíng shì)、行使(xíng shǐ)、行星(xíng xīng)、行政(xíng zhèng)、形形色色(xíng xíng sè sè)、形影不离(xíng yǐng bù lí)、醒目(xǐng mù)、醒悟(xǐng wù)、兴高采烈(xìng gāo cǎi liè)、兴致(xìng zhì)、幸存(xìng cún)、幸好(xìng hǎo)、幸亏(xìng kuī)、幸免(xìng miǎn)、性感(xìng gǎn)、性命(xìng mìng)、性情(xìng qíng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "行政",
+   "pinyin": "xíng zhèng"
+  },
+  {
+   "hanzi": "形形色色",
+   "pinyin": "xíng xíng sè sè"
+  },
+  {
+   "hanzi": "形影不离",
+   "pinyin": "xíng yǐng bù lí"
+  },
+  {
+   "hanzi": "醒目",
+   "pinyin": "xǐng mù"
+  },
+  {
+   "hanzi": "醒悟",
+   "pinyin": "xǐng wù"
+  },
+  {
+   "hanzi": "兴高采烈",
+   "pinyin": "xìng gāo cǎi liè"
+  },
+  {
+   "hanzi": "兴致",
+   "pinyin": "xìng zhì"
+  },
+  {
+   "hanzi": "幸存",
+   "pinyin": "xìng cún"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Môi trường & năng lượng. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Môi trường & năng lượng. Hôm nay bạn sẽ học 14 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: số liệu & xu hướng Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 时间表示法 — 钟点表示法",
+   "body": "\"时间表示法 — 钟点表示法\" thuộc nhóm cách diễn đạt thời gian (时间表示法). Tiếng Trung diễn đạt thời gian rất trực quan: 点 chỉ giờ, 分 chỉ phút, 半 chỉ nửa, 刻 chỉ 15 phút. Thứ tự thời gian luôn là LỚN → NHỎ: 年→月→日→点→分, giống \"2025年3月5日下午3点\" — đọc từ năm xuống phút. Ngày trong tuần: 星期一 đến 星期日; lễ: 春节, 中秋节. Mẫu câu: Thời gian lớn → nhỏ: 年 → 月 → 日 → 点 → 分. Giải thích: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu. Ví dụ: 我学了三年中文。 (Wǒ xué le sān nián Zhōngwén.) — Tôi học tiếng Trung ba năm. ⚠️ Lỗi kinh điển: đọc thời gian sai thứ tự — phải lớn → nhỏ (3月5日 chứ không 5日3月). Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我学了三年中文。",
+     "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+     "vietnamese": "Tôi học tiếng Trung ba năm.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 精卫填海 (Tinh Vệ lấp biển — Ngụ ngôn Cổ văn) (《山海经·北山经》 (Sơn Hải Kinh)):\n炎帝之少女，名曰女娃。女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。\nYándì zhī shàonǚ, míng yuē Nǚwá. Nǚwá yóu yú Dōnghǎi, nì ér bù fǎn, gù wéi Jīngwèi, cháng xián Xīshān zhī mùshí, yǐ yīn yú Dōnghǎi.\nCon gái út của Viêm Đế tên là Nữ Oa. Nàng đi chơi ở biển Đông bị chìm mà không trở về, hóa thành chim Tinh Vệ, thường ngậm cành cây và đá ở núi Tây để lấp biển Đông. Thành ngữ hôm nay — 一鳞半爪 (yī lín bàn zhǎo): nghĩa đen: một vảy và nửa móng vuốt (thành ngữ) Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "行政",
+     "pinyin": "xíng zhèng",
+     "vietnamese": "hành chính",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: hành chánh · bộ 行 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 15 nét · thanh 2,4 · tần suất #3843"
+    },
+    {
+     "hanzi": "形形色色",
+     "pinyin": "xíng xíng sè sè",
+     "vietnamese": "đủ loại",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: hình hình sắc sắc · bộ 彡 · 26 nét · thanh 2,2,4,4 · tần suất #22513"
+    },
+    {
+     "hanzi": "形影不离",
+     "pinyin": "xíng yǐng bù lí",
+     "vietnamese": "không thể tách rời (như hình với bóng)",
+     "note": "Hán-Việt: hình ảnh bất ly · bộ 彡 · 36 nét · thanh 2,3,4,2 · tần suất #24715"
+    },
+    {
+     "hanzi": "醒目",
+     "pinyin": "xǐng mù",
+     "vietnamese": "bắt mắt (tiêu đề)",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tỉnh mục · bộ 酉 · 21 nét · thanh 3,4 · tần suất #12299"
+    },
+    {
+     "hanzi": "醒悟",
+     "pinyin": "xǐng wù",
+     "vietnamese": "tỉnh ngộ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tỉnh ngộ · bộ 酉 · bộ 忄 \"Tâm trạng / Cảm xúc (bên trái)\" — Chỉ cảm xúc, tâm lý, tính tình, thói quen. · 26 nét · thanh 3,4 · tần suất #16036"
+    },
+    {
+     "hanzi": "兴高采烈",
+     "pinyin": "xìng gāo cǎi liè",
+     "vietnamese": "vui vẻ và phấn khích (thành ngữ)",
+     "pos": "thành ngữ/cụm cố định",
+     "note": "thành ngữ/cụm cố định — Học nguyên cụm — không tách rời từng chữ. · Hán-Việt: hưng cao thải liệt · bộ 八 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 34 nét · thanh 4,1,3,4 · tần suất #21103"
+    },
+    {
+     "hanzi": "兴致",
+     "pinyin": "xìng zhì",
+     "vietnamese": "tâm trạng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hưng trí · bộ 八 · 16 nét · thanh 4,4 · tần suất #13570"
+    },
+    {
+     "hanzi": "幸存",
+     "pinyin": "xìng cún",
+     "vietnamese": "sống sót (sau thảm họa)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: hạnh tồn · bộ 干 · bộ 子 \"Con cái / Hạt giống\" — Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. · 14 nét · thanh 4,2 · tần suất #15246"
+    },
+    {
+     "hanzi": "幸好",
+     "pinyin": "xìng hǎo",
+     "vietnamese": "may mắn thay",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: hạnh hảo · bộ 干 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 14 nét · thanh 4,3 · tần suất #5735"
+    },
+    {
+     "hanzi": "幸亏",
+     "pinyin": "xìng kuī",
+     "vietnamese": "may mắn",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: hạnh khuy · bộ 干 · 11 nét · thanh 4,1 · tần suất #10426"
+    },
+    {
+     "hanzi": "幸免",
+     "pinyin": "xìng miǎn",
+     "vietnamese": "tránh được (một số phận không may)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: hạnh miễn · bộ 干 · 15 nét · thanh 4,3 · tần suất #17067"
+    },
+    {
+     "hanzi": "性感",
+     "pinyin": "xìng gǎn",
+     "vietnamese": "sự quyến rũ",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tính cảm · bộ 忄 · bộ 忄 \"Tâm trạng / Cảm xúc (bên trái)\" — Chỉ cảm xúc, tâm lý, tính tình, thói quen. · 21 nét · thanh 4,3 · tần suất #2157"
+    },
+    {
+     "hanzi": "性命",
+     "pinyin": "xìng mìng",
+     "vietnamese": "sinh mệnh",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tính mệnh · bộ 忄 · bộ 忄 \"Tâm trạng / Cảm xúc (bên trái)\" — Chỉ cảm xúc, tâm lý, tính tình, thói quen. · 16 nét · thanh 4,4 · tần suất #6391",
+     "example": {
+      "hanzi": "塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。",
+      "pinyin": "Sàiwēng de érzi yīnwèi tuǐ qué, bú yòng dāngbīng, fùzǐ liǎ bǎozhù le xìngmìng.",
+      "vietnamese": "Con trai Tại Ông vì chân bị khập khiễng không phải đi lính, cha con đều giữ được tính mạng."
+     }
+    },
+    {
+     "hanzi": "性情",
+     "pinyin": "xìng qíng",
+     "vietnamese": "bản chất",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tính tình · bộ 忄 · bộ 忄 \"Tâm trạng / Cảm xúc (bên trái)\" — Chỉ cảm xúc, tâm lý, tính tình, thói quen. · 19 nét · thanh 4,2 · tần suất #13762"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “形影不离” theo âm Hán-Việt “hình” rồi gắn nghĩa “không thể tách rời (như hình với bóng)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 形影不离 (xíng yǐng bù lí) = không thể tách rời (như hình với bóng) [Hán-Việt: hình]\n• 兴高采烈 (xìng gāo cǎi liè) = vui vẻ và phấn khích (thành ngữ) [Hán-Việt: hưng]\n• 形形色色 (xíng xíng sè sè) = đủ loại [Hán-Việt: hình]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 幸 (hạnh)",
+   "seed": {
+    "hanzi": "幸",
+    "pinyin": "xìng",
+    "meaning": "được tin cậy",
+    "hanviet": "hạnh",
+    "defEn": "luck, favor, fortunately",
+    "radical": "一",
+    "strokes": 8,
+    "level": 4
+   },
+   "items": [
+    {
+     "hanzi": "幸好",
+     "pinyin": "xìnghǎo",
+     "vietnamese": "may mắn thay"
+    },
+    {
+     "hanzi": "幸亏",
+     "pinyin": "xìngkuī",
+     "vietnamese": "may mắn"
+    },
+    {
+     "hanzi": "幸存",
+     "pinyin": "xìngcún",
+     "vietnamese": "sống sót (sau thảm họa)"
+    },
+    {
+     "hanzi": "幸免",
+     "pinyin": "xìngmiǎn",
+     "vietnamese": "tránh được (một số phận không may)"
+    },
+    {
+     "hanzi": "幸福",
+     "pinyin": "xìngfú",
+     "vietnamese": "hạnh phúc"
+    },
+    {
+     "hanzi": "幸运",
+     "pinyin": "xìngyùn",
+     "vietnamese": "may mắn"
+    },
+    {
+     "hanzi": "不幸",
+     "pinyin": "búxìng",
+     "vietnamese": "bất hạnh"
+    },
+    {
+     "hanzi": "荣幸",
+     "pinyin": "róngxìng",
+     "vietnamese": "vinh dự (có đặc ân...)"
+    },
+    {
+     "hanzi": "庆幸",
+     "pinyin": "qìngxìng",
+     "vietnamese": "vui mừng"
+    },
+    {
+     "hanzi": "有幸",
+     "pinyin": "yǒuxìng",
+     "vietnamese": "may mắn thay"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 行政 (xíng zhèng) — hành chính 行 = hành \"hàng\" + 政 = chánh \"tài chính (công)\" Âm Hán-Việt ghép: hành chánh — gợi nhớ rất gần nghĩa thật. 2. 醒目 (xǐng mù) — bắt mắt (tiêu đề) 醒 = tỉnh \"tỉnh dậy\" + 目 = mục \"sốc\" Âm Hán-Việt ghép: tỉnh mục — gợi nhớ rất gần nghĩa thật. 3. 醒悟 (xǐng wù) — tỉnh ngộ 醒 = tỉnh \"tỉnh dậy\" + 悟 = ngộ \"lĩnh hội\" Âm Hán-Việt ghép: tỉnh ngộ — gợi nhớ rất gần nghĩa thật. 4. 兴致 (xìng zhì) — tâm trạng 兴 = hưng \"phục hồi\" + 致 = trí \"tinh tế\" Âm Hán-Việt ghép: hưng trí — gợi nhớ rất gần nghĩa thật. 5. 幸存 (xìng cún) — sống sót (sau thảm họa) 幸 = hạnh \"được tin cậy\" + 存 = tồn \"tồn tại\" Âm Hán-Việt ghép: hạnh tồn — gợi nhớ rất gần nghĩa thật. 6. 幸好 (xìng hǎo) — may mắn thay 幸 = hạnh \"được tin cậy\" + 好 = hảo \"Tốt\" Âm Hán-Việt ghép: hạnh hảo — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 忄 — Tâm trạng / Cảm xúc (bên trái) 悟 (lĩnh hội) · 性 (bản chất) · 情 (tình cảm) 2. Bộ 一 — Nhất 不 (Không (phủ định)) · 幸 (được tin cậy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 2. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 3. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Thức dậy & sinh hoạt (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "咱们可以洗漱吗？",
+     "pinyin": "Zánmen kěyǐ xǐ shù ma",
+     "vietnamese": "Chúng mình có thể rửa mặt đánh răng không?"
+    },
+    {
+     "hanzi": "我们可以换衣服吗？",
+     "pinyin": "Wǒmen kěyǐ huàn yīfu ma",
+     "vietnamese": "Chúng tôi có thể thay quần áo không?"
+    },
+    {
+     "hanzi": "你可以吃早饭吗？",
+     "pinyin": "Nǐ kěyǐ chī zǎofàn ma",
+     "vietnamese": "Bạn có thể ăn sáng không?"
+    },
+    {
+     "hanzi": "他们可以出门吗？",
+     "pinyin": "Tāmen kěyǐ chū mén ma",
+     "vietnamese": "Họ có thể ra khỏi nhà không?"
+    },
+    {
+     "hanzi": "她可以回家吗？",
+     "pinyin": "Tā kěyǐ huí jiā ma",
+     "vietnamese": "Chị ấy có thể về nhà không?"
+    },
+    {
+     "hanzi": "我可以洗手吗？",
+     "pinyin": "Wǒ kěyǐ xǐ shǒu ma",
+     "vietnamese": "Tôi có thể rửa tay không?"
+    },
+    {
+     "hanzi": "你们一直准备睡觉。",
+     "pinyin": "Nǐmen yìzhí zhǔnbèi shuìjiào",
+     "vietnamese": "Các bạn luôn chuẩn bị ngủ."
+    },
+    {
+     "hanzi": "你们喜欢起床。",
+     "pinyin": "Nǐmen xǐhuan qǐ chuáng",
+     "vietnamese": "Các bạn thích thức dậy."
+    },
+    {
+     "hanzi": "他喜欢洗漱。",
+     "pinyin": "Tā xǐhuan xǐ shù",
+     "vietnamese": "Anh ấy thích rửa mặt đánh răng."
+    },
+    {
+     "hanzi": "咱们喜欢换衣服。",
+     "pinyin": "Zánmen xǐhuan huàn yīfu",
+     "vietnamese": "Chúng mình thích thay quần áo."
+    },
+    {
+     "hanzi": "我们喜欢吃早饭。",
+     "pinyin": "Wǒmen xǐhuan chī zǎofàn",
+     "vietnamese": "Chúng tôi thích ăn sáng."
+    },
+    {
+     "hanzi": "你喜欢出门。",
+     "pinyin": "Nǐ xǐhuan chū mén",
+     "vietnamese": "Bạn thích ra khỏi nhà."
+    },
+    {
+     "hanzi": "他们喜欢回家。",
+     "pinyin": "Tāmen xǐhuan huí jiā",
+     "vietnamese": "Họ thích về nhà."
+    },
+    {
+     "hanzi": "她喜欢洗手。",
+     "pinyin": "Tā xǐhuan xǐ shǒu",
+     "vietnamese": "Chị ấy thích rửa tay."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "他们正在加油。",
+     "pinyin": "Tāmen zhèngzài jiā yóu",
+     "vietnamese": "Họ đang đổ xăng."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "她正在充电。",
+     "pinyin": "Tā zhèngzài chōng diàn",
+     "vietnamese": "Chị ấy đang sạc điện."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我正在闯红灯。",
+     "pinyin": "Wǒ zhèngzài chuǎng hóngdēng",
+     "vietnamese": "Tôi đang vượt đèn đỏ."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你们别再堵车了。",
+     "pinyin": "Nǐmen bié zài dǔ chē le",
+     "vietnamese": "Các bạn đừng kẹt xe nữa."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "他正在遵守交规。",
+     "pinyin": "Tā zhèngzài zūnshǒu jiāoguī",
+     "vietnamese": "Anh ấy đang chấp hành luật giao thông."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他已经开车了。",
+     "pinyin": "Tā yǐjīng kāi chē le",
+     "vietnamese": "Anh ấy đã lái xe rồi."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"形形色色\" (xíng xíng sè sè)",
+     "options": [
+      "may mắn",
+      "tâm trạng",
+      "đủ loại",
+      "không thể tách rời (như hình với bóng)"
+     ],
+     "answer": 2,
+     "explain": "\"形形色色\" = đủ loại. Ví dụ: đủ loại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"性感\" (xìng gǎn)",
+     "options": [
+      "sự quyến rũ",
+      "sinh mệnh",
+      "may mắn",
+      "vui vẻ và phấn khích (thành ngữ)"
+     ],
+     "answer": 0,
+     "explain": "\"性感\" = sự quyến rũ. Ví dụ: sự quyến rũ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"兴高采烈\" (xìng gāo cǎi liè)",
+     "options": [
+      "may mắn",
+      "may mắn thay",
+      "sự quyến rũ",
+      "vui vẻ và phấn khích (thành ngữ)"
+     ],
+     "answer": 3,
+     "explain": "\"兴高采烈\" = vui vẻ và phấn khích (thành ngữ). Ví dụ: vui vẻ và phấn khích (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"幸亏\"",
+     "options": [
+      "xǐng wù",
+      "xìng miǎn",
+      "xìng kuī",
+      "xíng yǐng bù lí"
+     ],
+     "answer": 2,
+     "explain": "\"幸亏\" đọc là xìng kuī = may mắn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"幸存\"",
+     "options": [
+      "xìng qíng",
+      "xìng miǎn",
+      "xìng gāo cǎi liè",
+      "xìng cún"
+     ],
+     "answer": 3,
+     "explain": "\"幸存\" đọc là xìng cún = sống sót (sau thảm họa)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"咱们可以洗漱吗？\" nghĩa là gì?",
+     "options": [
+      "Chúng mình thích thay quần áo",
+      "Bạn thích ra khỏi nhà",
+      "Chúng tôi có thể thay quần áo không?",
+      "Chúng mình có thể rửa mặt đánh răng không?"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Chúng mình có thể rửa mặt đánh răng không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他喜欢洗漱。\" nghĩa là gì?",
+     "options": [
+      "Các bạn luôn chuẩn bị ngủ",
+      "Anh ấy thích rửa mặt đánh răng",
+      "Chúng mình có thể rửa mặt đánh răng không?",
+      "Họ có thể ra khỏi nhà không?"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Anh ấy thích rửa mặt đánh răng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我学了三年中文。\" (ví dụ 时间表示法 — 钟点表示法) nghĩa là gì?",
+     "options": [
+      "Chúng mình có thể rửa mặt đánh răng không?",
+      "Tôi học tiếng Trung ba năm",
+      "Chúng tôi có thể thay quần áo không?",
+      "Bạn có thể ăn sáng không?"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 时间表示法 — 钟点表示法: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “塞翁的儿子因为腿瘸，不用当兵，父子俩保住了＿＿。” (Con trai Tại Ông vì chân bị khập khiễng không phải đi lính, cha con đều giữ được tính mạng.)",
+     "answer": "性命",
+     "explain": "Câu đúng: 塞翁的儿子因为腿瘸，不用当兵，父子俩保住了性命。 (Sàiwēng de érzi yīnwèi tuǐ qué, bú yòng dāngbīng, fùzǐ liǎ bǎozhù le xìngmìng.) — “性命” = sinh mệnh."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: bản chất",
+     "answer": "性情",
+     "explain": "Đáp án: 性情 (xìng qíng) = bản chất."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: đủ loại",
+     "answer": "形形色色",
+     "explain": "Đáp án: 形形色色 (xíng xíng sè sè) = đủ loại."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “兴高采烈” (vui vẻ và phấn khích (thành ngữ)): “兴高采烈” đọc là “＿＿”",
+     "answer": "xìng gāo cǎi liè",
+     "explain": "兴高采烈 đọc là xìng gāo cǎi liè = vui vẻ và phấn khích (thành ngữ)."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"时间表示法 — 钟点表示法\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"挂\" (guà) và \"瓜\" (guā) chỉ khác thanh điệu. \"瓜\" nghĩa là gì?",
+     "options": [
+      "dưa",
+      "sự quyến rũ",
+      "tỉnh ngộ",
+      "may mắn"
+     ],
+     "answer": 0,
+     "explain": "\"挂\" = treo · \"瓜\" = dưa — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"捞\" (lāo) và \"涝\" (lào) chỉ khác thanh điệu. \"涝\" nghĩa là gì?",
+     "options": [
+      "bản chất",
+      "ngập lụt",
+      "đủ loại",
+      "tâm trạng"
+     ],
+     "answer": 1,
+     "explain": "\"捞\" = vớt · \"涝\" = ngập lụt — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 兔子羞愧地低下了头，从此再也不敢 / 乌龟了。 / 小看",
+     "answer": "兔子羞愧地低下了头，从此再也不敢小看乌龟了。",
+     "explain": "Câu đúng: 兔子羞愧地低下了头，从此再也不敢小看乌龟了。 (Tùzǐ xiūkuì de dī xià le tóu, cóngcǐ zài yě bù gǎn xiǎokàn wūguī le.) — Thỏ xấu hổ cúi đầu, từ đó không dám xem thường rùa nữa."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"彡\", tổng 7 nét, âm Hán-Việt \"hình\", pinyin bắt đầu \"x\" — là chữ gì?",
+     "answer": "形 (xíng) — xuất hiện",
+     "explain": "Bộ 彡 gợi nghĩa, 7 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 14 từ mới, 1 điểm ngữ pháp (时间表示法 — 钟点表示法). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 14 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Môi trường & năng lượng — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 14 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 时间表示法 — 钟点表示法.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: số liệu & xu hướng"
+ ],
+ "summary": "Ngày 978: Môi trường & năng lượng — Đọc / viết ứng dụng. 14 từ mới + 1 ngữ pháp (行政 形形色色 形影不离 醒目 醒悟) — ngày mai: Môi trường & năng lượng — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

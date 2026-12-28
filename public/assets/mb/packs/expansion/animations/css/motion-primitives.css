@@ -1,0 +1,26 @@
+/* Mandarin Bloom motion primitives — apply classes to existing DOM elements. */
+:root {
+  --mb-ease-spring: cubic-bezier(.2,.85,.25,1.25);
+  --mb-ease-soft: cubic-bezier(.22,.61,.36,1);
+  --mb-motion-fast: 180ms;
+  --mb-motion-normal: 420ms;
+}
+@keyframes mb-float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-9px)} }
+@keyframes mb-bob { 0%,100%{transform:translateY(0) rotate(0)} 35%{transform:translateY(-5px) rotate(-2deg)} 70%{transform:translateY(-2px) rotate(2deg)} }
+@keyframes mb-pop { 0%{transform:scale(.82);opacity:0} 70%{transform:scale(1.06);opacity:1} 100%{transform:scale(1)} }
+@keyframes mb-sparkle { 0%,100%{opacity:.35;transform:scale(.7) rotate(-12deg)} 50%{opacity:1;transform:scale(1.15) rotate(12deg)} }
+@keyframes mb-petal-drift { 0%{transform:translate3d(0,-12px,0) rotate(0);opacity:0} 12%{opacity:.9} 85%{opacity:.85} 100%{transform:translate3d(34px,110px,0) rotate(220deg);opacity:0} }
+@keyframes mb-shimmer { 0%{background-position:-160% 0} 100%{background-position:160% 0} }
+@keyframes mb-wiggle { 0%,100%{transform:rotate(0)} 25%{transform:rotate(-4deg)} 75%{transform:rotate(4deg)} }
+@keyframes mb-slide-up { from{opacity:0;transform:translateY(14px)} to{opacity:1;transform:translateY(0)} }
+@keyframes mb-heartbeat { 0%,100%{transform:scale(1)} 18%{transform:scale(1.08)} 36%{transform:scale(1)} 54%{transform:scale(1.05)} }
+.mb-float{animation:mb-float 3.2s ease-in-out infinite}
+.mb-bob{animation:mb-bob 2.2s ease-in-out infinite}
+.mb-pop{animation:mb-pop 420ms var(--mb-ease-spring) both}
+.mb-sparkle{animation:mb-sparkle 1.8s ease-in-out infinite}
+.mb-petal{animation:mb-petal-drift 7s linear infinite}
+.mb-shimmer{background-image:linear-gradient(100deg,transparent 25%,rgba(255,255,255,.65) 50%,transparent 75%);background-size:220% 100%;animation:mb-shimmer 2.8s linear infinite}
+.mb-wiggle{animation:mb-wiggle 500ms ease-in-out}
+.mb-slide-up{animation:mb-slide-up 360ms var(--mb-ease-soft) both}
+.mb-heartbeat{animation:mb-heartbeat 1.5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.mb-float,.mb-bob,.mb-pop,.mb-sparkle,.mb-petal,.mb-shimmer,.mb-wiggle,.mb-slide-up,.mb-heartbeat{animation:none!important;transition:none!important}}

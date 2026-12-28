@@ -1,0 +1,1297 @@
+{
+ "meta": {
+  "day_id": 281,
+  "day_code": "0281",
+  "theme": "Xin việc & phỏng vấn đơn giản — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 7 từ mới, 1 bộ thủ; nắm: 对…感兴趣",
+  "week_topic": "Xin việc & phỏng vấn đơn giản",
+  "week_global": 38,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "new",
+  "phase": 3,
+  "month": 10,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "凭",
+   "pinyin": "píng",
+   "hanViet": "bằng",
+   "vietBoi": "phính",
+   "vietnamese": "dựa vào",
+   "strokes": 8,
+   "tone": 2,
+   "pos": "动、介",
+   "band": 5,
+   "example": {
+    "hanzi": "凭",
+    "pinyin": "píng",
+    "vietnamese": "dựa vào"
+   }
+  },
+  {
+   "hanzi": "凭借",
+   "pinyin": "píng jiè",
+   "hanViet": "bằng tá",
+   "vietBoi": "phính xhie",
+   "vietnamese": "dựa vào",
+   "strokes": 18,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "凭借",
+    "pinyin": "píng jiè",
+    "vietnamese": "dựa vào"
+   }
+  },
+  {
+   "hanzi": "屏幕",
+   "pinyin": "píng mù",
+   "hanViet": "bình mạc",
+   "vietBoi": "phính mu",
+   "vietnamese": "màn hình (TV, máy tính hoặc phim)",
+   "strokes": 22,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "你想少看屏幕。",
+    "pinyin": "Nǐ xiǎng shǎo kàn píngmù",
+    "vietnamese": "Bạn muốn ít nhìn màn hình."
+   }
+  },
+  {
+   "hanzi": "破坏",
+   "pinyin": "pò huài",
+   "hanViet": "phá phôi",
+   "vietBoi": "pho huai",
+   "vietnamese": "sự phá hủy",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "破坏",
+    "pinyin": "pò huài",
+    "vietnamese": "sự phá hủy"
+   }
+  },
+  {
+   "hanzi": "普及",
+   "pinyin": "pǔ jí",
+   "hanViet": "phổ cập",
+   "vietBoi": "phu chi",
+   "vietnamese": "lan rộng",
+   "strokes": 15,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "普及",
+    "pinyin": "pǔ jí",
+    "vietnamese": "lan rộng"
+   }
+  },
+  {
+   "hanzi": "期待",
+   "pinyin": "qī dài",
+   "hanViet": "kỳ đãi",
+   "vietBoi": "chi thai",
+   "vietnamese": "mong chờ",
+   "strokes": 21,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "你们期待明天。",
+    "pinyin": "Nǐmen qīdài míngtiān",
+    "vietnamese": "Các bạn mong đợi ngày mai."
+   }
+  },
+  {
+   "hanzi": "期间",
+   "pinyin": "qī jiān",
+   "hanViet": "kỳ gian",
+   "vietBoi": "chi chen",
+   "vietnamese": "khoảng thời gian",
+   "strokes": 19,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "一些家庭会在春节期间回老家。",
+    "pinyin": "Yīxiē jiātíng huì zài Chūnjié qījiān huí lǎojiā.",
+    "vietnamese": "Một số gia đình sẽ về quê dịp Tết."
+   }
+  },
+  {
+   "hanzi": "齐",
+   "pinyin": "Qí",
+   "hanViet": "tề",
+   "vietBoi": "chi",
+   "vietnamese": "gọn gàng",
+   "strokes": 6,
+   "tone": 2,
+   "pos": "形、（动、副）",
+   "band": 5,
+   "example": {
+    "hanzi": "齐",
+    "pinyin": "Qí",
+    "vietnamese": "gọn gàng"
+   }
+  },
+  {
+   "hanzi": "其",
+   "pinyin": "qí",
+   "hanViet": "kỳ",
+   "vietBoi": "chi",
+   "vietnamese": "của anh ấy",
+   "strokes": 8,
+   "tone": 2,
+   "pos": "代",
+   "band": 5,
+   "example": {
+    "hanzi": "其",
+    "pinyin": "qí",
+    "vietnamese": "của anh ấy"
+   }
+  },
+  {
+   "hanzi": "其余",
+   "pinyin": "qí yú",
+   "hanViet": "kỳ dư",
+   "vietBoi": "chi yu",
+   "vietnamese": "phần còn lại",
+   "strokes": 15,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "代",
+   "band": 5,
+   "example": {
+    "hanzi": "其余",
+    "pinyin": "qí yú",
+    "vietnamese": "phần còn lại"
+   }
+  },
+  {
+   "hanzi": "奇迹",
+   "pinyin": "qí jì",
+   "hanViet": "kì tích",
+   "vietBoi": "chi chi",
+   "vietnamese": "phép màu",
+   "strokes": 17,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "奇迹",
+    "pinyin": "qí jì",
+    "vietnamese": "phép màu"
+   }
+  },
+  {
+   "hanzi": "企业",
+   "pinyin": "qǐ yè",
+   "hanViet": "xí nghiệp",
+   "vietBoi": "chi ye",
+   "vietnamese": "công ty",
+   "strokes": 11,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "企业",
+    "pinyin": "qǐ yè",
+    "vietnamese": "công ty"
+   }
+  },
+  {
+   "hanzi": "气球",
+   "pinyin": "qì qiú",
+   "hanViet": "khí cầu",
+   "vietBoi": "chi xhiu",
+   "vietnamese": "bóng bay",
+   "strokes": 15,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "气球",
+    "pinyin": "qì qiú",
+    "vietnamese": "bóng bay"
+   }
+  },
+  {
+   "hanzi": "汽油",
+   "pinyin": "qì yóu",
+   "hanViet": "khí du",
+   "vietBoi": "chi dẩu",
+   "vietnamese": "xăng",
+   "strokes": 15,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "汽油",
+    "pinyin": "qì yóu",
+    "vietnamese": "xăng"
+   }
+  },
+  {
+   "hanzi": "签",
+   "pinyin": "qiān",
+   "hanViet": "thiêm",
+   "vietBoi": "chén",
+   "vietnamese": "ký tên",
+   "strokes": 13,
+   "tone": 1,
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "我想签收。",
+    "pinyin": "Wǒ xiǎng qiānshōu",
+    "vietnamese": "Tôi muốn ký nhận."
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0281_1",
+   "title": "复句 — ……，便……",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 5 (复句): ……，便…….",
+   "example": {
+    "hanzi": "领导还没讲完，他便提前离开了。",
+    "pinyin": "ling dao huan mei jiang wan ta bian ti qian li kai le",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "对…感兴趣"
+ ],
+ "exercises": [
+  {
+   "id": "e_0281_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “其”: Chúng tôi định ký hợp đồng. Chúng tôi thích ký hợp đồng. Chúng tôi thường ký hợp đồng. Chú",
+     "hanzi": "我们打算签合同。我们喜欢签合同。我们经常签合同。咱们很少签合同。",
+     "speech": "我们打算签合同。我们喜欢签合同。我们经常签合同。咱们很少签合同。",
+     "options": [
+      "của anh ấy",
+      "nhạy cảm",
+      "đất liền (trái với biển)",
+      "hiếm khi"
+     ],
+     "answer": "của anh ấy",
+     "hint": "“其” = của anh ấy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “期间”: Chúng tôi định ký hợp đồng. Chúng tôi thích ký hợp đồng. Chúng tôi thường ký hợp đồng. Chú",
+     "hanzi": "我们打算签合同。我们喜欢签合同。我们经常签合同。咱们很少签合同。",
+     "speech": "我们打算签合同。我们喜欢签合同。我们经常签合同。咱们很少签合同。",
+     "options": [
+      "khoảng thời gian",
+      "nhạy cảm",
+      "đất liền (trái với biển)",
+      "hiếm khi"
+     ],
+     "answer": "khoảng thời gian",
+     "hint": "“期间” = khoảng thời gian"
+    }
+   ]
+  },
+  {
+   "id": "e_0281_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn ký nhận.”",
+     "hanzi": "我想____收。",
+     "pinyin": "Wǒ xiǎng qiānshōu",
+     "speech": "我想签收。",
+     "options": [
+      "签",
+      "模糊",
+      "毛病",
+      "品质"
+     ],
+     "answer": "签",
+     "hint": "Đáp án: 签 = ký tên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Các doanh nghiệp công nghệ không ngừng tăng đầu tư nghiên cứu phát triển.”",
+     "hanzi": "科技____不断增加研发投入。",
+     "pinyin": "Kējì qǐyè búduàn zēngjiā yánfā tóurù.",
+     "speech": "科技企业不断增加研发投入。",
+     "options": [
+      "企业",
+      "模糊",
+      "毛病",
+      "品质"
+     ],
+     "answer": "企业",
+     "hint": "Đáp án: 企业 = công ty"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Doanh nghiệp đa quốc gia này nhờ vào năng lực đổi mới vượt trội và sự kiểm soát chất lượng khắt khe đã chiếm trọn niềm tin của khách hàng toàn cầu.”",
+     "hanzi": "这家跨国企业____卓越的创新能力与严苛的品质把控赢得了全球客户。",
+     "pinyin": "Zhè jiā kuàguó qǐyè píngjiè zhuóyuè de chuàngxīn nénglì yǔ yánkē de pǐnzhì bǎkòng yíngdé le quánqiú kèhù.",
+     "speech": "这家跨国企业凭借卓越的创新能力与严苛的品质把控赢得了全球客户。",
+     "options": [
+      "凭借",
+      "模糊",
+      "毛病",
+      "品质"
+     ],
+     "answer": "凭借",
+     "hint": "Đáp án: 凭借 = dựa vào"
+    }
+   ]
+  },
+  {
+   "id": "e_0281_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “普及”",
+     "hanzi": "普及",
+     "pinyin": "pǔ jí",
+     "speech": "普及",
+     "options": [
+      "lan rộng",
+      "danh thiếp",
+      "đơn giản là không thể tin được...",
+      "mua bán"
+     ],
+     "answer": "lan rộng",
+     "hint": "普及 — pǔ jí — lan rộng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “气球”",
+     "hanzi": "气球",
+     "pinyin": "qì qiú",
+     "speech": "气球",
+     "options": [
+      "bóng bay",
+      "danh thiếp",
+      "đơn giản là không thể tin được...",
+      "mua bán"
+     ],
+     "answer": "bóng bay",
+     "hint": "气球 — qì qiú — bóng bay"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “汽油”",
+     "hanzi": "汽油",
+     "pinyin": "qì yóu",
+     "speech": "汽油",
+     "options": [
+      "xăng",
+      "danh thiếp",
+      "đơn giản là không thể tin được...",
+      "mua bán"
+     ],
+     "answer": "xăng",
+     "hint": "汽油 — qì yóu — xăng"
+    }
+   ]
+  },
+  {
+   "id": "e_0281_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "破坏",
+     "pinyin": "pò huài",
+     "speech": "破坏",
+     "options": [
+      "sự phá hủy",
+      "đánh giá",
+      "sinh mệnh",
+      "chữ viết ngữ âm"
+     ],
+     "answer": "sự phá hủy",
+     "hint": "破坏 — pò huài — sự phá hủy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "企业",
+     "pinyin": "qǐ yè",
+     "speech": "企业",
+     "options": [
+      "công ty",
+      "đánh giá",
+      "sinh mệnh",
+      "chữ viết ngữ âm"
+     ],
+     "answer": "công ty",
+     "hint": "企业 — qǐ yè — công ty"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "奇迹",
+     "pinyin": "qí jì",
+     "speech": "奇迹",
+     "options": [
+      "phép màu",
+      "đánh giá",
+      "sinh mệnh",
+      "chữ viết ngữ âm"
+     ],
+     "answer": "phép màu",
+     "hint": "奇迹 — qí jì — phép màu"
+    }
+   ]
+  },
+  {
+   "id": "e_0281_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “奇迹”",
+     "hanzi": "奇迹",
+     "pinyin": "qí jì",
+     "speech": "奇迹",
+     "options": [
+      "phép màu",
+      "đối mặt",
+      "mắng",
+      "bữa tối gia đình đêm giao thừa"
+     ],
+     "answer": "phép màu",
+     "hint": "奇迹 — qí jì — phép màu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “齐”",
+     "hanzi": "齐",
+     "pinyin": "Qí",
+     "speech": "齐",
+     "options": [
+      "gọn gàng",
+      "đối mặt",
+      "mắng",
+      "bữa tối gia đình đêm giao thừa"
+     ],
+     "answer": "gọn gàng",
+     "hint": "齐 — Qí — gọn gàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “凭借”",
+     "hanzi": "凭借",
+     "pinyin": "píng jiè",
+     "speech": "凭借",
+     "options": [
+      "dựa vào",
+      "sự phá hủy",
+      "số phận",
+      "phẳng"
+     ],
+     "answer": "dựa vào",
+     "hint": "凭借 — píng jiè — dựa vào"
+    }
+   ]
+  },
+  {
+   "id": "e_0281_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “其余”",
+     "hanzi": "其余",
+     "pinyin": "qí yú",
+     "speech": "其余",
+     "options": [
+      "phần còn lại",
+      "phép màu",
+      "chữ viết ngữ âm",
+      "có năng lực"
+     ],
+     "answer": "phần còn lại",
+     "hint": "其余 — qí yú — phần còn lại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “齐”",
+     "hanzi": "齐",
+     "pinyin": "Qí",
+     "speech": "齐",
+     "options": [
+      "gọn gàng",
+      "phép màu",
+      "chữ viết ngữ âm",
+      "có năng lực"
+     ],
+     "answer": "gọn gàng",
+     "hint": "齐 — Qí — gọn gàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “汽油”",
+     "hanzi": "汽油",
+     "pinyin": "qì yóu",
+     "speech": "汽油",
+     "options": [
+      "xăng",
+      "phần còn lại",
+      "chữ viết ngữ âm",
+      "có năng lực"
+     ],
+     "answer": "xăng",
+     "hint": "汽油 — qì yóu — xăng"
+    }
+   ]
+  },
+  {
+   "id": "e_0281_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "其余",
+     "pinyin": "qí yú",
+     "speech": "其余",
+     "options": [
+      "phần còn lại",
+      "bình an",
+      "bồi thường tổn thất",
+      "gọn gàng"
+     ],
+     "answer": "phần còn lại",
+     "hint": "其余 — qí yú — phần còn lại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "其",
+     "pinyin": "qí",
+     "speech": "其",
+     "options": [
+      "của anh ấy",
+      "bình an",
+      "bồi thường tổn thất",
+      "gọn gàng"
+     ],
+     "answer": "của anh ấy",
+     "hint": "其 — qí — của anh ấy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "期待",
+     "pinyin": "qī dài",
+     "speech": "期待",
+     "options": [
+      "mong chờ",
+      "bình an",
+      "bồi thường tổn thất",
+      "của anh ấy"
+     ],
+     "answer": "mong chờ",
+     "hint": "期待 — qī dài — mong chờ"
+    }
+   ]
+  },
+  {
+   "id": "e_0281_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn ít nhìn màn hình.”",
+     "hanzi": "你想少看____。",
+     "pinyin": "Nǐ xiǎng shǎo kàn píngmù",
+     "speech": "你想少看屏幕。",
+     "options": [
+      "屏幕",
+      "忙碌",
+      "目光",
+      "闹"
+     ],
+     "answer": "屏幕",
+     "hint": "Đáp án: 屏幕 = màn hình (TV, máy tính hoặc phim)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Doanh nghiệp đa quốc gia này nhờ vào năng lực đổi mới vượt trội và sự kiểm soát chất lượng khắt khe đã chiếm trọn niềm tin của khách hàng toàn cầu.”",
+     "hanzi": "这家跨国企业____卓越的创新能力与严苛的品质把控赢得了全球客户。",
+     "pinyin": "Zhè jiā kuàguó qǐyè píngjiè zhuóyuè de chuàngxīn nénglì yǔ yánkē de pǐnzhì bǎkòng yíngdé le quánqiú kèhù.",
+     "speech": "这家跨国企业凭借卓越的创新能力与严苛的品质把控赢得了全球客户。",
+     "options": [
+      "凭借",
+      "忙碌",
+      "目光",
+      "闹"
+     ],
+     "answer": "凭借",
+     "hint": "Đáp án: 凭借 = dựa vào"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Các doanh nghiệp công nghệ không ngừng tăng đầu tư nghiên cứu phát triển.”",
+     "hanzi": "科技____不断增加研发投入。",
+     "pinyin": "Kējì qǐyè búduàn zēngjiā yánfā tóurù.",
+     "speech": "科技企业不断增加研发投入。",
+     "options": [
+      "企业",
+      "忙碌",
+      "目光",
+      "闹"
+     ],
+     "answer": "企业",
+     "hint": "Đáp án: 企业 = công ty"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Xin việc & phỏng vấn đơn giản. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 陆地(lù dì)、陆续(lù xù)、录(lù)、录取(lù qǔ)、录音(lù yīn)、路人(lù rén)、路线(lù xiàn)、旅行社(lǚ xíng shè)、论文(lùn wén)、逻辑(luó ji)、骂(mà)、买卖(mǎi mài)、满足(mǎn zú)、忙碌(máng lù)、毛笔(máo bǐ)、毛病(máo bìng)、矛盾(máo dùn)、没法儿(méifǎr)、玫瑰(méi guī)、媒体(méi tǐ)、美术(měi shù)、美味(měi wèi)、魅力(mèi lì)、门诊(mén zhěn)、迷(mí)、迷路(mí lù)、秘密(mì mì)、秘书(mì shū)、密切(mì qiè)、面积(miàn jī)、面临(miàn lín)、面向(miàn xiàng)、描述(miáo shù)、敏感(mǐn gǎn)、名称(míng chēng)、名牌(míng pái)、名片(míng piàn)、明确(míng què)、明显(míng xiǎn)、明星(míng xīng)、命(mìng)、命运(mìng yùn)、摸(mō)、模糊(mó hu)、模式(mó shì)、陌生(mò shēng)、某(mǒu)、木头(mù tou)、目光(mù guāng)、哪怕(nǎ pà)、男子(nán zǐ)、难得(nán dé)、难度(nán dù)、难以(nán yǐ)、闹(nào)、闹钟(nào zhōng)、内部(nèi bù)、能干(néng gàn)、年初(nián chū)、年代(nián dài)、年纪(nián jì)、年夜饭(nián yè fàn)、念(niàn)、牛仔裤(niú zǎi kù)、农民(nóng mín)、农业(nóng yè)、浓(nóng)、女子(nǚ zǐ)、哦(é)、欧洲(Oū zhōu)、偶然(ǒu rán)、拍摄(pāi shè)、排列(pái liè)、派(pài)、派出所(pài chū suǒ)、跑道(pǎo dào)、陪伴(péi bàn)、培训(péi xùn)、培养(péi yǎng)、赔(péi)、配(pèi)、配合(pèi hé)、配送(pèi sòng)、盆(pén)、碰(pèng)、碰见(pèng jiàn)、批(pī)、批准(pī zhǔn)、匹(pī)、骗(piàn)、拼(pīn)、拼音(pīn yīn)、品(pǐn)、品牌(pǐn pái)、品质(pǐn zhì)、品种(pǐn zhǒng)、聘请(pìn qǐng)、平(Píng)、平安(píng ān)、平衡(píng héng)、平静(píng jìng)、平均(píng jūn)、平台(píng tái)、评(píng)、评价(píng jià)、凭(píng)、凭借(píng jiè)、屏幕(píng mù)、破坏(pò huài)、普及(pǔ jí)、期待(qī dài)、期间(qī jiān)、齐(Qí)、其(qí)、其余(qí yú)、奇迹(qí jì)、企业(qǐ yè)、气球(qì qiú)、汽油(qì yóu)、签(qiān). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "凭",
+   "pinyin": "píng"
+  },
+  {
+   "hanzi": "凭借",
+   "pinyin": "píng jiè"
+  },
+  {
+   "hanzi": "屏幕",
+   "pinyin": "píng mù"
+  },
+  {
+   "hanzi": "破坏",
+   "pinyin": "pò huài"
+  },
+  {
+   "hanzi": "普及",
+   "pinyin": "pǔ jí"
+  },
+  {
+   "hanzi": "期待",
+   "pinyin": "qī dài"
+  },
+  {
+   "hanzi": "期间",
+   "pinyin": "qī jiān"
+  },
+  {
+   "hanzi": "齐",
+   "pinyin": "Qí"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Xin việc & phỏng vấn đơn giản. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Xin việc & phỏng vấn đơn giản. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 7 từ mới, 1 bộ thủ; nắm: 对…感兴趣 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 复句 — ……，便……",
+   "body": "\"复句 — ……，便……\" thuộc nhóm điểm ngữ pháp (复句). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: ……，便……. Giải thích: Điểm ngữ pháp HSK 3.0 Band 5 (复句): ……，便……. Ví dụ: 领导还没讲完，他便提前离开了。 (ling dao huan mei jiang wan ta bian ti qian li kai le) — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (复句 — 承接复句): ……，便…… Câu mẫu chuẩn: 领导还没讲完，他便提前离开了。 / 他看我心情不好，便陪我聊了半天。 / 我写完作业便和朋友一起出去玩儿了。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "领导还没讲完，他便提前离开了。",
+     "pinyin": "ling dao huan mei jiang wan ta bian ti qian li kai le",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "凭",
+     "pinyin": "píng",
+     "vietnamese": "dựa vào",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bằng · bộ 几 · 8 nét · thanh 2 · tần suất #2277"
+    },
+    {
+     "hanzi": "凭借",
+     "pinyin": "píng jiè",
+     "vietnamese": "dựa vào",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bằng tá · bộ 几 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 18 nét · thanh 2,4 · tần suất #7693"
+    },
+    {
+     "hanzi": "屏幕",
+     "pinyin": "píng mù",
+     "vietnamese": "màn hình (TV, máy tính hoặc phim)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bình mạc · bộ 户 · 22 nét · thanh 2,4 · tần suất #3538",
+     "example": {
+      "hanzi": "你想少看屏幕。",
+      "pinyin": "Nǐ xiǎng shǎo kàn píngmù",
+      "vietnamese": "Bạn muốn ít nhìn màn hình."
+     }
+    },
+    {
+     "hanzi": "破坏",
+     "pinyin": "pò huài",
+     "vietnamese": "sự phá hủy",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phá phôi · bộ 石 · bộ 石 \"Đá / Đá cứng\" — Chỉ đá, khoáng vật cứng, sự kiên cố hoặc nghiền nát. · 17 nét · thanh 4,4 · tần suất #1527"
+    },
+    {
+     "hanzi": "普及",
+     "pinyin": "pǔ jí",
+     "vietnamese": "lan rộng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phổ cập · bộ 日 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 15 nét · thanh 3,2 · tần suất #17888"
+    },
+    {
+     "hanzi": "期待",
+     "pinyin": "qī dài",
+     "vietnamese": "mong chờ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: kỳ đãi · bộ 月 · bộ 月 \"Mặt trăng / Tháng / Bộ phận cơ thể (Nhục)\" — Chỉ mặt trăng ban đêm, các tháng, và các bộ phận nội tạng trên cơ thể người. · 21 nét · thanh 1,4 · tần suất #1312",
+     "example": {
+      "hanzi": "你们期待明天。",
+      "pinyin": "Nǐmen qīdài míngtiān",
+      "vietnamese": "Các bạn mong đợi ngày mai."
+     }
+    },
+    {
+     "hanzi": "期间",
+     "pinyin": "qī jiān",
+     "vietnamese": "khoảng thời gian",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: kỳ gian · bộ 月 · bộ 月 \"Mặt trăng / Tháng / Bộ phận cơ thể (Nhục)\" — Chỉ mặt trăng ban đêm, các tháng, và các bộ phận nội tạng trên cơ thể người. · 19 nét · thanh 1,1 · tần suất #1703",
+     "example": {
+      "hanzi": "一些家庭会在春节期间回老家。",
+      "pinyin": "Yīxiē jiātíng huì zài Chūnjié qījiān huí lǎojiā.",
+      "vietnamese": "Một số gia đình sẽ về quê dịp Tết."
+     }
+    },
+    {
+     "hanzi": "齐",
+     "pinyin": "Qí",
+     "vietnamese": "gọn gàng",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tề · bộ 齐 · 6 nét · thanh 2 · tần suất #2763"
+    },
+    {
+     "hanzi": "其",
+     "pinyin": "qí",
+     "vietnamese": "của anh ấy",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: kỳ · bộ 八 · 8 nét · thanh 2 · tần suất #539"
+    },
+    {
+     "hanzi": "其余",
+     "pinyin": "qí yú",
+     "vietnamese": "phần còn lại",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: kỳ dư · bộ 八 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 15 nét · thanh 2,2 · tần suất #4081"
+    },
+    {
+     "hanzi": "奇迹",
+     "pinyin": "qí jì",
+     "vietnamese": "phép màu",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: kì tích · bộ 大 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 17 nét · thanh 2,4 · tần suất #3345"
+    },
+    {
+     "hanzi": "企业",
+     "pinyin": "qǐ yè",
+     "vietnamese": "công ty",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: xí nghiệp · bộ 人 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 11 nét · thanh 3,4 · tần suất #2296"
+    },
+    {
+     "hanzi": "气球",
+     "pinyin": "qì qiú",
+     "vietnamese": "bóng bay",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khí cầu · bộ 气 · bộ 王 \"Vua chúa / Đá ngọc quý\" — Chỉ ngọc quý, trang sức, sự hoàn mỹ (gốc từ chữ 玉 bỏ chấm). · 15 nét · thanh 4,2 · tần suất #9459"
+    },
+    {
+     "hanzi": "汽油",
+     "pinyin": "qì yóu",
+     "vietnamese": "xăng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khí du · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 15 nét · thanh 4,2 · tần suất #4939"
+    },
+    {
+     "hanzi": "签",
+     "pinyin": "qiān",
+     "vietnamese": "ký tên",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thiêm · bộ ⺮ · 13 nét · thanh 1 · tần suất #2244",
+     "example": {
+      "hanzi": "我想签收。",
+      "pinyin": "Wǒ xiǎng qiānshōu",
+      "vietnamese": "Tôi muốn ký nhận."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “屏幕” theo âm Hán-Việt “bình” rồi gắn nghĩa “màn hình (TV” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 屏幕 (píng mù) = màn hình (TV [Hán-Việt: bình]\n• 期待 (qī dài) = mong chờ [Hán-Việt: kỳ]\n• 期间 (qī jiān) = khoảng thời gian [Hán-Việt: kỳ]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 凭 (bằng)",
+   "seed": {
+    "hanzi": "凭",
+    "pinyin": "píng",
+    "meaning": "biến thể của 憑|凭[ping2]; dựa vào; dựa trên; trên cơ sở",
+    "hanviet": "bằng",
+    "defEn": "lean on, depend on, rely on",
+    "radical": "几",
+    "strokes": 8,
+    "level": 5
+   },
+   "items": [
+    {
+     "hanzi": "凭借",
+     "pinyin": "píngjiè",
+     "vietnamese": "dựa vào"
+    },
+    {
+     "hanzi": "凭着",
+     "pinyin": "píng zhe",
+     "vietnamese": "dựa vào"
+    },
+    {
+     "hanzi": "文凭",
+     "pinyin": "wénpíng",
+     "vietnamese": "văn bằng"
+    },
+    {
+     "hanzi": "凭证",
+     "pinyin": "píngzhèng",
+     "vietnamese": "bằng chứng"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 凭借 (píng jiè) — dựa vào 凭 = bằng \"dựa vào\" + 借 = tá \"mượn\" Âm Hán-Việt ghép: bằng tá — gợi nhớ rất gần nghĩa thật. 2. 屏幕 (píng mù) — màn hình (TV, máy tính hoặc phim) 屏 = bình \"\" + 幕 = mạc \"rèm hoặc màn\" Âm Hán-Việt ghép: bình mạc — gợi nhớ rất gần nghĩa thật. 3. 破坏 (pò huài) — sự phá hủy 破 = phá \"hỏng\" + 坏 = phôi \"xấu\" Âm Hán-Việt ghép: phá phôi — gợi nhớ rất gần nghĩa thật. 4. 普及 (pǔ jí) — lan rộng 普 = phổ \"\" + 及 = cập \"và\" Âm Hán-Việt ghép: phổ cập — gợi nhớ rất gần nghĩa thật. 5. 期待 (qī dài) — mong chờ 期 = kỳ \"thời kỳ\" + 待 = đãi \"ở lại\" Âm Hán-Việt ghép: kỳ đãi — gợi nhớ rất gần nghĩa thật. 6. 期间 (qī jiān) — khoảng thời gian 期 = kỳ \"thời kỳ\" + 间 = gian \"giữa\" Âm Hán-Việt ghép: kỳ gian — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) 借 (mượn) · 奇 (số lẻ) 2. Bộ 口 — Miệng / Khẩu 普 () · 迹 (di tích lịch sử) 3. Bộ 八 — Bát 其 (của anh ấy) · 汽 (xe buýt) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 书面语 vs 口语 trong đề thi: phần nghe dùng khẩu ngữ ( gonna→要), phần đọc dùng thư ngữ — luyện tai với 2 tốc độ khác nhau. 2. Thành ngữ 成语: đừng học nghĩa đen — \"画蛇添足\" (vẽ rắn thêm chân) nghĩa là \"thừa thãi\". Học kèm 1 ví dụ duy nhất. 3. 被 động văn viết: 被 chỉ dùng khi thật sự bị động tiêu cực — đừng dịch mọi câu \"bị\" sang 被. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Nha khoa & mắt (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "你想看牙医。",
+     "pinyin": "Nǐ xiǎng kàn yáyī",
+     "vietnamese": "Bạn muốn khám nha sĩ."
+    },
+    {
+     "hanzi": "他们想补牙。",
+     "pinyin": "Tāmen xiǎng bǔ yá",
+     "vietnamese": "Họ muốn trám răng."
+    },
+    {
+     "hanzi": "她想戴牙套。",
+     "pinyin": "Tā xiǎng dài yá tào",
+     "vietnamese": "Chị ấy muốn đeo niềng răng."
+    },
+    {
+     "hanzi": "我想检查视力。",
+     "pinyin": "Wǒ xiǎng jiǎnchá shìlì",
+     "vietnamese": "Tôi muốn kiểm tra thị lực."
+    },
+    {
+     "hanzi": "你们想戴眼镜。",
+     "pinyin": "Nǐmen xiǎng dài yǎnjìng",
+     "vietnamese": "Các bạn muốn đeo kính."
+    },
+    {
+     "hanzi": "咱们想少看屏幕。",
+     "pinyin": "Zánmen xiǎng shǎo kàn píngmù",
+     "vietnamese": "Chúng mình muốn ít nhìn màn hình."
+    },
+    {
+     "hanzi": "咱们现在想刷牙。",
+     "pinyin": "Zánmen xiànzài xiǎng shuā yá",
+     "vietnamese": "Chúng mình bây giờ muốn đánh răng."
+    },
+    {
+     "hanzi": "我们现在想看牙医。",
+     "pinyin": "Wǒmen xiànzài xiǎng kàn yáyī",
+     "vietnamese": "Chúng tôi bây giờ muốn khám nha sĩ."
+    },
+    {
+     "hanzi": "你现在想补牙。",
+     "pinyin": "Nǐ xiànzài xiǎng bǔ yá",
+     "vietnamese": "Bạn bây giờ muốn trám răng."
+    },
+    {
+     "hanzi": "他们现在想戴牙套。",
+     "pinyin": "Tāmen xiànzài xiǎng dài yá tào",
+     "vietnamese": "Họ bây giờ muốn đeo niềng răng."
+    },
+    {
+     "hanzi": "她现在想检查视力。",
+     "pinyin": "Tā xiànzài xiǎng jiǎnchá shìlì",
+     "vietnamese": "Chị ấy bây giờ muốn kiểm tra thị lực."
+    },
+    {
+     "hanzi": "我现在想戴眼镜。",
+     "pinyin": "Wǒ xiànzài xiǎng dài yǎnjìng",
+     "vietnamese": "Tôi bây giờ muốn đeo kính."
+    },
+    {
+     "hanzi": "他现在想少看屏幕。",
+     "pinyin": "Tā xiànzài xiǎng shǎo kàn píngmù",
+     "vietnamese": "Anh ấy bây giờ muốn ít nhìn màn hình."
+    },
+    {
+     "hanzi": "他打算刷牙。",
+     "pinyin": "Tā dǎsuàn shuā yá",
+     "vietnamese": "Anh ấy định đánh răng."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "他们打算请人帮忙。",
+     "pinyin": "Tāmen dǎsuàn qǐng rén bāngmáng",
+     "vietnamese": "Họ định nhờ người giúp."
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "她打算允许一下。",
+     "pinyin": "Tā dǎsuàn yǔnxǔ yíxià",
+     "vietnamese": "Chị ấy định cho phép một chút."
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "我打算打扰一下。",
+     "pinyin": "Wǒ dǎsuàn dǎrǎo yíxià",
+     "vietnamese": "Tôi định xin lỗi làm phiền."
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "你们打算约时间。",
+     "pinyin": "Nǐmen dǎsuàn yuē shíjiān",
+     "vietnamese": "Các bạn định hẹn thời gian."
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "你们会提出请求。",
+     "pinyin": "Nǐmen huì tíchū qǐngqiú",
+     "vietnamese": "Các bạn sẽ đưa ra yêu cầu."
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "他会邀请朋友。",
+     "pinyin": "Tā huì yāoqǐng péngyou",
+     "vietnamese": "Anh ấy sẽ mời bạn."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"期间\" (qī jiān)",
+     "options": [
+      "khoảng thời gian",
+      "sự phá hủy",
+      "ký tên",
+      "màn hình (TV"
+     ],
+     "answer": 0,
+     "explain": "\"期间\" = khoảng thời gian. Ví dụ: Một số gia đình sẽ về quê dịp Tết."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"凭借\" (píng jiè)",
+     "options": [
+      "khoảng thời gian",
+      "dựa vào",
+      "xăng",
+      "sự phá hủy"
+     ],
+     "answer": 1,
+     "explain": "\"凭借\" = dựa vào. Ví dụ: dựa vào"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"期待\" (qī dài)",
+     "options": [
+      "lan rộng",
+      "phép màu",
+      "mong chờ",
+      "công ty"
+     ],
+     "answer": 2,
+     "explain": "\"期待\" = mong chờ. Ví dụ: Các bạn mong đợi ngày mai."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"普及\"",
+     "options": [
+      "qiān",
+      "qí",
+      "pǔ jí",
+      "qì yóu"
+     ],
+     "answer": 2,
+     "explain": "\"普及\" đọc là pǔ jí = lan rộng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"凭借\"",
+     "options": [
+      "píng jiè",
+      "qí",
+      "qí jì",
+      "qī jiān"
+     ],
+     "answer": 0,
+     "explain": "\"凭借\" đọc là píng jiè = dựa vào."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们想补牙。\" nghĩa là gì?",
+     "options": [
+      "Các bạn muốn đeo kính",
+      "Chị ấy muốn đeo niềng răng",
+      "Anh ấy định đánh răng",
+      "Họ muốn trám răng"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Họ muốn trám răng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他打算刷牙。\" nghĩa là gì?",
+     "options": [
+      "Chúng mình bây giờ muốn đánh răng",
+      "Chị ấy bây giờ muốn kiểm tra thị lực",
+      "Anh ấy định đánh răng",
+      "Chúng tôi bây giờ muốn khám nha sĩ"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Anh ấy định đánh răng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你想少看＿＿。” (Bạn muốn ít nhìn màn hình.)",
+     "answer": "屏幕",
+     "explain": "Câu đúng: 你想少看屏幕。 (Nǐ xiǎng shǎo kàn píngmù) — “屏幕” = màn hình (TV."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我想＿＿收。” (Tôi muốn ký nhận.)",
+     "answer": "签",
+     "explain": "Câu đúng: 我想签收。 (Wǒ xiǎng qiānshōu) — “签” = ký tên."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你们＿＿明天。” (Các bạn mong đợi ngày mai.)",
+     "answer": "期待",
+     "explain": "Câu đúng: 你们期待明天。 (Nǐmen qīdài míngtiān) — “期待” = mong chờ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “其余” (phần còn lại): “其余” đọc là “＿＿”",
+     "answer": "qí yú",
+     "explain": "其余 đọc là qí yú = phần còn lại."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"复句 — ……，便……\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 5 (复句): ……，便…….",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"元\" (yuán) và \"院\" (yuàn) chỉ khác thanh điệu. \"院\" nghĩa là gì?",
+     "options": [
+      "bóng bay",
+      "phần còn lại",
+      "xăng",
+      "sân"
+     ],
+     "answer": 3,
+     "explain": "\"元\" = họ [Yuan2] · \"院\" = sân — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"步\" (bù) và \"补\" (bǔ) chỉ khác thanh điệu. \"补\" nghĩa là gì?",
+     "options": [
+      "lan rộng",
+      "ký tên",
+      "khoảng thời gian",
+      "sửa"
+     ],
+     "answer": 3,
+     "explain": "\"步\" = họ [Bu4] · \"补\" = sửa — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 在＿＿整顿中，要坚持高标准，严要求，防止走过场。",
+     "options": [
+      "凭借",
+      "企业",
+      "其余",
+      "期间"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 在企业整顿中，要坚持高标准，严要求，防止走过场。 (zài qǐ yè zhěng dùn zhōng ， yào jiān chí gāo biāo zhǔn ， yán yāo qiú ， fáng zhǐ zǒu guò chǎng 。) — Trong lúc doanh nghiệp đang tổ chức lại, phải kiên trì với tiêu chuẩn cao, yêu cầu nghiêm ngặt, ngăn chặn việc làm chiếu lệ hời hợt. · \"企业\" = công ty."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 。 / 我们不喜欢吃 / 年夜饭",
+     "answer": "我们不喜欢吃年夜饭。",
+     "explain": "Câu đúng: 我们不喜欢吃年夜饭。 (Wǒmen bù xǐhuan chī niányèfàn) — Chúng tôi không thích ăn cơm tất niên."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"口\" (Miệng / Khẩu), tổng 9 nét, âm Hán-Việt \"tích\", pinyin bắt đầu \"j\" — là chữ gì?",
+     "answer": "迹 (jì) — di tích lịch sử",
+     "explain": "Bộ 口 (Miệng / Khẩu) gợi nghĩa, 9 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (复句 — ……，便……). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Xin việc & phỏng vấn đơn giản — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 复句 — ……，便…….",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 7 từ mới, 1 bộ thủ; nắm: 对…感兴趣"
+ ],
+ "summary": "Ngày 281: Xin việc & phỏng vấn đơn giản — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (凭 凭借 屏幕 破坏 普及) — ngày mai: Xin việc & phỏng vấn đơn giản — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

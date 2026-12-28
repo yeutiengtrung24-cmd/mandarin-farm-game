@@ -1,0 +1,1225 @@
+{
+ "meta": {
+  "day_id": 912,
+  "day_code": "0912",
+  "theme": "Ngân hàng, lãi suất, bất động sản — Tình huống tổng hợp",
+  "target_goals": "Thuộc 12 từ mới; nắm: 与…挂钩",
+  "week_topic": "Ngân hàng, lãi suất, bất động sản",
+  "week_global": 122,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 31,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "贪婪",
+   "pinyin": "tān lán",
+   "hanViet": "tham lam",
+   "vietBoi": "than lan",
+   "vietnamese": "tham lam",
+   "strokes": 19,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "贪婪",
+    "pinyin": "tān lán",
+    "vietnamese": "tham lam"
+   }
+  },
+  {
+   "hanzi": "贪污",
+   "pinyin": "tān wū",
+   "hanViet": "tham ô",
+   "vietBoi": "than wu",
+   "vietnamese": "tham nhũng",
+   "strokes": 14,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "贪污",
+    "pinyin": "tān wū",
+    "vietnamese": "tham nhũng"
+   }
+  },
+  {
+   "hanzi": "摊",
+   "pinyin": "tān",
+   "hanViet": "than",
+   "vietBoi": "than",
+   "vietnamese": "trải ra",
+   "strokes": 13,
+   "tone": 1,
+   "pos": "动、名、量",
+   "band": 7,
+   "example": {
+    "hanzi": "你想问摊位。",
+    "pinyin": "Nǐ xiǎng wèn tānwèi",
+    "vietnamese": "Bạn muốn hỏi quầy hàng."
+   }
+  },
+  {
+   "hanzi": "瘫",
+   "pinyin": "tān",
+   "hanViet": "than",
+   "vietBoi": "than",
+   "vietnamese": "bị liệt",
+   "strokes": 15,
+   "tone": 1,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "瘫",
+    "pinyin": "tān",
+    "vietnamese": "bị liệt"
+   }
+  },
+  {
+   "hanzi": "瘫痪",
+   "pinyin": "tān huàn",
+   "hanViet": "than hoán",
+   "vietBoi": "than hoán",
+   "vietnamese": "hỏng",
+   "strokes": 27,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "瘫痪",
+    "pinyin": "tān huàn",
+    "vietnamese": "hỏng"
+   }
+  },
+  {
+   "hanzi": "坛",
+   "pinyin": "tán",
+   "hanViet": "đàn",
+   "vietBoi": "than",
+   "vietnamese": "bàn thờ",
+   "strokes": 7,
+   "tone": 2,
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "坛",
+    "pinyin": "tán",
+    "vietnamese": "bàn thờ"
+   }
+  },
+  {
+   "hanzi": "谈及",
+   "pinyin": "tán jí",
+   "hanViet": "đàm cập",
+   "vietBoi": "đàm cập",
+   "vietnamese": "nói về",
+   "strokes": 13,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "谈及",
+    "pinyin": "tán jí",
+    "vietnamese": "nói về"
+   }
+  },
+  {
+   "hanzi": "痰",
+   "pinyin": "tán",
+   "hanViet": "đàm",
+   "vietBoi": "than",
+   "vietnamese": "đờm",
+   "strokes": 13,
+   "tone": 2,
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "痰",
+    "pinyin": "tán",
+    "vietnamese": "đờm"
+   }
+  },
+  {
+   "hanzi": "坦白",
+   "pinyin": "tǎn bái",
+   "hanViet": "thản bạch",
+   "vietBoi": "than phai",
+   "vietnamese": "thành thật",
+   "strokes": 13,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "形、动",
+   "band": 7,
+   "example": {
+    "hanzi": "坦白",
+    "pinyin": "tǎn bái",
+    "vietnamese": "thành thật"
+   }
+  },
+  {
+   "hanzi": "坦诚",
+   "pinyin": "tǎn chéng",
+   "hanViet": "thản thành",
+   "vietBoi": "than trấng",
+   "vietnamese": "thẳng thắn",
+   "strokes": 16,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "坦诚",
+    "pinyin": "tǎn chéng",
+    "vietnamese": "thẳng thắn"
+   }
+  },
+  {
+   "hanzi": "坦克",
+   "pinyin": "tǎn kè",
+   "hanViet": "thản khắc",
+   "vietBoi": "than khựa",
+   "vietnamese": "xe tăng (phương tiện quân sự) (từ mượn)",
+   "strokes": 15,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "坦克",
+    "pinyin": "tǎn kè",
+    "vietnamese": "xe tăng (phương tiện quân sự) (từ mượn)"
+   }
+  },
+  {
+   "hanzi": "坦然",
+   "pinyin": "tǎn rán",
+   "hanViet": "thản nhiên",
+   "vietBoi": "than ran",
+   "vietnamese": "bình tĩnh",
+   "strokes": 20,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "坦然",
+    "pinyin": "tǎn rán",
+    "vietnamese": "bình tĩnh"
+   }
+  },
+  {
+   "hanzi": "坦率",
+   "pinyin": "tǎn shuài",
+   "hanViet": "thản suất",
+   "vietBoi": "than suai",
+   "vietnamese": "thẳng thắn (thảo luận)",
+   "strokes": 19,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "坦率",
+    "pinyin": "tǎn shuài",
+    "vietnamese": "thẳng thắn (thảo luận)"
+   }
+  },
+  {
+   "hanzi": "坦言",
+   "pinyin": "tǎn yán",
+   "hanViet": "thản ngôn",
+   "vietBoi": "thản ngôn",
+   "vietnamese": "nói thẳng thắn",
+   "strokes": 15,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "动、名",
+   "band": 7,
+   "example": {
+    "hanzi": "坦言",
+    "pinyin": "tǎn yán",
+    "vietnamese": "nói thẳng thắn"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0912_1",
+   "title": "数的表达法 — 序数表达法1：第+数词",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 1 (数的表达法): 序数表达法1：第+数词.",
+   "example": {
+    "hanzi": "今天我们学习第六课。",
+    "pinyin": "jin tian wo men xue xi di liu ke",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 14,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "与…挂钩"
+ ],
+ "exercises": [
+  {
+   "id": "e_0912_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “贪污”: Họ ít khi hỏi quầy hàng. Bạn hôm qua đã hỏi quầy hàng. Họ bây giờ muốn hỏi quầy hàng. Họ c",
+     "hanzi": "他们很少问摊位。你昨天问摊位了。他们现在想问摊位。他们可以问摊位吗？",
+     "speech": "他们很少问摊位。你昨天问摊位了。他们现在想问摊位。他们可以问摊位吗？",
+     "options": [
+      "tham nhũng",
+      "ngoan ngoãn",
+      "mạch suy nghĩ",
+      "có thể thấy khắp nơi"
+     ],
+     "answer": "tham nhũng",
+     "hint": "“贪污” = tham nhũng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “谈及”: Họ ít khi hỏi quầy hàng. Bạn hôm qua đã hỏi quầy hàng. Họ bây giờ muốn hỏi quầy hàng. Họ c",
+     "hanzi": "他们很少问摊位。你昨天问摊位了。他们现在想问摊位。他们可以问摊位吗？",
+     "speech": "他们很少问摊位。你昨天问摊位了。他们现在想问摊位。他们可以问摊位吗？",
+     "options": [
+      "nói về",
+      "ngoan ngoãn",
+      "mạch suy nghĩ",
+      "có thể thấy khắp nơi"
+     ],
+     "answer": "nói về",
+     "hint": "“谈及” = nói về"
+    }
+   ]
+  },
+  {
+   "id": "e_0912_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他们现在想问摊位。",
+     "options": [
+      "Họ bây giờ muốn hỏi quầy hàng.",
+      "thức ăn chăn nuôi",
+      "phàn nàn",
+      "bàn tính"
+     ],
+     "answer": "Họ bây giờ muốn hỏi quầy hàng.",
+     "hint": "他们现在想问摊位。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他们可以问摊位吗？",
+     "options": [
+      "Họ có thể hỏi quầy hàng không?",
+      "thức ăn chăn nuôi",
+      "phàn nàn",
+      "bàn tính"
+     ],
+     "answer": "Họ có thể hỏi quầy hàng không?",
+     "hint": "他们可以问摊位吗？"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你昨天问摊位了。",
+     "options": [
+      "Bạn hôm qua đã hỏi quầy hàng.",
+      "thức ăn chăn nuôi",
+      "phàn nàn",
+      "bàn tính"
+     ],
+     "answer": "Bạn hôm qua đã hỏi quầy hàng.",
+     "hint": "你昨天问摊位了。"
+    }
+   ]
+  },
+  {
+   "id": "e_0912_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Bạn hôm qua đã hỏi quầy hàng.”",
+     "options": [
+      "你昨天问摊位了。",
+      "他们可以问摊位吗？",
+      "他们很少问摊位。",
+      "他们现在想问摊位。"
+     ],
+     "answer": "你昨天问摊位了。",
+     "hint": "你昨天问摊位了。 — Nǐ zuótiān wèn tānwèi le"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Họ ít khi hỏi quầy hàng.”",
+     "options": [
+      "他们很少问摊位。",
+      "他们可以问摊位吗？",
+      "你昨天问摊位了。",
+      "他们现在想问摊位。"
+     ],
+     "answer": "他们很少问摊位。",
+     "hint": "他们很少问摊位。 — Tāmen hěn shǎo wèn tānwèi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Họ bây giờ muốn hỏi quầy hàng.”",
+     "options": [
+      "他们现在想问摊位。",
+      "他们可以问摊位吗？",
+      "他们很少问摊位。",
+      "你昨天问摊位了。"
+     ],
+     "answer": "他们现在想问摊位。",
+     "hint": "他们现在想问摊位。 — Tāmen xiànzài xiǎng wèn tānwèi"
+    }
+   ]
+  },
+  {
+   "id": "e_0912_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn hỏi quầy hàng.”",
+     "hanzi": "你想问____位。",
+     "pinyin": "Nǐ xiǎng wèn tānwèi",
+     "speech": "你想问摊位。",
+     "options": [
+      "摊",
+      "私事",
+      "坦率",
+      "贪吃"
+     ],
+     "answer": "摊",
+     "hint": "Đáp án: 摊 = trải ra"
+    }
+   ]
+  },
+  {
+   "id": "e_0912_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “坦言”",
+     "hanzi": "坦言",
+     "pinyin": "tǎn yán",
+     "speech": "坦言",
+     "options": [
+      "nói thẳng thắn",
+      "cảm giác đã từng thấy (trải nghiệm thấy một tình huống giống hệt lần thứ hai)",
+      "háu ăn; phàm ăn",
+      "tư thế"
+     ],
+     "answer": "nói thẳng thắn",
+     "hint": "坦言 — tǎn yán — nói thẳng thắn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “谈及”",
+     "hanzi": "谈及",
+     "pinyin": "tán jí",
+     "speech": "谈及",
+     "options": [
+      "nói về",
+      "cảm giác đã từng thấy (trải nghiệm thấy một tình huống giống hệt lần thứ hai)",
+      "háu ăn; phàm ăn",
+      "tư thế"
+     ],
+     "answer": "nói về",
+     "hint": "谈及 — tán jí — nói về"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “瘫痪”",
+     "hanzi": "瘫痪",
+     "pinyin": "tān huàn",
+     "speech": "瘫痪",
+     "options": [
+      "hỏng",
+      "cảm giác đã từng thấy (trải nghiệm thấy một tình huống giống hệt lần thứ hai)",
+      "háu ăn; phàm ăn",
+      "tư thế"
+     ],
+     "answer": "hỏng",
+     "hint": "瘫痪 — tān huàn — hỏng"
+    }
+   ]
+  },
+  {
+   "id": "e_0912_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “痰”",
+     "hanzi": "痰",
+     "pinyin": "tán",
+     "speech": "痰",
+     "options": [
+      "đờm",
+      "cây thông",
+      "riêng tư",
+      "có khao khát mãnh liệt"
+     ],
+     "answer": "đờm",
+     "hint": "痰 — tán — đờm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “摊”",
+     "hanzi": "摊",
+     "pinyin": "tān",
+     "speech": "摊",
+     "options": [
+      "trải ra",
+      "cây thông",
+      "riêng tư",
+      "có khao khát mãnh liệt"
+     ],
+     "answer": "trải ra",
+     "hint": "摊 — tān — trải ra"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “坦白”",
+     "hanzi": "坦白",
+     "pinyin": "tǎn bái",
+     "speech": "坦白",
+     "options": [
+      "thành thật",
+      "cây thông",
+      "riêng tư",
+      "có khao khát mãnh liệt"
+     ],
+     "answer": "thành thật",
+     "hint": "坦白 — tǎn bái — thành thật"
+    }
+   ]
+  },
+  {
+   "id": "e_0912_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "瘫",
+     "pinyin": "tān",
+     "speech": "瘫",
+     "options": [
+      "bị liệt",
+      "cây thông",
+      "riêng tư",
+      "yêu cầu; kêu gọi; kiến nghị"
+     ],
+     "answer": "bị liệt",
+     "hint": "瘫 — tān — bị liệt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "贪婪",
+     "pinyin": "tān lán",
+     "speech": "贪婪",
+     "options": [
+      "tham lam",
+      "cây thông",
+      "riêng tư",
+      "yêu cầu; kêu gọi; kiến nghị"
+     ],
+     "answer": "tham lam",
+     "hint": "贪婪 — tān lán — tham lam"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "痰",
+     "pinyin": "tán",
+     "speech": "痰",
+     "options": [
+      "đờm",
+      "cây thông",
+      "riêng tư",
+      "yêu cầu; kêu gọi; kiến nghị"
+     ],
+     "answer": "đờm",
+     "hint": "痰 — tán — đờm"
+    }
+   ]
+  },
+  {
+   "id": "e_0912_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "痰",
+     "pinyin": "tán",
+     "speech": "痰",
+     "options": [
+      "đờm",
+      "tuy",
+      "tận dụng",
+      "yêu cầu bồi thường"
+     ],
+     "answer": "đờm",
+     "hint": "痰 — tán — đờm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "贪污",
+     "pinyin": "tān wū",
+     "speech": "贪污",
+     "options": [
+      "tham nhũng",
+      "tuy",
+      "tận dụng",
+      "yêu cầu bồi thường"
+     ],
+     "answer": "tham nhũng",
+     "hint": "贪污 — tān wū — tham nhũng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "谈及",
+     "pinyin": "tán jí",
+     "speech": "谈及",
+     "options": [
+      "nói về",
+      "tuy",
+      "tận dụng",
+      "yêu cầu bồi thường"
+     ],
+     "answer": "nói về",
+     "hint": "谈及 — tán jí — nói về"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Ngân hàng, lãi suất, bất động sản. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 顺畅(shùn chàng)、顺从(shùn cóng)、顺理成章(shùn lǐ chéng zhāng)、顺路(shùn lù)、顺其自然(shùn qí zì rán)、顺势(shùn shì)、顺手(shùn shǒu)、顺心(shùn xīn)、顺延(shùn yán)、顺应(shùn yìng)、说不上(shuō bu shàng)、说谎(shuō huǎng)、说情(shuō qíng)、硕果(shuò guǒ)、司法(sī fǎ)、司空见惯(sī kōng jiàn guàn)、司令(sī lìng)、丝(sī)、丝绸(sī chóu)、丝毫(sī háo)、私家车(sī jiā chē)、私立(sī lì)、私事(sī shì)、私下(sī xià)、私营(sī yíng)、私有(sī yǒu)、私自(sī zì)、思前想后(sī qián xiǎng hòu)、思索(sī suǒ)、思绪(sī xù)、撕(sī)、死心(sǐ xīn)、四方(sì fāng)、四面八方(sì miàn bā fāng)、四肢(sì zhī)、寺(sì)、寺庙(sì miào)、似曾相识(sì céng xiāng shí)、似是而非(sì shì ér fēi)、伺机(sì jī)、饲料(sì liào)、饲养(sì yǎng)、松弛(sōng chí)、松树(sōng shù)、松懈(sōng xiè)、怂恿(sǒng yǒng)、耸(sǒng)、耸立(sǒng lì)、送别(sòng bié)、送行(sòng xíng)、搜查(sōu chá)、搜救(sōu jiù)、搜寻(sōu xún)、苏醒(sū xǐng)、酥(sū)、俗(sú)、俗称(sú chēng)、俗话(sú huà)、俗语(sú yǔ)、诉苦(sù kǔ)、诉求(sù qiú)、诉说(sù shuō)、诉讼(sù sòng)、诉诸(sù zhū)、素(sù)、素不相识(sù bù xiāng shí)、素材(sù cái)、素食(sù shí)、素养(sù yǎng)、蒜(suàn)、算计(suàn ji)、算盘(suàn pán)、算数(suàn shù)、算账(suàn zhàng)、虽说(suī shuō)、随处可见(suí chù kě jiàn)、随机(suí jī)、随即(suí jí)、随身(suí shēn)、随时随地(suí shí suí dì)、随心所欲(suí xīn suǒ yù)、隧道(suì dào)、损人利己(sǔn rén lì jǐ)、缩(suō)、缩减(suō jiǎn)、缩水(suō shuǐ)、缩影(suō yǐng)、所属(suǒ shǔ)、所谓(suǒ wèi)、所在(suǒ zài)、所作所为(suǒ zuò suǒ wéi)、索赔(suǒ péi)、索取(suǒ qǔ)、索性(suǒ xìng)、琐碎(suǒ suì)、锁定(suǒ dìng)、塌(tā)、踏(tā)、胎(tāi)、胎儿(tāi ér)、太极(Tài jí)、太平(Tài píng)、态势(tài shì)、泰斗(tài dǒu)、贪(tān)、贪吃(tān chī)、贪婪(tān lán)、贪污(tān wū)、摊(tān)、瘫(tān)、瘫痪(tān huàn)、坛(tán)、谈及(tán jí)、痰(tán)、坦白(tǎn bái)、坦诚(tǎn chéng)、坦克(tǎn kè)、坦然(tǎn rán)、坦率(tǎn shuài)、坦言(tǎn yán). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "贪婪",
+   "pinyin": "tān lán"
+  },
+  {
+   "hanzi": "贪污",
+   "pinyin": "tān wū"
+  },
+  {
+   "hanzi": "摊",
+   "pinyin": "tān"
+  },
+  {
+   "hanzi": "瘫",
+   "pinyin": "tān"
+  },
+  {
+   "hanzi": "瘫痪",
+   "pinyin": "tān huàn"
+  },
+  {
+   "hanzi": "坛",
+   "pinyin": "tán"
+  },
+  {
+   "hanzi": "谈及",
+   "pinyin": "tán jí"
+  },
+  {
+   "hanzi": "痰",
+   "pinyin": "tán"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Ngân hàng, lãi suất, bất động sản. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Ngân hàng, lãi suất, bất động sản. Hôm nay bạn sẽ học 14 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: 与…挂钩 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 数的表达法 — 序数表达法1：第+数词",
+   "body": "\"数的表达法 — 序数表达法1：第+数词\" thuộc nhóm điểm ngữ pháp (数的表达法). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 序数表达法1：第+数词. Giải thích: Điểm ngữ pháp HSK 3.0 Band 1 (数的表达法): 序数表达法1：第+数词. Ví dụ: 今天我们学习第六课。 — hãy tự đoán nghĩa rồi đối chiếu. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "今天我们学习第六课。",
+     "pinyin": "jin tian wo men xue xi di liu ke",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 学而时习之 (Học và ôn tập đúng lúc) (《论语·学而》 (Luận Ngữ)):\n子曰：“学而时习之，不亦说乎？有朋自远方来，不亦乐乎？温故而知新，可以为师矣。”\nZǐ yuē: \"Xué ér shí xí zhī, bú yì yuè hū? Yǒu péng zì yuǎnfāng lái, bú yì lè hū? Wēn gù ér zhī xīn, kěyǐ wéi shī yǐ.\"\nKhổng Tử nói: \"Học rồi thường xuyên ôn tập lại, chẳng phải rất vui sao? Có bạn bè từ phương xa tới, chẳng phải rất hoan hỉ sao? Ôn lại cái cũ mà hiểu ra cái mới, đã có thể làm thầy được rồi.\" Thành ngữ hôm nay — 一无所知 (yī wú suǒ zhī): không biết gì cả (thành ngữ); hoàn toàn ngu dốt Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "贪婪",
+     "pinyin": "tān lán",
+     "vietnamese": "tham lam",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tham lam · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 19 nét · thanh 1,2 · tần suất #9086"
+    },
+    {
+     "hanzi": "贪污",
+     "pinyin": "tān wū",
+     "vietnamese": "tham nhũng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tham ô · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 14 nét · thanh 1,1 · tần suất #10770"
+    },
+    {
+     "hanzi": "摊",
+     "pinyin": "tān",
+     "vietnamese": "trải ra",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: than · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 13 nét · thanh 1 · tần suất #6664",
+     "example": {
+      "hanzi": "你想问摊位。",
+      "pinyin": "Nǐ xiǎng wèn tānwèi",
+      "vietnamese": "Bạn muốn hỏi quầy hàng."
+     }
+    },
+    {
+     "hanzi": "瘫",
+     "pinyin": "tān",
+     "vietnamese": "bị liệt",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: than · bộ 疒 · bộ 疒 \"Bệnh tật / Đau ốm\" — Hễ thấy mái che có hai chấm bên trái này đều liên quan đến bệnh tật, chữa trị. · 15 nét · thanh 1 · tần suất #17190"
+    },
+    {
+     "hanzi": "瘫痪",
+     "pinyin": "tān huàn",
+     "vietnamese": "hỏng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: than hoán · bộ 疒 · bộ 疒 \"Bệnh tật / Đau ốm\" — Hễ thấy mái che có hai chấm bên trái này đều liên quan đến bệnh tật, chữa trị. · 27 nét · thanh 1,4 · tần suất #8408"
+    },
+    {
+     "hanzi": "坛",
+     "pinyin": "tán",
+     "vietnamese": "bàn thờ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: đàn · bộ 土 · bộ 土 \"Đất đai / Thổ nhưỡng\" — Chỉ mặt đất, vị trí địa lý, bờ thành, tường đất. · 7 nét · thanh 2 · tần suất #16984"
+    },
+    {
+     "hanzi": "谈及",
+     "pinyin": "tán jí",
+     "vietnamese": "nói về",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: đàm cập · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 13 nét · thanh 2,2"
+    },
+    {
+     "hanzi": "痰",
+     "pinyin": "tán",
+     "vietnamese": "đờm",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: đàm · bộ 疒 · bộ 疒 \"Bệnh tật / Đau ốm\" — Hễ thấy mái che có hai chấm bên trái này đều liên quan đến bệnh tật, chữa trị. · 13 nét · thanh 2 · tần suất #10069"
+    },
+    {
+     "hanzi": "坦白",
+     "pinyin": "tǎn bái",
+     "vietnamese": "thành thật",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: thản bạch · bộ 土 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 13 nét · thanh 3,2 · tần suất #7310"
+    },
+    {
+     "hanzi": "坦诚",
+     "pinyin": "tǎn chéng",
+     "vietnamese": "thẳng thắn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: thản thành · bộ 土 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 16 nét · thanh 3,2 · tần suất #9965"
+    },
+    {
+     "hanzi": "坦克",
+     "pinyin": "tǎn kè",
+     "vietnamese": "xe tăng (phương tiện quân sự) (từ mượn)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thản khắc · bộ 土 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 15 nét · thanh 3,4 · tần suất #6208"
+    },
+    {
+     "hanzi": "坦然",
+     "pinyin": "tǎn rán",
+     "vietnamese": "bình tĩnh",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: thản nhiên · bộ 土 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 20 nét · thanh 3,2 · tần suất #12753"
+    },
+    {
+     "hanzi": "坦率",
+     "pinyin": "tǎn shuài",
+     "vietnamese": "thẳng thắn (thảo luận)",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: thản suất · bộ 土 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 19 nét · thanh 3,4 · tần suất #11926"
+    },
+    {
+     "hanzi": "坦言",
+     "pinyin": "tǎn yán",
+     "vietnamese": "nói thẳng thắn",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thản ngôn · bộ 广 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 15 nét · thanh 3,2"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “瘫痪” theo âm Hán-Việt “than” rồi gắn nghĩa “hỏng” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 瘫痪 (tān huàn) = hỏng [Hán-Việt: than]\n• 坦然 (tǎn rán) = bình tĩnh [Hán-Việt: thản]\n• 贪婪 (tān lán) = tham lam [Hán-Việt: tham]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 坦 (thản)",
+   "seed": {
+    "hanzi": "坦",
+    "pinyin": "tǎn",
+    "meaning": "bằng phẳng",
+    "hanviet": "thản",
+    "defEn": "flat, smooth; self-possessed",
+    "radical": "广",
+    "strokes": 8,
+    "level": 9
+   },
+   "items": [
+    {
+     "hanzi": "坦克",
+     "pinyin": "tǎnkè",
+     "vietnamese": "xe tăng (phương tiện quân sự) (từ mượn)"
+    },
+    {
+     "hanzi": "坦白",
+     "pinyin": "tǎnbái",
+     "vietnamese": "thành thật"
+    },
+    {
+     "hanzi": "坦诚",
+     "pinyin": "tǎnchéng",
+     "vietnamese": "thẳng thắn"
+    },
+    {
+     "hanzi": "坦率",
+     "pinyin": "tǎnshuài",
+     "vietnamese": "thẳng thắn (thảo luận)"
+    },
+    {
+     "hanzi": "坦然",
+     "pinyin": "tǎnrán",
+     "vietnamese": "bình tĩnh"
+    },
+    {
+     "hanzi": "坦言",
+     "pinyin": "tǎnyán",
+     "vietnamese": "to say candidly"
+    },
+    {
+     "hanzi": "平坦",
+     "pinyin": "píngtǎn",
+     "vietnamese": "bằng phẳng"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 贪婪 (tān lán) — tham lam 贪 = tham \"thèm muốn\" + 婪 = lam \"tham lam\" Âm Hán-Việt ghép: tham lam — gợi nhớ rất gần nghĩa thật. 2. 瘫痪 (tān huàn) — hỏng 瘫 = than \"bị liệt\" + 痪 = hoán \"bị liệt\" Âm Hán-Việt ghép: than hoán — gợi nhớ rất gần nghĩa thật. 3. 谈及 (tán jí) — nói về 谈 = đàm \"nói\" + 及 = cập \"và\" Âm Hán-Việt ghép: đàm cập — gợi nhớ rất gần nghĩa thật. 4. 坦白 (tǎn bái) — thành thật 坦 = thản \"bằng phẳng\" + 白 = bạch \"trắng\" Âm Hán-Việt ghép: thản bạch — gợi nhớ rất gần nghĩa thật. 5. 坦诚 (tǎn chéng) — thẳng thắn 坦 = thản \"bằng phẳng\" + 诚 = thành \"chân thành\" Âm Hán-Việt ghép: thản thành — gợi nhớ rất gần nghĩa thật. 6. 坦克 (tǎn kè) — xe tăng (phương tiện quân sự) (từ mượn) 坦 = thản \"bằng phẳng\" + 克 = khắc \"có thể\" Âm Hán-Việt ghép: thản khắc — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 贝 — Vỏ sò / Tiền bạc thời cổ 贪 (thèm muốn) · 婪 · 污 (tham nhũng) 2. Bộ 疒 — Bệnh tật / Đau ốm 瘫 (bị liệt) · 痪 (bị liệt) · 痰 (đờm) 3. Bộ 讠 — Lời nói / Ngôn ngữ 谈 (nói) · 诚 (chân thành) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 2. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 3. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Tiết kiệm & ngân sách (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "咱们很少花钱太多。",
+     "pinyin": "Zánmen hěn shǎo huā qián tài duō",
+     "vietnamese": "Chúng mình ít khi chi tiêu quá nhiều."
+    },
+    {
+     "hanzi": "我们很少比较价格。",
+     "pinyin": "Wǒmen hěn shǎo bǐjiào jiàgé",
+     "vietnamese": "Chúng tôi ít khi so sánh giá."
+    },
+    {
+     "hanzi": "你上次避免浪费了。",
+     "pinyin": "Nǐ shàngcì bìmiǎn làngfèi le",
+     "vietnamese": "Bạn lần trước đã tránh lãng phí."
+    },
+    {
+     "hanzi": "他们今天计划开支。",
+     "pinyin": "Tāmen jīntiān jìhuà kāizhī",
+     "vietnamese": "Họ hôm nay kế hoạch chi tiêu."
+    },
+    {
+     "hanzi": "他们正在省钱。",
+     "pinyin": "Tāmen zhèngzài shěng qián",
+     "vietnamese": "Họ đang tiết kiệm tiền."
+    },
+    {
+     "hanzi": "她正在做预算。",
+     "pinyin": "Tā zhèngzài zuò yùsuàn",
+     "vietnamese": "Chị ấy đang lập ngân sách."
+    },
+    {
+     "hanzi": "我正在记账。",
+     "pinyin": "Wǒ zhèngzài jì zhàng",
+     "vietnamese": "Tôi đang ghi chép chi tiêu."
+    },
+    {
+     "hanzi": "你们正在存钱。",
+     "pinyin": "Nǐmen zhèngzài cún qián",
+     "vietnamese": "Các bạn đang gửi tiền."
+    },
+    {
+     "hanzi": "他正在花钱太多。",
+     "pinyin": "Tā zhèngzài huā qián tài duō",
+     "vietnamese": "Anh ấy đang chi tiêu quá nhiều."
+    },
+    {
+     "hanzi": "咱们正在比较价格。",
+     "pinyin": "Zánmen zhèngzài bǐjiào jiàgé",
+     "vietnamese": "Chúng mình đang so sánh giá."
+    },
+    {
+     "hanzi": "我们别再避免浪费了。",
+     "pinyin": "Wǒmen bié zài bìmiǎn làngfèi le",
+     "vietnamese": "Chúng tôi đừng tránh lãng phí nữa."
+    },
+    {
+     "hanzi": "你这周计划开支。",
+     "pinyin": "Nǐ zhè zhōu jìhuà kāizhī",
+     "vietnamese": "Bạn tuần này kế hoạch chi tiêu."
+    },
+    {
+     "hanzi": "你已经省钱了。",
+     "pinyin": "Nǐ yǐjīng shěng qián le",
+     "vietnamese": "Bạn đã tiết kiệm tiền rồi."
+    },
+    {
+     "hanzi": "他们已经做预算了。",
+     "pinyin": "Tāmen yǐjīng zuò yùsuàn le",
+     "vietnamese": "Họ đã lập ngân sách rồi."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "我已经读报纸了。",
+     "pinyin": "Wǒ yǐjīng dú bàozhǐ le",
+     "vietnamese": "Tôi đã đọc báo rồi."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "你们已经关注话题了。",
+     "pinyin": "Nǐmen yǐjīng guānzhù huàtí le",
+     "vietnamese": "Các bạn đã theo dõi chủ đề rồi."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "他已经讨论新闻了。",
+     "pinyin": "Tā yǐjīng tǎolùn xīnwén le",
+     "vietnamese": "Anh ấy đã thảo luận tin tức rồi."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "咱们已经核实消息了。",
+     "pinyin": "Zánmen yǐjīng héshí xiāoxi le",
+     "vietnamese": "Chúng mình đã kiểm chứng thông tin rồi."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "我们已经看天气预报了。",
+     "pinyin": "Wǒmen yǐjīng kàn tiānqì yùbào le",
+     "vietnamese": "Chúng tôi đã xem dự báo thời tiết rồi."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "你已经听广播了。",
+     "pinyin": "Nǐ yǐjīng tīng guǎngbō le",
+     "vietnamese": "Bạn đã nghe phát thanh rồi."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"瘫\" (tān)",
+     "options": [
+      "bị liệt",
+      "tham nhũng",
+      "bàn thờ",
+      "thẳng thắn"
+     ],
+     "answer": 0,
+     "explain": "\"瘫\" = bị liệt. Ví dụ: bị liệt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"坦诚\" (tǎn chéng)",
+     "options": [
+      "bình tĩnh",
+      "tham nhũng",
+      "tham lam",
+      "thẳng thắn"
+     ],
+     "answer": 3,
+     "explain": "\"坦诚\" = thẳng thắn. Ví dụ: thẳng thắn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"坦率\" (tǎn shuài)",
+     "options": [
+      "tham nhũng",
+      "xe tăng (phương tiện quân sự) (từ mượn)",
+      "bàn thờ",
+      "thẳng thắn (thảo luận)"
+     ],
+     "answer": 3,
+     "explain": "\"坦率\" = thẳng thắn (thảo luận). Ví dụ: thẳng thắn (thảo luận)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"贪婪\"",
+     "options": [
+      "tān lán",
+      "tǎn bái",
+      "tán",
+      "tān"
+     ],
+     "answer": 0,
+     "explain": "\"贪婪\" đọc là tān lán = tham lam."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"瘫\"",
+     "options": [
+      "tān lán",
+      "tán",
+      "tān",
+      "tǎn rán"
+     ],
+     "answer": 2,
+     "explain": "\"瘫\" đọc là tān = bị liệt."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"咱们正在比较价格。\" nghĩa là gì?",
+     "options": [
+      "Chúng mình đang so sánh giá",
+      "Chúng tôi ít khi so sánh giá",
+      "Anh ấy đang chi tiêu quá nhiều",
+      "Các bạn đang gửi tiền"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Chúng mình đang so sánh giá."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们很少比较价格。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy đang chi tiêu quá nhiều",
+      "Chúng mình đang so sánh giá",
+      "Họ hôm nay kế hoạch chi tiêu",
+      "Chúng tôi ít khi so sánh giá"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Chúng tôi ít khi so sánh giá."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你想问＿＿位。” (Bạn muốn hỏi quầy hàng.)",
+     "answer": "摊",
+     "explain": "Câu đúng: 你想问摊位。 (Nǐ xiǎng wèn tānwèi) — “摊” = trải ra."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: nói thẳng thắn",
+     "answer": "坦言",
+     "explain": "Đáp án: 坦言 (tǎn yán) = nói thẳng thắn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: xe tăng (phương tiện quân sự) (từ mượn)",
+     "answer": "坦克",
+     "explain": "Đáp án: 坦克 (tǎn kè) = xe tăng (phương tiện quân sự) (từ mượn)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “坦白” (thành thật): “坦白” đọc là “＿＿”",
+     "answer": "tǎn bái",
+     "explain": "坦白 đọc là tǎn bái = thành thật."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"数的表达法 — 序数表达法1：第+数词\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 1 (数的表达法): 序数表达法1：第+数词.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"抵御\" (dǐyù) và \"地狱\" (dìyù) chỉ khác thanh điệu. \"地狱\" nghĩa là gì?",
+     "options": [
+      "bình tĩnh",
+      "địa ngục",
+      "xe tăng (phương tiện quân sự) (từ mượn)",
+      "tham lam"
+     ],
+     "answer": 1,
+     "explain": "\"抵御\" = chống cự · \"地狱\" = địa ngục — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"投\" (tóu) và \"透\" (tòu) chỉ khác thanh điệu. \"透\" nghĩa là gì?",
+     "options": [
+      "(hình thức kết hợp) thâm nhập",
+      "tham lam",
+      "đờm",
+      "nói thẳng thắn"
+     ],
+     "answer": 0,
+     "explain": "\"投\" = ném (thứ gì theo hướng cụ thể: bóng, lao, lựu đạn, v.v.) · \"透\" = (hình thức kết hợp) thâm nhập — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 他们在那棵大树的 / 树荫 / 下坐了下来。",
+     "answer": "他们在那棵大树的树荫下坐了下来。",
+     "explain": "Câu đúng: 他们在那棵大树的树荫下坐了下来。 (tā men zài nà kē dà shù de shù yīn xià zuò le xià lái 。) — Họ ngồi dưới bóng râm của cái cây to kia."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"疒\" (Bệnh tật / Đau ốm), tổng 15 nét, âm Hán-Việt \"than\", pinyin bắt đầu \"t\" — là chữ gì?",
+     "answer": "瘫 (tān) — bị liệt",
+     "explain": "Bộ 疒 (Bệnh tật / Đau ốm) gợi nghĩa, 15 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ghi âm lại giọng mình đọc 3 câu ví dụ bất kỳ, so sánh với audio mẫu — chú ý thanh điệu và bật hơi.",
+     "answer": "Tự đánh giá: thanh điệu đúng ≥ 80% là đạt.",
+     "explain": "Phát âm đúng sớm quan trọng hơn thuộc nhiều từ — sai âm phải sửa lại rất tốn thời gian."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 14 từ mới, 1 điểm ngữ pháp (数的表达法 — 序数表达法1：第+数词). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 14 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Tổng ôn tuần 122: Ngân hàng, lãi suất, bất động sản — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 14 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 数的表达法 — 序数表达法1：第+数词.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: 与…挂钩"
+ ],
+ "summary": "Ngày 912: Ngân hàng, lãi suất, bất động sản — Tình huống tổng hợp. 14 từ mới + 1 ngữ pháp (贪婪 贪污 摊 瘫 瘫痪) — ngày mai: Tổng ôn tuần 122: Ngân hàng, lãi suất, bất động sản; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

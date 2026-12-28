@@ -1,0 +1,1289 @@
+{
+ "meta": {
+  "day_id": 122,
+  "day_code": "0122",
+  "theme": "Thời tiết & bốn mùa — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 6 từ mới, 1 bộ thủ; nắm: 下雨 / 下雪 / 刮风",
+  "week_topic": "Thời tiết & bốn mùa",
+  "week_global": 17,
+  "level": "HSK 3.0 · Band 4",
+  "day_type": "new",
+  "phase": 2,
+  "month": 5,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "放松",
+   "pinyin": "fàng sōng",
+   "hanViet": "phóng tùng",
+   "vietBoi": "fanc sonc",
+   "vietnamese": "thư giãn",
+   "strokes": 16,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "我会放松心情。",
+    "pinyin": "Wǒ huì fàngsōng xīnqíng",
+    "vietnamese": "Tôi sẽ thư giãn."
+   }
+  },
+  {
+   "hanzi": "费",
+   "pinyin": "Fèi",
+   "hanViet": "phí",
+   "vietBoi": "phây",
+   "vietnamese": "tốn",
+   "strokes": 9,
+   "tone": 4,
+   "pos": "名、动",
+   "band": 4,
+   "example": {
+    "hanzi": "费",
+    "pinyin": "Fèi",
+    "vietnamese": "tốn"
+   }
+  },
+  {
+   "hanzi": "费用",
+   "pinyin": "fèi yòng",
+   "hanViet": "phí dụng",
+   "vietBoi": "phây yonc",
+   "vietnamese": "chi phí",
+   "strokes": 14,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "费用",
+    "pinyin": "fèi yòng",
+    "vietnamese": "chi phí"
+   }
+  },
+  {
+   "hanzi": "分数",
+   "pinyin": "fēn shù",
+   "hanViet": "phân sổ",
+   "vietBoi": "fen su",
+   "vietnamese": "điểm (thi)",
+   "strokes": 17,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "你想查分数。",
+    "pinyin": "Nǐ xiǎng chá fēnshù",
+    "vietnamese": "Bạn muốn xem điểm."
+   }
+  },
+  {
+   "hanzi": "分为",
+   "pinyin": "fēn wéi",
+   "hanViet": "phân vi",
+   "vietBoi": "fen wei",
+   "vietnamese": "chia thành (các phần)",
+   "strokes": 8,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "分为",
+    "pinyin": "fēn wéi",
+    "vietnamese": "chia thành (các phần)"
+   }
+  },
+  {
+   "hanzi": "份",
+   "pinyin": "fèn",
+   "hanViet": "phân",
+   "vietBoi": "fen",
+   "vietnamese": "lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v.",
+   "strokes": 6,
+   "tone": 4,
+   "pos": "量",
+   "band": 4,
+   "example": {
+    "hanzi": "份",
+    "pinyin": "fèn",
+    "vietnamese": "lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v."
+   }
+  },
+  {
+   "hanzi": "丰富",
+   "pinyin": "fēng fù",
+   "hanViet": "phong phú",
+   "vietBoi": "phơng phu",
+   "vietnamese": "Phong phú",
+   "strokes": 16,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "形",
+   "band": 4,
+   "example": {
+    "hanzi": "丰富",
+    "pinyin": "fēng fù",
+    "vietnamese": "Phong phú"
+   }
+  },
+  {
+   "hanzi": "风景",
+   "pinyin": "fēng jǐng",
+   "hanViet": "phong cảnh",
+   "vietBoi": "fenc ching",
+   "vietnamese": "phong cảnh",
+   "strokes": 16,
+   "tone": [
+    1,
+    3
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "风景",
+    "pinyin": "fēng jǐng",
+    "vietnamese": "phong cảnh"
+   }
+  },
+  {
+   "hanzi": "否则",
+   "pinyin": "fǒu zé",
+   "hanViet": "phủ tắc",
+   "vietBoi": "phẩu chớ",
+   "vietnamese": "Nếu không thì",
+   "strokes": 13,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "连",
+   "band": 4,
+   "example": {
+    "hanzi": "否则",
+    "pinyin": "fǒu zé",
+    "vietnamese": "Nếu không thì"
+   }
+  },
+  {
+   "hanzi": "符合",
+   "pinyin": "fú hé",
+   "hanViet": "phù hợp",
+   "vietBoi": "fu hưa",
+   "vietnamese": "phù hợp với",
+   "strokes": 17,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "符合",
+    "pinyin": "fú hé",
+    "vietnamese": "phù hợp với"
+   }
+  },
+  {
+   "hanzi": "幅",
+   "pinyin": "fú",
+   "hanViet": "phúc",
+   "vietBoi": "fu",
+   "vietnamese": "chiều rộng",
+   "strokes": 12,
+   "tone": 2,
+   "pos": "量",
+   "band": 4,
+   "example": {
+    "hanzi": "幅",
+    "pinyin": "fú",
+    "vietnamese": "chiều rộng"
+   }
+  },
+  {
+   "hanzi": "父母",
+   "pinyin": "fù mǔ",
+   "hanViet": "phụ mẫu",
+   "vietBoi": "fu mu",
+   "vietnamese": "cha và mẹ",
+   "strokes": 9,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "我会照顾父母。",
+    "pinyin": "Wǒ huì zhàogù fùmǔ",
+    "vietnamese": "Tôi sẽ chăm sóc bố mẹ."
+   }
+  },
+  {
+   "hanzi": "父女",
+   "pinyin": "fù nǚ",
+   "hanViet": "phụ nữ",
+   "vietBoi": "fu nu",
+   "vietnamese": "cha và con gái",
+   "strokes": 7,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "父女",
+    "pinyin": "fù nǚ",
+    "vietnamese": "cha và con gái"
+   }
+  },
+  {
+   "hanzi": "父亲",
+   "pinyin": "fù qīn",
+   "hanViet": "phụ thân",
+   "vietBoi": "fu xhin",
+   "vietnamese": "cha",
+   "strokes": 13,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "父亲",
+    "pinyin": "fù qīn",
+    "vietnamese": "cha"
+   }
+  },
+  {
+   "hanzi": "父子",
+   "pinyin": "fù zǐ",
+   "hanViet": "phụ tử",
+   "vietBoi": "fu chừ",
+   "vietnamese": "cha và con trai",
+   "strokes": 7,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "父子",
+    "pinyin": "fù zǐ",
+    "vietnamese": "cha và con trai"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0122_1",
+   "title": "介词 — 自、当、由1、随着、等1",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 4 (介词): 自、当、由1、随着、等1.",
+   "example": {
+    "hanzi": "中国发生了很大的变化",
+    "pinyin": "zhong guo fa sheng le hen da de bian hua",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "下雨 / 下雪 / 刮风"
+ ],
+ "exercises": [
+  {
+   "id": "e_0122_1",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “父子”",
+     "hanzi": "父子",
+     "pinyin": "fù zǐ",
+     "speech": "父子",
+     "options": [
+      "cha và con trai",
+      "đạt tới",
+      "bên kia (đường)",
+      "phi đội"
+     ],
+     "answer": "cha và con trai",
+     "hint": "父子 — fù zǐ — cha và con trai"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “丰富”",
+     "hanzi": "丰富",
+     "pinyin": "fēng fù",
+     "speech": "丰富",
+     "options": [
+      "Phong phú",
+      "đạt tới",
+      "bên kia (đường)",
+      "phi đội"
+     ],
+     "answer": "Phong phú",
+     "hint": "丰富 — fēng fù — Phong phú"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “幅”",
+     "hanzi": "幅",
+     "pinyin": "fú",
+     "speech": "幅",
+     "options": [
+      "chiều rộng",
+      "đạt tới",
+      "bên kia (đường)",
+      "phi đội"
+     ],
+     "answer": "chiều rộng",
+     "hint": "幅 — fú — chiều rộng"
+    }
+   ]
+  },
+  {
+   "id": "e_0122_2",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "幅",
+     "pinyin": "fú",
+     "speech": "幅",
+     "options": [
+      "chiều rộng",
+      "dừng",
+      "Pháp",
+      "bỏ lỡ (tàu, cơ hội, v.v.)"
+     ],
+     "answer": "chiều rộng",
+     "hint": "幅 — fú — chiều rộng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "丰富",
+     "pinyin": "fēng fù",
+     "speech": "丰富",
+     "options": [
+      "Phong phú",
+      "dừng",
+      "Pháp",
+      "bỏ lỡ (tàu, cơ hội, v.v.)"
+     ],
+     "answer": "Phong phú",
+     "hint": "丰富 — fēng fù — Phong phú"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "符合",
+     "pinyin": "fú hé",
+     "speech": "符合",
+     "options": [
+      "phù hợp với",
+      "dừng",
+      "Pháp",
+      "bỏ lỡ (tàu, cơ hội, v.v.)"
+     ],
+     "answer": "phù hợp với",
+     "hint": "符合 — fú hé — phù hợp với"
+    }
+   ]
+  },
+  {
+   "id": "e_0122_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “分数”",
+     "hanzi": "分数",
+     "pinyin": "fēn shù",
+     "speech": "分数",
+     "options": [
+      "điểm (thi)",
+      "điểm danh",
+      "từ bỏ",
+      "xe điện (xe tay ga, xe đạp, ô tô, v.v.)"
+     ],
+     "answer": "điểm (thi)",
+     "hint": "分数 — fēn shù — điểm (thi)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “费用”",
+     "hanzi": "费用",
+     "pinyin": "fèi yòng",
+     "speech": "费用",
+     "options": [
+      "chi phí",
+      "điểm danh",
+      "từ bỏ",
+      "xe điện (xe tay ga, xe đạp, ô tô, v.v.)"
+     ],
+     "answer": "chi phí",
+     "hint": "费用 — fèi yòng — chi phí"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “份”",
+     "hanzi": "份",
+     "pinyin": "fèn",
+     "speech": "份",
+     "options": [
+      "lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v.",
+      "điểm danh",
+      "từ bỏ",
+      "xe điện (xe tay ga, xe đạp, ô tô, v.v.)"
+     ],
+     "answer": "lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v.",
+     "hint": "份 — fèn — lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v."
+    }
+   ]
+  },
+  {
+   "id": "e_0122_4",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Em từng là phong cảnh đẹp nhất trong trái tim anh”",
+     "hanzi": "你曾是我心中最美的____",
+     "pinyin": "Nǐ céng shì wǒ xīnzhōng zuì měi de fēngjǐng",
+     "speech": "你曾是我心中最美的风景",
+     "options": [
+      "风景",
+      "打工",
+      "村",
+      "法律"
+     ],
+     "answer": "风景",
+     "hint": "Đáp án: 风景 = phong cảnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chi phí học trực tuyến thấp hơn trường truyền thống rất nhiều.”",
+     "hanzi": "学习____比传统学校低很多。",
+     "pinyin": "Xuéxí fèiyòng bǐ chuántǒng xuéxiào dī hěn duō.",
+     "speech": "学习费用比传统学校低很多。",
+     "options": [
+      "费用",
+      "打工",
+      "村",
+      "法律"
+     ],
+     "answer": "费用",
+     "hint": "Đáp án: 费用 = chi phí"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ hỏi phí giao dịch.”",
+     "hanzi": "你会问手续____。",
+     "pinyin": "Nǐ huì wèn shǒuxù fèi",
+     "speech": "你会问手续费。",
+     "options": [
+      "费",
+      "打工",
+      "村",
+      "法律"
+     ],
+     "answer": "费",
+     "hint": "Đáp án: 费 = tốn"
+    }
+   ]
+  },
+  {
+   "id": "e_0122_5",
+   "type": "shadowing",
+   "feature_id": 25,
+   "prompt": "Nhại theo audio, bắt chước ngữ điệu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “分数”",
+     "hanzi": "分数",
+     "pinyin": "fēn shù",
+     "speech": "分数",
+     "options": [
+      "điểm (thi)",
+      "từ bên trong",
+      "cẩu thả",
+      "phi đội"
+     ],
+     "answer": "điểm (thi)",
+     "hint": "分数 — fēn shù — điểm (thi)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “风景”",
+     "hanzi": "风景",
+     "pinyin": "fēng jǐng",
+     "speech": "风景",
+     "options": [
+      "phong cảnh",
+      "từ bên trong",
+      "cẩu thả",
+      "phi đội"
+     ],
+     "answer": "phong cảnh",
+     "hint": "风景 — fēng jǐng — phong cảnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “分为”",
+     "hanzi": "分为",
+     "pinyin": "fēn wéi",
+     "speech": "分为",
+     "options": [
+      "chia thành (các phần)",
+      "từ bên trong",
+      "cẩu thả",
+      "phi đội"
+     ],
+     "answer": "chia thành (các phần)",
+     "hint": "分为 — fēn wéi — chia thành (các phần)"
+    }
+   ]
+  },
+  {
+   "id": "e_0122_6",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "放松",
+     "pinyin": "fàng sōng",
+     "speech": "放松",
+     "options": [
+      "thư giãn",
+      "đường",
+      "phong cảnh",
+      "Nếu không thì"
+     ],
+     "answer": "thư giãn",
+     "hint": "放松 — fàng sōng — thư giãn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "费用",
+     "pinyin": "fèi yòng",
+     "speech": "费用",
+     "options": [
+      "chi phí",
+      "đường",
+      "phong cảnh",
+      "Nếu không thì"
+     ],
+     "answer": "chi phí",
+     "hint": "费用 — fèi yòng — chi phí"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "风景",
+     "pinyin": "fēng jǐng",
+     "speech": "风景",
+     "options": [
+      "phong cảnh",
+      "đường",
+      "Phong phú",
+      "Nếu không thì"
+     ],
+     "answer": "phong cảnh",
+     "hint": "风景 — fēng jǐng — phong cảnh"
+    }
+   ]
+  },
+  {
+   "id": "e_0122_7",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn xem điểm.”",
+     "hanzi": "你想查____。",
+     "pinyin": "Nǐ xiǎng chá fēnshù",
+     "speech": "你想查分数。",
+     "options": [
+      "分数",
+      "粗",
+      "村",
+      "多样"
+     ],
+     "answer": "分数",
+     "hint": "Đáp án: 分数 = điểm (thi)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ thư giãn.”",
+     "hanzi": "我会____心情。",
+     "pinyin": "Wǒ huì fàngsōng xīnqíng",
+     "speech": "我会放松心情。",
+     "options": [
+      "放松",
+      "粗",
+      "村",
+      "多样"
+     ],
+     "answer": "放松",
+     "hint": "Đáp án: 放松 = thư giãn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ hỏi phí giao dịch.”",
+     "hanzi": "你会问手续____。",
+     "pinyin": "Nǐ huì wèn shǒuxù fèi",
+     "speech": "你会问手续费。",
+     "options": [
+      "费",
+      "粗",
+      "村",
+      "多样"
+     ],
+     "answer": "费",
+     "hint": "Đáp án: 费 = tốn"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "meaning_choice",
+  "listen_choice",
+  "sentence_builder",
+  "fill_blank",
+  "shadowing",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Thời tiết & bốn mùa. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 出行(chū xíng)、出租(chū zū)、厨房(chú fáng)、厨师(chú shī)、窗(chuāng)、窗户(chuāng hu)、吹(chuī)、词语(cí yǔ)、此(cǐ)、此次(cǐ cì)、此外(cǐ wài)、从此(cóng cǐ)、从来(cóng lái)、从中(cóng zhōng)、粗(cū)、粗心(cū xīn)、村(cūn)、存(cún)、错过(cuò guò)、错误(cuò wù)、答应(dā ying)、达到(dá dào)、答(dā)、答案(dá àn)、打败(dǎ bài)、打工(dǎ gōng)、打扰(dǎ rǎo)、打印(dǎ yìn)、打印机(dǎ yìn jī)、打招呼(dǎ zhāo hu)、打折(dǎ zhé)、打针(dǎ zhēn)、大巴(dà bā)、大大(dà dà)、大量(dà liàng)、大赛(dà sài)、大厅(dà tīng)、大约(dà yuē)、大自然(dà zì rán)、待(dāi)、大夫(dà fū)、袋子(dài zi)、戴(Dài)、单位(dān wèi)、当(dāng)、当时(dāng shí)、刀(Dāo)、导游(dǎo yóu)、到底(dào dǐ)、到来(dào lái)、倒(dǎo)、道(dào)、道路(dào lù)、道歉(dào qiàn)、得意(dé yì)、登机(dēng jī)、等到(děng dào)、低(dī)、低价(dī jià)、低温(dī wēn)、低于(dī yú)、底(de)、底下(dǐ xia)、地球(dì qiú)、地址(dì zhǐ)、点名(diǎn míng)、点头(diǎn tóu)、电动车(diàndòngchē)、电视剧(diàn shì jù)、调查(diào chá)、掉(diào)、订(dìng)、定(dìng)、东部(dōng bù)、动车(dòng chē)、动作(dòng zuò)、读者(dú zhě)、堵车(dǔ chē)、肚子(dù zi)、度假(dù jià)、短信(duǎn xìn)、队(duì)、队员(duì yuán)、队长(duì zhǎng)、对方(duì fāng)、对面(duì miàn)、对于(duì yú)、顿(dùn)、多数(duō shù)、多样(duō yàng)、儿童(ér tóng)、而(ér)、发出(fā chū)、发送(fā sòng)、法(fǎ)、法律(fǎ lǜ)、翻译(fān yì)、烦(fán)、烦恼(fán nǎo)、反对(fǎn duì)、方面(fāng miàn)、方式(fāng shì)、房东(fáng dōng)、房租(fáng zū)、放弃(fàng qì)、放松(fàng sōng)、费(Fèi)、费用(fèi yòng)、分数(fēn shù)、分为(fēn wéi)、份(fèn)、丰富(fēng fù)、风景(fēng jǐng)、否则(fǒu zé)、符合(fú hé)、幅(fú)、父母(fù mǔ)、父女(fù nǚ)、父亲(fù qīn)、父子(fù zǐ). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "放松",
+   "pinyin": "fàng sōng"
+  },
+  {
+   "hanzi": "费",
+   "pinyin": "Fèi"
+  },
+  {
+   "hanzi": "费用",
+   "pinyin": "fèi yòng"
+  },
+  {
+   "hanzi": "分数",
+   "pinyin": "fēn shù"
+  },
+  {
+   "hanzi": "分为",
+   "pinyin": "fēn wéi"
+  },
+  {
+   "hanzi": "份",
+   "pinyin": "fèn"
+  },
+  {
+   "hanzi": "丰富",
+   "pinyin": "fēng fù"
+  },
+  {
+   "hanzi": "风景",
+   "pinyin": "fēng jǐng"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Thời tiết & bốn mùa. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Thời tiết & bốn mùa. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 1 bộ thủ; nắm: 下雨 / 下雪 / 刮风 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 介词 — 自、当、由1、随着、等1",
+   "body": "\"介词 — 自、当、由1、随着、等1\" thuộc nhóm giới từ (介词). Giới từ luôn đi kèm danh từ tạo thành cụm giới từ, đứng trước động từ: 在学校学习 (học ở trường), 给我 (cho tôi), 从北京来 (từ Bắc Kinh đến). Tiếng Trung có ít giới từ hơn tiếng Việt nhưng mỗi giới từ có phạm vi dùng rất chặt — 在 chỉ nơi chốn tồn tại, 到 chỉ đích đến, 给 chỉ đối tượng nhận, 被/把 chỉ bị động và xử lý tân ngữ. Mẫu câu: Giới từ + Danh từ + Động từ → \"[giới từ] + [danh từ] + [động từ]\" (ví dụ: 在学校学习 = học ở trường). Giải thích: Điểm ngữ pháp HSK 3.0 Band 4 (介词): 自、当、由1、随着、等1. Ví dụ: 中国发生了很大的变化 — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (介词 — 引出时间、处所): 自、当、由1、随着、等1 Câu mẫu chuẩn: 自1978年以来，中国发生了很大的变化。 / 我们自北京出发，开车往南走，来到了上海。 / 当遇到困难时，先冷静地想一想。 ⚠️ Lỗi kinh điển: dịch giới từ Việt sang Hán từng chữ (\"ở trường\" → 在学校学习 chứ không \"学校在学习\"). Giới từ luôn đứng TRƯỚC danh từ. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "中国发生了很大的变化",
+     "pinyin": "zhong guo fa sheng le hen da de bian hua",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "放松",
+     "pinyin": "fàng sōng",
+     "vietnamese": "thư giãn",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phóng tùng · bộ 攵 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 16 nét · thanh 4,1 · tần suất #2311",
+     "example": {
+      "hanzi": "我会放松心情。",
+      "pinyin": "Wǒ huì fàngsōng xīnqíng",
+      "vietnamese": "Tôi sẽ thư giãn."
+     }
+    },
+    {
+     "hanzi": "费",
+     "pinyin": "Fèi",
+     "vietnamese": "tốn",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phí · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 9 nét · thanh 4 · tần suất #1997"
+    },
+    {
+     "hanzi": "费用",
+     "pinyin": "fèi yòng",
+     "vietnamese": "chi phí",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phí dụng · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 14 nét · thanh 4,4 · tần suất #2364"
+    },
+    {
+     "hanzi": "分数",
+     "pinyin": "fēn shù",
+     "vietnamese": "điểm",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phân sổ · bộ 刀 · bộ 刀 \"Con dao / Lưỡi kiếm\" — Chỉ cắt, gọt, phân chia, hình phạt, sắc bén. · 17 nét · thanh 1,4 · tần suất #6646",
+     "example": {
+      "hanzi": "你想查分数。",
+      "pinyin": "Nǐ xiǎng chá fēnshù",
+      "vietnamese": "Bạn muốn xem điểm."
+     }
+    },
+    {
+     "hanzi": "分为",
+     "pinyin": "fēn wéi",
+     "vietnamese": "chia thành (các phần)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phân vi · bộ 刀 · bộ 刀 \"Con dao / Lưỡi kiếm\" — Chỉ cắt, gọt, phân chia, hình phạt, sắc bén. · 8 nét · thanh 1,2 · tần suất #8420"
+    },
+    {
+     "hanzi": "份",
+     "pinyin": "fèn",
+     "vietnamese": "lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v.",
+     "pos": "lượng từ",
+     "note": "lượng từ — Đơn vị đếm — đứng giữa số từ và danh từ: 三本书. · Hán-Việt: phân · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 6 nét · thanh 4 · tần suất #608"
+    },
+    {
+     "hanzi": "丰富",
+     "pinyin": "fēng fù",
+     "vietnamese": "Phong phú",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: phong phú · bộ 丨 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 16 nét · thanh 1,4 · tần suất #2739"
+    },
+    {
+     "hanzi": "风景",
+     "pinyin": "fēng jǐng",
+     "vietnamese": "phong cảnh",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phong cảnh · bộ 风 · bộ 风 \"Gió / Phong thái\" — Chỉ gió thổi, phong cách, phong cảnh. · 16 nét · thanh 1,3 · tần suất #4068"
+    },
+    {
+     "hanzi": "否则",
+     "pinyin": "fǒu zé",
+     "vietnamese": "Nếu không thì",
+     "pos": "liên từ",
+     "note": "liên từ — Nối hai thành phần — luôn đứng giữa hai vế. · Hán-Việt: phủ tắc · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 13 nét · thanh 3,2 · tần suất #1416"
+    },
+    {
+     "hanzi": "符合",
+     "pinyin": "fú hé",
+     "vietnamese": "phù hợp với",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phù hợp · bộ ⺮ · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 17 nét · thanh 2,2 · tần suất #1870"
+    },
+    {
+     "hanzi": "幅",
+     "pinyin": "fú",
+     "vietnamese": "chiều rộng",
+     "pos": "lượng từ",
+     "note": "lượng từ — Đơn vị đếm — đứng giữa số từ và danh từ: 三本书. · Hán-Việt: phúc · bộ 巾 · 12 nét · thanh 2 · tần suất #1668"
+    },
+    {
+     "hanzi": "父母",
+     "pinyin": "fù mǔ",
+     "vietnamese": "cha và mẹ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phụ mẫu · bộ 父 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 9 nét · thanh 4,3 · tần suất #891",
+     "example": {
+      "hanzi": "我会照顾父母。",
+      "pinyin": "Wǒ huì zhàogù fùmǔ",
+      "vietnamese": "Tôi sẽ chăm sóc bố mẹ."
+     }
+    },
+    {
+     "hanzi": "父女",
+     "pinyin": "fù nǚ",
+     "vietnamese": "cha và con gái",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phụ nữ · bộ 父 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 7 nét · thanh 4,3 · tần suất #15502"
+    },
+    {
+     "hanzi": "父亲",
+     "pinyin": "fù qīn",
+     "vietnamese": "cha",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phụ thân · bộ 父 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 13 nét · thanh 4,1 · tần suất #817"
+    },
+    {
+     "hanzi": "父子",
+     "pinyin": "fù zǐ",
+     "vietnamese": "cha và con trai",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phụ tử · bộ 父 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 7 nét · thanh 4,3 · tần suất #8135"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “分数” theo âm Hán-Việt “phân” rồi gắn nghĩa “điểm ” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 分数 (fēn shù) = điểm [Hán-Việt: phân]\n• 符合 (fú hé) = phù hợp với [Hán-Việt: phù]\n• 放松 (fàng sōng) = thư giãn [Hán-Việt: phóng]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 木 — Cây cối / Gỗ Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. Mẹo nhớ: 木 hình cây xanh có thân thẳng, cành lá tỏa ra và rễ cắm sâu. 2. Bộ 贝 — Vỏ sò / Tiền bạc thời cổ Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). Mẹo nhớ: 贝 vỏ sò biển quý giá thời xưa. 3. Bộ 刀 — Con dao / Lưỡi kiếm Chỉ cắt, gọt, phân chia, hình phạt, sắc bén. Mẹo nhớ: 刂 hai nét đứng bên phải giống lưỡi dao sắc. 4. Bộ 亻 — Con người (biến thể bên trái) Chỉ người, hành động của con người, đại từ nhân xưng. Mẹo nhớ: 亻 người đứng thẳng lưng bên trái chữ. 5. Bộ 宀 — Mái nhà che chở Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. Mẹo nhớ: 宀 mái nhà chữ A úp xuống. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 父 (phụ)",
+   "seed": {
+    "hanzi": "父",
+    "pinyin": "fù",
+    "meaning": "anh của cha; cách gọi kính trọng dành cho người đàn ông lớn tuổi hơn; Lượng từ: 個|个[ge4]",
+    "hanviet": "phụ",
+    "defEn": "father; Kangxi radical 88",
+    "radical": "亻",
+    "strokes": 4,
+    "level": 4
+   },
+   "items": [
+    {
+     "hanzi": "父亲",
+     "pinyin": "fùqīn",
+     "vietnamese": "cha"
+    },
+    {
+     "hanzi": "父母",
+     "pinyin": "fùmǔ",
+     "vietnamese": "cha và mẹ"
+    },
+    {
+     "hanzi": "父子",
+     "pinyin": "fùzǐ",
+     "vietnamese": "cha và con trai"
+    },
+    {
+     "hanzi": "父女",
+     "pinyin": "fùnǚ",
+     "vietnamese": "cha và con gái"
+    },
+    {
+     "hanzi": "师父",
+     "pinyin": "shīfu",
+     "vietnamese": "dùng cho 師傅|师傅 (ở Đài Loan)"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 放松 (fàng sōng) — thư giãn 放 = phóng \"đặt\" + 松 = tùng \"cây thông\" Âm Hán-Việt ghép: phóng tùng — gợi nhớ rất gần nghĩa thật. 2. 费用 (fèi yòng) — chi phí 费 = phí \"tốn\" + 用 = dụng \"sử dụng\" Âm Hán-Việt ghép: phí dụng — gợi nhớ rất gần nghĩa thật. 3. 分数 (fēn shù) — điểm 分 = phân \"chia\" + 数 = sổ \"đếm\" Âm Hán-Việt ghép: phân sổ — gợi nhớ rất gần nghĩa thật. 4. 分为 (fēn wéi) — chia thành (các phần) 分 = phân \"chia\" + 为 = vi \"xem cái gì như\" Âm Hán-Việt ghép: phân vi — gợi nhớ rất gần nghĩa thật. 5. 丰富 (fēng fù) — Phong phú 丰 = phong \"sum suê\" + 富 = phú \"giàu\" Âm Hán-Việt ghép: phong phú — gợi nhớ rất gần nghĩa thật. 6. 风景 (fēng jǐng) — phong cảnh 风 = phong \"gió\" + 景 = cảnh \"tình huống\" Âm Hán-Việt ghép: phong cảnh — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) 份 () · 父 (anh của cha) 2. Bộ 口 — Miệng / Khẩu 否 (phủ định) · 合 (đóng) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Văn viết ≠ văn nói: sách dùng 书面语 (因此, 然而, 进行), nói dùng 口语 (所以, 不过, 做). Đừng chép nguyên câu văn viết vào hội thoại. 2. 带/戴: 带 = mang theo (带书), 戴 = đeo (戴眼镜, 戴帽子). Phân biệt bằng nghĩa vật đi kèm. 3. 得/的/地 trong câu phức: \"他跑得很快\" (得+bổ ngữ mức độ) — lỗi kinh điển của người Việt vì không có cấu trúc này. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Giấc ngủ & mệt mỏi (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "他可以睡觉吗？",
+     "pinyin": "Tā kěyǐ shuìjiào ma",
+     "vietnamese": "Anh ấy có thể ngủ không?"
+    },
+    {
+     "hanzi": "我们可以早睡早起吗？",
+     "pinyin": "Wǒmen kěyǐ zǎo shuì zǎo qǐ ma",
+     "vietnamese": "Chúng tôi có thể ngủ sớm dậy sớm không?"
+    },
+    {
+     "hanzi": "你可以午休吗？",
+     "pinyin": "Nǐ kěyǐ wǔxiū ma",
+     "vietnamese": "Bạn có thể ngủ trưa không?"
+    },
+    {
+     "hanzi": "你们可以放松休息吗？",
+     "pinyin": "Nǐmen kěyǐ fàngsōng xiūxi ma",
+     "vietnamese": "Các bạn có thể thư giãn nghỉ ngơi không?"
+    },
+    {
+     "hanzi": "你们喜欢睡觉。",
+     "pinyin": "Nǐmen xǐhuan shuìjiào",
+     "vietnamese": "Các bạn thích ngủ."
+    },
+    {
+     "hanzi": "咱们喜欢早睡早起。",
+     "pinyin": "Zánmen xǐhuan zǎo shuì zǎo qǐ",
+     "vietnamese": "Chúng mình thích ngủ sớm dậy sớm."
+    },
+    {
+     "hanzi": "我们喜欢午休。",
+     "pinyin": "Wǒmen xǐhuan wǔxiū",
+     "vietnamese": "Chúng tôi thích ngủ trưa."
+    },
+    {
+     "hanzi": "我喜欢放松休息。",
+     "pinyin": "Wǒ xǐhuan fàngsōng xiūxi",
+     "vietnamese": "Tôi thích thư giãn nghỉ ngơi."
+    },
+    {
+     "hanzi": "我不喜欢睡觉。",
+     "pinyin": "Wǒ bù xǐhuan shuìjiào",
+     "vietnamese": "Tôi không thích ngủ."
+    },
+    {
+     "hanzi": "他不喜欢早睡早起。",
+     "pinyin": "Tā bù xǐhuan zǎo shuì zǎo qǐ",
+     "vietnamese": "Anh ấy không thích ngủ sớm dậy sớm."
+    },
+    {
+     "hanzi": "咱们不喜欢午休。",
+     "pinyin": "Zánmen bù xǐhuan wǔxiū",
+     "vietnamese": "Chúng mình không thích ngủ trưa."
+    },
+    {
+     "hanzi": "她不喜欢放松休息。",
+     "pinyin": "Tā bù xǐhuan fàngsōng xiūxi",
+     "vietnamese": "Chị ấy không thích thư giãn nghỉ ngơi."
+    },
+    {
+     "hanzi": "她经常睡觉。",
+     "pinyin": "Tā jīngcháng shuìjiào",
+     "vietnamese": "Chị ấy thường ngủ."
+    },
+    {
+     "hanzi": "你们经常早睡早起。",
+     "pinyin": "Nǐmen jīngcháng zǎo shuì zǎo qǐ",
+     "vietnamese": "Các bạn thường ngủ sớm dậy sớm."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại chủ đề: Giấc ngủ & mệt mỏi",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "他可以睡觉吗？",
+     "pinyin": "Tā kěyǐ shuìjiào ma",
+     "vietnamese": "Anh ấy có thể ngủ không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "她经常睡觉。",
+     "pinyin": "Tā jīngcháng shuìjiào",
+     "vietnamese": "Chị ấy thường ngủ."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我们可以早睡早起吗？",
+     "pinyin": "Wǒmen kěyǐ zǎo shuì zǎo qǐ ma",
+     "vietnamese": "Chúng tôi có thể ngủ sớm dậy sớm không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你们经常早睡早起。",
+     "pinyin": "Nǐmen jīngcháng zǎo shuì zǎo qǐ",
+     "vietnamese": "Các bạn thường ngủ sớm dậy sớm."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你可以午休吗？",
+     "pinyin": "Nǐ kěyǐ wǔxiū ma",
+     "vietnamese": "Bạn có thể ngủ trưa không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "我喜欢放松休息。",
+     "pinyin": "Wǒ xǐhuan fàngsōng xiūxi",
+     "vietnamese": "Tôi thích thư giãn nghỉ ngơi."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你们可以放松休息吗？",
+     "pinyin": "Nǐmen kěyǐ fàngsōng xiūxi ma",
+     "vietnamese": "Các bạn có thể thư giãn nghỉ ngơi không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "她不喜欢放松休息。",
+     "pinyin": "Tā bù xǐhuan fàngsōng xiūxi",
+     "vietnamese": "Chị ấy không thích thư giãn nghỉ ngơi."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你们喜欢睡觉。",
+     "pinyin": "Nǐmen xǐhuan shuìjiào",
+     "vietnamese": "Các bạn thích ngủ."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"父子\" (fù zǐ)",
+     "options": [
+      "điểm",
+      "thư giãn",
+      "phong cảnh",
+      "cha và con trai"
+     ],
+     "answer": 3,
+     "explain": "\"父子\" = cha và con trai. Ví dụ: cha và con trai"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"费用\" (fèi yòng)",
+     "options": [
+      "Nếu không thì",
+      "cha và mẹ",
+      "lượng từ cho quà tặng",
+      "chi phí"
+     ],
+     "answer": 3,
+     "explain": "\"费用\" = chi phí. Ví dụ: chi phí"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"符合\" (fú hé)",
+     "options": [
+      "phù hợp với",
+      "chi phí",
+      "cha và con gái",
+      "chiều rộng"
+     ],
+     "answer": 0,
+     "explain": "\"符合\" = phù hợp với. Ví dụ: phù hợp với"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"放松\"",
+     "options": [
+      "fú hé",
+      "fēng jǐng",
+      "fàng sōng",
+      "fēn wéi"
+     ],
+     "answer": 2,
+     "explain": "\"放松\" đọc là fàng sōng = thư giãn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"父母\"",
+     "options": [
+      "fù nǚ",
+      "fǒu zé",
+      "fú",
+      "fù mǔ"
+     ],
+     "answer": 3,
+     "explain": "\"父母\" đọc là fù mǔ = cha và mẹ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我喜欢放松休息。\" nghĩa là gì?",
+     "options": [
+      "Tôi thích thư giãn nghỉ ngơi",
+      "Anh ấy không thích ngủ sớm dậy sớm",
+      "Anh ấy có thể ngủ không?",
+      "Chị ấy không thích thư giãn nghỉ ngơi"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Tôi thích thư giãn nghỉ ngơi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他不喜欢早睡早起。\" nghĩa là gì?",
+     "options": [
+      "Chị ấy thường ngủ",
+      "Anh ấy có thể ngủ không?",
+      "Anh ấy không thích ngủ sớm dậy sớm",
+      "Chúng mình thích ngủ sớm dậy sớm"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Anh ấy không thích ngủ sớm dậy sớm."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我会照顾＿＿。” (Tôi sẽ chăm sóc bố mẹ.)",
+     "answer": "父母",
+     "explain": "Câu đúng: 我会照顾父母。 (Wǒ huì zhàogù fùmǔ) — “父母” = cha và mẹ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我会＿＿心情。” (Tôi sẽ thư giãn.)",
+     "answer": "放松",
+     "explain": "Câu đúng: 我会放松心情。 (Wǒ huì fàngsōng xīnqíng) — “放松” = thư giãn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你想查＿＿。” (Bạn muốn xem điểm.)",
+     "answer": "分数",
+     "explain": "Câu đúng: 你想查分数。 (Nǐ xiǎng chá fēnshù) — “分数” = điểm."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “父女” (cha và con gái): “父女” đọc là “＿＿”",
+     "answer": "fù nǚ",
+     "explain": "父女 đọc là fù nǚ = cha và con gái."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"介词 — 自、当、由1、随着、等1\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 4 (介词): 自、当、由1、随着、等1.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"最\" (zuì) và \"嘴\" (zuǐ) chỉ khác thanh điệu. \"嘴\" nghĩa là gì?",
+     "options": [
+      "cha và con gái",
+      "cha và con trai",
+      "Phong phú",
+      "miệng"
+     ],
+     "answer": 3,
+     "explain": "\"最\" = biến thể của 最[zui4] · \"嘴\" = miệng — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"背\" (bèi) và \"杯\" (bēi) chỉ khác thanh điệu. \"杯\" nghĩa là gì?",
+     "options": [
+      "phong cảnh",
+      "cái cúp",
+      "tốn",
+      "lượng từ cho quà tặng"
+     ],
+     "answer": 1,
+     "explain": "\"背\" = biến thể của 背[bei1] · \"杯\" = cái cúp — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 你们想照顾＿＿。",
+     "options": [
+      "分为",
+      "父母",
+      "风景",
+      "符合"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 你们想照顾父母。 (Nǐmen xiǎng zhàogù fùmǔ) — Các bạn muốn chăm sóc bố mẹ. · \"父母\" = cha và mẹ."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 了。 / 道歉 / 我们已经主动",
+     "answer": "我们已经主动道歉了。",
+     "explain": "Câu đúng: 我们已经主动道歉了。 (Wǒmen yǐjīng zhǔdòng dàoqiàn le) — Chúng tôi đã chủ động xin lỗi rồi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"贝\" (Vỏ sò / Tiền bạc thời cổ), tổng 9 nét, âm Hán-Việt \"phí\", pinyin bắt đầu \"f\" — là chữ gì?",
+     "answer": "费 (fèi) — tốn",
+     "explain": "Bộ 贝 (Vỏ sò / Tiền bạc thời cổ) gợi nghĩa, 9 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (介词 — 自、当、由1、随着、等1). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Thời tiết & bốn mùa — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 介词 — 自、当、由1、随着、等1.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 1 bộ thủ; nắm: 下雨 / 下雪 / 刮风"
+ ],
+ "summary": "Ngày 122: Thời tiết & bốn mùa — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (放松 费 费用 分数 分为) — ngày mai: Thời tiết & bốn mùa — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   4
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

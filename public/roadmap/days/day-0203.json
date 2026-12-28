@@ -1,0 +1,1312 @@
+{
+ "meta": {
+  "day_id": 203,
+  "day_code": "0203",
+  "theme": "Kể lại chuyến đi — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 7 từ mới, 1 bộ thủ; nắm: 是…的 (nhấn mạnh)",
+  "week_topic": "Kể lại chuyến đi",
+  "week_global": 28,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "new",
+  "phase": 3,
+  "month": 7,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "比分",
+   "pinyin": "bǐ fēn",
+   "hanViet": "bỉ phân",
+   "vietBoi": "phi fen",
+   "vietnamese": "tỷ số",
+   "strokes": 8,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "比分",
+    "pinyin": "bǐ fēn",
+    "vietnamese": "tỷ số"
+   }
+  },
+  {
+   "hanzi": "比例",
+   "pinyin": "bǐ lì",
+   "hanViet": "bỉ lệ",
+   "vietBoi": "phi li",
+   "vietnamese": "tỷ lệ",
+   "strokes": 12,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "比例",
+    "pinyin": "bǐ lì",
+    "vietnamese": "tỷ lệ"
+   }
+  },
+  {
+   "hanzi": "比喻",
+   "pinyin": "bǐ yù",
+   "hanViet": "bỉ dụ",
+   "vietBoi": "phi yu",
+   "vietnamese": "so sánh",
+   "strokes": 16,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动、名",
+   "band": 5,
+   "example": {
+    "hanzi": "比喻",
+    "pinyin": "bǐ yù",
+    "vietnamese": "so sánh"
+   }
+  },
+  {
+   "hanzi": "彼此",
+   "pinyin": "bǐ cǐ",
+   "hanViet": "bỉ thử",
+   "vietBoi": "phi xi",
+   "vietnamese": "lẫn nhau",
+   "strokes": 14,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "代",
+   "band": 5,
+   "example": {
+    "hanzi": "彼此",
+    "pinyin": "bǐ cǐ",
+    "vietnamese": "lẫn nhau"
+   }
+  },
+  {
+   "hanzi": "必",
+   "pinyin": "bì",
+   "hanViet": "tất",
+   "vietBoi": "phi",
+   "vietnamese": "nhất định",
+   "strokes": 5,
+   "tone": 4,
+   "pos": "副",
+   "band": 5,
+   "example": {
+    "hanzi": "必",
+    "pinyin": "bì",
+    "vietnamese": "nhất định"
+   }
+  },
+  {
+   "hanzi": "必然",
+   "pinyin": "bì rán",
+   "hanViet": "tất nhiên",
+   "vietBoi": "phi ran",
+   "vietnamese": "không thể tránh khỏi",
+   "strokes": 17,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "形、名",
+   "band": 5,
+   "example": {
+    "hanzi": "必然",
+    "pinyin": "bì rán",
+    "vietnamese": "không thể tránh khỏi"
+   }
+  },
+  {
+   "hanzi": "必需",
+   "pinyin": "bì xū",
+   "hanViet": "tất nhu",
+   "vietBoi": "phi xu",
+   "vietnamese": "cần",
+   "strokes": 19,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "必需",
+    "pinyin": "bì xū",
+    "vietnamese": "cần"
+   }
+  },
+  {
+   "hanzi": "必要",
+   "pinyin": "bì yào",
+   "hanViet": "tất yếu",
+   "vietBoi": "phi yao",
+   "vietnamese": "cần thiết",
+   "strokes": 14,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "必要",
+    "pinyin": "bì yào",
+    "vietnamese": "cần thiết"
+   }
+  },
+  {
+   "hanzi": "毕竟",
+   "pinyin": "bì jìng",
+   "hanViet": "tất cánh",
+   "vietBoi": "phi ching",
+   "vietnamese": "sau tất cả",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "副",
+   "band": 5,
+   "example": {
+    "hanzi": "毕竟",
+    "pinyin": "bì jìng",
+    "vietnamese": "sau tất cả"
+   }
+  },
+  {
+   "hanzi": "闭幕式",
+   "pinyin": "bì mù shì",
+   "hanViet": "bế mạc thức",
+   "vietBoi": "phi mu sư",
+   "vietnamese": "lễ bế mạc",
+   "strokes": 25,
+   "tone": [
+    4,
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "闭幕式",
+    "pinyin": "bì mù shì",
+    "vietnamese": "lễ bế mạc"
+   }
+  },
+  {
+   "hanzi": "避免",
+   "pinyin": "bì miǎn",
+   "hanViet": "tị miễn",
+   "vietBoi": "phi mian",
+   "vietnamese": "ngăn chặn",
+   "strokes": 23,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "你刚才避免浪费了。",
+    "pinyin": "Nǐ gāngcái bìmiǎn làngfèi le",
+    "vietnamese": "Bạn vừa mới tránh lãng phí."
+   }
+  },
+  {
+   "hanzi": "变动",
+   "pinyin": "biàn dòng",
+   "hanViet": "biến động",
+   "vietBoi": "phian thonc",
+   "vietnamese": "thay đổi",
+   "strokes": 14,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "变动",
+    "pinyin": "biàn dòng",
+    "vietnamese": "thay đổi"
+   }
+  },
+  {
+   "hanzi": "便",
+   "pinyin": "biàn",
+   "hanViet": "tiện",
+   "vietBoi": "phian",
+   "vietnamese": "đơn giản",
+   "strokes": 9,
+   "tone": 4,
+   "pos": "副",
+   "band": 5,
+   "example": {
+    "hanzi": "便",
+    "pinyin": "biàn",
+    "vietnamese": "đơn giản"
+   }
+  },
+  {
+   "hanzi": "便利",
+   "pinyin": "biàn lì",
+   "hanViet": "tiện lợi",
+   "vietBoi": "phian li",
+   "vietnamese": "thuận tiện",
+   "strokes": 16,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "形、动",
+   "band": 5,
+   "example": {
+    "hanzi": "便利",
+    "pinyin": "biàn lì",
+    "vietnamese": "thuận tiện"
+   }
+  },
+  {
+   "hanzi": "便利店",
+   "pinyin": "biàn lì diàn",
+   "hanViet": "tiện lợi điếm",
+   "vietBoi": "phian li ten",
+   "vietnamese": "cửa hàng tiện lợi",
+   "strokes": 24,
+   "tone": [
+    4,
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "便利店",
+    "pinyin": "biàn lì diàn",
+    "vietnamese": "cửa hàng tiện lợi"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0203_1",
+   "title": "代词 — 彼此、如此、本",
+   "rule": "Số từ + Lượng từ + Danh từ. Danh từ tiếng Trung luôn cần lượng từ khi đếm: 两个人, 三本书.",
+   "example": {
+    "hanzi": "我买了两个苹果。",
+    "pinyin": "Wǒ mǎi le liǎng ge píngguǒ.",
+    "vietnamese": "Tôi mua hai quả táo."
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "是…的 (nhấn mạnh)"
+ ],
+ "exercises": [
+  {
+   "id": "e_0203_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “便”: Bạn vừa mới tránh lãng phí. Họ suýt tránh lãng phí. Bạn lần trước đã tránh lãng phí. Bạn l",
+     "hanzi": "你刚才避免浪费了。他们差点避免浪费。你上次避免浪费了。你这次避免浪费了。",
+     "speech": "你刚才避免浪费了。他们差点避免浪费。你上次避免浪费了。你这次避免浪费了。",
+     "options": [
+      "đơn giản",
+      "thuê",
+      "cửa hàng tiện lợi",
+      "thời hạn sử dụng"
+     ],
+     "answer": "đơn giản",
+     "hint": "“便” = đơn giản"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “避免”: Bạn vừa mới tránh lãng phí. Họ suýt tránh lãng phí. Bạn lần trước đã tránh lãng phí. Bạn l",
+     "hanzi": "你刚才避免浪费了。他们差点避免浪费。你上次避免浪费了。你这次避免浪费了。",
+     "speech": "你刚才避免浪费了。他们差点避免浪费。你上次避免浪费了。你这次避免浪费了。",
+     "options": [
+      "ngăn chặn",
+      "thuê",
+      "cửa hàng tiện lợi",
+      "thời hạn sử dụng"
+     ],
+     "answer": "ngăn chặn",
+     "hint": "“避免” = ngăn chặn"
+    }
+   ]
+  },
+  {
+   "id": "e_0203_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Rẻ nhất cho cô một trăm thôi, rẻ hơn là lỗ vốn đấy.”",
+     "hanzi": "最低给你一百吧，再____宜就赔本了。",
+     "pinyin": "Zuìdī gěi nǐ yì bǎi ba, zài piányi jiù péiběn le.",
+     "speech": "最低给你一百吧，再便宜就赔本了。",
+     "options": [
+      "便",
+      "最终",
+      "本地",
+      "爱护"
+     ],
+     "answer": "便",
+     "hint": "Đáp án: 便 = đơn giản"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Trong xã hội hiện đại, học tập suốt đời đã trở thành tố chất cốt lõi tất yếu của mỗi người.”",
+     "hanzi": "在现代社会中，终身学习已经成为每个人____备的核心素养。",
+     "pinyin": "Zài xiàndài shèhuì zhōng, zhōngshēn xuéxí yǐjīng chéngwéi měi ge rén bìbèi de héxīn sùyǎng.",
+     "speech": "在现代社会中，终身学习已经成为每个人必备的核心素养。",
+     "options": [
+      "必",
+      "最终",
+      "本地",
+      "爱护"
+     ],
+     "answer": "必",
+     "hint": "Đáp án: 必 = nhất định"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn vừa mới tránh lãng phí.”",
+     "hanzi": "你刚才____浪费了。",
+     "pinyin": "Nǐ gāngcái bìmiǎn làngfèi le",
+     "speech": "你刚才避免浪费了。",
+     "options": [
+      "避免",
+      "最终",
+      "本地",
+      "爱护"
+     ],
+     "answer": "避免",
+     "hint": "Đáp án: 避免 = ngăn chặn"
+    }
+   ]
+  },
+  {
+   "id": "e_0203_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “比分”",
+     "hanzi": "比分",
+     "pinyin": "bǐ fēn",
+     "speech": "比分",
+     "options": [
+      "tỷ số",
+      "kiếm tiền",
+      "mơ",
+      "chất lượng"
+     ],
+     "answer": "tỷ số",
+     "hint": "比分 — bǐ fēn — tỷ số"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “必要”",
+     "hanzi": "必要",
+     "pinyin": "bì yào",
+     "speech": "必要",
+     "options": [
+      "cần thiết",
+      "kiếm tiền",
+      "mơ",
+      "chất lượng"
+     ],
+     "answer": "cần thiết",
+     "hint": "必要 — bì yào — cần thiết"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “便利”",
+     "hanzi": "便利",
+     "pinyin": "biàn lì",
+     "speech": "便利",
+     "options": [
+      "thuận tiện",
+      "kiếm tiền",
+      "mơ",
+      "chất lượng"
+     ],
+     "answer": "thuận tiện",
+     "hint": "便利 — biàn lì — thuận tiện"
+    }
+   ]
+  },
+  {
+   "id": "e_0203_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "必然",
+     "pinyin": "bì rán",
+     "speech": "必然",
+     "options": [
+      "không thể tránh khỏi",
+      "trước",
+      "hình thành",
+      "ngón tay"
+     ],
+     "answer": "không thể tránh khỏi",
+     "hint": "必然 — bì rán — không thể tránh khỏi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "必需",
+     "pinyin": "bì xū",
+     "speech": "必需",
+     "options": [
+      "cần",
+      "trước",
+      "hình thành",
+      "ngón tay"
+     ],
+     "answer": "cần",
+     "hint": "必需 — bì xū — cần"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "必要",
+     "pinyin": "bì yào",
+     "speech": "必要",
+     "options": [
+      "cần thiết",
+      "trước",
+      "hình thành",
+      "ngón tay"
+     ],
+     "answer": "cần thiết",
+     "hint": "必要 — bì yào — cần thiết"
+    }
+   ]
+  },
+  {
+   "id": "e_0203_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “比分”",
+     "hanzi": "比分",
+     "pinyin": "bǐ fēn",
+     "speech": "比分",
+     "options": [
+      "tỷ số",
+      "chỗ ngồi",
+      "tác phẩm",
+      "bảo"
+     ],
+     "answer": "tỷ số",
+     "hint": "比分 — bǐ fēn — tỷ số"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “必然”",
+     "hanzi": "必然",
+     "pinyin": "bì rán",
+     "speech": "必然",
+     "options": [
+      "không thể tránh khỏi",
+      "chỗ ngồi",
+      "tác phẩm",
+      "bảo"
+     ],
+     "answer": "không thể tránh khỏi",
+     "hint": "必然 — bì rán — không thể tránh khỏi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “便利店”",
+     "hanzi": "便利店",
+     "pinyin": "biàn lì diàn",
+     "speech": "便利店",
+     "options": [
+      "cửa hàng tiện lợi",
+      "chỗ ngồi",
+      "tác phẩm",
+      "bảo"
+     ],
+     "answer": "cửa hàng tiện lợi",
+     "hint": "便利店 — biàn lì diàn — cửa hàng tiện lợi"
+    }
+   ]
+  },
+  {
+   "id": "e_0203_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “比例”",
+     "hanzi": "比例",
+     "pinyin": "bǐ lì",
+     "speech": "比例",
+     "options": [
+      "tỷ lệ",
+      "ngay lập tức",
+      "Ủng hộ",
+      "chỗ ngồi"
+     ],
+     "answer": "tỷ lệ",
+     "hint": "比例 — bǐ lì — tỷ lệ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “便利”",
+     "hanzi": "便利",
+     "pinyin": "biàn lì",
+     "speech": "便利",
+     "options": [
+      "thuận tiện",
+      "ngay lập tức",
+      "Ủng hộ",
+      "chỗ ngồi"
+     ],
+     "answer": "thuận tiện",
+     "hint": "便利 — biàn lì — thuận tiện"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “必然”",
+     "hanzi": "必然",
+     "pinyin": "bì rán",
+     "speech": "必然",
+     "options": [
+      "không thể tránh khỏi",
+      "ngay lập tức",
+      "Ủng hộ",
+      "chỗ ngồi"
+     ],
+     "answer": "không thể tránh khỏi",
+     "hint": "必然 — bì rán — không thể tránh khỏi"
+    }
+   ]
+  },
+  {
+   "id": "e_0203_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "避免",
+     "pinyin": "bì miǎn",
+     "speech": "避免",
+     "options": [
+      "ngăn chặn",
+      "khăn giấy",
+      "xoay",
+      "cần thiết"
+     ],
+     "answer": "ngăn chặn",
+     "hint": "避免 — bì miǎn — ngăn chặn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "比分",
+     "pinyin": "bǐ fēn",
+     "speech": "比分",
+     "options": [
+      "tỷ số",
+      "khăn giấy",
+      "xoay",
+      "sau tất cả"
+     ],
+     "answer": "tỷ số",
+     "hint": "比分 — bǐ fēn — tỷ số"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "变动",
+     "pinyin": "biàn dòng",
+     "speech": "变动",
+     "options": [
+      "thay đổi",
+      "khăn giấy",
+      "xoay",
+      "cần thiết"
+     ],
+     "answer": "thay đổi",
+     "hint": "变动 — biàn dòng — thay đổi"
+    }
+   ]
+  },
+  {
+   "id": "e_0203_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn vừa mới tránh lãng phí.”",
+     "hanzi": "你刚才____浪费了。",
+     "pinyin": "Nǐ gāngcái bìmiǎn làngfèi le",
+     "speech": "你刚才避免浪费了。",
+     "options": [
+      "避免",
+      "装",
+      "毕竟",
+      "唉"
+     ],
+     "answer": "避免",
+     "hint": "Đáp án: 避免 = ngăn chặn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Rẻ nhất cho cô một trăm thôi, rẻ hơn là lỗ vốn đấy.”",
+     "hanzi": "最低给你一百吧，再____宜就赔本了。",
+     "pinyin": "Zuìdī gěi nǐ yì bǎi ba, zài piányi jiù péiběn le.",
+     "speech": "最低给你一百吧，再便宜就赔本了。",
+     "options": [
+      "便",
+      "装",
+      "毕竟",
+      "唉"
+     ],
+     "answer": "便",
+     "hint": "Đáp án: 便 = đơn giản"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Trong xã hội hiện đại, học tập suốt đời đã trở thành tố chất cốt lõi tất yếu của mỗi người.”",
+     "hanzi": "在现代社会中，终身学习已经成为每个人____备的核心素养。",
+     "pinyin": "Zài xiàndài shèhuì zhōng, zhōngshēn xuéxí yǐjīng chéngwéi měi ge rén bìbèi de héxīn sùyǎng.",
+     "speech": "在现代社会中，终身学习已经成为每个人必备的核心素养。",
+     "options": [
+      "必",
+      "装",
+      "闭幕式",
+      "唉"
+     ],
+     "answer": "必",
+     "hint": "Đáp án: 必 = nhất định"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Kể lại chuyến đi. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 整个(zhěng gè)、整理(zhěng lǐ)、正常(zhèng cháng)、正好(zhèng hǎo)、正确(zhèng què)、正式(zhèng shì)、证(zhèng)、证件(zhèng jiàn)、证明(zhèng míng)、之(zhī)、之后(zhī hòu)、之间(zhī jiān)、之前(zhī qián)、之中(zhī zhōng)、支持(zhī chí)、支付(zhī fù)、知识(zhī shi)、直接(zhí jiē)、职业(zhí yè)、植物(zhí wù)、只好(zhǐ hǎo)、纸巾(zhǐ jīn)、指(zhǐ)、指出(zhǐ chū)、至少(zhì shǎo)、质量(zhì liàng)、中餐(zhōng cān)、中年(zhōng nián)、重点(chóng diǎn)、重视(zhòng shì)、周围(zhōu wéi)、主意(zhǔ yi)、祝(Zhù)、祝贺(zhù hè)、著名(zhù míng)、转(zhuǎi)、转发(zhuǎn fā)、转机(zhuǎn jī)、赚(zhuàn)、装(zhuāng)、准(zhǔn)、准确(zhǔn què)、准时(zhǔn shí)、资料(zī liào)、仔细(zǐ xì)、自(zì)、自然(zì rán)、自习(zì xí)、自信(zì xìn)、自学(zì xué)、总结(zǒng jié)、租(zū)、组(Zǔ)、最终(zuì zhōng)、尊重(zūn zhòng)、左右(zuǒ yòu)、作家(zuò jiā)、作品(zuò pǐn)、作为(zuò wéi)、作文(zuò wén)、作用(zuò yòng)、作者(zuò zhě)、座(zuò)、座位(zuò wèi)、做法(zuò fǎ)、做梦(zuò mèng)、唉(āi)、爱护(ài hù)、安(Ān)、安全带(ān quán dài)、安慰(ān wèi)、安装(ān zhuāng)、暗(àn)、熬夜(áo yè)、把握(bǎ wò)、白(Bái)、半夜(bàn yè)、傍晚(bàng wǎn)、包裹(bāo guǒ)、包含(bāo hán)、包括(bāo kuò)、包装(bāo zhuāng)、薄(Bó)、宝(bǎo)、宝贝(bǎo bèi)、宝贵(bǎo guì)、保(Bǎo)、保安(bǎo ān)、保持(bǎo chí)、保存(bǎo cún)、保留(bǎo liú)、保险(bǎo xiǎn)、保质期(bǎo zhì qī)、报到(bào dào)、报道(bào dào)、报警(bào jǐng)、抱怨(bào yuàn)、暴雨(bào yǔ)、背后(bèi hòu)、背景(bèi jǐng)、被子(bèi zi)、本地(běn dì)、本领(běn lǐng)、本人(běn rén)、本质(běn zhì)、比分(bǐ fēn)、比例(bǐ lì)、比喻(bǐ yù)、彼此(bǐ cǐ)、必(bì)、必然(bì rán)、必需(bì xū)、必要(bì yào)、毕竟(bì jìng)、闭幕式(bì mù shì)、避免(bì miǎn)、变动(biàn dòng)、便(biàn)、便利(biàn lì)、便利店(biàn lì diàn). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "比分",
+   "pinyin": "bǐ fēn"
+  },
+  {
+   "hanzi": "比例",
+   "pinyin": "bǐ lì"
+  },
+  {
+   "hanzi": "比喻",
+   "pinyin": "bǐ yù"
+  },
+  {
+   "hanzi": "彼此",
+   "pinyin": "bǐ cǐ"
+  },
+  {
+   "hanzi": "必",
+   "pinyin": "bì"
+  },
+  {
+   "hanzi": "必然",
+   "pinyin": "bì rán"
+  },
+  {
+   "hanzi": "必需",
+   "pinyin": "bì xū"
+  },
+  {
+   "hanzi": "必要",
+   "pinyin": "bì yào"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Kể lại chuyến đi. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Kể lại chuyến đi. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 7 từ mới, 1 bộ thủ; nắm: 是…的 (nhấn mạnh) Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 代词 — 彼此、如此、本",
+   "body": "\"代词 — 彼此、如此、本\" thuộc nhóm đại từ (代词). Đại từ thay thế danh từ chỉ người/vật. Tiếng Trung phân biệt ngôi và số rất chặt: 我 (tôi), 你 (bạn), 您 (bạn — lịch sự), 他/她/它 (anh ấy/cô ấy/nó), 咱们 (chúng ta — gồm cả người nghe). Đại từ nghi vấn (谁/什么/哪/怎么) đặt đúng vị trí của từ mà nó thay thế — không đảo như tiếng Việt. Mẫu câu: Đại từ đứng đúng vị trí danh từ nó thay thế. Giải thích: Số từ + Lượng từ + Danh từ. Danh từ tiếng Trung luôn cần lượng từ khi đếm: 两个人, 三本书. Ví dụ: 我买了两个苹果。 (Wǒ mǎi le liǎng ge píngguǒ.) — Tôi mua hai quả táo. Theo giáo trình HSK 3.0 (代词 — 指示代词): 彼此、如此、本 Câu mẫu chuẩn: 在日常交流中，我们应该尊重彼此。 / 他们已经认识很久了，对彼此的习惯非常了解。 / 这里的夏天异常炎热，年年如此。 ⚠️ Lỗi kinh điển: 您 là \"bạn\" lịch sự — dùng sai với người thân/bạn bè sẽ nghe xa cách. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我买了两个苹果。",
+     "pinyin": "Wǒ mǎi le liǎng ge píngguǒ.",
+     "vietnamese": "Tôi mua hai quả táo.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "比分",
+     "pinyin": "bǐ fēn",
+     "vietnamese": "tỷ số",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bỉ phân · bộ 比 · bộ 刀 \"Con dao / Lưỡi kiếm\" — Chỉ cắt, gọt, phân chia, hình phạt, sắc bén. · 8 nét · thanh 3,1 · tần suất #4795"
+    },
+    {
+     "hanzi": "比例",
+     "pinyin": "bǐ lì",
+     "vietnamese": "tỷ lệ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bỉ lệ · bộ 比 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 12 nét · thanh 3,4 · tần suất #4723"
+    },
+    {
+     "hanzi": "比喻",
+     "pinyin": "bǐ yù",
+     "vietnamese": "so sánh",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bỉ dụ · bộ 比 · 16 nét · thanh 3,4 · tần suất #8644"
+    },
+    {
+     "hanzi": "彼此",
+     "pinyin": "bǐ cǐ",
+     "vietnamese": "lẫn nhau",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: bỉ thử · bộ 彳 · bộ 彳 \"Bước đi / Đường phố\" — Chỉ bước đi, hành động di chuyển, chờ đợi, luật lệ. · 14 nét · thanh 3,3 · tần suất #2165"
+    },
+    {
+     "hanzi": "必",
+     "pinyin": "bì",
+     "vietnamese": "nhất định",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: tất · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 5 nét · thanh 4 · tần suất #2532"
+    },
+    {
+     "hanzi": "必然",
+     "pinyin": "bì rán",
+     "vietnamese": "không thể tránh khỏi",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tất nhiên · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 17 nét · thanh 4,2 · tần suất #5199"
+    },
+    {
+     "hanzi": "必需",
+     "pinyin": "bì xū",
+     "vietnamese": "cần",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tất nhu · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 19 nét · thanh 4,1 · tần suất #7251"
+    },
+    {
+     "hanzi": "必要",
+     "pinyin": "bì yào",
+     "vietnamese": "cần thiết",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tất yếu · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 14 nét · thanh 4,4 · tần suất #1191"
+    },
+    {
+     "hanzi": "毕竟",
+     "pinyin": "bì jìng",
+     "vietnamese": "sau tất cả",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: tất cánh · bộ 比 · 17 nét · thanh 4,4 · tần suất #2477"
+    },
+    {
+     "hanzi": "闭幕式",
+     "pinyin": "bì mù shì",
+     "vietnamese": "lễ bế mạc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bế mạc thức · bộ 门 · bộ 门 \"Cánh cửa / Cổng vào\" — Chỉ cửa ra vào, hỏi han, khoảng cách giữa hai cánh cửa. · 25 nét · thanh 4,4,4 · tần suất #34114"
+    },
+    {
+     "hanzi": "避免",
+     "pinyin": "bì miǎn",
+     "vietnamese": "ngăn chặn",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tị miễn · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 23 nét · thanh 4,3 · tần suất #2140",
+     "example": {
+      "hanzi": "你刚才避免浪费了。",
+      "pinyin": "Nǐ gāngcái bìmiǎn làngfèi le",
+      "vietnamese": "Bạn vừa mới tránh lãng phí."
+     }
+    },
+    {
+     "hanzi": "变动",
+     "pinyin": "biàn dòng",
+     "vietnamese": "thay đổi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: biến động · bộ 又 · bộ 力 \"Sức lực / Nỗ lực\" — Chỉ sức mạnh, cố gắng, lao động, giúp đỡ. · 14 nét · thanh 4,4 · tần suất #7124"
+    },
+    {
+     "hanzi": "便",
+     "pinyin": "biàn",
+     "vietnamese": "đơn giản",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: tiện · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 9 nét · thanh 4 · tần suất #811"
+    },
+    {
+     "hanzi": "便利",
+     "pinyin": "biàn lì",
+     "vietnamese": "thuận tiện",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tiện lợi · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 16 nét · thanh 4,4 · tần suất #5991"
+    },
+    {
+     "hanzi": "便利店",
+     "pinyin": "biàn lì diàn",
+     "vietnamese": "cửa hàng tiện lợi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tiện lợi điếm · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 24 nét · thanh 4,4,4 · tần suất #1000000"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “闭幕式” theo âm Hán-Việt “bế” rồi gắn nghĩa “lễ bế mạc” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 闭幕式 (bì mù shì) = lễ bế mạc [Hán-Việt: bế]\n• 便利店 (biàn lì diàn) = cửa hàng tiện lợi [Hán-Việt: tiện]\n• 避免 (bì miǎn) = ngăn chặn [Hán-Việt: tị]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 必 (tất)",
+   "seed": {
+    "hanzi": "必",
+    "pinyin": "bì",
+    "meaning": "nhất định; phải; sẽ; nhất thiết",
+    "hanviet": "tất",
+    "defEn": "surely, most certainly; must",
+    "radical": "心",
+    "strokes": 5,
+    "level": 3
+   },
+   "items": [
+    {
+     "hanzi": "必要",
+     "pinyin": "bìyào",
+     "vietnamese": "cần thiết"
+    },
+    {
+     "hanzi": "必然",
+     "pinyin": "bìrán",
+     "vietnamese": "không thể tránh khỏi"
+    },
+    {
+     "hanzi": "必需",
+     "pinyin": "bìxū",
+     "vietnamese": "cần"
+    },
+    {
+     "hanzi": "必须",
+     "pinyin": "bìxū",
+     "vietnamese": "Nhất thiết phải"
+    },
+    {
+     "hanzi": "不必",
+     "pinyin": "búbì",
+     "vietnamese": "không cần"
+    },
+    {
+     "hanzi": "必修",
+     "pinyin": "bìxiū",
+     "vietnamese": "(của một khóa học) bắt buộc"
+    },
+    {
+     "hanzi": "何必",
+     "pinyin": "hébì",
+     "vietnamese": "không cần thiết"
+    },
+    {
+     "hanzi": "必定",
+     "pinyin": "bìdìng",
+     "vietnamese": "chắc chắn"
+    },
+    {
+     "hanzi": "必将",
+     "pinyin": "bìjiāng",
+     "vietnamese": "nhất định"
+    },
+    {
+     "hanzi": "务必",
+     "pinyin": "wùbì",
+     "vietnamese": "phải"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 比分 (bǐ fēn) — tỷ số 比 = bỉ \"Bỉ\" + 分 = phân \"chia\" Âm Hán-Việt ghép: bỉ phân — gợi nhớ rất gần nghĩa thật. 2. 比例 (bǐ lì) — tỷ lệ 比 = bỉ \"Bỉ\" + 例 = lệ \"ví dụ\" Âm Hán-Việt ghép: bỉ lệ — gợi nhớ rất gần nghĩa thật. 3. 比喻 (bǐ yù) — so sánh 比 = bỉ \"Bỉ\" + 喻 = dụ \"\" Âm Hán-Việt ghép: bỉ dụ — gợi nhớ rất gần nghĩa thật. 4. 彼此 (bǐ cǐ) — lẫn nhau 彼 = bỉ \"đó\" + 此 = thử \"này\" Âm Hán-Việt ghép: bỉ thử — gợi nhớ rất gần nghĩa thật. 5. 必然 (bì rán) — không thể tránh khỏi 必 = tất \"nhất định\" + 然 = nhiên \"chắc chắn\" Âm Hán-Việt ghép: tất nhiên — gợi nhớ rất gần nghĩa thật. 6. 必需 (bì xū) — cần 必 = tất \"nhất định\" + 需 = nhu \"yêu cầu\" Âm Hán-Việt ghép: tất nhu — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 比 — Tỷ 比 (Bỉ) · 喻 () · 毕 (sau tất cả) 2. Bộ 心 — Trái tim / Tâm trí (biến thể 忄) 必 (nhất định) · 然 (chắc chắn) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 书面语 vs 口语 trong đề thi: phần nghe dùng khẩu ngữ ( gonna→要), phần đọc dùng thư ngữ — luyện tai với 2 tốc độ khác nhau. 2. Thành ngữ 成语: đừng học nghĩa đen — \"画蛇添足\" (vẽ rắn thêm chân) nghĩa là \"thừa thãi\". Học kèm 1 ví dụ duy nhất. 3. 被 động văn viết: 被 chỉ dùng khi thật sự bị động tiêu cực — đừng dịch mọi câu \"bị\" sang 被. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Tiết kiệm & ngân sách (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "他不喜欢做预算。",
+     "pinyin": "Tā bù xǐhuan zuò yùsuàn",
+     "vietnamese": "Anh ấy không thích lập ngân sách."
+    },
+    {
+     "hanzi": "咱们不喜欢记账。",
+     "pinyin": "Zánmen bù xǐhuan jì zhàng",
+     "vietnamese": "Chúng mình không thích ghi chép chi tiêu."
+    },
+    {
+     "hanzi": "我们不喜欢存钱。",
+     "pinyin": "Wǒmen bù xǐhuan cún qián",
+     "vietnamese": "Chúng tôi không thích gửi tiền."
+    },
+    {
+     "hanzi": "你不喜欢花钱太多。",
+     "pinyin": "Nǐ bù xǐhuan huā qián tài duō",
+     "vietnamese": "Bạn không thích chi tiêu quá nhiều."
+    },
+    {
+     "hanzi": "他们不喜欢比较价格。",
+     "pinyin": "Tāmen bù xǐhuan bǐjiào jiàgé",
+     "vietnamese": "Họ không thích so sánh giá."
+    },
+    {
+     "hanzi": "她没想到会避免浪费。",
+     "pinyin": "Tā méi xiǎngdào huì bìmiǎn làngfèi",
+     "vietnamese": "Chị ấy không ngờ sẽ tránh lãng phí."
+    },
+    {
+     "hanzi": "我以前计划开支。",
+     "pinyin": "Wǒ yǐqián jìhuà kāizhī",
+     "vietnamese": "Tôi trước đây kế hoạch chi tiêu."
+    },
+    {
+     "hanzi": "我经常省钱。",
+     "pinyin": "Wǒ jīngcháng shěng qián",
+     "vietnamese": "Tôi thường tiết kiệm tiền."
+    },
+    {
+     "hanzi": "你们经常做预算。",
+     "pinyin": "Nǐmen jīngcháng zuò yùsuàn",
+     "vietnamese": "Các bạn thường lập ngân sách."
+    },
+    {
+     "hanzi": "他经常记账。",
+     "pinyin": "Tā jīngcháng jì zhàng",
+     "vietnamese": "Anh ấy thường ghi chép chi tiêu."
+    },
+    {
+     "hanzi": "咱们经常存钱。",
+     "pinyin": "Zánmen jīngcháng cún qián",
+     "vietnamese": "Chúng mình thường gửi tiền."
+    },
+    {
+     "hanzi": "我们经常花钱太多。",
+     "pinyin": "Wǒmen jīngcháng huā qián tài duō",
+     "vietnamese": "Chúng tôi thường chi tiêu quá nhiều."
+    },
+    {
+     "hanzi": "你经常比较价格。",
+     "pinyin": "Nǐ jīngcháng bǐjiào jiàgé",
+     "vietnamese": "Bạn thường so sánh giá."
+    },
+    {
+     "hanzi": "他们一直担心会避免浪费。",
+     "pinyin": "Tāmen yìzhí dānxīn huì bìmiǎn làngfèi",
+     "vietnamese": "Họ luôn lo sẽ tránh lãng phí."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hỏi Giá Tiền & Mặc Cả Chợ Đêm",
+   "lines": [
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "帅哥 / 美女，来看一下！这件衣服很适合你。",
+     "pinyin": "Shuàigē / Měinǚ, lái kàn yíxià! Zhè jiàn yīfu hěn shìhé nǐ.",
+     "vietnamese": "Người đẹp ơi, ghé xem thử nào! Chiếc áo này hợp với bạn lắm."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "老板，这件衣服多少钱一件？",
+     "pinyin": "Lǎobǎn, zhè jiàn yīfu duōshao qián yí jiàn?",
+     "vietnamese": "Chủ quán ơi, chiếc áo này bao nhiêu tiền một chiếc?"
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "这个质量非常好，只要一百块钱。",
+     "pinyin": "Zhège zhìliàng fēicháng hǎo, zhǐ yào yìbǎi kuài qián.",
+     "vietnamese": "Cái này chất lượng cực kỳ tốt, chỉ có 100 tệ thôi."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "太贵了！便宜一点儿可以吗？八十块行不行？",
+     "pinyin": "Tài guì le! Piányi yìdiǎnr kěyǐ ma? Bāshí kuài xíng bu xíng?",
+     "vietnamese": "Đắt quá! Rẻ hơn chút được không ạ? 80 tệ được không?"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"必\" (bì)",
+     "options": [
+      "nhất định",
+      "cửa hàng tiện lợi",
+      "đơn giản",
+      "tỷ số"
+     ],
+     "answer": 0,
+     "explain": "\"必\" = nhất định. Ví dụ: nhất định"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"便利\" (biàn lì)",
+     "options": [
+      "thay đổi",
+      "so sánh",
+      "cửa hàng tiện lợi",
+      "thuận tiện"
+     ],
+     "answer": 3,
+     "explain": "\"便利\" = thuận tiện. Ví dụ: thuận tiện"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"必要\" (bì yào)",
+     "options": [
+      "tỷ lệ",
+      "thay đổi",
+      "cần thiết",
+      "lễ bế mạc"
+     ],
+     "answer": 2,
+     "explain": "\"必要\" = cần thiết. Ví dụ: cần thiết"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"闭幕式\"",
+     "options": [
+      "bì xū",
+      "bì mù shì",
+      "bì jìng",
+      "bì miǎn"
+     ],
+     "answer": 1,
+     "explain": "\"闭幕式\" đọc là bì mù shì = lễ bế mạc."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"必需\"",
+     "options": [
+      "bì jìng",
+      "bǐ yù",
+      "bì xū",
+      "biàn lì diàn"
+     ],
+     "answer": 2,
+     "explain": "\"必需\" đọc là bì xū = cần."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们不喜欢存钱。\" nghĩa là gì?",
+     "options": [
+      "Họ luôn lo sẽ tránh lãng phí",
+      "Chúng tôi không thích gửi tiền",
+      "Anh ấy không thích lập ngân sách",
+      "Bạn không thích chi tiêu quá nhiều"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Chúng tôi không thích gửi tiền."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们经常花钱太多。\" nghĩa là gì?",
+     "options": [
+      "Chúng mình thường gửi tiền",
+      "Tôi thường tiết kiệm tiền",
+      "Họ luôn lo sẽ tránh lãng phí",
+      "Chúng tôi thường chi tiêu quá nhiều"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Chúng tôi thường chi tiêu quá nhiều."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我买了两个苹果。\" (ví dụ 代词 — 彼此、如此、本) nghĩa là gì?",
+     "options": [
+      "Chúng tôi không thích gửi tiền",
+      "Chúng mình không thích ghi chép chi tiêu",
+      "Anh ấy không thích lập ngân sách",
+      "Tôi mua hai quả táo"
+     ],
+     "answer": 3,
+     "explain": "Đây là ví dụ của 代词 — 彼此、如此、本: Số từ + Lượng từ + Danh từ. Danh từ tiếng Trung luôn cần lượng từ khi đếm: 两个人, 三本书."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你刚才＿＿浪费了。” (Bạn vừa mới tránh lãng phí.)",
+     "answer": "避免",
+     "explain": "Câu đúng: 你刚才避免浪费了。 (Nǐ gāngcái bìmiǎn làngfèi le) — “避免” = ngăn chặn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: cần",
+     "answer": "必需",
+     "explain": "Đáp án: 必需 (bì xū) = cần."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: tỷ lệ",
+     "answer": "比例",
+     "explain": "Đáp án: 比例 (bǐ lì) = tỷ lệ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “彼此” (lẫn nhau): “彼此” đọc là “＿＿”",
+     "answer": "bǐ cǐ",
+     "explain": "彼此 đọc là bǐ cǐ = lẫn nhau."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"代词 — 彼此、如此、本\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Số từ + Lượng từ + Danh từ. Danh từ tiếng Trung luôn cần lượng từ khi đếm: 两个人, 三本书.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"失误\" (shīwù) và \"事物\" (shìwù) chỉ khác thanh điệu. \"事物\" nghĩa là gì?",
+     "options": [
+      "cửa hàng tiện lợi",
+      "sự vật",
+      "cần thiết",
+      "thuận tiện"
+     ],
+     "answer": 1,
+     "explain": "\"失误\" = sai sót · \"事物\" = sự vật — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"江\" (jiāng) và \"降\" (jiàng) chỉ khác thanh điệu. \"降\" nghĩa là gì?",
+     "options": [
+      "thuận tiện",
+      "thay đổi",
+      "đơn giản",
+      "rơi"
+     ],
+     "answer": 3,
+     "explain": "\"江\" = họ [Jiang1] · \"降\" = rơi — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 我们差点＿＿浪费。",
+     "options": [
+      "比例",
+      "比分",
+      "变动",
+      "避免"
+     ],
+     "answer": 3,
+     "explain": "Câu đúng: 我们差点避免浪费。 (Wǒmen chàdiǎn bìmiǎn làngfèi) — Chúng tôi suýt tránh lãng phí. · \"避免\" = ngăn chặn."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 别人。 / 我们不喜欢 / 原谅",
+     "answer": "我们不喜欢原谅别人。",
+     "explain": "Câu đúng: 我们不喜欢原谅别人。 (Wǒmen bù xǐhuan yuánliàng biérén) — Chúng tôi không thích tha thứ cho người khác."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (代词 — 彼此、如此、本). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Kể lại chuyến đi — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 代词 — 彼此、如此、本.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 7 từ mới, 1 bộ thủ; nắm: 是…的 (nhấn mạnh)"
+ ],
+ "summary": "Ngày 203: Kể lại chuyến đi — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (比分 比例 比喻 彼此 必) — ngày mai: Kể lại chuyến đi — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

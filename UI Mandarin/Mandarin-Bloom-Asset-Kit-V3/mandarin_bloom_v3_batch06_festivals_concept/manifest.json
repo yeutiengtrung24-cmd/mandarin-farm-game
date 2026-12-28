@@ -1,0 +1,177 @@
+{
+  "kit": "Mandarin Bloom Asset Kit V3",
+  "batch": "06_festival_library",
+  "status": "festival_concept_tiles_only_incomplete",
+  "festival_count": 14,
+  "target_per_festival": [
+    "hero illustration",
+    "accessory pack",
+    "decorative frame",
+    "festival VFX pack"
+  ],
+  "delivered": {
+    "individual_concept_tiles": 14,
+    "format": "PNG RGBA container; source background transparency not verified"
+  },
+  "qa": {
+    "true_transparency": false,
+    "hero_accessory_frame_vfx_separated": false,
+    "production_ready": false
+  },
+  "festivals": [
+    {
+      "id": "spring_festival",
+      "title": "Spring Festival",
+      "concept_file": "festival_concepts/spring_festival_concept.png",
+      "art_direction": "red lanterns, plum blossoms, firecrackers, red envelope, gold ingots",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "lantern_festival",
+      "title": "Lantern Festival",
+      "concept_file": "festival_concepts/lantern_festival_concept.png",
+      "art_direction": "hanging lanterns, tangyuan, lotus flowers",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "qingming_festival",
+      "title": "Qingming Festival",
+      "concept_file": "festival_concepts/qingming_festival_concept.png",
+      "art_direction": "willow branches, kite, spring blossoms",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "dragon_boat_festival",
+      "title": "Dragon Boat Festival",
+      "concept_file": "festival_concepts/dragon_boat_festival_concept.png",
+      "art_direction": "dragon boat, river waves, zongzi, drum",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "qixi_festival",
+      "title": "Qixi Festival",
+      "concept_file": "festival_concepts/qixi_festival_concept.png",
+      "art_direction": "magpie bridge, paired magpies, pink blossoms",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "ghost_festival",
+      "title": "Ghost Festival",
+      "concept_file": "festival_concepts/ghost_festival_concept.png",
+      "art_direction": "lotus lanterns and incense offering",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "mid_autumn_festival",
+      "title": "Mid-Autumn Festival",
+      "concept_file": "festival_concepts/mid_autumn_festival_concept.png",
+      "art_direction": "full moon, mooncakes, rabbit, lantern",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "double_ninth_festival",
+      "title": "Double Ninth Festival",
+      "concept_file": "festival_concepts/double_ninth_festival_concept.png",
+      "art_direction": "golden chrysanthemums, mountain pavilion, tea",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "winter_solstice",
+      "title": "Winter Solstice",
+      "concept_file": "festival_concepts/winter_solstice_concept.png",
+      "art_direction": "snowy plum branch, tangyuan bowl, winter lantern",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "laba_festival",
+      "title": "Laba Festival",
+      "concept_file": "festival_concepts/laba_festival_concept.png",
+      "art_direction": "Laba porridge, garlic, red festive pouch",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "new_year_reunion",
+      "title": "New Year Reunion",
+      "concept_file": "festival_concepts/new_year_reunion_concept.png",
+      "art_direction": "family reunion feast, lanterns, plum blossoms",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "national_day",
+      "title": "National Day",
+      "concept_file": "festival_concepts/national_day_concept.png",
+      "art_direction": "celebratory flag, fireworks, landmark architecture",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "childrens_day",
+      "title": "Children's Day",
+      "concept_file": "festival_concepts/childrens_day_concept.png",
+      "art_direction": "balloons, toys, pinwheel, gifts",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    },
+    {
+      "id": "graduation_celebration",
+      "title": "Graduation Celebration",
+      "concept_file": "festival_concepts/graduation_celebration_concept.png",
+      "art_direction": "books, graduation cap, pencils, flowers",
+      "status": "single_concept_tile_only",
+      "hero_asset": "not_separated",
+      "accessories": "not_separated",
+      "decorative_frame": "not_created",
+      "vfx": "not_created"
+    }
+  ]
+}

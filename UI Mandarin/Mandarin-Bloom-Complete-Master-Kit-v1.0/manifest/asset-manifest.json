@@ -1,0 +1,568 @@
+{
+  "schemaVersion": "1.0.0",
+  "brand": "Mandarin Bloom",
+  "tagline": "Small Steps, Big Chinese Dreams!",
+  "notes": "Reference boards are art direction only. Individual character pose PNGs and SVG icons/effects are usable assets. Mascot strip remains reference-only due baked checkerboard.",
+  "assets": [
+    {
+      "id": "README",
+      "path": "README.md",
+      "type": "md",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "brand.landing-brand-reference",
+      "path": "brand/landing-brand-reference.webp",
+      "type": "webp",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "brand.master-visual-board",
+      "path": "brand/master-visual-board.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "characters.main-character.character-pose-sheet",
+      "path": "characters/main-character/character-pose-sheet.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "characters.main-character.poses.celebrating",
+      "path": "characters/main-character/poses/celebrating.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "characters.main-character.poses.listening-headphones",
+      "path": "characters/main-character/poses/listening-headphones.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "characters.main-character.poses.pointing-guide",
+      "path": "characters/main-character/poses/pointing-guide.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "characters.main-character.poses.reading-book",
+      "path": "characters/main-character/poses/reading-book.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "characters.main-character.poses.seated-thinking",
+      "path": "characters/main-character/poses/seated-thinking.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "characters.main-character.poses.standing-neutral",
+      "path": "characters/main-character/poses/standing-neutral.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "characters.main-character.poses.wave-happy",
+      "path": "characters/main-character/poses/wave-happy.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "characters.main-character.poses.writing-notes",
+      "path": "characters/main-character/poses/writing-notes.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "characters.mascot.reference.mascot-original-strip",
+      "path": "characters/mascot/reference/mascot-original-strip.webp",
+      "type": "webp",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "components.MbIcon",
+      "path": "components/MbIcon.tsx",
+      "type": "tsx",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "components.MbMascot",
+      "path": "components/MbMascot.tsx",
+      "type": "tsx",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "docs.ASSET_PIPELINE",
+      "path": "docs/ASSET_PIPELINE.md",
+      "type": "md",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "docs.BRAND_GUIDELINES",
+      "path": "docs/BRAND_GUIDELINES.md",
+      "type": "md",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "docs.CODEX_HANDOFF",
+      "path": "docs/CODEX_HANDOFF.md",
+      "type": "md",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "docs.DELIVERY_STATUS",
+      "path": "docs/DELIVERY_STATUS.md",
+      "type": "md",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "effects.svg.cloud",
+      "path": "effects/svg/cloud.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "effects.svg.heart",
+      "path": "effects/svg/heart.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "effects.svg.petal",
+      "path": "effects/svg/petal.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "effects.svg.sparkle",
+      "path": "effects/svg/sparkle.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.arrow-right",
+      "path": "icons/arrow-right.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.book-check",
+      "path": "icons/book-check.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.book-open",
+      "path": "icons/book-open.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.calendar",
+      "path": "icons/calendar.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.camera",
+      "path": "icons/camera.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.chart",
+      "path": "icons/chart.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.chat",
+      "path": "icons/chat.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.check",
+      "path": "icons/check.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.clock",
+      "path": "icons/clock.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.cloud",
+      "path": "icons/cloud.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.flame",
+      "path": "icons/flame.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.flower",
+      "path": "icons/flower.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.gamification.flame",
+      "path": "icons/gamification/flame.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.gamification.flower",
+      "path": "icons/gamification/flower.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.gamification.gift",
+      "path": "icons/gamification/gift.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.gamification.heart",
+      "path": "icons/gamification/heart.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.gamification.leaf",
+      "path": "icons/gamification/leaf.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.gamification.star",
+      "path": "icons/gamification/star.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.gamification.trophy",
+      "path": "icons/gamification/trophy.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.gift",
+      "path": "icons/gift.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.headphones",
+      "path": "icons/headphones.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.heart",
+      "path": "icons/heart.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.home",
+      "path": "icons/home.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.leaf",
+      "path": "icons/leaf.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.learning.book-check",
+      "path": "icons/learning/book-check.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.learning.camera",
+      "path": "icons/learning/camera.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.learning.chat",
+      "path": "icons/learning/chat.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.learning.clock",
+      "path": "icons/learning/clock.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.learning.headphones",
+      "path": "icons/learning/headphones.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.learning.lightbulb",
+      "path": "icons/learning/lightbulb.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.learning.play",
+      "path": "icons/learning/play.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.learning.volume",
+      "path": "icons/learning/volume.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.lightbulb",
+      "path": "icons/lightbulb.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.lock",
+      "path": "icons/lock.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.navigation.book-open",
+      "path": "icons/navigation/book-open.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.navigation.calendar",
+      "path": "icons/navigation/calendar.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.navigation.chart",
+      "path": "icons/navigation/chart.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.navigation.home",
+      "path": "icons/navigation/home.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.navigation.search",
+      "path": "icons/navigation/search.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.navigation.settings",
+      "path": "icons/navigation/settings.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.pin",
+      "path": "icons/pin.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.play",
+      "path": "icons/play.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.search",
+      "path": "icons/search.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.settings",
+      "path": "icons/settings.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.star",
+      "path": "icons/star.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.system.arrow-right",
+      "path": "icons/system/arrow-right.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.system.check",
+      "path": "icons/system/check.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.system.cloud",
+      "path": "icons/system/cloud.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.system.lock",
+      "path": "icons/system/lock.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.system.pin",
+      "path": "icons/system/pin.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.trophy",
+      "path": "icons/trophy.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "icons.volume",
+      "path": "icons/volume.svg",
+      "type": "svg",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "illustrations.reference-boards.brand-asset-overview",
+      "path": "illustrations/reference-boards/brand-asset-overview.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "illustrations.reference-boards.complete-asset-overview",
+      "path": "illustrations/reference-boards/complete-asset-overview.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "illustrations.reference-boards.wide-asset-overview",
+      "path": "illustrations/reference-boards/wide-asset-overview.png",
+      "type": "png",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "tokens.brand",
+      "path": "tokens/brand.css",
+      "type": "css",
+      "status": "available",
+      "reuse": true
+    },
+    {
+      "id": "tokens.theme",
+      "path": "tokens/theme.json",
+      "type": "json",
+      "status": "available",
+      "reuse": true
+    }
+  ]
+}

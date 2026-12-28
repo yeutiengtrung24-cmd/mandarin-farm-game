@@ -1,0 +1,1365 @@
+{
+ "meta": {
+  "day_id": 339,
+  "day_code": "0339",
+  "theme": "Nghe hội thoại tốc độ thường — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 7 từ mới, 1 bộ thủ; nắm: Bắt số, giờ, địa điểm",
+  "week_topic": "Nghe hội thoại tốc độ thường",
+  "week_global": 46,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "new",
+  "phase": 3,
+  "month": 12,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "预计",
+   "pinyin": "yù jì",
+   "hanViet": "dự kế",
+   "vietBoi": "yu chi",
+   "vietnamese": "dự báo",
+   "strokes": 14,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "预计",
+    "pinyin": "yù jì",
+    "vietnamese": "dự báo"
+   }
+  },
+  {
+   "hanzi": "预约",
+   "pinyin": "yù yuē",
+   "hanViet": "dự ước",
+   "vietBoi": "yu yue",
+   "vietnamese": "đặt chỗ",
+   "strokes": 16,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "我想预约检查。",
+    "pinyin": "Wǒ xiǎng yùyuē jiǎnchá",
+    "vietnamese": "Tôi muốn đặt lịch kiểm tra."
+   }
+  },
+  {
+   "hanzi": "元旦",
+   "pinyin": "Yuán dàn",
+   "hanViet": "nguyên đán",
+   "vietBoi": "doan than",
+   "vietnamese": "Ngày Tết Nguyên Đán",
+   "strokes": 9,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "元旦",
+    "pinyin": "Yuán dàn",
+    "vietnamese": "Ngày Tết Nguyên Đán"
+   }
+  },
+  {
+   "hanzi": "员工",
+   "pinyin": "yuán gōng",
+   "hanViet": "viên công",
+   "vietBoi": "doan cung",
+   "vietnamese": "nhân viên",
+   "strokes": 10,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "员工",
+    "pinyin": "yuán gōng",
+    "vietnamese": "nhân viên"
+   }
+  },
+  {
+   "hanzi": "原",
+   "pinyin": "Yuán",
+   "hanViet": "nguyên",
+   "vietBoi": "doan",
+   "vietnamese": "trước đây",
+   "strokes": 10,
+   "tone": 2,
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "原",
+    "pinyin": "Yuán",
+    "vietnamese": "trước đây"
+   }
+  },
+  {
+   "hanzi": "原有",
+   "pinyin": "yuán yǒu",
+   "hanViet": "nguyên hữu",
+   "vietBoi": "doan dẩu",
+   "vietnamese": "gốc",
+   "strokes": 16,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "Động từ",
+   "band": 5,
+   "example": {
+    "hanzi": "原有",
+    "pinyin": "yuán yǒu",
+    "vietnamese": "gốc"
+   }
+  },
+  {
+   "hanzi": "原则",
+   "pinyin": "yuán zé",
+   "hanViet": "nguyên tắc",
+   "vietBoi": "doan xhe",
+   "vietnamese": "nguyên tắc",
+   "strokes": 16,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "原则",
+    "pinyin": "yuán zé",
+    "vietnamese": "nguyên tắc"
+   }
+  },
+  {
+   "hanzi": "圆",
+   "pinyin": "yuán",
+   "hanViet": "viên",
+   "vietBoi": "doan",
+   "vietnamese": "hình tròn",
+   "strokes": 10,
+   "tone": 2,
+   "pos": "名、形",
+   "band": 5,
+   "example": {
+    "hanzi": "圆",
+    "pinyin": "yuán",
+    "vietnamese": "hình tròn"
+   }
+  },
+  {
+   "hanzi": "愿",
+   "pinyin": "yuàn",
+   "hanViet": "nguyện",
+   "vietBoi": "doan",
+   "vietnamese": "thành thật và thận trọng",
+   "strokes": 14,
+   "tone": 4,
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "我愿变成童话里，你爱的那个天使",
+    "pinyin": "Wǒ yuàn biànchéng tónghuà lǐ, nǐ ài de nà ge tiānshǐ",
+    "vietnamese": "Anh nguyện hóa thành thiên sứ mà em từng say đắm trong truyện cổ tích"
+   }
+  },
+  {
+   "hanzi": "愿望",
+   "pinyin": "yuàn wàng",
+   "hanViet": "nguyện vọng",
+   "vietBoi": "doan wanc",
+   "vietnamese": "khát vọng",
+   "strokes": 25,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "愿望",
+    "pinyin": "yuàn wàng",
+    "vietnamese": "khát vọng"
+   }
+  },
+  {
+   "hanzi": "约定",
+   "pinyin": "yuē dìng",
+   "hanViet": "ước định",
+   "vietBoi": "yue thinc",
+   "vietnamese": "thoả thuận (sau khi thảo luận)",
+   "strokes": 14,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "约定",
+    "pinyin": "yuē dìng",
+    "vietnamese": "thoả thuận (sau khi thảo luận)"
+   }
+  },
+  {
+   "hanzi": "运",
+   "pinyin": "yùn",
+   "hanViet": "vận",
+   "vietBoi": "yun",
+   "vietnamese": "di chuyển",
+   "strokes": 7,
+   "tone": 4,
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "收获的粮食会被运到城市。",
+    "pinyin": "Shōuhuò de liángshí huì bèi yùn dào chéngshì.",
+    "vietnamese": "Lương thực thu hoạch được sẽ được vận chuyển đến thành phố."
+   }
+  },
+  {
+   "hanzi": "运费",
+   "pinyin": "yùn fèi",
+   "hanViet": "vận phí",
+   "vietBoi": "vận phí",
+   "vietnamese": "phí vận chuyển",
+   "strokes": 16,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "咱们想问运费。",
+    "pinyin": "Zánmen xiǎng wèn yùnfèi",
+    "vietnamese": "Chúng mình muốn hỏi phí vận chuyển."
+   }
+  },
+  {
+   "hanzi": "运气",
+   "pinyin": "yùn qi",
+   "hanViet": "vận khí",
+   "vietBoi": "yun chi",
+   "vietnamese": "vận may (tốt hoặc xấu)",
+   "strokes": 11,
+   "tone": [
+    4,
+    5
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "运气",
+    "pinyin": "yùn qi",
+    "vietnamese": "vận may (tốt hoặc xấu)"
+   }
+  },
+  {
+   "hanzi": "运输",
+   "pinyin": "yùn shū",
+   "hanViet": "vận thâu",
+   "vietBoi": "yun su",
+   "vietnamese": "vận chuyển",
+   "strokes": 20,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "航空运输能力显著提升。",
+    "pinyin": "Hángkōng yùnshū nénglì xiǎnzhù tíshēng.",
+    "vietnamese": "Năng lực vận tải hàng không được nâng cao đáng kể."
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0339_1",
+   "title": "复句 — 即使……，也……",
+   "rule": "也 / 都 + Động từ. 也 nghĩa là \"cũng\", 都 nghĩa là \"đều\", cả hai đứng sau chủ ngữ và trước động từ.",
+   "example": {
+    "hanzi": "我们也想去。",
+    "pinyin": "Wǒmen yě xiǎng qù.",
+    "vietnamese": "Chúng tôi cũng muốn đi."
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "Bắt số, giờ, địa điểm"
+ ],
+ "exercises": [
+  {
+   "id": "e_0339_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “原”: Tôi định đặt lịch kiểm tra. Các bạn sẽ đặt lịch kiểm tra. Tôi thích đặt lịch kiểm tra. Tôi",
+     "hanzi": "我打算预约检查。你们会预约检查。我喜欢预约检查。我经常预约检查。",
+     "speech": "我打算预约检查。你们会预约检查。我喜欢预约检查。我经常预约检查。",
+     "options": [
+      "trước đây",
+      "duyên dáng",
+      "lâu đời (truyền thống, lịch sử, v.v.)",
+      "nhiệm vụ"
+     ],
+     "answer": "trước đây",
+     "hint": "“原” = trước đây"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “预计”: Tôi định đặt lịch kiểm tra. Các bạn sẽ đặt lịch kiểm tra. Tôi thích đặt lịch kiểm tra. Tôi",
+     "hanzi": "我打算预约检查。你们会预约检查。我喜欢预约检查。我经常预约检查。",
+     "speech": "我打算预约检查。你们会预约检查。我喜欢预约检查。我经常预约检查。",
+     "options": [
+      "dự báo",
+      "người dùng",
+      "ngô",
+      "can đảm"
+     ],
+     "answer": "dự báo",
+     "hint": "“预计” = dự báo"
+    }
+   ]
+  },
+  {
+   "id": "e_0339_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Anh nguyện hóa thành thiên sứ mà em từng say đắm trong truyện cổ tích”",
+     "hanzi": "我____变成童话里，你爱的那个天使",
+     "pinyin": "Wǒ yuàn biànchéng tónghuà lǐ, nǐ ài de nà ge tiānshǐ",
+     "speech": "我愿变成童话里，你爱的那个天使",
+     "options": [
+      "愿",
+      "有限",
+      "预计",
+      "移动"
+     ],
+     "answer": "愿",
+     "hint": "Đáp án: 愿 = thành thật và thận trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn đặt lịch kiểm tra.”",
+     "hanzi": "我想____检查。",
+     "pinyin": "Wǒ xiǎng yùyuē jiǎnchá",
+     "speech": "我想预约检查。",
+     "options": [
+      "预约",
+      "有限",
+      "预计",
+      "移动"
+     ],
+     "answer": "预约",
+     "hint": "Đáp án: 预约 = đặt chỗ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Lương thực thu hoạch được sẽ được vận chuyển đến thành phố.”",
+     "hanzi": "收获的粮食会被____到城市。",
+     "pinyin": "Shōuhuò de liángshí huì bèi yùn dào chéngshì.",
+     "speech": "收获的粮食会被运到城市。",
+     "options": [
+      "运",
+      "有限",
+      "预计",
+      "移动"
+     ],
+     "answer": "运",
+     "hint": "Đáp án: 运 = di chuyển"
+    }
+   ]
+  },
+  {
+   "id": "e_0339_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “原”",
+     "hanzi": "原",
+     "pinyin": "Yuán",
+     "speech": "原",
+     "options": [
+      "trước đây",
+      "nước mắt",
+      "do dự",
+      "Vũ Thủy hoặc Nước Mưa, tiết khí thứ 2 trong 24 tiết khí 二十四節氣|二十四节气, 19 tháng 2-5 tháng 3"
+     ],
+     "answer": "trước đây",
+     "hint": "原 — Yuán — trước đây"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “愿”",
+     "hanzi": "愿",
+     "pinyin": "yuàn",
+     "speech": "愿",
+     "options": [
+      "thành thật và thận trọng",
+      "nước mắt",
+      "do dự",
+      "Vũ Thủy hoặc Nước Mưa, tiết khí thứ 2 trong 24 tiết khí 二十四節氣|二十四节气, 19 tháng 2-5 tháng 3"
+     ],
+     "answer": "thành thật và thận trọng",
+     "hint": "愿 — yuàn — thành thật và thận trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “员工”",
+     "hanzi": "员工",
+     "pinyin": "yuán gōng",
+     "speech": "员工",
+     "options": [
+      "nhân viên",
+      "nước mắt",
+      "do dự",
+      "Vũ Thủy hoặc Nước Mưa, tiết khí thứ 2 trong 24 tiết khí 二十四節氣|二十四节气, 19 tháng 2-5 tháng 3"
+     ],
+     "answer": "nhân viên",
+     "hint": "员工 — yuán gōng — nhân viên"
+    }
+   ]
+  },
+  {
+   "id": "e_0339_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "运",
+     "pinyin": "yùn",
+     "speech": "运",
+     "options": [
+      "di chuyển",
+      "công dụng",
+      "bất ngờ",
+      "ôm ấp"
+     ],
+     "answer": "di chuyển",
+     "hint": "运 — yùn — di chuyển"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "原",
+     "pinyin": "Yuán",
+     "speech": "原",
+     "options": [
+      "trước đây",
+      "loại",
+      "bản sao của phim",
+      "nên"
+     ],
+     "answer": "trước đây",
+     "hint": "原 — Yuán — trước đây"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "圆",
+     "pinyin": "yuán",
+     "speech": "圆",
+     "options": [
+      "hình tròn",
+      "loại",
+      "bản sao của phim",
+      "nên"
+     ],
+     "answer": "hình tròn",
+     "hint": "圆 — yuán — hình tròn"
+    }
+   ]
+  },
+  {
+   "id": "e_0339_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “愿望”",
+     "hanzi": "愿望",
+     "pinyin": "yuàn wàng",
+     "speech": "愿望",
+     "options": [
+      "khát vọng",
+      "nhiệm vụ",
+      "điều trị y tế",
+      "trong trường hợp (điều gì đó xảy ra)"
+     ],
+     "answer": "khát vọng",
+     "hint": "愿望 — yuàn wàng — khát vọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “运输”",
+     "hanzi": "运输",
+     "pinyin": "yùn shū",
+     "speech": "运输",
+     "options": [
+      "vận chuyển",
+      "nhiệm vụ",
+      "điều trị y tế",
+      "trong trường hợp (điều gì đó xảy ra)"
+     ],
+     "answer": "vận chuyển",
+     "hint": "运输 — yùn shū — vận chuyển"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “原则”",
+     "hanzi": "原则",
+     "pinyin": "yuán zé",
+     "speech": "原则",
+     "options": [
+      "nguyên tắc",
+      "nhiệm vụ",
+      "điều trị y tế",
+      "trong trường hợp (điều gì đó xảy ra)"
+     ],
+     "answer": "nguyên tắc",
+     "hint": "原则 — yuán zé — nguyên tắc"
+    }
+   ]
+  },
+  {
+   "id": "e_0339_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “约定”",
+     "hanzi": "约定",
+     "pinyin": "yuē dìng",
+     "speech": "约定",
+     "options": [
+      "thoả thuận (sau khi thảo luận)",
+      "kinh doanh",
+      "dự báo",
+      "trang nghiêm"
+     ],
+     "answer": "thoả thuận (sau khi thảo luận)",
+     "hint": "约定 — yuē dìng — thoả thuận (sau khi thảo luận)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “员工”",
+     "hanzi": "员工",
+     "pinyin": "yuán gōng",
+     "speech": "员工",
+     "options": [
+      "nhân viên",
+      "kinh doanh",
+      "dự báo",
+      "trang nghiêm"
+     ],
+     "answer": "nhân viên",
+     "hint": "员工 — yuán gōng — nhân viên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “运输”",
+     "hanzi": "运输",
+     "pinyin": "yùn shū",
+     "speech": "运输",
+     "options": [
+      "vận chuyển",
+      "kinh doanh",
+      "dự báo",
+      "trang nghiêm"
+     ],
+     "answer": "vận chuyển",
+     "hint": "运输 — yùn shū — vận chuyển"
+    }
+   ]
+  },
+  {
+   "id": "e_0339_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "元旦",
+     "pinyin": "Yuán dàn",
+     "speech": "元旦",
+     "options": [
+      "Ngày Tết Nguyên Đán",
+      "hữu ích",
+      "vận chuyển",
+      "ngăn ngừa"
+     ],
+     "answer": "Ngày Tết Nguyên Đán",
+     "hint": "元旦 — Yuán dàn — Ngày Tết Nguyên Đán"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "运气",
+     "pinyin": "yùn qi",
+     "speech": "运气",
+     "options": [
+      "vận may (tốt hoặc xấu)",
+      "hữu ích",
+      "vận chuyển",
+      "ngăn ngừa"
+     ],
+     "answer": "vận may (tốt hoặc xấu)",
+     "hint": "运气 — yùn qi — vận may (tốt hoặc xấu)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "原有",
+     "pinyin": "yuán yǒu",
+     "speech": "原有",
+     "options": [
+      "gốc",
+      "hữu ích",
+      "vận chuyển",
+      "ngăn ngừa"
+     ],
+     "answer": "gốc",
+     "hint": "原有 — yuán yǒu — gốc"
+    }
+   ]
+  },
+  {
+   "id": "e_0339_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Anh nguyện hóa thành thiên sứ mà em từng say đắm trong truyện cổ tích”",
+     "hanzi": "我____变成童话里，你爱的那个天使",
+     "pinyin": "Wǒ yuàn biànchéng tónghuà lǐ, nǐ ài de nà ge tiānshǐ",
+     "speech": "我愿变成童话里，你爱的那个天使",
+     "options": [
+      "愿",
+      "因而",
+      "优势",
+      "一次性"
+     ],
+     "answer": "愿",
+     "hint": "Đáp án: 愿 = thành thật và thận trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Năng lực vận tải hàng không được nâng cao đáng kể.”",
+     "hanzi": "航空____能力显著提升。",
+     "pinyin": "Hángkōng yùnshū nénglì xiǎnzhù tíshēng.",
+     "speech": "航空运输能力显著提升。",
+     "options": [
+      "运输",
+      "因而",
+      "优势",
+      "一次性"
+     ],
+     "answer": "运输",
+     "hint": "Đáp án: 运输 = vận chuyển"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Lương thực thu hoạch được sẽ được vận chuyển đến thành phố.”",
+     "hanzi": "收获的粮食会被____到城市。",
+     "pinyin": "Shōuhuò de liángshí huì bèi yùn dào chéngshì.",
+     "speech": "收获的粮食会被运到城市。",
+     "options": [
+      "运",
+      "因而",
+      "优势",
+      "一次性"
+     ],
+     "answer": "运",
+     "hint": "Đáp án: 运 = di chuyển"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Nghe hội thoại tốc độ thường. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 压岁钱(yā suì qián)、呀(ya)、押金(yā jīn)、鸭子(yā zi)、牙齿(yá chǐ)、延长(Yán cháng)、严肃(yán sù)、沿(yán)、研发(yán fā)、研制(yán zhì)、眼(yǎn)、眼泪(yǎn lèi)、演讲(yǎn jiǎng)、阳台(yáng tái)、样式(yàng shì)、腰(yāo)、摇(Yáo)、咬(yǎo)、药品(yào pǐn)、药物(yào wù)、要不(yào bù)、要不是(yào bu shì)、业务(yè wù)、业余(yè yú)、夜间(yè jiān)、夜市(yè shì)、一次性(yī cì xìng)、一代(yī dài)、一旦(yī dàn)、一路(yī lù)、一路顺风(yī lù shùn fēng)、一致(yī zhì)、医疗(yī liáo)、医学(yī xué)、依据(yī jù)、依靠(yī kào)、依然(yī rán)、移(yí)、移动(yí dòng)、遗憾(yí hàn)、疑问(yí wèn)、乙(yǐ)、以(yǐ)、以及(yǐ jí)、以来(yǐ lái)、亿(yì)、义务(yì wù)、意识(yì shí)、意外(yì wài)、意味着(yì wèi zhe)、意义(yì yì)、因而(yīn ér)、因素(yīn sù)、音量(yīn liàng)、引进(yǐn jìn)、印刷(yìn shuā)、应当(yīng dāng)、迎(yíng)、迎接(yíng jiē)、营养(yíng yǎng)、营业(yíng yè)、影片(yǐng piàn)、影视(yǐng shì)、应对(yìng duì)、应用(yìng yòng)、硬(yìng)、硬件(yìng jiàn)、拥抱(yōng bào)、拥有(yōng yǒu)、勇气(yǒng qì)、用法(yòng fǎ)、用户(yòng hù)、用力(yòng lì)、用品(yòng pǐn)、用途(yòng tú)、优惠(yōu huì)、优良(yōu liáng)、优美(yōu měi)、优势(yōu shì)、优质(yōu zhì)、悠久(yōu jiǔ)、由此(yóu cǐ)、邮寄(yóu jì)、邮局(yóu jú)、邮票(yóu piào)、犹豫(yóu yù)、油条(yóu tiáo)、游览(yóu lǎn)、有害(yǒu hài)、有力(yǒu lì)、有利(yǒu lì)、有限(yǒu xiàn)、有益(yǒu yì)、有助于(yǒu zhù yú)、幼儿园(yòu ér yuán)、娱乐(yú lè)、雨水(Yǔ shuǐ)、语气(yǔ qì)、语文(yǔ wén)、语音(yǔ yīn)、玉米(yù mǐ)、预报(yù bào)、预测(yù cè)、预订(yù dìng)、预防(yù fáng)、预计(yù jì)、预约(yù yuē)、元旦(Yuán dàn)、员工(yuán gōng)、原(Yuán)、原有(yuán yǒu)、原则(yuán zé)、圆(yuán)、愿(yuàn)、愿望(yuàn wàng)、约定(yuē dìng)、运(yùn)、运费(yùn fèi)、运气(yùn qi)、运输(yùn shū). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "预计",
+   "pinyin": "yù jì"
+  },
+  {
+   "hanzi": "预约",
+   "pinyin": "yù yuē"
+  },
+  {
+   "hanzi": "元旦",
+   "pinyin": "Yuán dàn"
+  },
+  {
+   "hanzi": "员工",
+   "pinyin": "yuán gōng"
+  },
+  {
+   "hanzi": "原",
+   "pinyin": "Yuán"
+  },
+  {
+   "hanzi": "原有",
+   "pinyin": "yuán yǒu"
+  },
+  {
+   "hanzi": "原则",
+   "pinyin": "yuán zé"
+  },
+  {
+   "hanzi": "圆",
+   "pinyin": "yuán"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Nghe hội thoại tốc độ thường. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Nghe hội thoại tốc độ thường. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 7 từ mới, 1 bộ thủ; nắm: Bắt số, giờ, địa điểm Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 复句 — 即使……，也……",
+   "body": "\"复句 — 即使……，也……\" thuộc nhóm điểm ngữ pháp (复句). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 即使……，也……. Giải thích: 也 / 都 + Động từ. 也 nghĩa là \"cũng\", 都 nghĩa là \"đều\", cả hai đứng sau chủ ngữ và trước động từ. Ví dụ: 我们也想去。 (Wǒmen yě xiǎng qù.) — Chúng tôi cũng muốn đi. Theo giáo trình HSK 3.0 (复句 — 让步复句): 即使……，也…… Câu mẫu chuẩn: 你即使干到明天早上，恐怕也干不完。 / 即使工作再忙，也要常回家看看父母。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我们也想去。",
+     "pinyin": "Wǒmen yě xiǎng qù.",
+     "vietnamese": "Chúng tôi cũng muốn đi.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "预计",
+     "pinyin": "yù jì",
+     "vietnamese": "dự báo",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: dự kế · bộ 页 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 14 nét · thanh 4,4 · tần suất #3808"
+    },
+    {
+     "hanzi": "预约",
+     "pinyin": "yù yuē",
+     "vietnamese": "đặt chỗ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: dự ước · bộ 页 · bộ 纟 \"Sợi tơ / Dây dệt lụa\" — Chỉ sợi vải, sự gắn kết, dệt may, màu sắc may mặc. · 16 nét · thanh 4,1 · tần suất #6574",
+     "example": {
+      "hanzi": "我想预约检查。",
+      "pinyin": "Wǒ xiǎng yùyuē jiǎnchá",
+      "vietnamese": "Tôi muốn đặt lịch kiểm tra."
+     }
+    },
+    {
+     "hanzi": "元旦",
+     "pinyin": "Yuán dàn",
+     "vietnamese": "Ngày Tết Nguyên Đán",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nguyên đán · bộ 儿 · 9 nét · thanh 2,4 · tần suất #17634"
+    },
+    {
+     "hanzi": "员工",
+     "pinyin": "yuán gōng",
+     "vietnamese": "nhân viên",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: viên công · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 10 nét · thanh 2,1 · tần suất #1852"
+    },
+    {
+     "hanzi": "原",
+     "pinyin": "Yuán",
+     "vietnamese": "trước đây",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: nguyên · bộ 厂 · bộ 厂 \"Vách đá / Nhà xưởng\" — Chỉ vách núi, nhà máy, công xưởng rộng lớn. · 10 nét · thanh 2 · tần suất #1178"
+    },
+    {
+     "hanzi": "原有",
+     "pinyin": "yuán yǒu",
+     "vietnamese": "gốc",
+     "note": "Hán-Việt: nguyên hữu · bộ 厂 · bộ 厂 \"Vách đá / Nhà xưởng\" — Chỉ vách núi, nhà máy, công xưởng rộng lớn. · 16 nét · thanh 2,3 · tần suất #10932"
+    },
+    {
+     "hanzi": "原则",
+     "pinyin": "yuán zé",
+     "vietnamese": "nguyên tắc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nguyên tắc · bộ 厂 · bộ 厂 \"Vách đá / Nhà xưởng\" — Chỉ vách núi, nhà máy, công xưởng rộng lớn. · 16 nét · thanh 2,2 · tần suất #2188"
+    },
+    {
+     "hanzi": "圆",
+     "pinyin": "yuán",
+     "vietnamese": "hình tròn",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: viên · bộ 囗 · bộ 囗 \"Bao vây / Bức tường thành\" — Chỉ ranh giới, quốc gia, khu vườn, bao quanh. · 10 nét · thanh 2 · tần suất #2899"
+    },
+    {
+     "hanzi": "愿",
+     "pinyin": "yuàn",
+     "vietnamese": "thành thật và thận trọng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: nguyện · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 14 nét · thanh 4 · tần suất #1709",
+     "example": {
+      "hanzi": "我愿变成童话里，你爱的那个天使",
+      "pinyin": "Wǒ yuàn biànchéng tónghuà lǐ, nǐ ài de nà ge tiānshǐ",
+      "vietnamese": "Anh nguyện hóa thành thiên sứ mà em từng say đắm trong truyện cổ tích"
+     }
+    },
+    {
+     "hanzi": "愿望",
+     "pinyin": "yuàn wàng",
+     "vietnamese": "khát vọng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nguyện vọng · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 25 nét · thanh 4,4 · tần suất #2889"
+    },
+    {
+     "hanzi": "约定",
+     "pinyin": "yuē dìng",
+     "vietnamese": "thoả thuận (sau khi thảo luận)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: ước định · bộ 纟 · bộ 纟 \"Sợi tơ / Dây dệt lụa\" — Chỉ sợi vải, sự gắn kết, dệt may, màu sắc may mặc. · 14 nét · thanh 1,4 · tần suất #4371"
+    },
+    {
+     "hanzi": "运",
+     "pinyin": "yùn",
+     "vietnamese": "di chuyển",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: vận · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 7 nét · thanh 4 · tần suất #1730",
+     "example": {
+      "hanzi": "收获的粮食会被运到城市。",
+      "pinyin": "Shōuhuò de liángshí huì bèi yùn dào chéngshì.",
+      "vietnamese": "Lương thực thu hoạch được sẽ được vận chuyển đến thành phố."
+     }
+    },
+    {
+     "hanzi": "运费",
+     "pinyin": "yùn fèi",
+     "vietnamese": "phí vận chuyển",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: vận phí · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 16 nét · thanh 4,4",
+     "example": {
+      "hanzi": "咱们想问运费。",
+      "pinyin": "Zánmen xiǎng wèn yùnfèi",
+      "vietnamese": "Chúng mình muốn hỏi phí vận chuyển."
+     }
+    },
+    {
+     "hanzi": "运气",
+     "pinyin": "yùn qi",
+     "vietnamese": "vận may (tốt hoặc xấu)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: vận khí · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 11 nét · thanh 4,5 · tần suất #3235"
+    },
+    {
+     "hanzi": "运输",
+     "pinyin": "yùn shū",
+     "vietnamese": "vận chuyển",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: vận thâu · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 20 nét · thanh 4,1 · tần suất #3770",
+     "example": {
+      "hanzi": "航空运输能力显著提升。",
+      "pinyin": "Hángkōng yùnshū nénglì xiǎnzhù tíshēng.",
+      "vietnamese": "Năng lực vận tải hàng không được nâng cao đáng kể."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “愿望” theo âm Hán-Việt “nguyện” rồi gắn nghĩa “khát vọng” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 愿望 (yuàn wàng) = khát vọng [Hán-Việt: nguyện]\n• 运输 (yùn shū) = vận chuyển [Hán-Việt: vận]\n• 预约 (yù yuē) = đặt chỗ [Hán-Việt: dự]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 运 (vận)",
+   "seed": {
+    "hanzi": "运",
+    "pinyin": "yùn",
+    "meaning": "di chuyển; vận chuyển; sử dụng; áp dụng",
+    "hanviet": "vận",
+    "defEn": "luck, fortune; ship, transport",
+    "radical": "辶",
+    "strokes": 7,
+    "level": 2
+   },
+   "items": [
+    {
+     "hanzi": "运气",
+     "pinyin": "yùnqi",
+     "vietnamese": "vận may (tốt hoặc xấu)"
+    },
+    {
+     "hanzi": "运输",
+     "pinyin": "yùnshū",
+     "vietnamese": "vận chuyển"
+    },
+    {
+     "hanzi": "运费",
+     "pinyin": "yùnfèi",
+     "vietnamese": "freight fee"
+    },
+    {
+     "hanzi": "运动",
+     "pinyin": "yùndòng",
+     "vietnamese": "Vận động"
+    },
+    {
+     "hanzi": "运动员",
+     "pinyin": "yùndòngyuán",
+     "vietnamese": "vận động viên"
+    },
+    {
+     "hanzi": "运动会",
+     "pinyin": "yùndònghuì",
+     "vietnamese": "cuộc thi thể thao"
+    },
+    {
+     "hanzi": "亚运会",
+     "pinyin": "Yà yùn huì",
+     "vietnamese": "Đại hội Thể thao châu Á"
+    },
+    {
+     "hanzi": "幸运",
+     "pinyin": "xìngyùn",
+     "vietnamese": "may mắn"
+    },
+    {
+     "hanzi": "好运",
+     "pinyin": "hǎoyùn",
+     "vietnamese": "chúc may mắn"
+    },
+    {
+     "hanzi": "命运",
+     "pinyin": "mìngyùn",
+     "vietnamese": "số phận"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 预计 (yù jì) — dự báo 预 = dự \"can thiệp\" + 计 = kế \"tính toán\" Âm Hán-Việt ghép: dự kế — gợi nhớ rất gần nghĩa thật. 2. 预约 (yù yuē) — đặt chỗ 预 = dự \"can thiệp\" + 约 = ước \"hẹn\" Âm Hán-Việt ghép: dự ước — gợi nhớ rất gần nghĩa thật. 3. 元旦 (Yuán dàn) — Ngày Tết Nguyên Đán 元 = nguyên \"\" + 旦 = đán \"nếu\" Âm Hán-Việt ghép: nguyên đán — gợi nhớ rất gần nghĩa thật. 4. 员工 (yuán gōng) — nhân viên 员 = viên \"\" + 工 = công \"công việc\" Âm Hán-Việt ghép: viên công — gợi nhớ rất gần nghĩa thật. 5. 原有 (yuán yǒu) — gốc 原 = nguyên \"trước đây\" + 有 = hữu \"Có\" Âm Hán-Việt ghép: nguyên hữu — gợi nhớ rất gần nghĩa thật. 6. 原则 (yuán zé) — nguyên tắc 原 = nguyên \"trước đây\" + 则 = tắc \"thì\" Âm Hán-Việt ghép: nguyên tắc — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 月 — Mặt trăng / Tháng / Bộ phận cơ thể (Nhục) 有 (Có) · 望 (trăng tròn) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -iong/-uang/-uai: \"jiǒng\" (hướng) vs \"jiàng\" (tướng) — âm cuối -ng vs -ng khác khẩu hình. Tập đọc to cả 2. 2. 量词 nâng cao: 次(lần), 顿(bữa), 场(buổi), 件(kiện/món) — mỗi danh từ có lượng từ riêng, học theo cụm từ chứ đừng học lẻ. 3. 书面语 vs 口语 trong đề thi: phần nghe dùng khẩu ngữ ( gonna→要), phần đọc dùng thư ngữ — luyện tai với 2 tốc độ khác nhau. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Bảo hiểm & khám định kỳ (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "他们经常买保险。",
+     "pinyin": "Tāmen jīngcháng mǎi bǎoxiǎn",
+     "vietnamese": "Họ thường mua bảo hiểm."
+    },
+    {
+     "hanzi": "她经常报销医疗费。",
+     "pinyin": "Tā jīngcháng bàoxiāo yīliáo fèi",
+     "vietnamese": "Chị ấy thường báo chi phí y tế."
+    },
+    {
+     "hanzi": "我经常体检。",
+     "pinyin": "Wǒ jīngcháng tǐjiǎn",
+     "vietnamese": "Tôi thường khám tổng quát."
+    },
+    {
+     "hanzi": "他经常预约检查。",
+     "pinyin": "Tā jīngcháng yùyuē jiǎnchá",
+     "vietnamese": "Anh ấy thường đặt lịch kiểm tra."
+    },
+    {
+     "hanzi": "咱们经常问医生建议。",
+     "pinyin": "Zánmen jīngcháng wèn yīshēng jiànyì",
+     "vietnamese": "Chúng mình thường hỏi ý kiến bác sĩ."
+    },
+    {
+     "hanzi": "我们经常定期复查。",
+     "pinyin": "Wǒmen jīngcháng dìngqī fùchá",
+     "vietnamese": "Chúng tôi thường tái khám định kỳ."
+    },
+    {
+     "hanzi": "你保持健康吗？",
+     "pinyin": "Nǐ bǎochí jiànkāng ma",
+     "vietnamese": "Bạn giữ sức khỏe không?"
+    },
+    {
+     "hanzi": "你很少买保险。",
+     "pinyin": "Nǐ hěn shǎo mǎi bǎoxiǎn",
+     "vietnamese": "Bạn ít khi mua bảo hiểm."
+    },
+    {
+     "hanzi": "他们很少报销医疗费。",
+     "pinyin": "Tāmen hěn shǎo bàoxiāo yīliáo fèi",
+     "vietnamese": "Họ ít khi báo chi phí y tế."
+    },
+    {
+     "hanzi": "她很少体检。",
+     "pinyin": "Tā hěn shǎo tǐjiǎn",
+     "vietnamese": "Chị ấy ít khi khám tổng quát."
+    },
+    {
+     "hanzi": "你们很少预约检查。",
+     "pinyin": "Nǐmen hěn shǎo yùyuē jiǎnchá",
+     "vietnamese": "Các bạn ít khi đặt lịch kiểm tra."
+    },
+    {
+     "hanzi": "他很少问医生建议。",
+     "pinyin": "Tā hěn shǎo wèn yīshēng jiànyì",
+     "vietnamese": "Anh ấy ít khi hỏi ý kiến bác sĩ."
+    },
+    {
+     "hanzi": "咱们很少定期复查。",
+     "pinyin": "Zánmen hěn shǎo dìngqī fùchá",
+     "vietnamese": "Chúng mình ít khi tái khám định kỳ."
+    },
+    {
+     "hanzi": "我们今天保持健康。",
+     "pinyin": "Wǒmen jīntiān bǎochí jiànkāng",
+     "vietnamese": "Chúng tôi hôm nay giữ sức khỏe."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại chủ đề: Bưu điện & gửi hàng",
+   "lines": [
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "咱们可以写地址吗？",
+     "pinyin": "Zánmen kěyǐ xiě dìzhǐ ma",
+     "vietnamese": "Chúng mình có thể viết địa chỉ không?"
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "咱们能买邮票。",
+     "pinyin": "Zánmen néng mǎi yóupiào",
+     "vietnamese": "Chúng mình có thể mua tem."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "我们可以查快递吗？",
+     "pinyin": "Wǒmen kěyǐ chá kuàidì ma",
+     "vietnamese": "Chúng tôi có thể tra cứu bưu gửi không?"
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "我们能写地址。",
+     "pinyin": "Wǒmen néng xiě dìzhǐ",
+     "vietnamese": "Chúng tôi có thể viết địa chỉ."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "你可以签收吗？",
+     "pinyin": "Nǐ kěyǐ qiānshōu ma",
+     "vietnamese": "Bạn có thể ký nhận không?"
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "你能查快递。",
+     "pinyin": "Nǐ néng chá kuàidì",
+     "vietnamese": "Bạn có thể tra cứu bưu gửi."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "她可以保价吗？",
+     "pinyin": "Tā kěyǐ bǎojià ma",
+     "vietnamese": "Chị ấy có thể khai giá trị không?"
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "他们能签收。",
+     "pinyin": "Tāmen néng qiānshōu",
+     "vietnamese": "Họ có thể ký nhận."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "他们可以问运费吗？",
+     "pinyin": "Tāmen kěyǐ wèn yùnfèi ma",
+     "vietnamese": "Họ có thể hỏi phí vận chuyển không?"
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "我能保价。",
+     "pinyin": "Wǒ néng bǎojià",
+     "vietnamese": "Tôi có thể khai giá trị."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"约定\" (yuē dìng)",
+     "options": [
+      "thoả thuận (sau khi thảo luận)",
+      "nhân viên",
+      "gốc",
+      "phí vận chuyển"
+     ],
+     "answer": 0,
+     "explain": "\"约定\" = thoả thuận (sau khi thảo luận). Ví dụ: thoả thuận (sau khi thảo luận)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"运\" (yùn)",
+     "options": [
+      "trước đây",
+      "thành thật và thận trọng",
+      "nhân viên",
+      "di chuyển"
+     ],
+     "answer": 3,
+     "explain": "\"运\" = di chuyển. Ví dụ: Lương thực thu hoạch được sẽ được vận chuyển đến thành phố."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"预计\" (yù jì)",
+     "options": [
+      "đặt chỗ",
+      "vận chuyển",
+      "Ngày Tết Nguyên Đán",
+      "dự báo"
+     ],
+     "answer": 3,
+     "explain": "\"预计\" = dự báo. Ví dụ: dự báo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"员工\"",
+     "options": [
+      "yuán yǒu",
+      "yuán gōng",
+      "yuàn",
+      "yuàn wàng"
+     ],
+     "answer": 1,
+     "explain": "\"员工\" đọc là yuán gōng = nhân viên."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"运费\"",
+     "options": [
+      "yùn shū",
+      "yuán",
+      "yùn fèi",
+      "yuán yǒu"
+     ],
+     "answer": 2,
+     "explain": "\"运费\" đọc là yùn fèi = phí vận chuyển."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他经常预约检查。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy thường đặt lịch kiểm tra",
+      "Chúng mình thường hỏi ý kiến bác sĩ",
+      "Anh ấy ít khi hỏi ý kiến bác sĩ",
+      "Chúng mình ít khi tái khám định kỳ"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Anh ấy thường đặt lịch kiểm tra."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你保持健康吗？\" nghĩa là gì?",
+     "options": [
+      "Chúng mình ít khi tái khám định kỳ",
+      "Bạn giữ sức khỏe không?",
+      "Chị ấy ít khi khám tổng quát",
+      "Tôi thường khám tổng quát"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Bạn giữ sức khỏe không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们也想去。\" (ví dụ 复句 — 即使……，也……) nghĩa là gì?",
+     "options": [
+      "Tôi thường khám tổng quát",
+      "Chúng tôi cũng muốn đi",
+      "Họ thường mua bảo hiểm",
+      "Chị ấy thường báo chi phí y tế"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 复句 — 即使……，也……: 也 / 都 + Động từ. 也 nghĩa là \"cũng\", 都 nghĩa là \"đều\", cả hai đứng sau chủ ngữ và trước động từ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我想＿＿检查。” (Tôi muốn đặt lịch kiểm tra.)",
+     "answer": "预约",
+     "explain": "Câu đúng: 我想预约检查。 (Wǒ xiǎng yùyuē jiǎnchá) — “预约” = đặt chỗ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我＿＿变成童话里，你爱的那个天使” (Anh nguyện hóa thành thiên sứ mà em từng say đắm trong truyện cổ tích)",
+     "answer": "愿",
+     "explain": "Câu đúng: 我愿变成童话里，你爱的那个天使 (Wǒ yuàn biànchéng tónghuà lǐ, nǐ ài de nà ge tiānshǐ) — “愿” = thành thật và thận trọng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “咱们想问＿＿。” (Chúng mình muốn hỏi phí vận chuyển.)",
+     "answer": "运费",
+     "explain": "Câu đúng: 咱们想问运费。 (Zánmen xiǎng wèn yùnfèi) — “运费” = phí vận chuyển."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “约定” (thoả thuận (sau khi thảo luận)): “约定” đọc là “＿＿”",
+     "answer": "yuē dìng",
+     "explain": "约定 đọc là yuē dìng = thoả thuận (sau khi thảo luận)."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"复句 — 即使……，也……\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: 也 / 都 + Động từ. 也 nghĩa là \"cũng\", 都 nghĩa là \"đều\", cả hai đứng sau chủ ngữ và trước động từ.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"事\" (shì) và \"识\" (shí) chỉ khác thanh điệu. \"识\" nghĩa là gì?",
+     "options": [
+      "nhân viên",
+      "di chuyển",
+      "biết",
+      "vận may (tốt hoặc xấu)"
+     ],
+     "answer": 2,
+     "explain": "\"事\" = sự việc · \"识\" = biết — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"接\" (jiē) và \"解\" (jiě) chỉ khác thanh điệu. \"解\" nghĩa là gì?",
+     "options": [
+      "nhân viên",
+      "họ [Xie4]",
+      "vận chuyển",
+      "vận may (tốt hoặc xấu)"
+     ],
+     "answer": 1,
+     "explain": "\"接\" = nhận · \"解\" = họ [Xie4] — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 航空＿＿能力显著提升。",
+     "options": [
+      "原有",
+      "运输",
+      "运费",
+      "约定"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 航空运输能力显著提升。 (Hángkōng yùnshū nénglì xiǎnzhù tíshēng.) — Năng lực vận tải hàng không được nâng cao đáng kể. · \"运输\" = vận chuyển."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 我们昨天互 / 心了。 / 相关",
+     "answer": "我们昨天互相关心了。",
+     "explain": "Câu đúng: 我们昨天互相关心了。 (Wǒmen zuótiān hùxiāng guānxīn le) — Chúng tôi hôm qua đã quan tâm lẫn nhau."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (复句 — 即使……，也……). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Nghe hội thoại tốc độ thường — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 复句 — 即使……，也…….",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 7 từ mới, 1 bộ thủ; nắm: Bắt số, giờ, địa điểm"
+ ],
+ "summary": "Ngày 339: Nghe hội thoại tốc độ thường — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (预计 预约 元旦 员工 原) — ngày mai: Nghe hội thoại tốc độ thường — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

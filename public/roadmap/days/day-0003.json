@@ -1,0 +1,826 @@
+{
+ "meta": {
+  "day_id": 3,
+  "day_code": "0003",
+  "theme": "Thanh mẫu gốc lưỡi g k h & biến điệu thanh 3",
+  "target_goals": "Đọc đúng g k h; áp dụng quy tắc biến điệu 3+3 (你好 đọc ní hǎo); thuộc 6 từ mới; viết đúng nét 点 và 提; nói được 我很好 / 你好吗？",
+  "week_topic": "Thanh điệu & thanh mẫu: 4 thanh, 6 vận mẫu đơn, b p m f · d t n l · g k h · j q x · zh ch sh r · z c s",
+  "week_global": 1,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "new",
+  "phase": 1,
+  "month": 1,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "我",
+   "pinyin": "wǒ",
+   "hanViet": "ngã",
+   "vietBoi": "ủa",
+   "vietnamese": "tôi, tớ",
+   "strokes": 7,
+   "tone": 3,
+   "example": {
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "vietnamese": "tôi, tớ"
+   }
+  },
+  {
+   "hanzi": "哥",
+   "pinyin": "gē",
+   "hanViet": "ca",
+   "vietBoi": "cưa",
+   "vietnamese": "anh trai",
+   "strokes": 10,
+   "tone": 1,
+   "example": {
+    "hanzi": "哥",
+    "pinyin": "gē",
+    "vietnamese": "anh trai"
+   }
+  },
+  {
+   "hanzi": "喝",
+   "pinyin": "hē",
+   "hanViet": "hát",
+   "vietBoi": "hưa",
+   "vietnamese": "uống",
+   "strokes": 12,
+   "tone": 1,
+   "example": {
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "vietnamese": "uống"
+   }
+  },
+  {
+   "hanzi": "看",
+   "pinyin": "kàn",
+   "hanViet": "khán",
+   "vietBoi": "khan",
+   "vietnamese": "nhìn, xem",
+   "strokes": 9,
+   "tone": 4,
+   "example": {
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "vietnamese": "nhìn, xem"
+   }
+  },
+  {
+   "hanzi": "很",
+   "pinyin": "hěn",
+   "hanViet": "ngận",
+   "vietBoi": "hấn",
+   "vietnamese": "rất",
+   "strokes": 9,
+   "tone": 3,
+   "example": {
+    "hanzi": "很",
+    "pinyin": "hěn",
+    "vietnamese": "rất"
+   }
+  },
+  {
+   "hanzi": "高",
+   "pinyin": "gāo",
+   "hanViet": "cao",
+   "vietBoi": "cao",
+   "vietnamese": "cao",
+   "strokes": 10,
+   "tone": 1,
+   "example": {
+    "hanzi": "高",
+    "pinyin": "gāo",
+    "vietnamese": "cao"
+   }
+  }
+ ],
+ "pinyin_focus": {
+  "initials": [
+   {
+    "initial": "g",
+    "viet_hint": "gần 'c/k' trong 'ca', KHÔNG bật hơi"
+   },
+   {
+    "initial": "k",
+    "viet_hint": "gần 'kh' bật hơi mạnh"
+   },
+   {
+    "initial": "h",
+    "viet_hint": "như 'h' nhưng cọ xát sâu ở cổ họng (gần 'kh' nhẹ)"
+   }
+  ]
+ },
+ "strokes": [
+  {
+   "stroke": "点",
+   "name": "diǎn",
+   "viet": "nét chấm",
+   "example": "六"
+  },
+  {
+   "stroke": "提",
+   "name": "tí",
+   "viet": "nét hất",
+   "example": "我"
+  }
+ ],
+ "radicals": [
+  {
+   "radical": "口",
+   "pinyin": "kǒu",
+   "hanViet": "khẩu",
+   "meaning": "miệng",
+   "appears_in": [
+    "喝",
+    "哥"
+   ]
+  },
+  {
+   "radical": "目",
+   "pinyin": "mù",
+   "hanViet": "mục",
+   "meaning": "mắt",
+   "appears_in": [
+    "看"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g_0003_1",
+   "title": "Biến điệu thanh 3 + thanh 3",
+   "rule": "Khi hai thanh 3 đứng liền nhau, chữ đầu đọc thành thanh 2; viết vẫn giữ dấu thanh 3.",
+   "example": {
+    "hanzi": "你好",
+    "pinyin": "nǐ hǎo → ní hǎo",
+    "vietnamese": "xin chào"
+   }
+  },
+  {
+   "id": "g_0003_2",
+   "title": "Chủ ngữ + 很 + tính từ",
+   "rule": "Với tính từ làm vị ngữ, thường thêm 很 phía trước (nghĩa 'rất' đã yếu đi trong câu thường).",
+   "example": {
+    "hanzi": "我很好。",
+    "pinyin": "Wǒ hěn hǎo. (đọc: wó hén hǎo)",
+    "vietnamese": "Tôi khỏe."
+   }
+  }
+ ],
+ "focus": "Nền tảng: thanh điệu, vận mẫu, nét viết",
+ "vocab_quota": 6,
+ "idiom_quota": 0,
+ "radical_quota": 2,
+ "grammar_points": [
+  "Biến điệu thanh 3 + thanh 3",
+  "Chủ ngữ + 很 + tính từ"
+ ],
+ "exercises": [
+  {
+   "id": "e_0003_1",
+   "type": "tone_sandhi",
+   "feature_id": 6,
+   "prompt": "Chọn cách đọc đúng sau khi biến điệu.",
+   "items": [
+    {
+     "written": "nǐ hǎo",
+     "choices": [
+      "ní hǎo",
+      "nǐ hǎo",
+      "nì hǎo"
+     ],
+     "answer": "ní hǎo"
+    },
+    {
+     "written": "hěn hǎo",
+     "choices": [
+      "hén hǎo",
+      "hěn hǎo",
+      "hèn hǎo"
+     ],
+     "answer": "hén hǎo"
+    },
+    {
+     "written": "wǒ hěn hǎo",
+     "choices": [
+      "wó hén hǎo",
+      "wǒ hěn hǎo",
+      "wò hèn hǎo"
+     ],
+     "answer": "wó hén hǎo"
+    }
+   ]
+  },
+  {
+   "id": "e_0003_2",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu.",
+   "items": [
+    {
+     "parts": [
+      "g",
+      "e"
+     ],
+     "answer": "ge"
+    },
+    {
+     "parts": [
+      "k",
+      "e"
+     ],
+     "answer": "ke"
+    },
+    {
+     "parts": [
+      "h",
+      "e"
+     ],
+     "answer": "he"
+    },
+    {
+     "parts": [
+      "g",
+      "ao"
+     ],
+     "answer": "gao"
+    },
+    {
+     "parts": [
+      "h",
+      "en"
+     ],
+     "answer": "hen"
+    }
+   ],
+   "note": "'ao' và 'en' là vận mẫu ghép/mũi — học kỹ ở Tuần 2, ở đây chỉ làm quen."
+  },
+  {
+   "id": "e_0003_3",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn: g hay k?",
+   "items": [
+    {
+     "audio_text": "gē",
+     "choices": [
+      "gē",
+      "kē"
+     ],
+     "answer": "gē",
+     "audio_hanzi": "哥"
+    },
+    {
+     "audio_text": "gāo",
+     "choices": [
+      "gāo",
+      "kāo"
+     ],
+     "answer": "gāo",
+     "audio_hanzi": "高"
+    },
+    {
+     "audio_text": "kàn",
+     "choices": [
+      "kàn",
+      "gàn"
+     ],
+     "answer": "kàn",
+     "audio_hanzi": "看"
+    },
+    {
+     "audio_text": "hē",
+     "choices": [
+      "hē",
+      "kē"
+     ],
+     "answer": "hē",
+     "audio_hanzi": "喝"
+    }
+   ]
+  },
+  {
+   "id": "e_0003_4",
+   "type": "stroke_trace",
+   "feature_id": 10,
+   "prompt": "Viết theo mẫu: 点 và 提.",
+   "items": [
+    {
+     "stroke": "点",
+     "name": "diǎn",
+     "example": "六"
+    },
+    {
+     "stroke": "提",
+     "name": "tí",
+     "example": "我"
+    }
+   ]
+  },
+  {
+   "id": "e_0003_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng.",
+   "items": [
+    {
+     "hanzi": "我",
+     "choices": [
+      "tôi",
+      "bạn",
+      "anh ấy",
+      "cô ấy"
+     ],
+     "answer": "tôi"
+    },
+    {
+     "hanzi": "喝",
+     "choices": [
+      "xem",
+      "uống",
+      "đến",
+      "cao"
+     ],
+     "answer": "uống"
+    },
+    {
+     "hanzi": "很",
+     "choices": [
+      "rất",
+      "không",
+      "to",
+      "người"
+     ],
+     "answer": "rất"
+    },
+    {
+     "hanzi": "哥",
+     "choices": [
+      "mẹ",
+      "bố",
+      "anh trai",
+      "ngựa"
+     ],
+     "answer": "anh trai"
+    }
+   ]
+  },
+  {
+   "id": "e_0003_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp thành câu đúng.",
+   "items": [
+    {
+     "tokens": [
+      "很",
+      "我",
+      "好"
+     ],
+     "answer": "我很好"
+    },
+    {
+     "tokens": [
+      "不",
+      "你",
+      "喝"
+     ],
+     "answer": "你不喝"
+    },
+    {
+     "tokens": [
+      "高",
+      "很",
+      "他"
+     ],
+     "answer": "他很高"
+    }
+   ]
+  },
+  {
+   "id": "e_0003_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Nối bộ thủ với chữ chứa nó.",
+   "items": [
+    {
+     "radical": "口",
+     "answers": [
+      "喝",
+      "哥"
+     ]
+    },
+    {
+     "radical": "目",
+     "answers": [
+      "看"
+     ]
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_sandhi",
+  "pinyin_builder",
+  "minimal_pair",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match"
+ ],
+ "dialogue_ai_prompt": "Bạn là 小明. Người học mới học 3 ngày. CHỈ dùng các chữ: 你 我 他 她 好 很 不 大 来 高 哥 看 喝 妈 爸 人 马 八 và chunk 吗. Câu tối đa 5 chữ, luôn kèm pinyin. Kịch bản: 你好！→ (người học: 你好) → 你好吗？→ (我很好 / 我不好) → 你哥哥好吗？→ (他很好). Đặc biệt kiểm tra biến điệu: khi người học nói 你好 hãy nhắc đọc ní hǎo nếu họ đọc nǐ hǎo quá tách. Sửa lỗi NGẮN bằng tiếng Việt.",
+ "speaking_targets": [
+  {
+   "hanzi": "你好",
+   "pinyin": "nǐ hǎo (ní hǎo)"
+  },
+  {
+   "hanzi": "我很好",
+   "pinyin": "wǒ hěn hǎo (wó hén hǎo)"
+  },
+  {
+   "hanzi": "他很高",
+   "pinyin": "tā hěn gāo"
+  }
+ ],
+ "prompt_brief": "Ôn 6 từ nền tảng và các điểm ngữ pháp của ngày.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Thanh mẫu gốc lưỡi: g k h",
+   "body": "Nhóm gốc lưỡi — phần sau lưỡi nâng lên gần vòm họng: g — gần “c/k” trong “ca”, KHÔNG bật hơi: gē, gāo.\nk — “kh” bật hơi mạnh: kàn.\nh — như “h” nhưng cọ xát sâu trong cổ họng, gần “kh” nhẹ không bật hơi rõ: hē (uống), hěn (rất). Đây là cặp bật hơi cuối cùng của nhóm “đơn”: g/k giống hệt b/p, d/t — g không hơi, k có hơi. Mẹo giấy vẫn dùng được: đọc gē thì giấy trước miệng đứng yên, đọc kàn thì giấy rung bay. Tiến độ thanh mẫu sau hôm nay: đã có 11/21 — b p m f · d t n l · g k h. Còn lại j q x (ngày 4), zh ch sh r (ngày 5a), z c s (ngày 5b).",
+   "examples": [
+    {
+     "hanzi": "哥",
+     "pinyin": "gē",
+     "vietnamese": "anh trai — g không bật hơi",
+     "note": "g + e + thanh 1"
+    },
+    {
+     "hanzi": "看",
+     "pinyin": "kàn",
+     "vietnamese": "nhìn, xem — k bật hơi",
+     "note": "k + an + thanh 4"
+    },
+    {
+     "hanzi": "喝",
+     "pinyin": "hē",
+     "vietnamese": "uống — h cọ họng",
+     "note": "h + e + thanh 1"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "2. Biến điệu thanh 3 — quy tắc quan trọng nhất tuần này",
+   "body": "Khi HAI âm tiết thanh 3 đứng liền nhau, âm tiết ĐẦU biến thành thanh 2 khi đọc — chữ viết vẫn giữ dấu hỏi: 你好 nǐ hǎo → đọc “ní hǎo” (xin chào) 我很 wǒ hěn → đọc “wó hěn” 看海 kàn hǎi → “kán hǎi” Lý do: hai thanh 3 liên tiếp (214 + 214) rất khó phát âm tự nhiên — lưỡi phải “nhảy” hai lần. Người bản xứ luôn biến điệu để câu chảy. Ngoại lệ cần nhớ: nếu âm tiết thứ hai là thanh nhẹ (không dấu), thanh 3 trước nó KHÔNG biến điệu — 你好吗 nǐ hǎo ma: “hǎo” có dấu nên 你 vẫn đọc ní. Mẹo luyện: viết pinyin ra giấy, đọc theo dạng biến điệu, rồi tự kiểm tra lại bằng audio trong bài.",
+   "examples": [
+    {
+     "hanzi": "你好",
+     "pinyin": "nǐ hǎo → ní hǎo",
+     "vietnamese": "xin chào",
+     "note": "viết 3+3, đọc 2+3"
+    },
+    {
+     "hanzi": "我很好",
+     "pinyin": "wǒ hěn hǎo → wó hén hǎo",
+     "vietnamese": "tôi rất khỏe",
+     "note": "hai biến điệu liên tiếp"
+    },
+    {
+     "hanzi": "很高",
+     "pinyin": "hěn gāo",
+     "vietnamese": "rất cao",
+     "note": "hěn + thanh 1 → không biến điệu"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. 很 + tính từ: cách nói “rất” tự nhiên",
+   "body": "Muốn nói “rất + tính từ” trong câu trần thuật, người Trung dùng 很 (hěn) — nhưng rất đặc biệt: 很 trong văn nói thường chỉ là “keo dán” ngữ pháp, nghĩa “rất” bị yếu đi. 我很好。 = Wǒ hěn hǎo. = Tôi khỏe. (nghĩa đen “tôi rất tốt” nhưng thực tế chỉ là “tôi khỏe”) 他很高。 = Tā hěn gāo. = Anh ấy cao. Vì sao cần 很? Trong tiếng Trung, tính từ đứng một mình sau chủ ngữ thường mang nghĩa SO SÁNH hoặc phủ định: 他好 có thể hiểu “anh ấy (khỏe hơn người khác)”. Thêm 很 làm câu trung tính, tự nhiên. Nhớ: câu hỏi “你好吗？” KHÔNG dùng 很 — vì rất tự nhiên đã ngầm hiểu. 很 chỉ xuất hiện trong câu khẳng định.",
+   "examples": [
+    {
+     "hanzi": "我很好。",
+     "pinyin": "Wǒ hěn hǎo.",
+     "vietnamese": "Tôi khỏe.",
+     "note": "đọc: wó hén hǎo (cả hai đều biến điệu)"
+    },
+    {
+     "hanzi": "他很高。",
+     "pinyin": "Tā hěn gāo.",
+     "vietnamese": "Anh ấy cao.",
+     "note": "hěn không biến điệu vì theo sau là thanh 1"
+    },
+    {
+     "hanzi": "你好吗？",
+     "pinyin": "Nǐ hǎo ma?",
+     "vietnamese": "Bạn khỏe không?",
+     "note": "câu hỏi không cần 很"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Sáu từ mới — đại từ “tôi” và tính từ đầu tiên",
+   "items": [
+    {
+     "hanzi": "我",
+     "pinyin": "wǒ",
+     "vietnamese": "tôi, tớ (xưng hô khiêm tốn)",
+     "note": "thanh 3 · thanh mẫu w (học chính thức sau) — hiện đọc như “ủa” · Hán-Việt: ngã · 7 nét · tần suất #3",
+     "example": {
+      "hanzi": "我很好。",
+      "pinyin": "Wǒ hěn hǎo.",
+      "vietnamese": "Tôi khỏe."
+     }
+    },
+    {
+     "hanzi": "哥",
+     "pinyin": "gē",
+     "vietnamese": "anh trai (cùng cha mẹ)",
+     "note": "thanh 1 · 哥哥 = anh trai (lặp chữ) · Hán-Việt: ca · bộ 口 \"Miệng / Khẩu\" · tần suất #1132 · bộ 口 \"Miệng / Khẩu\" · 10 nét · bộ 口 \"Miệng / Khẩu\"",
+     "example": {
+      "hanzi": "他是我哥哥。",
+      "pinyin": "Tā shì wǒ gēge.",
+      "vietnamese": "Anh ấy là anh trai tôi. (是 học ngày 5)"
+     }
+    },
+    {
+     "hanzi": "喝",
+     "pinyin": "hē",
+     "vietnamese": "uống",
+     "note": "thanh 1 · bộ 口 (khẩu = miệng) bên trái · Hán-Việt: hát · bộ 口 \"Miệng / Khẩu\" · 12 nét · tần suất #428 · bộ 口 \"Miệng / Khẩu\" · bộ 口 \"Miệng / Khẩu\"",
+     "example": {
+      "hanzi": "我喝水。",
+      "pinyin": "Wǒ hē shuǐ.",
+      "vietnamese": "Tôi uống nước. (水 học sau)"
+     }
+    },
+    {
+     "hanzi": "看",
+     "pinyin": "kàn",
+     "vietnamese": "nhìn, xem",
+     "note": "thanh 4 · k bật hơi + an · Hán-Việt: khán · bộ 目 \"Đôi mắt / Mục tiêu\" · 9 nét · tần suất #52 · bộ 目 \"Đôi mắt / Mục tiêu\" · bộ 目 \"Đôi mắt / Mục tiêu\"",
+     "example": {
+      "hanzi": "我看你。",
+      "pinyin": "Wǒ kàn nǐ.",
+      "vietnamese": "Tôi nhìn bạn."
+     }
+    },
+    {
+     "hanzi": "很",
+     "pinyin": "hěn",
+     "vietnamese": "rất (trong câu trần thuật)",
+     "note": "thanh 3 · đứng trước tính từ · Hán-Việt: ngận · bộ 彳 \"Bước đi / Đường phố\" · 9 nét · tần suất #35 · bộ 彳 \"Bước đi / Đường phố\" · bộ 彳 \"Bước đi / Đường phố\"",
+     "example": {
+      "hanzi": "他很高。",
+      "pinyin": "Tā hěn gāo.",
+      "vietnamese": "Anh ấy cao."
+     }
+    },
+    {
+     "hanzi": "高",
+     "pinyin": "gāo",
+     "vietnamese": "cao",
+     "note": "thanh 1 · g không bật hơi + ao · Hán-Việt: cao · 10 nét · tần suất #290",
+     "example": {
+      "hanzi": "山很高。",
+      "pinyin": "Shān hěn gāo.",
+      "vietnamese": "Núi rất cao. (山 học sau)"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Lời chào đầu tiên",
+   "sentences": [
+    {
+     "hanzi": "你好。",
+     "pinyin": "Nǐ hǎo. → ní hǎo",
+     "vietnamese": "Xin chào."
+    },
+    {
+     "hanzi": "我很好。",
+     "pinyin": "Wǒ hěn hǎo. → wó hén hǎo",
+     "vietnamese": "Tôi khỏe."
+    },
+    {
+     "hanzi": "你好吗？",
+     "pinyin": "Nǐ hǎo ma? → ní hǎo ma?",
+     "vietnamese": "Bạn khỏe không?"
+    },
+    {
+     "hanzi": "他很高。",
+     "pinyin": "Tā hěn gāo.",
+     "vietnamese": "Anh ấy cao."
+    },
+    {
+     "hanzi": "我看你。",
+     "pinyin": "Wǒ kàn nǐ. → wó kàn nǐ",
+     "vietnamese": "Tôi nhìn bạn."
+    },
+    {
+     "hanzi": "他喝水。",
+     "pinyin": "Tā hē shuǐ.",
+     "vietnamese": "Anh ấy uống nước. (水 học sau — tạm hiểu “thứ uống được”)"
+    },
+    {
+     "hanzi": "你好，我很好。",
+     "pinyin": "Nǐ hǎo, wǒ hěn hǎo. → ní hǎo, wó hén hǎo",
+     "vietnamese": "Chào bạn, tôi khỏe."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — biến điệu & 很",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "“你好” đọc như thế nào?",
+     "options": [
+      "nǐ hǎo (giữ nguyên)",
+      "ní hǎo (thanh đầu biến thành 2)",
+      "nì háo",
+      "ní háo"
+     ],
+     "answer": 1,
+     "explain": "Hai thanh 3 liền nhau: âm đầu biến thành thanh 2. Viết vẫn là nǐ hǎo."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Trong câu “他很高。”, 很 có nghĩa là gì?",
+     "options": [
+      "rất (nghĩa đầy đủ)",
+      "trợ từ ngữ pháp, nghĩa “rất” bị yếu",
+      "động từ “có”",
+      "phủ định"
+     ],
+     "answer": 1,
+     "explain": "很 trong câu trần thuật chủ yếu là keo dán — câu nghĩa là “anh ấy cao”, không phải “anh ấy RẤT cao” nhấn mạnh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Âm nào bật hơi mạnh?",
+     "options": [
+      "gē",
+      "kàn",
+      "hē",
+      "wǒ"
+     ],
+     "answer": 1,
+     "explain": "kàn có k bật hơi. g không hơi, h cọ họng không phải bật hơi kiểu p/t/k."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ: “我___好。” (Tôi khỏe.)",
+     "answer": "很",
+     "explain": "很 (hěn) đứng trước tính từ 好 trong câu khẳng định."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền chữ Hán: “tôi” = wǒ.",
+     "answer": "我",
+     "explain": "我 = wǒ — đại từ xưng hô khiêm tốn, dùng cho bản thân."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp: 很 / 他 / 高",
+     "answer": "他很高。",
+     "explain": "Chủ ngữ + 很 + tính từ. 很 đứng giữa, trước tính từ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "“我很好。” đọc đúng là?",
+     "options": [
+      "wǒ hěn hǎo",
+      "wó hěn hǎo",
+      "wó hén hǎo",
+      "wǒ hén hǎo"
+     ],
+     "answer": 2,
+     "explain": "wǒ+hěn: 3+3 → wó hěn; hěn+hǎo: 3+3 → hén hǎo. Kết quả: wó hén hǎo."
+    },
+    {
+     "kind": "self",
+     "prompt": "Viết 2 câu tự giới thiệu: một câu “Tôi + 很 + tính từ” và một câu hỏi “Bạn khỏe không?”.",
+     "answer": "Ví dụ: 我很好。你好吗？",
+     "explain": "Nhớ biến điệu: wǒ hěn hǎo đọc “wó hén hǎo”; nǐ hǎo đọc “ní hǎo”."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Thanh 2 (hỏi) đi LÊN không phải xuống như thanh hỏi tiếng Việt. 2. Thanh 3 (hỏi) đọc NGẮN + bật hơi, không kéo thành nặng. 3. Không chia động từ: thời gian dùng 了/过/着 hoặc từ chỉ thời gian. Đây là các lỗi đặc trưng của người Việt. Mỗi ngày 3 lỗi — ôn lại trong đầu, khi nói chú ý không lặp lại. 1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 看 (khán)",
+   "seed": {
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "meaning": "Xem; Nhìn; Đọc; chăm sóc",
+    "hanviet": "khán",
+    "defEn": "look, see; examine, scrutinize",
+    "radical": "目",
+    "strokes": 9,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "好看",
+     "pinyin": "hǎokàn",
+     "vietnamese": "ưa nhìn"
+    },
+    {
+     "hanzi": "看来",
+     "pinyin": "kànlái",
+     "vietnamese": "hình như"
+    },
+    {
+     "hanzi": "看好",
+     "pinyin": "kànhǎo",
+     "vietnamese": "trông chừng"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “喝” theo âm Hán-Việt “hát” rồi gắn nghĩa “uống” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 喝 (hē) = uống [Hán-Việt: hát]\n• 哥 (gē) = anh trai [Hán-Việt: ca]\n• 高 (gāo) = cao [Hán-Việt: cao]"
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 2. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 3. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 2. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 3. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 2. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 3. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 2. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 3. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 2. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 3. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 2. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 3. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 2. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 3. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 口 — Miệng / Khẩu 哥 · 喝 (Uống) 3. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 2. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 3. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  }
+ ],
+ "objectives": [
+  "Phát âm đúng 3 thanh mẫu gốc lưỡi: g k h và hoàn thiện kỹ năng cặp bật hơi.",
+  "Áp dụng biến điệu thanh 3: hai thanh 3 liền nhau → thanh đầu đọc thành thanh 2.",
+  "Dùng 很 + tính từ trong câu trần thuật: 我很好.",
+  "Ghi nhớ 6 từ mới: 我 哥 喝 看 很 高."
+ ],
+ "summary": "Hôm nay hoàn thiện nhóm thanh mẫu đơn: g k h (cặp g/k bật hơi) — tổng 11/21 thanh mẫu. Quy tắc biến điệu quan trọng nhất: hai thanh 3 liền nhau, âm đầu đọc thành thanh 2 (nǐ hǎo → ní hǎo) nhưng chữ viết giữ nguyên. Ngữ pháp: 很 + tính từ là cách nói tự nhiên (我很好), câu hỏi không cần 很. 6 từ mới: 我 wǒ (tôi), 哥 gē, 喝 hē (uống), 看 kàn (nhìn), 很 hěn (rất), 高 gāo. Ngày mai: j q x — nhóm thanh mẫu chỉ đi với i/ü.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

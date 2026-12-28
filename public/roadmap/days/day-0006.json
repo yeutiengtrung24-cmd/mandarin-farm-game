@@ -1,0 +1,1129 @@
+{
+ "meta": {
+  "day_id": 6,
+  "day_code": "0006",
+  "theme": "Tổng ôn tuần 1 + mini-game phản xạ",
+  "target_goals": "Nhớ ≥ 80% trong 30 từ Ngày 1–5; đọc đúng 21 thanh mẫu & 6 vận mẫu đơn; áp dụng đúng 2 quy tắc biến điệu (3+3, 不); đạt ≥ 70% bài kiểm tra tuần",
+  "week_topic": "Thanh điệu & thanh mẫu: 4 thanh, 6 vận mẫu đơn, b p m f · d t n l · g k h · j q x · zh ch sh r · z c s",
+  "week_global": 1,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "review",
+  "phase": 1,
+  "month": 1,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Nền tảng: thanh điệu, vận mẫu, nét viết",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0006_1",
+   "type": "mixed_quiz",
+   "feature_id": 25,
+   "prompt": "Trộn 20 câu từ 30 từ của tuần: nghĩa ↔ chữ ↔ pinyin.",
+   "question_count": 20,
+   "source_days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pass_percent": 70,
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “你”",
+     "hanzi": "你",
+     "pinyin": "nǐ",
+     "speech": "你",
+     "options": [
+      "bạn, anh/chị",
+      "khả năng",
+      "phán quyết",
+      "sĩ quan tham mưu"
+     ],
+     "answer": "bạn, anh/chị",
+     "hint": "你 — nǐ — bạn, anh/chị"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “马”",
+     "hanzi": "马",
+     "pinyin": "mǎ",
+     "speech": "马",
+     "options": [
+      "ngựa",
+      "tán thành",
+      "hang ổ",
+      "cả đêm"
+     ],
+     "answer": "ngựa",
+     "hint": "马 — mǎ — ngựa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “九”",
+     "hanzi": "九",
+     "pinyin": "jiǔ",
+     "speech": "九",
+     "options": [
+      "chín (số 9)",
+      "tráng lệ",
+      "ngăn kéo",
+      "trông lo âu (thành ngữ)"
+     ],
+     "answer": "chín (số 9)",
+     "hint": "九 — jiǔ — chín (số 9)"
+    }
+   ]
+  },
+  {
+   "id": "e_0006_2",
+   "type": "tone_dictation",
+   "feature_id": 7,
+   "prompt": "Nghe và gõ pinyin có dấu thanh.",
+   "items": [
+    {
+     "audio_text": "mā",
+     "answer": "mā",
+     "audio_hanzi": "妈"
+    },
+    {
+     "audio_text": "rén",
+     "answer": "rén",
+     "audio_hanzi": "人"
+    },
+    {
+     "audio_text": "mǎ",
+     "answer": "mǎ",
+     "audio_hanzi": "马"
+    },
+    {
+     "audio_text": "bà",
+     "answer": "bà",
+     "audio_hanzi": "坝"
+    },
+    {
+     "audio_text": "hǎo",
+     "answer": "hǎo",
+     "audio_hanzi": "好"
+    },
+    {
+     "audio_text": "nǐ",
+     "answer": "nǐ",
+     "audio_hanzi": "你"
+    },
+    {
+     "audio_text": "dà",
+     "answer": "dà",
+     "audio_hanzi": "大"
+    },
+    {
+     "audio_text": "lái",
+     "answer": "lái",
+     "audio_hanzi": "来"
+    },
+    {
+     "audio_text": "kàn",
+     "answer": "kàn",
+     "audio_hanzi": "看"
+    },
+    {
+     "audio_text": "xiǎo",
+     "answer": "xiǎo",
+     "audio_hanzi": "小"
+    }
+   ]
+  },
+  {
+   "id": "e_0006_3",
+   "type": "match_pairs",
+   "feature_id": 52,
+   "prompt": "Lật thẻ tìm cặp: chữ Hán ↔ pinyin.",
+   "pairs": [
+    {
+     "hanzi": "妈",
+     "pinyin": "mā"
+    },
+    {
+     "hanzi": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "hanzi": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "hanzi": "九",
+     "pinyin": "jiǔ"
+    },
+    {
+     "hanzi": "是",
+     "pinyin": "shì"
+    },
+    {
+     "hanzi": "中",
+     "pinyin": "zhōng"
+    },
+    {
+     "hanzi": "家",
+     "pinyin": "jiā"
+    },
+    {
+     "hanzi": "喝",
+     "pinyin": "hē"
+    }
+   ],
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “喝”",
+     "hanzi": "喝",
+     "pinyin": "hē",
+     "speech": "喝",
+     "options": [
+      "uống",
+      "khả năng",
+      "phán quyết",
+      "sĩ quan tham mưu"
+     ],
+     "answer": "uống",
+     "hint": "喝 — hē — uống"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “日”",
+     "hanzi": "日",
+     "pinyin": "rì",
+     "speech": "日",
+     "options": [
+      "ngày, mặt trời",
+      "tán thành",
+      "hang ổ",
+      "cả đêm"
+     ],
+     "answer": "ngày, mặt trời",
+     "hint": "日 — rì — ngày, mặt trời"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “中”",
+     "hanzi": "中",
+     "pinyin": "zhōng",
+     "speech": "中",
+     "options": [
+      "giữa, trung (中国: Trung Quốc)",
+      "崇高",
+      "抽屉",
+      "愁眉苦脸"
+     ],
+     "answer": "giữa, trung (中国: Trung Quốc)",
+     "hint": "中 — zhōng — giữa, trung (中国: Trung Quốc)"
+    }
+   ]
+  },
+  {
+   "id": "e_0006_4",
+   "type": "fish_shooter",
+   "feature_id": 52,
+   "prompt": "Bắn cá: chọn đúng nghĩa của chữ đang bơi qua.",
+   "vocab_pool": [
+    "妈",
+    "人",
+    "马",
+    "爸",
+    "八",
+    "好",
+    "你",
+    "他",
+    "她",
+    "不",
+    "大",
+    "来",
+    "我",
+    "哥",
+    "喝",
+    "看",
+    "很",
+    "高",
+    "九",
+    "七",
+    "小",
+    "谢",
+    "家",
+    "去",
+    "是",
+    "四",
+    "十",
+    "中",
+    "茶",
+    "日"
+   ],
+   "round_seconds": 90,
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “我”",
+     "hanzi": "我",
+     "pinyin": "wǒ",
+     "speech": "我",
+     "options": [
+      "tôi, tớ",
+      "khả năng",
+      "phán quyết",
+      "sĩ quan tham mưu"
+     ],
+     "answer": "tôi, tớ",
+     "hint": "我 — wǒ — tôi, tớ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “他”",
+     "hanzi": "他",
+     "pinyin": "tā",
+     "speech": "他",
+     "options": [
+      "anh ấy, ông ấy",
+      "tán thành",
+      "hang ổ",
+      "cả đêm"
+     ],
+     "answer": "anh ấy, ông ấy",
+     "hint": "他 — tā — anh ấy, ông ấy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “日”",
+     "hanzi": "日",
+     "pinyin": "rì",
+     "speech": "日",
+     "options": [
+      "ngày, mặt trời",
+      "tráng lệ",
+      "ngăn kéo",
+      "trông lo âu (thành ngữ)"
+     ],
+     "answer": "ngày, mặt trời",
+     "hint": "日 — rì — ngày, mặt trời"
+    }
+   ]
+  },
+  {
+   "id": "e_0006_5",
+   "type": "tone_sandhi",
+   "feature_id": 6,
+   "prompt": "Biến điệu tổng hợp.",
+   "items": [
+    {
+     "written": "nǐ hǎo",
+     "answer": "ní hǎo"
+    },
+    {
+     "written": "bù shì",
+     "answer": "bú shì"
+    },
+    {
+     "written": "hěn hǎo",
+     "answer": "hén hǎo"
+    },
+    {
+     "written": "bù hǎo",
+     "answer": "bù hǎo"
+    }
+   ]
+  },
+  {
+   "id": "e_0006_6",
+   "type": "character_web",
+   "feature_id": 106,
+   "prompt": "Cây nối chữ: nhóm các chữ chứa 女, 亻, 口 trong 30 từ của tuần.",
+   "radicals": [
+    "女",
+    "亻",
+    "口"
+   ],
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “四”",
+     "hanzi": "四",
+     "pinyin": "sì",
+     "speech": "四",
+     "options": [
+      "bốn (số 4)",
+      "khả năng",
+      "phán quyết",
+      "sĩ quan tham mưu"
+     ],
+     "answer": "bốn (số 4)",
+     "hint": "四 — sì — bốn (số 4)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “她”",
+     "hanzi": "她",
+     "pinyin": "tā",
+     "speech": "她",
+     "options": [
+      "cô ấy, bà ấy",
+      "tán thành",
+      "hang ổ",
+      "cả đêm"
+     ],
+     "answer": "cô ấy, bà ấy",
+     "hint": "她 — tā — cô ấy, bà ấy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “人”",
+     "hanzi": "人",
+     "pinyin": "rén",
+     "speech": "人",
+     "options": [
+      "người",
+      "tráng lệ",
+      "ngăn kéo",
+      "trông lo âu (thành ngữ)"
+     ],
+     "answer": "người",
+     "hint": "人 — rén — người"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "mixed_quiz",
+  "tone_dictation",
+  "match_pairs",
+  "fish_shooter",
+  "tone_sandhi",
+  "character_web"
+ ],
+ "dialogue_ai_prompt": "Bạn là 小明 và là giám khảo vui tính chấm bài phản xạ cuối tuần 1. CHỈ dùng 30 chữ đã học trong tuần (Ngày 1–5) và chunk 吗, 个, 国. Câu tối đa 6 chữ, luôn kèm pinyin. Hỏi nhanh 8 câu liên tiếp: 你好吗？ 你来吗？ 你喝茶吗？ 你去我家吗？ 你是中国人吗？ 他高吗？ 你哥哥好吗？ 你看吗？ Sau mỗi câu trả lời, chấm tốc độ (nhanh/chậm) và thanh điệu bằng 1 dòng tiếng Việt. Cuối cùng tổng kết 3 lỗi phát âm hay gặp nhất và gợi ý ôn đúng thẻ nào.",
+ "speaking_targets": [
+  {
+   "hanzi": "我很好",
+   "pinyin": "wǒ hěn hǎo"
+  }
+ ],
+ "prompt_brief": "Ôn 0 từ nền tảng và các điểm ngữ pháp của ngày.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bản đồ pinyin tuần 1 — toàn cảnh một lần nhìn",
+   "body": "Cấu trúc mọi âm tiết: [thanh mẫu] + [vận mẫu] + [thanh điệu]. VẬN MẪU ĐƠN (6): a · o · e · i · u · ü — đã học ngày 1.\nTHANH MẪU (21) — đã học hết: b p m f · d t n l · g k h · j q x · zh ch sh r · z c s - j q x chỉ đi với i/ü - zh ch sh r = lưỡi cong; z c s = lưỡi phẳng - các cặp bật hơi: b/p, d/t, g/k, j/q, zh/ch, z/c\nTHANH ĐIỆU (4): 1 ngang(55) · 2 lên(35) · 3 hỏi(214) · 4 huyền(51). QUY TẮC ĐẶT DẤU: a > o > e > i/u/ü; iu/ui đặt trên chữ sau.\nQUY TẮC BIẾN ĐIỆU: - 3 + 3 → 2 + 3 (nǐ hǎo → ní hǎo) - 不 + thanh 4 → bú (bú shì); trước thanh khác giữ bù\nVIẾT TẮT ü: sau j q x viết u (qù = qü); sau n l giữ ¨ (nǚ).",
+   "examples": [
+    {
+     "hanzi": "你好",
+     "pinyin": "nǐ hǎo → ní hǎo",
+     "vietnamese": "xin chào",
+     "note": "biến điệu 3+3"
+    },
+    {
+     "hanzi": "不是",
+     "pinyin": "bú shì",
+     "vietnamese": "không phải là",
+     "note": "biến điệu 不"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "2. Tám nét viết đầu tiên",
+   "body": "Mọi chữ Hán phức tạp đều được tạo từ 8 nét cơ bản này (học thêm nét sau): 横 héng — nét ngang (一)\n竖 shù — nét sổ (十)\n撇 piě — nét phẩy trái (人)\n捺 nà — nét mác phải (人)\n点 diǎn — nét chấm (六)\n提 tí — nét hất lên (我)\n折 zhé — nét gập (口)\n钩 gōu — nét móc (小, 了) Quy tắc viết quan trọng: trên → dưới, trái → phải; nét ngang viết trước nét sổ; trong khung kín (口, 日) viết khung trước, nét trong sau. Chữ 日 viết: 竖 → 横折 → 横 → 横.",
+   "examples": [
+    {
+     "hanzi": "人",
+     "pinyin": "rén",
+     "vietnamese": "người",
+     "note": "撇 + 捺 — 2 nét"
+    },
+    {
+     "hanzi": "十",
+     "pinyin": "shí",
+     "vietnamese": "mười",
+     "note": "横 + 竖 — 2 nét"
+    },
+    {
+     "hanzi": "日",
+     "pinyin": "rì",
+     "vietnamese": "ngày",
+     "note": "竖 → 横折 → 横 → 横 — 4 nét"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Mười bộ thủ đã học — chìa khóa nhớ chữ",
+   "body": "Bộ thủ (部首) là “chủ đề” của chữ Hán — tra từ điển, đoán nghĩa, ghi nhớ đều dựa vào nó: 女 nǚ (nữ) — phụ nữ: trong 妈, 好\n马 mǎ (mã) — ngựa: trong 马, 妈\n亻rén (nhân đứng) — người: trong 你, 他\n大 dà (đại) — to: 大\n口 kǒu (khẩu) — miệng: trong 喝, 哥\n目 mù (mục) — mắt: trong 看\n讠yán (ngôn đứng) — lời nói: trong 谢\n宀mián (miên) — mái nhà: trong 家\n艹cǎo (thảo) — cỏ: trong 茶\n日 rì (nhật) — ngày/mặt trời: 日 Mẹo: thấy 女 nghĩ “phụ nữ”, thấy 口 nghĩ “miệng/đồ ăn-uống”, thấy 宀 nghĩ “nhà cửa”. Bộ thủ lặp lại trong hàng trăm chữ sau này.",
+   "examples": [
+    {
+     "hanzi": "妈",
+     "pinyin": "mā",
+     "vietnamese": "mẹ",
+     "note": "bộ 女 + 马"
+    },
+    {
+     "hanzi": "家",
+     "pinyin": "jiā",
+     "vietnamese": "nhà",
+     "note": "bộ 宀 (mái nhà) + 豕"
+    },
+    {
+     "hanzi": "喝",
+     "pinyin": "hē",
+     "vietnamese": "uống",
+     "note": "bộ 口 (miệng) + 曷"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Ôn tập — 30 từ tuần 1 theo nhóm",
+   "items": [
+    {
+     "hanzi": "妈",
+     "pinyin": "mā",
+     "vietnamese": "mẹ",
+     "example": {
+      "hanzi": "妈妈好。",
+      "pinyin": "Māma hǎo.",
+      "vietnamese": "Mẹ khỏe."
+     },
+     "note": "Hán-Việt: mụ · bộ 女 \"Nữ giới\" · tần suất #517 · bộ 女 \"Nữ giới\" · 6 nét · bộ 女 \"Nữ giới\""
+    },
+    {
+     "hanzi": "人",
+     "pinyin": "rén",
+     "vietnamese": "người",
+     "example": {
+      "hanzi": "好人。",
+      "pinyin": "Hǎo rén.",
+      "vietnamese": "Người tốt."
+     },
+     "note": "Hán-Việt: nhân · bộ 人 \"Người\" · 2 nét · tần suất #19 · bộ 人 \"Người\" · bộ 人 \"Người\""
+    },
+    {
+     "hanzi": "马",
+     "pinyin": "mǎ",
+     "vietnamese": "ngựa",
+     "example": {
+      "hanzi": "马。",
+      "pinyin": "Mǎ.",
+      "vietnamese": "Ngựa."
+     },
+     "note": "Hán-Việt: mã · bộ 马 \"Con ngựa\" · 3 nét · tần suất #605 · bộ 马 \"Con ngựa\" · bộ 马 \"Con ngựa\""
+    },
+    {
+     "hanzi": "爸",
+     "pinyin": "bà",
+     "vietnamese": "bố",
+     "example": {
+      "hanzi": "爸爸。",
+      "pinyin": "Bàba.",
+      "vietnamese": "Bố."
+     },
+     "note": "tần suất #1142 · 8 nét"
+    },
+    {
+     "hanzi": "八",
+     "pinyin": "bā",
+     "vietnamese": "tám",
+     "example": {
+      "hanzi": "八。",
+      "pinyin": "Bā.",
+      "vietnamese": "Tám."
+     },
+     "note": "Hán-Việt: bát · 2 nét · tần suất #1362"
+    },
+    {
+     "hanzi": "好",
+     "pinyin": "hǎo",
+     "vietnamese": "tốt, khỏe",
+     "example": {
+      "hanzi": "我很好。",
+      "pinyin": "Wǒ hěn hǎo.",
+      "vietnamese": "Tôi khỏe."
+     },
+     "note": "Hán-Việt: hảo · bộ 女 \"Nữ giới\" · 6 nét · tần suất #20 · bộ 女 \"Nữ giới\" · bộ 女 \"Nữ giới\""
+    },
+    {
+     "hanzi": "你",
+     "pinyin": "nǐ",
+     "vietnamese": "bạn",
+     "example": {
+      "hanzi": "你好吗？",
+      "pinyin": "Nǐ hǎo ma?",
+      "vietnamese": "Bạn khỏe không?"
+     },
+     "note": "bộ 亻 \"Con người (biến thể bên trái)\" · 7 nét · tần suất #5 · bộ 亻 \"Con người (biến thể bên trái)\" · bộ 亻 \"Con người (biến thể bên trái)\""
+    },
+    {
+     "hanzi": "他",
+     "pinyin": "tā",
+     "vietnamese": "anh ấy",
+     "example": {
+      "hanzi": "他好。",
+      "pinyin": "Tā hǎo.",
+      "vietnamese": "Anh ấy khỏe."
+     },
+     "note": "Hán-Việt: tha · bộ 亻 \"Con người (biến thể bên trái)\" · 5 nét · tần suất #10 · bộ 亻 \"Con người (biến thể bên trái)\" · bộ 亻 \"Con người (biến thể bên trái)\""
+    },
+    {
+     "hanzi": "她",
+     "pinyin": "tā",
+     "vietnamese": "cô ấy",
+     "example": {
+      "hanzi": "她不来。",
+      "pinyin": "Tā bù lái.",
+      "vietnamese": "Cô ấy không đến."
+     },
+     "note": "bộ 女 \"Nữ giới\" · 6 nét · tần suất #38 · bộ 女 \"Nữ giới\" · bộ 女 \"Nữ giới\""
+    },
+    {
+     "hanzi": "不",
+     "pinyin": "bù",
+     "vietnamese": "không",
+     "example": {
+      "hanzi": "你不来。",
+      "pinyin": "Nǐ bù lái.",
+      "vietnamese": "Bạn không đến."
+     },
+     "note": "Hán-Việt: bất · 4 nét · tần suất #9"
+    },
+    {
+     "hanzi": "大",
+     "pinyin": "dà",
+     "vietnamese": "to, lớn",
+     "example": {
+      "hanzi": "他很大。",
+      "pinyin": "Tā hěn dà.",
+      "vietnamese": "Anh ấy rất to."
+     },
+     "note": "Hán-Việt: đại · bộ 大 \"To lớn / Vĩ đại\" · 3 nét · tần suất #66 · bộ 大 \"To lớn / Vĩ đại\" · bộ 大 \"To lớn / Vĩ đại\""
+    },
+    {
+     "hanzi": "来",
+     "pinyin": "lái",
+     "vietnamese": "đến",
+     "example": {
+      "hanzi": "你来。",
+      "pinyin": "Nǐ lái.",
+      "vietnamese": "Bạn đến."
+     },
+     "note": "Hán-Việt: lai · bộ 木 \"Cây cối / Gỗ\" · 7 nét · tần suất #31 · bộ 木 \"Cây cối / Gỗ\" · bộ 木 \"Cây cối / Gỗ\""
+    },
+    {
+     "hanzi": "我",
+     "pinyin": "wǒ",
+     "vietnamese": "tôi",
+     "example": {
+      "hanzi": "我很好。",
+      "pinyin": "Wǒ hěn hǎo.",
+      "vietnamese": "Tôi khỏe."
+     },
+     "note": "Hán-Việt: ngã · 7 nét · tần suất #3"
+    },
+    {
+     "hanzi": "哥",
+     "pinyin": "gē",
+     "vietnamese": "anh trai",
+     "example": {
+      "hanzi": "他是我哥哥。",
+      "pinyin": "Tā shì wǒ gēge.",
+      "vietnamese": "Anh ấy là anh trai tôi."
+     },
+     "note": "Hán-Việt: ca · bộ 口 \"Miệng / Khẩu\" · tần suất #1132 · bộ 口 \"Miệng / Khẩu\" · 10 nét · bộ 口 \"Miệng / Khẩu\""
+    },
+    {
+     "hanzi": "喝",
+     "pinyin": "hē",
+     "vietnamese": "uống",
+     "example": {
+      "hanzi": "我喝茶。",
+      "pinyin": "Wǒ hē chá.",
+      "vietnamese": "Tôi uống trà."
+     },
+     "note": "Hán-Việt: hát · bộ 口 \"Miệng / Khẩu\" · 12 nét · tần suất #428 · bộ 口 \"Miệng / Khẩu\" · bộ 口 \"Miệng / Khẩu\""
+    },
+    {
+     "hanzi": "看",
+     "pinyin": "kàn",
+     "vietnamese": "nhìn, xem",
+     "example": {
+      "hanzi": "我看你。",
+      "pinyin": "Wǒ kàn nǐ.",
+      "vietnamese": "Tôi nhìn bạn."
+     },
+     "note": "Hán-Việt: khán · bộ 目 \"Đôi mắt / Mục tiêu\" · 9 nét · tần suất #52 · bộ 目 \"Đôi mắt / Mục tiêu\" · bộ 目 \"Đôi mắt / Mục tiêu\""
+    },
+    {
+     "hanzi": "很",
+     "pinyin": "hěn",
+     "vietnamese": "rất",
+     "example": {
+      "hanzi": "他很高。",
+      "pinyin": "Tā hěn gāo.",
+      "vietnamese": "Anh ấy cao."
+     },
+     "note": "Hán-Việt: ngận · bộ 彳 \"Bước đi / Đường phố\" · 9 nét · tần suất #35 · bộ 彳 \"Bước đi / Đường phố\" · bộ 彳 \"Bước đi / Đường phố\""
+    },
+    {
+     "hanzi": "高",
+     "pinyin": "gāo",
+     "vietnamese": "cao",
+     "example": {
+      "hanzi": "山很高。",
+      "pinyin": "Shān hěn gāo.",
+      "vietnamese": "Núi rất cao."
+     },
+     "note": "Hán-Việt: cao · 10 nét · tần suất #290"
+    },
+    {
+     "hanzi": "九",
+     "pinyin": "jiǔ",
+     "vietnamese": "chín",
+     "example": {
+      "hanzi": "九。",
+      "pinyin": "Jiǔ.",
+      "vietnamese": "Chín."
+     },
+     "note": "Hán-Việt: cửu · 2 nét · tần suất #2040"
+    },
+    {
+     "hanzi": "七",
+     "pinyin": "qī",
+     "vietnamese": "bảy",
+     "example": {
+      "hanzi": "七。",
+      "pinyin": "Qī.",
+      "vietnamese": "Bảy."
+     },
+     "note": "Hán-Việt: thất · 2 nét · tần suất #1419"
+    },
+    {
+     "hanzi": "小",
+     "pinyin": "xiǎo",
+     "vietnamese": "nhỏ",
+     "example": {
+      "hanzi": "我家小。",
+      "pinyin": "Wǒ jiā xiǎo.",
+      "vietnamese": "Nhà tôi nhỏ."
+     },
+     "note": "Hán-Việt: tiểu · bộ 小 \"Nhỏ bé / Thiểu\" · 3 nét · tần suất #100 · bộ 小 \"Nhỏ bé / Thiểu\" · bộ 小 \"Nhỏ bé / Thiểu\""
+    },
+    {
+     "hanzi": "谢",
+     "pinyin": "xiè",
+     "vietnamese": "cảm ơn",
+     "example": {
+      "hanzi": "谢谢。",
+      "pinyin": "Xièxie.",
+      "vietnamese": "Cảm ơn."
+     },
+     "note": "Hán-Việt: tạ · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" · 12 nét · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\""
+    },
+    {
+     "hanzi": "家",
+     "pinyin": "jiā",
+     "vietnamese": "nhà",
+     "example": {
+      "hanzi": "你家。",
+      "pinyin": "Nǐ jiā.",
+      "vietnamese": "Nhà bạn."
+     },
+     "note": "Hán-Việt: gia · bộ 宀 \"Mái nhà che chở\" · 10 nét · tần suất #124 · bộ 宀 \"Mái nhà che chở\" · bộ 宀 \"Mái nhà che chở\""
+    },
+    {
+     "hanzi": "去",
+     "pinyin": "qù",
+     "vietnamese": "đi",
+     "example": {
+      "hanzi": "我去你家。",
+      "pinyin": "Wǒ qù nǐ jiā.",
+      "vietnamese": "Tôi đến nhà bạn."
+     },
+     "note": "Hán-Việt: khứ · 5 nét · tần suất #38"
+    },
+    {
+     "hanzi": "是",
+     "pinyin": "shì",
+     "vietnamese": "là",
+     "example": {
+      "hanzi": "他是我哥哥。",
+      "pinyin": "Tā shì wǒ gēge.",
+      "vietnamese": "Anh ấy là anh trai tôi."
+     },
+     "note": "Hán-Việt: thị · bộ 日 \"Mặt trời / Ngày tháng\" · 9 nét · tần suất #4 · bộ 日 \"Mặt trời / Ngày tháng\" · bộ 日 \"Mặt trời / Ngày tháng\""
+    },
+    {
+     "hanzi": "四",
+     "pinyin": "sì",
+     "vietnamese": "bốn",
+     "example": {
+      "hanzi": "四。",
+      "pinyin": "Sì.",
+      "vietnamese": "Bốn."
+     },
+     "note": "Hán-Việt: tứ · bộ 囗 \"Bao vây / Bức tường thành\" · 5 nét · tần suất #481 · bộ 囗 \"Bao vây / Bức tường thành\" · bộ 囗 \"Bao vây / Bức tường thành\""
+    },
+    {
+     "hanzi": "十",
+     "pinyin": "shí",
+     "vietnamese": "mười",
+     "example": {
+      "hanzi": "十。",
+      "pinyin": "Shí.",
+      "vietnamese": "Mười."
+     },
+     "note": "Hán-Việt: thập · 2 nét · tần suất #865"
+    },
+    {
+     "hanzi": "中",
+     "pinyin": "zhōng",
+     "vietnamese": "giữa, Trung Quốc",
+     "example": {
+      "hanzi": "中国。",
+      "pinyin": "Zhōngguó.",
+      "vietnamese": "Trung Quốc."
+     },
+     "note": "Hán-Việt: trung · tần suất #71 · 4 nét"
+    },
+    {
+     "hanzi": "茶",
+     "pinyin": "chá",
+     "vietnamese": "trà",
+     "example": {
+      "hanzi": "喝茶。",
+      "pinyin": "Hē chá.",
+      "vietnamese": "Uống trà."
+     },
+     "note": "Hán-Việt: trà · bộ 艹 \"Cỏ cây / Thảo mộc\" · 9 nét · tần suất #1910 · bộ 艹 \"Cỏ cây / Thảo mộc\" · bộ 艹 \"Cỏ cây / Thảo mộc\""
+    },
+    {
+     "hanzi": "日",
+     "pinyin": "rì",
+     "vietnamese": "ngày",
+     "example": {
+      "hanzi": "日。",
+      "pinyin": "Rì.",
+      "vietnamese": "Ngày."
+     },
+     "note": "Hán-Việt: nhật · bộ 日 \"Mặt trời / Ngày tháng\" · 4 nét · tần suất #395 · bộ 日 \"Mặt trời / Ngày tháng\" · bộ 日 \"Mặt trời / Ngày tháng\""
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc ôn tập — hội thoại mini tự tạo",
+   "sentences": [
+    {
+     "hanzi": "你好。",
+     "pinyin": "Nǐ hǎo. → ní hǎo",
+     "vietnamese": "Xin chào."
+    },
+    {
+     "hanzi": "你好吗？",
+     "pinyin": "Nǐ hǎo ma? → ní hǎo ma?",
+     "vietnamese": "Bạn khỏe không?"
+    },
+    {
+     "hanzi": "我很好。",
+     "pinyin": "Wǒ hěn hǎo. → wó hén hǎo",
+     "vietnamese": "Tôi khỏe."
+    },
+    {
+     "hanzi": "他是我哥哥。",
+     "pinyin": "Tā shì wǒ gēge.",
+     "vietnamese": "Anh ấy là anh trai tôi."
+    },
+    {
+     "hanzi": "他不是我哥哥。",
+     "pinyin": "Tā bú shì wǒ gēge.",
+     "vietnamese": "Anh ấy không phải anh trai tôi."
+    },
+    {
+     "hanzi": "我去你家。",
+     "pinyin": "Wǒ qù nǐ jiā. → wó qù nǐ jiā",
+     "vietnamese": "Tôi đến nhà bạn."
+    },
+    {
+     "hanzi": "你家大吗？",
+     "pinyin": "Nǐ jiā dà ma?",
+     "vietnamese": "Nhà bạn lớn không?"
+    },
+    {
+     "hanzi": "我家小。",
+     "pinyin": "Wǒ jiā xiǎo. → wó jiā xiǎo",
+     "vietnamese": "Nhà tôi nhỏ."
+    },
+    {
+     "hanzi": "谢谢。",
+     "pinyin": "Xièxie.",
+     "vietnamese": "Cảm ơn."
+    },
+    {
+     "hanzi": "不客气。",
+     "pinyin": "Bú kèqi.",
+     "vietnamese": "Không có gì."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập — trộn toàn bộ tuần 1",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Âm tiết nào có thanh mẫu “lưỡi cong”?",
+     "options": [
+      "zài",
+      "shì",
+      "sì",
+      "cài"
+     ],
+     "answer": 1,
+     "explain": "sh là lưỡi cong; z/s/c là lưỡi phẳng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "“nǐ hǎo” đọc đúng là?",
+     "options": [
+      "nǐ hǎo",
+      "ní hǎo",
+      "nì háo",
+      "ní háo"
+     ],
+     "answer": 1,
+     "explain": "3+3 → âm đầu biến thanh 2: ní hǎo."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Âm nào KHÔNG bật hơi?",
+     "options": [
+      "p",
+      "t",
+      "k",
+      "b"
+     ],
+     "answer": 3,
+     "explain": "b không bật hơi; p/t/k đều bật hơi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "“qù” thực chất là?",
+     "options": [
+      "q + u thường",
+      "q + ü viết tắt",
+      "x + u",
+      "j + u"
+     ],
+     "answer": 1,
+     "explain": "Sau q, u là viết tắt của ü — đọc tròn môi."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin đọc đúng: “不是” = ___ shì",
+     "answer": "bú",
+     "explain": "不 + thanh 4 → bú."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền chữ Hán: “cảm ơn” = xièxie.",
+     "answer": "谢谢",
+     "explain": "谢 = xiè, lặp lại thành 谢谢."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp: 很 / 我 / 好",
+     "answer": "我很好。",
+     "explain": "Chủ ngữ + 很 + tính từ."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra: đọc to 10 âm tiết ngẫu nhiên từ bài (mā má mǎ mà, nǐ hǎo, bú shì, qù, shì, sì, zhōng, chá, rén, jiā) — có bao nhiêu âm đọc đúng thanh?",
+     "answer": "Mục tiêu: ≥8/10 đúng thanh và đúng thanh mẫu.",
+     "explain": "Nếu dưới 8, ôn lại bảng thanh điệu ngày 1 và cặp bật hơi ngày 2–5."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Phụ âm zh/ch/sh: lưỡi cuộn về ngạc cứng — đừng đọc thành d/gi. 2. j/q/x + ü: sau j/q/x đọc \"ü\" không tròn môi — \"jū\" không phải \"ju\". 3. Lỗi 是 thừa: \"我是很高兴\" SAI — sau 是 không dùng 很. Đây là các lỗi đặc trưng của người Việt. Mỗi ngày 3 lỗi — ôn lại trong đầu, khi nói chú ý không lặp lại. 1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) 3. Bộ 一 — Nhất 不 (Không (phủ định)) · 七 (bảy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay."
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "谢谢你。",
+     "pinyin": "Xièxie nǐ.",
+     "vietnamese": "Cảm ơn bạn."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "你去不去？",
+     "pinyin": "Nǐ qù bú qù?",
+     "vietnamese": "Bạn có đi không?"
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "我很好。",
+     "pinyin": "Wǒ hěn hǎo.",
+     "vietnamese": "Mình khỏe."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "他很高。",
+     "pinyin": "Tā hěn gāo.",
+     "vietnamese": "Anh ấy cao."
+    }
+   ]
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 人 (nhân)",
+   "seed": {
+    "hanzi": "人",
+    "pinyin": "rén",
+    "meaning": "Người; người; mọi người",
+    "hanviet": "nhân",
+    "defEn": "man; people; mankind; someone else",
+    "radical": "人",
+    "strokes": 2,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "家人",
+     "pinyin": "jiārén",
+     "vietnamese": "thành viên gia đình"
+    },
+    {
+     "hanzi": "好人",
+     "pinyin": "hǎo rén",
+     "vietnamese": "người tốt"
+    },
+    {
+     "hanzi": "女人",
+     "pinyin": "nǚrén",
+     "vietnamese": "phụ nữ"
+    },
+    {
+     "hanzi": "大人",
+     "pinyin": "dàren",
+     "vietnamese": "người lớn"
+    },
+    {
+     "hanzi": "他人",
+     "pinyin": "tārén",
+     "vietnamese": "người khác"
+    },
+    {
+     "hanzi": "人口",
+     "pinyin": "rénkǒu",
+     "vietnamese": "dân số"
+    },
+    {
+     "hanzi": "人家",
+     "pinyin": "rénjia",
+     "vietnamese": "hộ gia đình"
+    },
+    {
+     "hanzi": "一家人",
+     "pinyin": "yī jiā rén",
+     "vietnamese": "cả gia đình"
+    },
+    {
+     "hanzi": "小人",
+     "pinyin": "xiǎorén",
+     "vietnamese": "người có địa vị xã hội thấp (cũ)"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “高” theo âm Hán-Việt “cao” rồi gắn nghĩa “cao” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 高 (gāo) = cao [Hán-Việt: cao]\n• 家 (jiā) = nhà [Hán-Việt: gia]\n• 是 (shì) = là [Hán-Việt: thị]"
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) 3. Bộ 一 — Nhất 不 (Không (phủ định)) · 七 (bảy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 2. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 3. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) 3. Bộ 一 — Nhất 不 (Không (phủ định)) · 七 (bảy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 2. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 3. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) 3. Bộ 一 — Nhất 不 (Không (phủ định)) · 七 (bảy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 2. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 3. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) 3. Bộ 一 — Nhất 不 (Không (phủ định)) · 七 (bảy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 2. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 3. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) 3. Bộ 一 — Nhất 不 (Không (phủ định)) · 七 (bảy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 2. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 3. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) 3. Bộ 一 — Nhất 不 (Không (phủ định)) · 七 (bảy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 2. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 3. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) 3. Bộ 一 — Nhất 不 (Không (phủ định)) · 七 (bảy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 2. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 3. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) · 她 (Cô ấy) 2. Bộ 亻 — Con người (biến thể bên trái) 你 (Bạn) · 他 (Anh ấy) 3. Bộ 一 — Nhất 不 (Không (phủ định)) · 七 (bảy) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. 2. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 3. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  }
+ ],
+ "objectives": [
+  "Ôn trọn hệ thống pinyin tuần 1: 6 vận mẫu đơn + 21 thanh mẫu + 4 thanh điệu.",
+  "Thuộc hai quy tắc biến điệu: 3+3 → 2+3 và 不 + thanh 4 → bú.",
+  "Nhận diện 8 nét cơ bản và 10 bộ thủ đã học.",
+  "Vận dụng 5 mẫu câu: S+好, S+不+好, S+很+好, 去/来+địa điểm, A是B."
+ ],
+ "summary": "Ngày ôn tập: bạn đã có TOÀN BỘ nền pinyin — 6 vận mẫu đơn, 21 thanh mẫu chia 6 nhóm, 4 thanh điệu, 2 quy tắc biến điệu, 8 nét viết, 10 bộ thủ và 5 mẫu câu nền. 30 từ đã học xoay quanh gia đình (妈/爸/哥/家), đại từ (我/你/他/她), phủ định (不), cảm xúc (好/很), số (四七八九十), đồ vật (茶/日/中). Tuần tới bước sang vận mẫu đôi và từ vựng phong phú hơn — nền móng đã vững.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

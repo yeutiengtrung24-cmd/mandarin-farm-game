@@ -1,0 +1,1368 @@
+{
+ "meta": {
+  "day_id": 19,
+  "day_code": "0019",
+  "theme": "Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Ghép câu & phản xạ",
+  "target_goals": "Thuộc 6 từ mới, 2 bộ thủ; nắm: 你好 / 谢谢 / 再见 / 对不起",
+  "week_topic": "Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi",
+  "week_global": 3,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "new",
+  "phase": 1,
+  "month": 1,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "您",
+   "pinyin": "nín",
+   "hanViet": "nâm",
+   "vietBoi": "nin",
+   "vietnamese": "bạn (kính trọng, trái với thân mật 你)",
+   "strokes": 11,
+   "tone": 2,
+   "pos": "代",
+   "band": 1,
+   "example": {
+    "hanzi": "您",
+    "pinyin": "nín",
+    "vietnamese": "bạn (kính trọng, trái với thân mật 你)"
+   }
+  },
+  {
+   "hanzi": "牛奶",
+   "pinyin": "niú nǎi",
+   "hanViet": "ngưu nãi",
+   "vietBoi": "niếu nải",
+   "vietnamese": "Sữa bò",
+   "strokes": 9,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "牛奶",
+    "pinyin": "niú nǎi",
+    "vietnamese": "Sữa bò"
+   }
+  },
+  {
+   "hanzi": "女",
+   "pinyin": "nǚ",
+   "hanViet": "nữ",
+   "vietBoi": "nu",
+   "vietnamese": "nữ",
+   "strokes": 3,
+   "tone": 3,
+   "pos": "形",
+   "band": 1,
+   "example": {
+    "hanzi": "女",
+    "pinyin": "nǚ",
+    "vietnamese": "nữ"
+   }
+  },
+  {
+   "hanzi": "女儿",
+   "pinyin": "nǚ ér",
+   "hanViet": "nữ nhân",
+   "vietBoi": "nỷ ở",
+   "vietnamese": "Con gái",
+   "strokes": 5,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "女儿",
+    "pinyin": "nǚ ér",
+    "vietnamese": "Con gái"
+   }
+  },
+  {
+   "hanzi": "女朋友",
+   "pinyin": "nǚ péng you",
+   "hanViet": "nữ bằng hữu",
+   "vietBoi": "nu phấng dẩu",
+   "vietnamese": "bạn gái",
+   "strokes": 15,
+   "tone": [
+    3,
+    2,
+    5
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "女朋友",
+    "pinyin": "nǚ péng you",
+    "vietnamese": "bạn gái"
+   }
+  },
+  {
+   "hanzi": "女士",
+   "pinyin": "nǚ shì",
+   "hanViet": "nữ sĩ",
+   "vietBoi": "nu sư",
+   "vietnamese": "quý bà",
+   "strokes": 6,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "女士",
+    "pinyin": "nǚ shì",
+    "vietnamese": "quý bà"
+   }
+  },
+  {
+   "hanzi": "朋友",
+   "pinyin": "péng you",
+   "hanViet": "bằng hữu",
+   "vietBoi": "phấng dẩu",
+   "vietnamese": "Bạn bè",
+   "strokes": 12,
+   "tone": [
+    2,
+    5
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "我有很多朋友。",
+    "pinyin": "Wǒ yǒu hěn duō péngyou.",
+    "vietnamese": "Tôi có nhiều bạn."
+   }
+  },
+  {
+   "hanzi": "便宜",
+   "pinyin": "biàn yí",
+   "hanViet": "tiện nghi",
+   "vietBoi": "phén di",
+   "vietnamese": "Rẻ",
+   "strokes": 17,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "形",
+   "band": 1,
+   "example": {
+    "hanzi": "便宜",
+    "pinyin": "biàn yí",
+    "vietnamese": "Rẻ"
+   }
+  },
+  {
+   "hanzi": "漂亮",
+   "pinyin": "piào liang",
+   "hanViet": "phiêu lượng",
+   "vietBoi": "pheo leang",
+   "vietnamese": "Xinh đẹp",
+   "strokes": 23,
+   "tone": [
+    4,
+    5
+   ],
+   "pos": "形",
+   "band": 1,
+   "example": {
+    "hanzi": "你的汉语老师非常漂亮。",
+    "pinyin": "Nǐ de Hànyǔ lǎoshī fēicháng piàoliang.",
+    "vietnamese": "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp."
+   }
+  },
+  {
+   "hanzi": "苹果",
+   "pinyin": "píng guǒ",
+   "hanViet": "bình quả",
+   "vietBoi": "phính quỏ",
+   "vietnamese": "Quả táo",
+   "strokes": 16,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "苹果",
+    "pinyin": "píng guǒ",
+    "vietnamese": "Quả táo"
+   }
+  },
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐ chuáng",
+   "hanViet": "khởi sàng",
+   "vietBoi": "chi xhuanc",
+   "vietnamese": "thức dậy",
+   "strokes": 17,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "起床",
+    "pinyin": "qǐ chuáng",
+    "vietnamese": "thức dậy"
+   }
+  },
+  {
+   "hanzi": "千",
+   "pinyin": "qiān",
+   "hanViet": "thiên",
+   "vietBoi": "chen",
+   "vietnamese": "Nghìn",
+   "strokes": 3,
+   "tone": 1,
+   "pos": "数",
+   "band": 1,
+   "example": {
+    "hanzi": "千",
+    "pinyin": "qiān",
+    "vietnamese": "Nghìn"
+   }
+  },
+  {
+   "hanzi": "前",
+   "pinyin": "qián",
+   "hanViet": "tiền",
+   "vietBoi": "chén",
+   "vietnamese": "trước",
+   "strokes": 9,
+   "tone": 2,
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "前",
+    "pinyin": "qián",
+    "vietnamese": "trước"
+   }
+  },
+  {
+   "hanzi": "钱",
+   "pinyin": "Qián",
+   "hanViet": "tiễn",
+   "vietBoi": "chén",
+   "vietnamese": "Tiền bạc",
+   "strokes": 10,
+   "tone": 2,
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "多少钱？",
+    "pinyin": "Duōshao qián?",
+    "vietnamese": "Bao nhiêu tiền?"
+   }
+  },
+  {
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "hanViet": "thỉnh",
+   "vietBoi": "chỉnh",
+   "vietnamese": "Xin mời",
+   "strokes": 10,
+   "tone": 3,
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "vietnamese": "Xin mời"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0019_1",
+   "title": "代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 1 (代词): 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家.",
+   "example": {
+    "hanzi": "我是学生。",
+    "pinyin": "Wǒ shì xuéshēng.",
+    "vietnamese": "Tôi là học sinh."
+   }
+  }
+ ],
+ "focus": "Âm mới + nét viết + bộ thủ + từ vựng",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 2,
+ "grammar_points": [
+  "你好 / 谢谢 / 再见 / 对不起"
+ ],
+ "exercises": [
+  {
+   "id": "e_0019_1",
+   "type": "tone_listen",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn thanh điệu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “便宜”",
+     "hanzi": "便宜",
+     "pinyin": "biàn yí",
+     "speech": "便宜",
+     "options": [
+      "Rẻ",
+      "Bánh mì",
+      "Xin lỗi",
+      "chị gái"
+     ],
+     "answer": "Rẻ",
+     "hint": "便宜 — biàn yí — Rẻ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “女”",
+     "hanzi": "女",
+     "pinyin": "nǚ",
+     "speech": "女",
+     "options": [
+      "nữ",
+      "Bánh mì",
+      "Xin lỗi",
+      "chị gái"
+     ],
+     "answer": "nữ",
+     "hint": "女 — nǚ — nữ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “千”",
+     "hanzi": "千",
+     "pinyin": "qiān",
+     "speech": "千",
+     "options": [
+      "Nghìn",
+      "Bánh mì",
+      "Xin lỗi",
+      "chị gái"
+     ],
+     "answer": "Nghìn",
+     "hint": "千 — qiān — Nghìn"
+    }
+   ]
+  },
+  {
+   "id": "e_0019_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn âm tiết bạn vừa nghe.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “女儿”",
+     "hanzi": "女儿",
+     "pinyin": "nǚ ér",
+     "speech": "女儿",
+     "options": [
+      "Con gái",
+      "thấy",
+      "Nhiều",
+      "Biết (kỹ năng)"
+     ],
+     "answer": "Con gái",
+     "hint": "女儿 — nǚ ér — Con gái"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “请”",
+     "hanzi": "请",
+     "pinyin": "qǐng",
+     "speech": "请",
+     "options": [
+      "Xin mời",
+      "thấy",
+      "Nhiều",
+      "Biết (kỹ năng)"
+     ],
+     "answer": "Xin mời",
+     "hint": "请 — qǐng — Xin mời"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “前”",
+     "hanzi": "前",
+     "pinyin": "qián",
+     "speech": "前",
+     "options": [
+      "trước",
+      "thấy",
+      "Nhiều",
+      "Biết (kỹ năng)"
+     ],
+     "answer": "trước",
+     "hint": "前 — qián — trước"
+    }
+   ]
+  },
+  {
+   "id": "e_0019_3",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu + thanh điệu thành âm tiết đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “女”",
+     "hanzi": "女",
+     "pinyin": "nǚ",
+     "speech": "女",
+     "options": [
+      "nữ",
+      "Đọc",
+      "Lạnh",
+      "cơm đã nấu"
+     ],
+     "answer": "nữ",
+     "hint": "女 — nǚ — nữ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “女士”",
+     "hanzi": "女士",
+     "pinyin": "nǚ shì",
+     "speech": "女士",
+     "options": [
+      "quý bà",
+      "Đọc",
+      "Lạnh",
+      "cơm đã nấu"
+     ],
+     "answer": "quý bà",
+     "hint": "女士 — nǚ shì — quý bà"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “您”",
+     "hanzi": "您",
+     "pinyin": "nín",
+     "speech": "您",
+     "options": [
+      "bạn (kính trọng, trái với thân mật 你)",
+      "Đọc",
+      "Lạnh",
+      "cơm đã nấu"
+     ],
+     "answer": "bạn (kính trọng, trái với thân mật 你)",
+     "hint": "您 — nín — bạn (kính trọng, trái với thân mật 你)"
+    }
+   ]
+  },
+  {
+   "id": "e_0019_4",
+   "type": "stroke_trace",
+   "feature_id": 32,
+   "prompt": "Viết theo đúng thứ tự nét.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “前”",
+     "hanzi": "前",
+     "pinyin": "qián",
+     "speech": "前",
+     "options": [
+      "trước",
+      "ở đó",
+      "Mua",
+      "Máy bay"
+     ],
+     "answer": "trước",
+     "hint": "前 — qián — trước"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “朋友”",
+     "hanzi": "朋友",
+     "pinyin": "péng you",
+     "speech": "朋友",
+     "options": [
+      "Bạn bè",
+      "ở đó",
+      "Mua",
+      "Máy bay"
+     ],
+     "answer": "Bạn bè",
+     "hint": "朋友 — péng you — Bạn bè"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “起床”",
+     "hanzi": "起床",
+     "pinyin": "qǐ chuáng",
+     "speech": "起床",
+     "options": [
+      "thức dậy",
+      "ở đó",
+      "Mua",
+      "Máy bay"
+     ],
+     "answer": "thức dậy",
+     "hint": "起床 — qǐ chuáng — thức dậy"
+    }
+   ]
+  },
+  {
+   "id": "e_0019_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “朋友”",
+     "hanzi": "朋友",
+     "pinyin": "péng you",
+     "speech": "朋友",
+     "options": [
+      "Bạn bè",
+      "Quả táo",
+      "cho",
+      "Trứng gà"
+     ],
+     "answer": "Bạn bè",
+     "hint": "朋友 — péng you — Bạn bè"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “千”",
+     "hanzi": "千",
+     "pinyin": "qiān",
+     "speech": "千",
+     "options": [
+      "Nghìn",
+      "Xinh đẹp",
+      "cho",
+      "Trứng gà"
+     ],
+     "answer": "Nghìn",
+     "hint": "千 — qiān — Nghìn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “您”",
+     "hanzi": "您",
+     "pinyin": "nín",
+     "speech": "您",
+     "options": [
+      "bạn (kính trọng, trái với thân mật 你)",
+      "Quả táo",
+      "cho",
+      "Trứng gà"
+     ],
+     "answer": "bạn (kính trọng, trái với thân mật 你)",
+     "hint": "您 — nín — bạn (kính trọng, trái với thân mật 你)"
+    }
+   ]
+  },
+  {
+   "id": "e_0019_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “漂亮”",
+     "hanzi": "漂亮",
+     "pinyin": "piào liang",
+     "speech": "漂亮",
+     "options": [
+      "Xinh đẹp",
+      "gầm",
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "Con gái"
+     ],
+     "answer": "Xinh đẹp",
+     "hint": "漂亮 — piào liang — Xinh đẹp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “请”",
+     "hanzi": "请",
+     "pinyin": "qǐng",
+     "speech": "请",
+     "options": [
+      "Xin mời",
+      "gầm",
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "Con gái"
+     ],
+     "answer": "Xin mời",
+     "hint": "请 — qǐng — Xin mời"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “前”",
+     "hanzi": "前",
+     "pinyin": "qián",
+     "speech": "前",
+     "options": [
+      "trước",
+      "gầm",
+      "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+      "Con gái"
+     ],
+     "answer": "trước",
+     "hint": "前 — qián — trước"
+    }
+   ]
+  },
+  {
+   "id": "e_0019_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Ghép chữ với bộ thủ tương ứng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “千”",
+     "hanzi": "千",
+     "pinyin": "qiān",
+     "speech": "千",
+     "options": [
+      "Nghìn",
+      "Rồi (trợ từ hoàn thành)",
+      "rất",
+      "Xin mời"
+     ],
+     "answer": "Nghìn",
+     "hint": "千 — qiān — Nghìn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “漂亮”",
+     "hanzi": "漂亮",
+     "pinyin": "piào liang",
+     "speech": "漂亮",
+     "options": [
+      "Xinh đẹp",
+      "Rồi (trợ từ hoàn thành)",
+      "rất",
+      "Xin mời"
+     ],
+     "answer": "Xinh đẹp",
+     "hint": "漂亮 — piào liang — Xinh đẹp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “女士”",
+     "hanzi": "女士",
+     "pinyin": "nǚ shì",
+     "speech": "女士",
+     "options": [
+      "quý bà",
+      "Rồi (trợ từ hoàn thành)",
+      "rất",
+      "Xin mời"
+     ],
+     "answer": "quý bà",
+     "hint": "女士 — nǚ shì — quý bà"
+    }
+   ]
+  },
+  {
+   "id": "e_0019_8",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "女士",
+     "pinyin": "nǚ shì",
+     "speech": "女士",
+     "options": [
+      "quý bà",
+      "nghe hay",
+      "bạn (kính trọng, trái với thân mật 你)",
+      "chị gái"
+     ],
+     "answer": "quý bà",
+     "hint": "女士 — nǚ shì — quý bà"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "女儿",
+     "pinyin": "nǚ ér",
+     "speech": "女儿",
+     "options": [
+      "Con gái",
+      "nghe hay",
+      "bạn (kính trọng, trái với thân mật 你)",
+      "chị gái"
+     ],
+     "answer": "Con gái",
+     "hint": "女儿 — nǚ ér — Con gái"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "便宜",
+     "pinyin": "biàn yí",
+     "speech": "便宜",
+     "options": [
+      "Rẻ",
+      "nghe hay",
+      "bạn (kính trọng, trái với thân mật 你)",
+      "chị gái"
+     ],
+     "answer": "Rẻ",
+     "hint": "便宜 — biàn yí — Rẻ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_listen",
+  "minimal_pair",
+  "pinyin_builder",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Vai trò ngày: Ghép câu & phản xạ. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 电视(diàn shì)、电影(diàn yǐng)、电影院(diàn yǐng yuàn)、店(diàn)、东西(dōng xī)、都(Dū)、读(dòu)、读书(dú shū)、对(duì)、对不起(duì bu qǐ)、多(duō)、多少(duō shǎo)、儿子(ér zi)、二(èr)、饭(fàn)、饭店(fàn diàn)、房间(fáng jiān)、飞机(fēi jī)、非常(fēi cháng)、分(fēn)、分钟(fēn zhōng)、高兴(gāo xìng)、哥哥(gē ge)、歌(gē)、个(gě)、给(gěi)、工作(gōng zuò)、公司(gōng sī)、狗(gǒu)、贵(guì)、国(Guó)、还(Huán)、孩子(hái zi)、汉语(Hàn yǔ)、汉字(hàn zì)、好吃(hǎo chī)、好看(hǎo kàn)、好听(hǎo tīng)、好玩儿(hǎo wán r)、号(háo)、和(hé)、后(Hòu)、回(huí)、会(huì)、火车(huǒ chē)、鸡蛋(jī dàn)、几(jī)、家人(jiā rén)、见(jiàn)、件(jiàn)、叫(jiào)、姐姐(jiě jie)、今年(jīn nián)、今天(jīn tiān)、觉得(jué de)、开(kāi)、开车(kāi chē)、看病(kàn bìng)、看见(kàn jiàn)、可以(kě yǐ)、课(kè)、口(kǒu)、块(kuài)、老师(lǎo shī)、了(le)、冷(Lěng)、里(lǐ)、两(liǎng)、零(líng)、六(liù)、妈妈(mā ma)、吗(má)、买(mǎi)、卖(mài)、忙(máng)、猫(māo)、没关系(méi guān xi)、没事(méi shì)、没有(méi yǒu)、妹妹(mèi mei)、们(men)、米饭(mǐ fàn)、面包(miàn bāo)、面条儿(miàn tiáo r)、名字(míng zi)、明年(míng nián)、明天(míng tiān)、哪(nǎ)、哪个(nǎ ge)、哪里(nǎ lǐ)、哪儿(nǎ r)、哪些(nǎ xiē)、那(Nā)、那边(nà bian)、那个(nà ge)、那里(nà li)、那儿(nà r)、那些(nà xiē)、男(nán)、男朋友(nán péng you)、呢(ne)、能(Néng)、你好(nǐ hǎo)、你们(nǐ men)、年(Nián)、您(nín)、牛奶(niú nǎi)、女(nǚ)、女儿(nǚ ér)、女朋友(nǚ péng you)、女士(nǚ shì)、朋友(péng you)、便宜(biàn yí)、漂亮(piào liang)、苹果(píng guǒ)、起床(qǐ chuáng)、千(qiān)、前(qián)、钱(Qián)、请(qǐng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "您",
+   "pinyin": "nín"
+  },
+  {
+   "hanzi": "牛奶",
+   "pinyin": "niú nǎi"
+  },
+  {
+   "hanzi": "女",
+   "pinyin": "nǚ"
+  },
+  {
+   "hanzi": "女儿",
+   "pinyin": "nǚ ér"
+  },
+  {
+   "hanzi": "女朋友",
+   "pinyin": "nǚ péng you"
+  },
+  {
+   "hanzi": "女士",
+   "pinyin": "nǚ shì"
+  },
+  {
+   "hanzi": "朋友",
+   "pinyin": "péng you"
+  },
+  {
+   "hanzi": "便宜",
+   "pinyin": "biàn yí"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Vai trò ngày: Ghép câu & phản xạ. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 2 bộ thủ; nắm: 你好 / 谢谢 / 再见 / 对不起 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家",
+   "body": "\"代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家\" thuộc nhóm đại từ (代词). Đại từ thay thế danh từ chỉ người/vật. Tiếng Trung phân biệt ngôi và số rất chặt: 我 (tôi), 你 (bạn), 您 (bạn — lịch sự), 他/她/它 (anh ấy/cô ấy/nó), 咱们 (chúng ta — gồm cả người nghe). Đại từ nghi vấn (谁/什么/哪/怎么) đặt đúng vị trí của từ mà nó thay thế — không đảo như tiếng Việt. Mẫu câu: Đại từ đứng đúng vị trí danh từ nó thay thế. Giải thích: Điểm ngữ pháp HSK 3.0 Band 1 (代词): 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家. Ví dụ: 我是学生。 (Wǒ shì xuéshēng.) — Tôi là học sinh. Theo giáo trình HSK 3.0 (代词 — 人称代词): 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家 Câu mẫu chuẩn: 我是学生。 / 你是哪国人？ / 老师，您好！ ⚠️ Lỗi kinh điển: 您 là \"bạn\" lịch sự — dùng sai với người thân/bạn bè sẽ nghe xa cách. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我是学生。",
+     "pinyin": "Wǒ shì xuéshēng.",
+     "vietnamese": "Tôi là học sinh.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "您",
+     "pinyin": "nín",
+     "vietnamese": "bạn (kính trọng, trái với thân mật 你)",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: nâm · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 11 nét · thanh 2 · tần suất #357"
+    },
+    {
+     "hanzi": "牛奶",
+     "pinyin": "niú nǎi",
+     "vietnamese": "Sữa bò",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: ngưu nãi · bộ 牛 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 9 nét · thanh 2,3 · tần suất #2986"
+    },
+    {
+     "hanzi": "女",
+     "pinyin": "nǚ",
+     "vietnamese": "nữ",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: nữ · bộ 女 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 3 nét · thanh 3 · tần suất #368"
+    },
+    {
+     "hanzi": "女儿",
+     "pinyin": "nǚ ér",
+     "vietnamese": "Con gái",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nữ nhân · bộ 女 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 5 nét · thanh 3,2 · tần suất #879"
+    },
+    {
+     "hanzi": "女朋友",
+     "pinyin": "nǚ péng you",
+     "vietnamese": "bạn gái",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nữ bằng hữu · bộ 女 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 15 nét · thanh 3,2,5 · tần suất #3004"
+    },
+    {
+     "hanzi": "女士",
+     "pinyin": "nǚ shì",
+     "vietnamese": "quý bà",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nữ sĩ · bộ 女 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 6 nét · thanh 3,4 · tần suất #2155"
+    },
+    {
+     "hanzi": "朋友",
+     "pinyin": "péng you",
+     "vietnamese": "Bạn bè",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bằng hữu · bộ 月 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 12 nét · thanh 2,5 · tần suất #280",
+     "example": {
+      "hanzi": "我有很多朋友。",
+      "pinyin": "Wǒ yǒu hěn duō péngyou.",
+      "vietnamese": "Tôi có nhiều bạn."
+     }
+    },
+    {
+     "hanzi": "便宜",
+     "pinyin": "biàn yí",
+     "vietnamese": "Rẻ",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tiện nghi · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 17 nét · thanh 4,2 · tần suất #2814"
+    },
+    {
+     "hanzi": "漂亮",
+     "pinyin": "piào liang",
+     "vietnamese": "Xinh đẹp",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: phiêu lượng · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 23 nét · thanh 4,5 · tần suất #915",
+     "example": {
+      "hanzi": "你的汉语老师非常漂亮。",
+      "pinyin": "Nǐ de Hànyǔ lǎoshī fēicháng piàoliang.",
+      "vietnamese": "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp."
+     }
+    },
+    {
+     "hanzi": "苹果",
+     "pinyin": "píng guǒ",
+     "vietnamese": "Quả táo",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bình quả · bộ 艹 · bộ 艹 \"Cỏ cây / Thảo mộc\" — Chỉ các loài hoa, lá trà, rau củ quả, dược liệu thảo mộc. · 16 nét · thanh 2,3 · tần suất #2562"
+    },
+    {
+     "hanzi": "起床",
+     "pinyin": "qǐ chuáng",
+     "vietnamese": "thức dậy",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khởi sàng · bộ 走 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 17 nét · thanh 3,2 · tần suất #2645"
+    },
+    {
+     "hanzi": "千",
+     "pinyin": "qiān",
+     "vietnamese": "Nghìn",
+     "pos": "số từ",
+     "note": "số từ — Số đếm — hai dùng 两 khi đếm vật; số thứ tự có 第. · Hán-Việt: thiên · bộ 十 · 3 nét · thanh 1 · tần suất #1728"
+    },
+    {
+     "hanzi": "前",
+     "pinyin": "qián",
+     "vietnamese": "trước",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tiền · bộ 刂 · 9 nét · thanh 2 · tần suất #127"
+    },
+    {
+     "hanzi": "钱",
+     "pinyin": "Qián",
+     "vietnamese": "Tiền bạc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tiễn · bộ 钅 · bộ 钅 \"Kim loại / Tiền vàng\" — Chỉ tiền tệ, khoáng sản, dụng cụ kim khí sắc bén, chuông đồng. · 10 nét · thanh 2 · tần suất #218",
+     "example": {
+      "hanzi": "多少钱？",
+      "pinyin": "Duōshao qián?",
+      "vietnamese": "Bao nhiêu tiền?"
+     }
+    },
+    {
+     "hanzi": "请",
+     "pinyin": "qǐng",
+     "vietnamese": "Xin mời",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thỉnh · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 10 nét · thanh 3 · tần suất #216"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “漂亮” theo âm Hán-Việt “phiêu” rồi gắn nghĩa “Xinh đẹp” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 漂亮 (piào liang) = Xinh đẹp [Hán-Việt: phiêu]\n• 女朋友 (nǚ péng you) = bạn gái [Hán-Việt: nữ]\n• 便宜 (biàn yí) = Rẻ [Hán-Việt: tiện]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 心 — Trái tim / Tâm trí (biến thể 忄) Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. Mẹo nhớ: 心 hình trái tim với 3 giọt máu và tâm tư bên trong. 2. Bộ 女 — Nữ giới Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. Mẹo nhớ: 女 người phụ nữ ngồi khoanh tay. 3. Bộ 亻 — Con người (biến thể bên trái) Chỉ người, hành động của con người, đại từ nhân xưng. Mẹo nhớ: 亻 người đứng thẳng lưng bên trái chữ. 4. Bộ 氵 — Nước / Chất lỏng (bên trái) Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. Mẹo nhớ: 氵 ba giọt nước bắn lên. 5. Bộ 艹 — Cỏ cây / Thảo mộc Chỉ các loài hoa, lá trà, rau củ quả, dược liệu thảo mộc. Mẹo nhớ: 艹 hai nhánh cỏ non đâm chồi xanh tốt. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 女 (nữ)",
+   "seed": {
+    "hanzi": "女",
+    "pinyin": "nǚ",
+    "meaning": "nữ; phụ nữ; con gái; biến thể cổ của 汝[ru3]",
+    "hanviet": "nữ",
+    "defEn": "woman, girl; feminine; Kangxi radical 38; 10th lunar mansion, determinative star ε Aquarii",
+    "radical": "女",
+    "strokes": 3,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "女儿",
+     "pinyin": "nǚ’ér",
+     "vietnamese": "Con gái"
+    },
+    {
+     "hanzi": "女士",
+     "pinyin": "nǚshì",
+     "vietnamese": "quý bà"
+    },
+    {
+     "hanzi": "女朋友",
+     "pinyin": "nǚpéngyou",
+     "vietnamese": "bạn gái"
+    },
+    {
+     "hanzi": "女孩儿",
+     "pinyin": "nǚháir",
+     "vietnamese": "biến thể er hoá của 女孩[nu:3 hai2]"
+    },
+    {
+     "hanzi": "女人",
+     "pinyin": "nǚrén",
+     "vietnamese": "phụ nữ"
+    },
+    {
+     "hanzi": "女生",
+     "pinyin": "nǚshēng",
+     "vietnamese": "nữ sinh"
+    },
+    {
+     "hanzi": "男女",
+     "pinyin": "nán nǚ",
+     "vietnamese": "nam-nữ"
+    },
+    {
+     "hanzi": "女子",
+     "pinyin": "nǚzǐ",
+     "vietnamese": "phụ nữ"
+    },
+    {
+     "hanzi": "子女",
+     "pinyin": "zǐnǚ",
+     "vietnamese": "con cái"
+    },
+    {
+     "hanzi": "儿女",
+     "pinyin": "érnǚ",
+     "vietnamese": "con cái"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 牛奶 (niú nǎi) — Sữa bò 牛 = ngưu \"con bò\" + 奶 = nãi \"vú\" Âm Hán-Việt ghép: ngưu nãi — gợi nhớ rất gần nghĩa thật. 2. 女儿 (nǚ ér) — Con gái 女 = nữ \"nữ\" + 儿 = nhân \"\" Âm Hán-Việt ghép: nữ nhân — gợi nhớ rất gần nghĩa thật. 3. 女士 (nǚ shì) — quý bà 女 = nữ \"nữ\" + 士 = sĩ \"\" Âm Hán-Việt ghép: nữ sĩ — gợi nhớ rất gần nghĩa thật. 4. 朋友 (péng you) — Bạn bè 朋 = bằng \"kết bạn\" + 友 = hữu \"bạn bè\" Âm Hán-Việt ghép: bằng hữu — gợi nhớ rất gần nghĩa thật. 5. 便宜 (biàn yí) — Rẻ 便 = tiện \"đơn giản\" + 宜 = nghi \"\" Âm Hán-Việt ghép: tiện nghi — gợi nhớ rất gần nghĩa thật. 6. 漂亮 (piào liang) — Xinh đẹp 漂 = phiêu \"nổi\" + 亮 = lượng \"sáng\" Âm Hán-Việt ghép: phiêu lượng — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 奶 (vú) · 女 (nữ) · 友 (bạn bè) 2. Bộ 亠 — Đầu 朋 (kết bạn) · 亮 (sáng) 3. Bộ 亻 — Con người (biến thể bên trái) 便 (đơn giản) · 宜 () Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 3. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Thức dậy & sinh hoạt (chỉ dùng chữ đã học, đọc to theo pinyin) — kèm câu luyện tập mở rộng",
+   "sentences": [
+    {
+     "hanzi": "我们会起床。",
+     "pinyin": "Wǒmen huì qǐ chuáng",
+     "vietnamese": "Chúng tôi sẽ thức dậy."
+    },
+    {
+     "hanzi": "你们会回家。",
+     "pinyin": "Nǐmen huì huí jiā",
+     "vietnamese": "Các bạn sẽ về nhà."
+    },
+    {
+     "hanzi": "我能回家。",
+     "pinyin": "Wǒ néng huí jiā",
+     "vietnamese": "Tôi có thể về nhà."
+    },
+    {
+     "hanzi": "他可以起床吗？",
+     "pinyin": "Tā kěyǐ qǐ chuáng ma",
+     "vietnamese": "Anh ấy có thể thức dậy không?"
+    },
+    {
+     "hanzi": "她可以回家吗？",
+     "pinyin": "Tā kěyǐ huí jiā ma",
+     "vietnamese": "Chị ấy có thể về nhà không?"
+    },
+    {
+     "hanzi": "他们很少起床。",
+     "pinyin": "Tāmen hěn shǎo qǐ chuáng",
+     "vietnamese": "Họ ít khi thức dậy."
+    },
+    {
+     "hanzi": "他可以便宜一点吗？",
+     "pinyin": "Tā kěyǐ piányi yìdiǎn ma",
+     "vietnamese": "Anh ấy có thể rẻ hơn một chút không?",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "他",
+      "可",
+      "以",
+      "便",
+      "宜",
+      "一",
+      "点",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "他们很少便宜一点。",
+     "pinyin": "Tāmen hěn shǎo piányi yìdiǎn",
+     "vietnamese": "Họ ít khi rẻ hơn một chút.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "他",
+      "们",
+      "很",
+      "少",
+      "便",
+      "宜",
+      "一",
+      "点"
+     ]
+    },
+    {
+     "hanzi": "我们会便宜一点。",
+     "pinyin": "Wǒmen huì piányi yìdiǎn",
+     "vietnamese": "Chúng tôi sẽ rẻ hơn một chút.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "们",
+      "会",
+      "便",
+      "宜",
+      "一",
+      "点"
+     ]
+    },
+    {
+     "hanzi": "你的汉语老师非常漂亮。",
+     "pinyin": "Nǐ de Hànyǔ lǎoshī fēicháng piàoliang.",
+     "vietnamese": "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.",
+     "lvl": 1,
+     "src": "fallback",
+     "chars": [
+      "你",
+      "的",
+      "汉",
+      "语",
+      "老",
+      "师",
+      "非",
+      "常",
+      "漂",
+      "亮"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại chủ đề: Tình cảm & hẹn hò",
+   "lines": [
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "我可以看电影吗？",
+     "pinyin": "Wǒ kěyǐ kàn diànyǐng ma",
+     "vietnamese": "Tôi có thể xem phim không?"
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "他会看电影。",
+     "pinyin": "Tā huì kàn diànyǐng",
+     "vietnamese": "Anh ấy sẽ xem phim."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "你们能看电影。",
+     "pinyin": "Nǐmen néng kàn diànyǐng",
+     "vietnamese": "Các bạn có thể xem phim."
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "我们很少看电影。",
+     "pinyin": "Wǒmen hěn shǎo kàn diànyǐng",
+     "vietnamese": "Chúng tôi ít khi xem phim."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "多少钱？",
+     "pinyin": "Duōshao qián?",
+     "vietnamese": "Bao nhiêu tiền?"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"朋友\" (péng you)",
+     "options": [
+      "Sữa bò",
+      "Xin mời",
+      "Bạn bè",
+      "bạn (kính trọng"
+     ],
+     "answer": 2,
+     "explain": "\"朋友\" = Bạn bè. Ví dụ: Tôi có nhiều bạn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"女士\" (nǚ shì)",
+     "options": [
+      "Xin mời",
+      "quý bà",
+      "Xinh đẹp",
+      "Quả táo"
+     ],
+     "answer": 1,
+     "explain": "\"女士\" = quý bà. Ví dụ: quý bà"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"女儿\" (nǚ ér)",
+     "options": [
+      "thức dậy",
+      "Nghìn",
+      "Con gái",
+      "nữ"
+     ],
+     "answer": 2,
+     "explain": "\"女儿\" = Con gái. Ví dụ: Con gái"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"请\"",
+     "options": [
+      "píng guǒ",
+      "piào liang",
+      "biàn yí",
+      "qǐng"
+     ],
+     "answer": 3,
+     "explain": "\"请\" đọc là qǐng = Xin mời."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"女儿\"",
+     "options": [
+      "nǚ péng you",
+      "nǚ ér",
+      "nǚ",
+      "niú nǎi"
+     ],
+     "answer": 1,
+     "explain": "\"女儿\" đọc là nǚ ér = Con gái."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"她可以回家吗？\" nghĩa là gì?",
+     "options": [
+      "Các bạn sẽ về nhà",
+      "Chị ấy có thể về nhà không?",
+      "Anh ấy có thể rẻ hơn một chút không?",
+      "Chúng tôi sẽ thức dậy"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Chị ấy có thể về nhà không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们很少起床。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy có thể rẻ hơn một chút không?",
+      "Chúng tôi sẽ rẻ hơn một chút",
+      "Họ ít khi thức dậy",
+      "Các bạn sẽ về nhà"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Họ ít khi thức dậy."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我是学生。\" (ví dụ 代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家) nghĩa là gì?",
+     "options": [
+      "Tôi là học sinh",
+      "Tôi có thể về nhà",
+      "Các bạn sẽ về nhà",
+      "Chúng tôi sẽ thức dậy"
+     ],
+     "answer": 0,
+     "explain": "Đây là ví dụ của 代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家: Điểm ngữ pháp HSK 3.0 Band 1 (代词): 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你的汉语老师非常＿＿。” (Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.)",
+     "answer": "漂亮",
+     "explain": "Câu đúng: 你的汉语老师非常漂亮。 (Nǐ de Hànyǔ lǎoshī fēicháng piàoliang.) — “漂亮” = Xinh đẹp."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “多少＿＿？” (Bao nhiêu tiền?)",
+     "answer": "钱",
+     "explain": "Câu đúng: 多少钱？ (Duōshao qián?) — “钱” = Tiền bạc."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我有很多＿＿。” (Tôi có nhiều bạn.)",
+     "answer": "朋友",
+     "explain": "Câu đúng: 我有很多朋友。 (Wǒ yǒu hěn duō péngyou.) — “朋友” = Bạn bè."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “女朋友” (bạn gái): “女朋友” đọc là “＿＿”",
+     "answer": "nǚ péng you",
+     "explain": "女朋友 đọc là nǚ péng you = bạn gái."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 1 (代词): 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"千\" (qiān) và \"钱\" (qián) chỉ khác thanh điệu. \"钱\" nghĩa là gì?",
+     "options": [
+      "Tiền bạc",
+      "Nghìn",
+      "Con gái",
+      "Bạn bè"
+     ],
+     "answer": 0,
+     "explain": "\"千\" = Nghìn · \"钱\" = Tiền bạc — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"千\" (qiān) và \"钱\" (qián) chỉ khác thanh điệu. \"钱\" nghĩa là gì?",
+     "options": [
+      "Tiền bạc",
+      "nữ",
+      "Quả táo",
+      "Con gái"
+     ],
+     "answer": 0,
+     "explain": "\"千\" = Nghìn · \"钱\" = Tiền bạc — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: ＿＿一点",
+     "options": [
+      "便宜",
+      "女士",
+      "朋友",
+      "女儿"
+     ],
+     "answer": 0,
+     "explain": "Câu đúng: 便宜一点 (piányi yìdiǎn) — rẻ hơn một chút · \"便宜\" = Rẻ."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 非常 / 老师 / 汉语",
+     "answer": "你的汉语老师非常漂亮。",
+     "explain": "Câu đúng: 你的汉语老师非常漂亮。 (Nǐ de Hànyǔ lǎoshī fēicháng piàoliang.) — Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Tổng ôn tuần 3: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 代词 — 我、你、您、他、她、我们、你们、他们、她们、它、它们、大家.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 2 bộ thủ; nắm: 你好 / 谢谢 / 再见 / 对不起"
+ ],
+ "summary": "Ngày 19: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Ghép câu & phản xạ. 15 từ mới + 1 ngữ pháp (您 牛奶 女 女儿 女朋友) — ngày mai: Tổng ôn tuần 3: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

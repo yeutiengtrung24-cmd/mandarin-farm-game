@@ -1,0 +1,49 @@
+{
+  "kit": "Mandarin Bloom Asset Kit V3",
+  "batch": "04_character_library",
+  "status": "incomplete_concept_references_only",
+  "planned_deliverables": {
+    "main_character_full_body_poses": 24,
+    "main_character_expressions": 20
+  },
+  "delivered_files": [
+    {
+      "file": "mascot_pose_expression_concepts/expression_sheet_a.png",
+      "dimensions": [
+        384,
+        256
+      ],
+      "type": "concept_sheet",
+      "subject": "M\u1ea7m M\u00e2y mascot",
+      "status": "overlapping_mascot_concepts_not_human_character_pose_library"
+    },
+    {
+      "file": "mascot_pose_expression_concepts/expression_sheet_b.png",
+      "dimensions": [
+        384,
+        256
+      ],
+      "type": "concept_sheet",
+      "subject": "M\u1ea7m M\u00e2y mascot",
+      "status": "overlapping_mascot_concepts_not_human_character_pose_library"
+    },
+    {
+      "file": "mascot_pose_expression_concepts/expression_sheet_c.png",
+      "dimensions": [
+        384,
+        256
+      ],
+      "type": "concept_sheet",
+      "subject": "M\u1ea7m M\u00e2y mascot",
+      "status": "overlapping_mascot_concepts_not_human_character_pose_library"
+    }
+  ],
+  "qa": {
+    "pose_count_verified": false,
+    "expression_count_verified": false,
+    "full_body_uncropped_verified": false,
+    "human_main_character_covered": false,
+    "production_ready": false
+  },
+  "note": "The generated sheets in this batch depict M\u1ea7m M\u00e2y mascot variants, not the separate human main character shown in the brand reference. They are retained as supplementary mascot concepts and must not be counted as the required 24 human full-body poses or 20 human expressions."
+}

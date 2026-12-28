@@ -1,0 +1,1312 @@
+{
+ "meta": {
+  "day_id": 76,
+  "day_code": "0076",
+  "theme": "Đang làm gì & ở đâu — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 6 từ mới, 1 bộ thủ; nắm: 在 / 正在 / 呢",
+  "week_topic": "Đang làm gì & ở đâu",
+  "week_global": 11,
+  "level": "HSK 3.0 · Band 3",
+  "day_type": "new",
+  "phase": 2,
+  "month": 3,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "客人",
+   "pinyin": "kè rén",
+   "hanViet": "khách nhân",
+   "vietBoi": "khựa ren",
+   "vietnamese": "khách thăm",
+   "strokes": 11,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "客人",
+    "pinyin": "kè rén",
+    "vietnamese": "khách thăm"
+   }
+  },
+  {
+   "hanzi": "课本",
+   "pinyin": "kè běn",
+   "hanViet": "khóa bổn",
+   "vietBoi": "khựa phen",
+   "vietnamese": "sách giáo khoa",
+   "strokes": 15,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "课本",
+    "pinyin": "kè běn",
+    "vietnamese": "sách giáo khoa"
+   }
+  },
+  {
+   "hanzi": "课文",
+   "pinyin": "kè wén",
+   "hanViet": "khóa văn",
+   "vietBoi": "khựa quơn",
+   "vietnamese": "bài đọc",
+   "strokes": 14,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "老师让我们读课文。",
+    "pinyin": "Lǎoshī ràng wǒmen dú kèwén.",
+    "vietnamese": "Thầy bảo chúng tôi đọc bài khoá."
+   }
+  },
+  {
+   "hanzi": "空调",
+   "pinyin": "kōng tiáo",
+   "hanViet": "không điều",
+   "vietBoi": "khonc thiao",
+   "vietnamese": "điều hòa không khí",
+   "strokes": 18,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "空调",
+    "pinyin": "kōng tiáo",
+    "vietnamese": "điều hòa không khí"
+   }
+  },
+  {
+   "hanzi": "哭",
+   "pinyin": "kū",
+   "hanViet": "khốc (10 n)",
+   "vietBoi": "khu",
+   "vietnamese": "khóc",
+   "strokes": 10,
+   "tone": 1,
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "安静得想哭",
+    "pinyin": "Ānjìng de xiǎng kū",
+    "vietnamese": "Yên tĩnh đến mức muốn khóc"
+   }
+  },
+  {
+   "hanzi": "筷子",
+   "pinyin": "kuài zi",
+   "hanViet": "khoái tử",
+   "vietBoi": "khoai chừ",
+   "vietnamese": "Đôi đũa",
+   "strokes": 16,
+   "tone": [
+    4,
+    5
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "筷子",
+    "pinyin": "kuài zi",
+    "vietnamese": "Đôi đũa"
+   }
+  },
+  {
+   "hanzi": "矿泉水",
+   "pinyin": "kuàng quán shuǐ",
+   "hanViet": "quáng tuyền thủy",
+   "vietBoi": "khuanc xhuan suẩy",
+   "vietnamese": "nước khoáng",
+   "strokes": 21,
+   "tone": [
+    4,
+    2,
+    3
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "矿泉水",
+    "pinyin": "kuàng quán shuǐ",
+    "vietnamese": "nước khoáng"
+   }
+  },
+  {
+   "hanzi": "来自",
+   "pinyin": "lái zì",
+   "hanViet": "lai tự",
+   "vietBoi": "lai chừ",
+   "vietnamese": "đến từ (một nơi)",
+   "strokes": 13,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "来自",
+    "pinyin": "lái zì",
+    "vietnamese": "đến từ (một nơi)"
+   }
+  },
+  {
+   "hanzi": "蓝",
+   "pinyin": "Lán",
+   "hanViet": "lam",
+   "vietBoi": "lan",
+   "vietnamese": "màu xanh",
+   "strokes": 13,
+   "tone": 2,
+   "pos": "形",
+   "band": 3,
+   "example": {
+    "hanzi": "蓝",
+    "pinyin": "Lán",
+    "vietnamese": "màu xanh"
+   }
+  },
+  {
+   "hanzi": "老",
+   "pinyin": "lǎo",
+   "hanViet": "lão",
+   "vietBoi": "lảo",
+   "vietnamese": "tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc",
+   "strokes": 6,
+   "tone": 3,
+   "pos": "形、前缀、（副）",
+   "band": 3,
+   "example": {
+    "hanzi": "老",
+    "pinyin": "lǎo",
+    "vietnamese": "tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc"
+   }
+  },
+  {
+   "hanzi": "老人",
+   "pinyin": "lǎo rén",
+   "hanViet": "lão nhân",
+   "vietBoi": "lảo ren",
+   "vietnamese": "ông già hoặc bà già",
+   "strokes": 8,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "老人",
+    "pinyin": "lǎo rén",
+    "vietnamese": "ông già hoặc bà già"
+   }
+  },
+  {
+   "hanzi": "离开",
+   "pinyin": "lí kāi",
+   "hanViet": "ly khai",
+   "vietBoi": "li khai",
+   "vietnamese": "rời khỏi",
+   "strokes": 14,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "动",
+   "band": 3,
+   "example": {
+    "hanzi": "我不想离开",
+    "pinyin": "Wǒ bù xiǎng líkāi",
+    "vietnamese": "Tôi không muốn rời đi"
+   }
+  },
+  {
+   "hanzi": "礼物",
+   "pinyin": "lǐ wù",
+   "hanViet": "lễ vật",
+   "vietBoi": "li wu",
+   "vietnamese": "quà",
+   "strokes": 13,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "我会送礼物。",
+    "pinyin": "Wǒ huì sòng lǐwù",
+    "vietnamese": "Tôi sẽ tặng quà."
+   }
+  },
+  {
+   "hanzi": "历史",
+   "pinyin": "lì shǐ",
+   "hanViet": "lịch sử",
+   "vietBoi": "li sử",
+   "vietnamese": "Lịch sử",
+   "strokes": 9,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "长城有几千年的历史。",
+    "pinyin": "Chángchéng yǒu jǐ qiān nián de lìshǐ.",
+    "vietnamese": "Trường Thành có lịch sử hàng nghìn năm."
+   }
+  },
+  {
+   "hanzi": "脸",
+   "pinyin": "liǎn",
+   "hanViet": "kiểm",
+   "vietBoi": "lian",
+   "vietnamese": "khuôn mặt",
+   "strokes": 11,
+   "tone": 3,
+   "pos": "名",
+   "band": 3,
+   "example": {
+    "hanzi": "我会洗脸。",
+    "pinyin": "Wǒ huì xǐ liǎn",
+    "vietnamese": "Tôi sẽ rửa mặt."
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0076_1",
+   "title": "量词 — 个个、张张",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 3 (量词): 个个、张张.",
+   "example": {
+    "hanzi": "这些苹果个个都很大。",
+    "pinyin": "zhe xie ping guo ge ge du hen da",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "在 / 正在 / 呢"
+ ],
+ "exercises": [
+  {
+   "id": "e_0076_1",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “老人”",
+     "hanzi": "老人",
+     "pinyin": "lǎo rén",
+     "speech": "老人",
+     "options": [
+      "ông già hoặc bà già",
+      "Tiết mục",
+      "kilôgam (kg)",
+      "vợ chồng"
+     ],
+     "answer": "ông già hoặc bà già",
+     "hint": "老人 — lǎo rén — ông già hoặc bà già"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “课文”",
+     "hanzi": "课文",
+     "pinyin": "kè wén",
+     "speech": "课文",
+     "options": [
+      "bài đọc",
+      "Tiết mục",
+      "kilôgam (kg)",
+      "vợ chồng"
+     ],
+     "answer": "bài đọc",
+     "hint": "课文 — kè wén — bài đọc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “来自”",
+     "hanzi": "来自",
+     "pinyin": "lái zì",
+     "speech": "来自",
+     "options": [
+      "đến từ (một nơi)",
+      "Tiết mục",
+      "kilôgam (kg)",
+      "vợ chồng"
+     ],
+     "answer": "đến từ (một nơi)",
+     "hint": "来自 — lái zì — đến từ (một nơi)"
+    }
+   ]
+  },
+  {
+   "id": "e_0076_2",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "老人",
+     "pinyin": "lǎo rén",
+     "speech": "老人",
+     "options": [
+      "ông già hoặc bà già",
+      "Cảm cúm",
+      "Cũ",
+      "ải núi"
+     ],
+     "answer": "ông già hoặc bà già",
+     "hint": "老人 — lǎo rén — ông già hoặc bà già"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "蓝",
+     "pinyin": "Lán",
+     "speech": "蓝",
+     "options": [
+      "màu xanh",
+      "Cảm cúm",
+      "Cũ",
+      "ải núi"
+     ],
+     "answer": "màu xanh",
+     "hint": "蓝 — Lán — màu xanh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "课本",
+     "pinyin": "kè běn",
+     "speech": "课本",
+     "options": [
+      "sách giáo khoa",
+      "Cảm cúm",
+      "Cũ",
+      "ải núi"
+     ],
+     "answer": "sách giáo khoa",
+     "hint": "课本 — kè běn — sách giáo khoa"
+    }
+   ]
+  },
+  {
+   "id": "e_0076_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “老人”",
+     "hanzi": "老人",
+     "pinyin": "lǎo rén",
+     "speech": "老人",
+     "options": [
+      "ông già hoặc bà già",
+      "Căn cứ vào",
+      "khởi động máy",
+      "mới đây"
+     ],
+     "answer": "ông già hoặc bà già",
+     "hint": "老人 — lǎo rén — ông già hoặc bà già"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “客人”",
+     "hanzi": "客人",
+     "pinyin": "kè rén",
+     "speech": "客人",
+     "options": [
+      "khách thăm",
+      "Căn cứ vào",
+      "khởi động máy",
+      "mới đây"
+     ],
+     "answer": "khách thăm",
+     "hint": "客人 — kè rén — khách thăm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “课本”",
+     "hanzi": "课本",
+     "pinyin": "kè běn",
+     "speech": "课本",
+     "options": [
+      "sách giáo khoa",
+      "Căn cứ vào",
+      "khởi động máy",
+      "mới đây"
+     ],
+     "answer": "sách giáo khoa",
+     "hint": "课本 — kè běn — sách giáo khoa"
+    }
+   ]
+  },
+  {
+   "id": "e_0076_4",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Một số người già đánh bóng bàn mỗi ngày để rèn luyện sức khỏe.”",
+     "hanzi": "一些____每天打乒乓球锻炼身体。",
+     "pinyin": "Yīxiē lǎorén měitiān dǎ pīngpāngqiú duànliàn shēntǐ.",
+     "speech": "一些老人每天打乒乓球锻炼身体。",
+     "options": [
+      "老人",
+      "感到",
+      "讲",
+      "关机"
+     ],
+     "answer": "老人",
+     "hint": "Đáp án: 老人 = ông già hoặc bà già"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Cánh giào bao nhiêu lần qua đông hè”",
+     "hanzi": "____翅几回寒暑",
+     "pinyin": "Lǎo chì jǐ huí hánshǔ",
+     "speech": "老翅几回寒暑",
+     "options": [
+      "老",
+      "感到",
+      "讲",
+      "关机"
+     ],
+     "answer": "老",
+     "hint": "Đáp án: 老 = tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Thầy bảo chúng tôi đọc bài khoá.”",
+     "hanzi": "老师让我们读____。",
+     "pinyin": "Lǎoshī ràng wǒmen dú kèwén.",
+     "speech": "老师让我们读课文。",
+     "options": [
+      "课文",
+      "感到",
+      "讲",
+      "关机"
+     ],
+     "answer": "课文",
+     "hint": "Đáp án: 课文 = bài đọc"
+    }
+   ]
+  },
+  {
+   "id": "e_0076_5",
+   "type": "shadowing",
+   "feature_id": 25,
+   "prompt": "Nhại theo audio, bắt chước ngữ điệu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “脸”",
+     "hanzi": "脸",
+     "pinyin": "liǎn",
+     "speech": "脸",
+     "options": [
+      "khuôn mặt",
+      "nước khoáng",
+      "sách giáo khoa",
+      "hoặc"
+     ],
+     "answer": "khuôn mặt",
+     "hint": "脸 — liǎn — khuôn mặt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “老人”",
+     "hanzi": "老人",
+     "pinyin": "lǎo rén",
+     "speech": "老人",
+     "options": [
+      "ông già hoặc bà già",
+      "nước khoáng",
+      "sách giáo khoa",
+      "hoặc"
+     ],
+     "answer": "ông già hoặc bà già",
+     "hint": "老人 — lǎo rén — ông già hoặc bà già"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “离开”",
+     "hanzi": "离开",
+     "pinyin": "lí kāi",
+     "speech": "离开",
+     "options": [
+      "rời khỏi",
+      "nước khoáng",
+      "sách giáo khoa",
+      "hoặc"
+     ],
+     "answer": "rời khỏi",
+     "hint": "离开 — lí kāi — rời khỏi"
+    }
+   ]
+  },
+  {
+   "id": "e_0076_6",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "脸",
+     "pinyin": "liǎn",
+     "speech": "脸",
+     "options": [
+      "khuôn mặt",
+      "góc",
+      "Lịch sử",
+      "cảm thấy"
+     ],
+     "answer": "khuôn mặt",
+     "hint": "脸 — liǎn — khuôn mặt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "老",
+     "pinyin": "lǎo",
+     "speech": "老",
+     "options": [
+      "tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc",
+      "góc",
+      "khuôn mặt",
+      "cảm thấy"
+     ],
+     "answer": "tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc",
+     "hint": "老 — lǎo — tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "离开",
+     "pinyin": "lí kāi",
+     "speech": "离开",
+     "options": [
+      "rời khỏi",
+      "góc",
+      "khuôn mặt",
+      "cảm thấy"
+     ],
+     "answer": "rời khỏi",
+     "hint": "离开 — lí kāi — rời khỏi"
+    }
+   ]
+  },
+  {
+   "id": "e_0076_7",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ rửa mặt.”",
+     "hanzi": "我会洗____。",
+     "pinyin": "Wǒ huì xǐ liǎn",
+     "speech": "我会洗脸。",
+     "options": [
+      "脸",
+      "借",
+      "结婚",
+      "客人"
+     ],
+     "answer": "脸",
+     "hint": "Đáp án: 脸 = khuôn mặt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Thầy bảo chúng tôi đọc bài khoá.”",
+     "hanzi": "老师让我们读____。",
+     "pinyin": "Lǎoshī ràng wǒmen dú kèwén.",
+     "speech": "老师让我们读课文。",
+     "options": [
+      "课文",
+      "借",
+      "结婚",
+      "客人"
+     ],
+     "answer": "课文",
+     "hint": "Đáp án: 课文 = bài đọc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng mình muốn không cần đũa.”",
+     "hanzi": "咱们想不要____。",
+     "pinyin": "Zánmen xiǎng bú yào kuàizi",
+     "speech": "咱们想不要筷子。",
+     "options": [
+      "筷子",
+      "借",
+      "结婚",
+      "客人"
+     ],
+     "answer": "筷子",
+     "hint": "Đáp án: 筷子 = Đôi đũa"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "meaning_choice",
+  "listen_choice",
+  "sentence_builder",
+  "fill_blank",
+  "shadowing",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Đang làm gì & ở đâu. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 分开(fēn kāi)、风(fēng)、封(Fēng)、夫妻(fū qī)、服务(fú wù)、附近(fù jìn)、复习(fù xí)、该(gāi)、干净(gān jìng)、感到(gǎn dào)、感冒(gǎn mào)、感兴趣(gǎn xìng qù)、干(gān)、刚(gāng)、刚才(gāng cái)、刚刚(gāng gang)、高铁(gāo tiě)、根据(gēn jù)、更(gēng)、工作日(gōng zuò rì)、公斤(gōng jīn)、公园(gōng yuán)、故事(gù shì)、刮(guā)、关(Guān)、关机(guān jī)、关系(guān xi)、关心(guān xīn)、关于(guān yú)、关注(guān zhù)、国家(guó jiā)、过节(guò jié)、海(Hǎi)、害怕(hài pà)、好多(hǎo duō)、好久(hǎo jiǔ)、好像(hǎo xiàng)、号码(hào mǎ)、合适(hé shì)、河(hé)、黑板(hēi bǎn)、红绿灯(hónglǜdēng)、后来(hòu lái)、后年(hòu nián)、后天(hòu tiān)、护照(hù zhào)、花园(huā yuán)、画家(huà jiā)、欢迎(huān yíng)、环境(huán jìng)、换(huàn)、黄色(huáng sè)、回答(huí dá)、会议(huì yì)、或(huò)、或者(huò zhě)、几乎(jī hū)、机会(jī huì)、鸡(jī)、极(jí)、急(jí)、记(jì)、季(Jì)、季节(jì jié)、加(Jiā)、假期(jià qī)、坚持(jiān chí)、检查(jiǎn chá)、检票(jiǎn piào)、简单(jiǎn dān)、见面(jiàn miàn)、健康(jiàn kāng)、讲(jiǎng)、角(Jué)、脚(jiǎo)、接(jiē)、街(jiē)、节(jiē)、节目(jié mù)、节日(jié rì)、结婚(jié hūn)、结束(jié shù)、姐妹(jiě mèi)、解决(jiě jué)、借(jiè)、斤(jīn)、经过(jīng guò)、经理(jīng lǐ)、久(jiǔ)、酒(jiǔ)、旧(jiù)、句(gōu)、句子(jù zi)、决定(jué dìng)、卡(kǎ)、开花(kāi huā)、开会(kāi huì)、开机(kāi jī)、开心(kāi xīn)、看来(kàn lai)、可(kě)、可爱(kě ài)、可是(kě shì)、渴(kě)、刻(kè)、客人(kè rén)、课本(kè běn)、课文(kè wén)、空调(kōng tiáo)、哭(kū)、筷子(kuài zi)、矿泉水(kuàng quán shuǐ)、来自(lái zì)、蓝(Lán)、老(lǎo)、老人(lǎo rén)、离开(lí kāi)、礼物(lǐ wù)、历史(lì shǐ)、脸(liǎn). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "客人",
+   "pinyin": "kè rén"
+  },
+  {
+   "hanzi": "课本",
+   "pinyin": "kè běn"
+  },
+  {
+   "hanzi": "课文",
+   "pinyin": "kè wén"
+  },
+  {
+   "hanzi": "空调",
+   "pinyin": "kōng tiáo"
+  },
+  {
+   "hanzi": "哭",
+   "pinyin": "kū"
+  },
+  {
+   "hanzi": "筷子",
+   "pinyin": "kuài zi"
+  },
+  {
+   "hanzi": "矿泉水",
+   "pinyin": "kuàng quán shuǐ"
+  },
+  {
+   "hanzi": "来自",
+   "pinyin": "lái zì"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Đang làm gì & ở đâu. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Đang làm gì & ở đâu. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 1 bộ thủ; nắm: 在 / 正在 / 呢 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 量词 — 个个、张张",
+   "body": "\"量词 — 个个、张张\" thuộc nhóm lượng từ (量词). Lượng từ là \"đơn vị đếm\" bắt buộc đứng giữa số từ và danh từ — tiếng Trung KHÔNG nói \"ba sách\" mà phải \"ba quyển sách\" (三本书). Mỗi danh từ thường có lượng từ riêng: 本 cho sách, 个 cho vật chung, 家 cho nhà/hộ, 口 cho người trong nhà, 杯 cho cốc, 条 cho vật dài, 张 cho vật phẳng… Đây là điểm khác biệt lớn nhất với tiếng Việt — phải học cặp \"số + lượng từ + danh từ\" như một cụm. Mẫu câu: Số từ + Lượng từ + Danh từ → \"[số] + [lượng từ] + [danh từ]\" (ví dụ: 三本书 = ba quyển sách). Giải thích: Điểm ngữ pháp HSK 3.0 Band 3 (量词): 个个、张张. Ví dụ: 这些苹果个个都很大。 — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (量词 — 量词重叠): 个个、张张 Câu mẫu chuẩn: 这些苹果个个都很大。 / 他画的画，张张都很漂亮。 ⚠️ Lỗi kinh điển: quên lượng từ — nói \"三书\" thay vì \"三本书\". Mỗi danh từ phải học kèm lượng từ của nó. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "这些苹果个个都很大。",
+     "pinyin": "zhe xie ping guo ge ge du hen da",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "客人",
+     "pinyin": "kè rén",
+     "vietnamese": "khách thăm",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khách nhân · bộ 宀 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 11 nét · thanh 4,2 · tần suất #2750"
+    },
+    {
+     "hanzi": "课本",
+     "pinyin": "kè běn",
+     "vietnamese": "sách giáo khoa",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khóa bổn · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 15 nét · thanh 4,3 · tần suất #13062"
+    },
+    {
+     "hanzi": "课文",
+     "pinyin": "kè wén",
+     "vietnamese": "bài đọc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khóa văn · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 14 nét · thanh 4,2 · tần suất #30576",
+     "example": {
+      "hanzi": "老师让我们读课文。",
+      "pinyin": "Lǎoshī ràng wǒmen dú kèwén.",
+      "vietnamese": "Thầy bảo chúng tôi đọc bài khoá."
+     }
+    },
+    {
+     "hanzi": "空调",
+     "pinyin": "kōng tiáo",
+     "vietnamese": "điều hòa không khí",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: không điều · bộ 穴 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 18 nét · thanh 1,2 · tần suất #4763"
+    },
+    {
+     "hanzi": "哭",
+     "pinyin": "kū",
+     "vietnamese": "khóc",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khốc (10 n) · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 10 nét · thanh 1 · tần suất #898",
+     "example": {
+      "hanzi": "安静得想哭",
+      "pinyin": "Ānjìng de xiǎng kū",
+      "vietnamese": "Yên tĩnh đến mức muốn khóc"
+     }
+    },
+    {
+     "hanzi": "筷子",
+     "pinyin": "kuài zi",
+     "vietnamese": "Đôi đũa",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khoái tử · bộ ⺮ · bộ 子 \"Con cái / Hạt giống\" — Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. · 16 nét · thanh 4,5 · tần suất #10486"
+    },
+    {
+     "hanzi": "矿泉水",
+     "pinyin": "kuàng quán shuǐ",
+     "vietnamese": "nước khoáng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: quáng tuyền thủy · bộ 石 · bộ 石 \"Đá / Đá cứng\" — Chỉ đá, khoáng vật cứng, sự kiên cố hoặc nghiền nát. · 21 nét · thanh 4,2,3 · tần suất #13110"
+    },
+    {
+     "hanzi": "来自",
+     "pinyin": "lái zì",
+     "vietnamese": "đến từ (một nơi)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: lai tự · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 13 nét · thanh 2,4 · tần suất #644"
+    },
+    {
+     "hanzi": "蓝",
+     "pinyin": "Lán",
+     "vietnamese": "màu xanh",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: lam · bộ 艹 · bộ 艹 \"Cỏ cây / Thảo mộc\" — Chỉ các loài hoa, lá trà, rau củ quả, dược liệu thảo mộc. · 13 nét · thanh 2 · tần suất #1615"
+    },
+    {
+     "hanzi": "老",
+     "pinyin": "lǎo",
+     "vietnamese": "tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: lão · bộ 老 · 6 nét · thanh 3 · tần suất #266"
+    },
+    {
+     "hanzi": "老人",
+     "pinyin": "lǎo rén",
+     "vietnamese": "ông già hoặc bà già",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: lão nhân · bộ 老 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 8 nét · thanh 3,2 · tần suất #2395"
+    },
+    {
+     "hanzi": "离开",
+     "pinyin": "lí kāi",
+     "vietnamese": "rời khỏi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: ly khai · bộ 禸 · 14 nét · thanh 2,1 · tần suất #557",
+     "example": {
+      "hanzi": "我不想离开",
+      "pinyin": "Wǒ bù xiǎng líkāi",
+      "vietnamese": "Tôi không muốn rời đi"
+     }
+    },
+    {
+     "hanzi": "礼物",
+     "pinyin": "lǐ wù",
+     "vietnamese": "quà",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: lễ vật · bộ 礻 · 13 nét · thanh 3,4 · tần suất #1673",
+     "example": {
+      "hanzi": "我会送礼物。",
+      "pinyin": "Wǒ huì sòng lǐwù",
+      "vietnamese": "Tôi sẽ tặng quà."
+     }
+    },
+    {
+     "hanzi": "历史",
+     "pinyin": "lì shǐ",
+     "vietnamese": "Lịch sử",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: lịch sử · bộ 厂 · bộ 厂 \"Vách đá / Nhà xưởng\" — Chỉ vách núi, nhà máy, công xưởng rộng lớn. · 9 nét · thanh 4,3 · tần suất #882",
+     "example": {
+      "hanzi": "长城有几千年的历史。",
+      "pinyin": "Chángchéng yǒu jǐ qiān nián de lìshǐ.",
+      "vietnamese": "Trường Thành có lịch sử hàng nghìn năm."
+     }
+    },
+    {
+     "hanzi": "脸",
+     "pinyin": "liǎn",
+     "vietnamese": "khuôn mặt",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: kiểm · bộ ⺼ · 11 nét · thanh 3 · tần suất #629",
+     "example": {
+      "hanzi": "我会洗脸。",
+      "pinyin": "Wǒ huì xǐ liǎn",
+      "vietnamese": "Tôi sẽ rửa mặt."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “矿泉水” theo âm Hán-Việt “quáng” rồi gắn nghĩa “nước khoáng” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 矿泉水 (kuàng quán shuǐ) = nước khoáng [Hán-Việt: quáng]\n• 空调 (kōng tiáo) = điều hòa không khí [Hán-Việt: không]\n• 筷子 (kuài zi) = Đôi đũa [Hán-Việt: khoái]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 人 — Người Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). Mẹo nhớ: 人 hình dáng một người đang sải bước đi bằng hai chân. 2. Bộ 讠 — Lời nói / Ngôn ngữ Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. Mẹo nhớ: 讠 làn sóng âm thanh phát ra khi mở lời nói chuyện. 3. Bộ 木 — Cây cối / Gỗ Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. Mẹo nhớ: 木 hình cây xanh có thân thẳng, cành lá tỏa ra và rễ cắm sâu. 4. Bộ 口 — Miệng / Khẩu Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. Mẹo nhớ: 口 trông giống cái miệng đang mở vuông vắn. 5. Bộ 子 — Con cái / Hạt giống Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. Mẹo nhớ: 子 em bé sơ sinh đang vẫy hai cánh tay. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 人 (nhân)",
+   "seed": {
+    "hanzi": "人",
+    "pinyin": "rén",
+    "meaning": "Người; người; mọi người",
+    "hanviet": "nhân",
+    "defEn": "man; people; mankind; someone else",
+    "radical": "人",
+    "strokes": 2,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "老人",
+     "pinyin": "lǎorén",
+     "vietnamese": "ông già hoặc bà già"
+    },
+    {
+     "hanzi": "客人",
+     "pinyin": "kèrén",
+     "vietnamese": "khách thăm"
+    },
+    {
+     "hanzi": "家人",
+     "pinyin": "jiārén",
+     "vietnamese": "thành viên gia đình"
+    },
+    {
+     "hanzi": "有人",
+     "pinyin": "yǒu rén",
+     "vietnamese": "ai đó"
+    },
+    {
+     "hanzi": "人们",
+     "pinyin": "rén men",
+     "vietnamese": "mọi người"
+    },
+    {
+     "hanzi": "好人",
+     "pinyin": "hǎo rén",
+     "vietnamese": "người tốt"
+    },
+    {
+     "hanzi": "坏人",
+     "pinyin": "huài rén",
+     "vietnamese": "người xấu"
+    },
+    {
+     "hanzi": "女人",
+     "pinyin": "nǚrén",
+     "vietnamese": "phụ nữ"
+    },
+    {
+     "hanzi": "别人",
+     "pinyin": "biérén",
+     "vietnamese": "người khác"
+    },
+    {
+     "hanzi": "男人",
+     "pinyin": "nánrén",
+     "vietnamese": "một người đàn ông"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 客人 (kè rén) — khách thăm 客 = khách \"khách hàng\" + 人 = nhân \"Người\" Âm Hán-Việt ghép: khách nhân — gợi nhớ rất gần nghĩa thật. 2. 课本 (kè běn) — sách giáo khoa 课 = khóa \"môn học\" + 本 = bổn \"Quyển\" Âm Hán-Việt ghép: khóa bổn — gợi nhớ rất gần nghĩa thật. 3. 课文 (kè wén) — bài đọc 课 = khóa \"môn học\" + 文 = văn \"ngôn ngữ\" Âm Hán-Việt ghép: khóa văn — gợi nhớ rất gần nghĩa thật. 4. 空调 (kōng tiáo) — điều hòa không khí 空 = không \"trống không\" + 调 = điều \"điều chuyển\" Âm Hán-Việt ghép: không điều — gợi nhớ rất gần nghĩa thật. 5. 筷子 (kuài zi) — Đôi đũa 筷 = khoái \"Đôi đũa\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: khoái tử — gợi nhớ rất gần nghĩa thật. 6. 来自 (lái zì) — đến từ (một nơi) 来 = lai \"Đến\" + 自 = tự \"tự\" Âm Hán-Việt ghép: lai tự — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 十 — Thập 客 (khách hàng) · 物 (bảo tàng) 2. Bộ 讠 — Lời nói / Ngôn ngữ 课 (môn học) · 调 (điều chuyển) 3. Bộ 木 — Cây cối / Gỗ 本 (Quyển) · 来 (Đến) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 会/能/可以: 会 = biết kỹ năng (我会说汉语), 能 = khả năng lúc này (我能去), 可以 = được phép (我可以去). Người Việt dịch đều là \"có thể\" → sai sắc thái. 2. 再/才: 再 = thêm/lần nữa (再来一杯), 才 = mới chỉ (他才来). Đừng nhầm khi nói thời gian và số lượng. 3. 的/得/地 — bộ ba khó nhất: 的+noun, 地+verb (trạng từ), 得+verb+bổ ngữ (mức độ). Người Việt gần như không phân biệt được vì tiếng Việt không có hệ này. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Sinh nhật & lễ hội (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "我想送礼物。",
+     "pinyin": "Wǒ xiǎng sòng lǐwù",
+     "vietnamese": "Tôi muốn tặng quà."
+    },
+    {
+     "hanzi": "我们现在想过生日。",
+     "pinyin": "Wǒmen xiànzài xiǎng guò shēngrì",
+     "vietnamese": "Chúng tôi bây giờ muốn mừng sinh nhật."
+    },
+    {
+     "hanzi": "她现在想送礼物。",
+     "pinyin": "Tā xiànzài xiǎng sòng lǐwù",
+     "vietnamese": "Chị ấy bây giờ muốn tặng quà."
+    },
+    {
+     "hanzi": "他们打算送礼物。",
+     "pinyin": "Tāmen dǎsuàn sòng lǐwù",
+     "vietnamese": "Họ định tặng quà."
+    },
+    {
+     "hanzi": "他会过生日。",
+     "pinyin": "Tā huì guò shēngrì",
+     "vietnamese": "Anh ấy sẽ mừng sinh nhật."
+    },
+    {
+     "hanzi": "你会送礼物。",
+     "pinyin": "Nǐ huì sòng lǐwù",
+     "vietnamese": "Bạn sẽ tặng quà."
+    },
+    {
+     "hanzi": "你们能过生日。",
+     "pinyin": "Nǐmen néng guò shēngrì",
+     "vietnamese": "Các bạn có thể mừng sinh nhật."
+    },
+    {
+     "hanzi": "我们能送礼物。",
+     "pinyin": "Wǒmen néng sòng lǐwù",
+     "vietnamese": "Chúng tôi có thể tặng quà."
+    },
+    {
+     "hanzi": "我可以过生日吗？",
+     "pinyin": "Wǒ kěyǐ guò shēngrì ma",
+     "vietnamese": "Tôi có thể mừng sinh nhật không?"
+    },
+    {
+     "hanzi": "她喜欢过生日。",
+     "pinyin": "Tā xǐhuan guò shēngrì",
+     "vietnamese": "Chị ấy thích mừng sinh nhật."
+    },
+    {
+     "hanzi": "他喜欢送礼物。",
+     "pinyin": "Tā xǐhuan sòng lǐwù",
+     "vietnamese": "Anh ấy thích tặng quà."
+    },
+    {
+     "hanzi": "他们不喜欢过生日。",
+     "pinyin": "Tāmen bù xǐhuan guò shēngrì",
+     "vietnamese": "Họ không thích mừng sinh nhật."
+    },
+    {
+     "hanzi": "你们不喜欢送礼物。",
+     "pinyin": "Nǐmen bù xǐhuan sòng lǐwù",
+     "vietnamese": "Các bạn không thích tặng quà."
+    },
+    {
+     "hanzi": "你经常过生日。",
+     "pinyin": "Nǐ jīngcháng guò shēngrì",
+     "vietnamese": "Bạn thường mừng sinh nhật."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại chủ đề: Sinh nhật & lễ hội",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我可以过生日吗？",
+     "pinyin": "Wǒ kěyǐ guò shēngrì ma",
+     "vietnamese": "Tôi có thể mừng sinh nhật không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他们打算送礼物。",
+     "pinyin": "Tāmen dǎsuàn sòng lǐwù",
+     "vietnamese": "Họ định tặng quà."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你会送礼物。",
+     "pinyin": "Nǐ huì sòng lǐwù",
+     "vietnamese": "Bạn sẽ tặng quà."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我们能送礼物。",
+     "pinyin": "Wǒmen néng sòng lǐwù",
+     "vietnamese": "Chúng tôi có thể tặng quà."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他喜欢送礼物。",
+     "pinyin": "Tā xǐhuan sòng lǐwù",
+     "vietnamese": "Anh ấy thích tặng quà."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你们不喜欢送礼物。",
+     "pinyin": "Nǐmen bù xǐhuan sòng lǐwù",
+     "vietnamese": "Các bạn không thích tặng quà."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"蓝\" (Lán)",
+     "options": [
+      "quà",
+      "màu xanh",
+      "tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc",
+      "đến từ (một nơi)"
+     ],
+     "answer": 1,
+     "explain": "\"蓝\" = màu xanh. Ví dụ: màu xanh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"筷子\" (kuài zi)",
+     "options": [
+      "khách thăm",
+      "bài đọc",
+      "tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc",
+      "Đôi đũa"
+     ],
+     "answer": 3,
+     "explain": "\"筷子\" = Đôi đũa. Ví dụ: Đôi đũa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"客人\" (kè rén)",
+     "options": [
+      "khuôn mặt",
+      "khách thăm",
+      "ông già hoặc bà già",
+      "rời khỏi"
+     ],
+     "answer": 1,
+     "explain": "\"客人\" = khách thăm. Ví dụ: khách thăm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"老\"",
+     "options": [
+      "kè wén",
+      "lǎo",
+      "kè rén",
+      "lǎo rén"
+     ],
+     "answer": 1,
+     "explain": "\"老\" đọc là lǎo = tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"离开\"",
+     "options": [
+      "lí kāi",
+      "kū",
+      "lì shǐ",
+      "lǎo rén"
+     ],
+     "answer": 0,
+     "explain": "\"离开\" đọc là lí kāi = rời khỏi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你经常过生日。\" nghĩa là gì?",
+     "options": [
+      "Các bạn không thích tặng quà",
+      "Họ không thích mừng sinh nhật",
+      "Bạn thường mừng sinh nhật",
+      "Họ định tặng quà"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Bạn thường mừng sinh nhật."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们打算送礼物。\" nghĩa là gì?",
+     "options": [
+      "Họ định tặng quà",
+      "Bạn thường mừng sinh nhật",
+      "Chúng tôi có thể tặng quà",
+      "Anh ấy sẽ mừng sinh nhật"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Họ định tặng quà."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我会洗＿＿。” (Tôi sẽ rửa mặt.)",
+     "answer": "脸",
+     "explain": "Câu đúng: 我会洗脸。 (Wǒ huì xǐ liǎn) — “脸” = khuôn mặt."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我不想＿＿” (Tôi không muốn rời đi)",
+     "answer": "离开",
+     "explain": "Câu đúng: 我不想离开 (Wǒ bù xiǎng líkāi) — “离开” = rời khỏi."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “安静得想＿＿” (Yên tĩnh đến mức muốn khóc)",
+     "answer": "哭",
+     "explain": "Câu đúng: 安静得想哭 (Ānjìng de xiǎng kū) — “哭” = khóc."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “蓝” (màu xanh): “蓝” đọc là “＿＿”",
+     "answer": "Lán",
+     "explain": "蓝 đọc là Lán = màu xanh."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"量词 — 个个、张张\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 3 (量词): 个个、张张.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"起\" (qǐ) và \"气\" (qì) chỉ khác thanh điệu. \"气\" nghĩa là gì?",
+     "options": [
+      "màu xanh",
+      "khuôn mặt",
+      "khí",
+      "nước khoáng"
+     ],
+     "answer": 2,
+     "explain": "\"起\" = dậy · \"气\" = khí — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"吃\" (chī) và \"迟\" (chí) chỉ khác thanh điệu. \"迟\" nghĩa là gì?",
+     "options": [
+      "họ [Chi2]",
+      "ông già hoặc bà già",
+      "quà",
+      "Lịch sử"
+     ],
+     "answer": 0,
+     "explain": "\"吃\" = Ăn · \"迟\" = họ [Chi2] — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 他对日本的＿＿十分有兴趣。",
+     "options": [
+      "筷子",
+      "来自",
+      "历史",
+      "空调"
+     ],
+     "answer": 2,
+     "explain": "Câu đúng: 他对日本的历史十分有兴趣。 (tā duì rì běn de lì shǐ shí fēn yǒu xìng qù 。) — Anh ấy cực kì quan tâm tới lịch sử Nhật Bản. · \"历史\" = Lịch sử."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 我＿＿法国.",
+     "options": [
+      "客人",
+      "来自",
+      "礼物",
+      "课文"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 我来自法国. (wǒ lái zì fǎ guó.) — Tôi đến từ nước Pháp · \"来自\" = đến từ (một nơi)."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 聪明 / 而且 / 不但",
+     "answer": "她不但漂亮，而且很聪明。",
+     "explain": "Câu đúng: 她不但漂亮，而且很聪明。 (Tā búdàn piàoliang, érqiě hěn cōngming.) — Cô ấy không chỉ xinh mà còn rất thông minh."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (量词 — 个个、张张). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Đang làm gì & ở đâu — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 量词 — 个个、张张.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 1 bộ thủ; nắm: 在 / 正在 / 呢"
+ ],
+ "summary": "Ngày 76: Đang làm gì & ở đâu — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (客人 课本 课文 空调 哭) — ngày mai: Đang làm gì & ở đâu — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   3
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

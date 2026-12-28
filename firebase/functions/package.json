@@ -1,0 +1,13 @@
+{
+  "name": "harvest-hollow-firebase",
+  "description": "Firebase backend for Harvest Hollow (Firestore farm state + RTDB realtime relay)",
+  "main": "index.js",
+  "engines": { "node": "22" },
+  "scripts": {
+    "predeploy": "node ../../tools/build-firebase.mjs"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "firebase-functions": "^6.3.0"
+  }
+}

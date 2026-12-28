@@ -1,0 +1,1286 @@
+{
+ "meta": {
+  "day_id": 146,
+  "day_code": "0146",
+  "theme": "Kế hoạch cuối tuần & kỳ nghỉ — Tình huống tổng hợp",
+  "target_goals": "Thuộc 6 từ mới, 1 bộ thủ; nắm: 还是 vs 或者",
+  "week_topic": "Kế hoạch cuối tuần & kỳ nghỉ",
+  "week_global": 20,
+  "level": "HSK 3.0 · Band 4",
+  "day_type": "new",
+  "phase": 2,
+  "month": 5,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "亮",
+   "pinyin": "liàng",
+   "hanViet": "lượng",
+   "vietBoi": "lianc",
+   "vietnamese": "sáng",
+   "strokes": 9,
+   "tone": 4,
+   "pos": "形、动",
+   "band": 4,
+   "example": {
+    "hanzi": "你想调亮度。",
+    "pinyin": "Nǐ xiǎng tiáo liàngdù",
+    "vietnamese": "Bạn muốn chỉnh độ sáng."
+   }
+  },
+  {
+   "hanzi": "列",
+   "pinyin": "liè",
+   "hanViet": "liệt",
+   "vietBoi": "lie",
+   "vietnamese": "sắp xếp",
+   "strokes": 6,
+   "tone": 4,
+   "pos": "动、量",
+   "band": 4,
+   "example": {
+    "hanzi": "你会列清单。",
+    "pinyin": "Nǐ huì liè qīngdān",
+    "vietnamese": "Bạn sẽ lập danh sách."
+   }
+  },
+  {
+   "hanzi": "零花钱",
+   "pinyin": "líng huā qián",
+   "hanViet": "linh hoa tiễn",
+   "vietBoi": "linc hoa chén",
+   "vietnamese": "tiền tiêu vặt",
+   "strokes": 30,
+   "tone": [
+    2,
+    1,
+    2
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "零花钱",
+    "pinyin": "líng huā qián",
+    "vietnamese": "tiền tiêu vặt"
+   }
+  },
+  {
+   "hanzi": "零钱",
+   "pinyin": "líng qián",
+   "hanViet": "linh tiễn",
+   "vietBoi": "linc chén",
+   "vietnamese": "tiền thối",
+   "strokes": 23,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "我想找零钱。",
+    "pinyin": "Wǒ xiǎng zhǎo língqián",
+    "vietnamese": "Tôi muốn nhận tiền thối."
+   }
+  },
+  {
+   "hanzi": "零食",
+   "pinyin": "líng shí",
+   "hanViet": "linh thực",
+   "vietBoi": "linc sư",
+   "vietnamese": "đồ ăn vặt",
+   "strokes": 22,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "你想吃零食。",
+    "pinyin": "Nǐ xiǎng chī língshí",
+    "vietnamese": "Bạn muốn ăn vặt."
+   }
+  },
+  {
+   "hanzi": "零下",
+   "pinyin": "líng xià",
+   "hanViet": "linh hạ",
+   "vietBoi": "líng xia",
+   "vietnamese": "Dưới 0 độ",
+   "strokes": 16,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "Từ chỉ nơi chốn",
+   "band": 4,
+   "example": {
+    "hanzi": "零下",
+    "pinyin": "líng xià",
+    "vietnamese": "Dưới 0 độ"
+   }
+  },
+  {
+   "hanzi": "另",
+   "pinyin": "lìng",
+   "hanViet": "lánh",
+   "vietBoi": "linc",
+   "vietnamese": "khác",
+   "strokes": 5,
+   "tone": 4,
+   "pos": "代、（副）",
+   "band": 4,
+   "example": {
+    "hanzi": "另",
+    "pinyin": "lìng",
+    "vietnamese": "khác"
+   }
+  },
+  {
+   "hanzi": "另外",
+   "pinyin": "lìng wài",
+   "hanViet": "lánh ngoại",
+   "vietBoi": "linc wai",
+   "vietnamese": "bổ sung",
+   "strokes": 10,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "代、副、连",
+   "band": 4,
+   "example": {
+    "hanzi": "另外",
+    "pinyin": "lìng wài",
+    "vietnamese": "bổ sung"
+   }
+  },
+  {
+   "hanzi": "留",
+   "pinyin": "liú",
+   "hanViet": "lưu",
+   "vietBoi": "liu",
+   "vietnamese": "để lại (tin nhắn, v.v.)",
+   "strokes": 10,
+   "tone": 2,
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "你想留号码。",
+    "pinyin": "Nǐ xiǎng liú hàomǎ",
+    "vietnamese": "Bạn muốn để lại số."
+   }
+  },
+  {
+   "hanzi": "留下",
+   "pinyin": "liú xià",
+   "hanViet": "lưu hạ",
+   "vietBoi": "liu xia",
+   "vietnamese": "để lại",
+   "strokes": 13,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "留下",
+    "pinyin": "liú xià",
+    "vietnamese": "để lại"
+   }
+  },
+  {
+   "hanzi": "流",
+   "pinyin": "liú",
+   "hanViet": "lưu",
+   "vietBoi": "liu",
+   "vietnamese": "chảy",
+   "strokes": 10,
+   "tone": 2,
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "流",
+    "pinyin": "liú",
+    "vietnamese": "chảy"
+   }
+  },
+  {
+   "hanzi": "流利",
+   "pinyin": "liú lì",
+   "hanViet": "lưu lợi",
+   "vietBoi": "liu li",
+   "vietnamese": "lưu loát",
+   "strokes": 17,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形",
+   "band": 4,
+   "example": {
+    "hanzi": "他不但会说中文，而且说得非常流利。",
+    "pinyin": "Tā búdàn huì shuō Zhōngwén, érqiě shuō de fēicháng liúlì.",
+    "vietnamese": "Anh ấy không những biết nói tiếng Trung mà còn nói rất lưu loát."
+   }
+  },
+  {
+   "hanzi": "流行",
+   "pinyin": "liú xíng",
+   "hanViet": "lưu hành",
+   "vietBoi": "liu xinc",
+   "vietnamese": "lây lan",
+   "strokes": 16,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "手作文化正在年轻人中流行起来。",
+    "pinyin": "Shǒuzuò wénhuà zhèngzài niánqīng rén zhōng liúxíng qǐlái.",
+    "vietnamese": "Văn hóa thủ công đang trở nên phổ biến trong giới trẻ."
+   }
+  },
+  {
+   "hanzi": "路过",
+   "pinyin": "lù guò",
+   "hanViet": "lộ quá",
+   "vietBoi": "lu quỏ",
+   "vietnamese": "đi qua hoặc xuyên qua",
+   "strokes": 19,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "旧地如重游而你也路过",
+    "pinyin": "Jiùdì rú chóngyóu ér nǐ yě lùguò",
+    "vietnamese": "Về lại nơi cũ lần nữa, mà em cũng đi ngang qua"
+   }
+  },
+  {
+   "hanzi": "旅馆",
+   "pinyin": "lǚ guǎn",
+   "hanViet": "lữ quán",
+   "vietBoi": "lu quan",
+   "vietnamese": "khách sạn",
+   "strokes": 21,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "旅馆",
+    "pinyin": "lǚ guǎn",
+    "vietnamese": "khách sạn"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0146_1",
+   "title": "固定短语 — 说不定",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 4 (固定短语): 说不定.",
+   "example": {
+    "hanzi": "客人来不来还说不定。",
+    "pinyin": "ke ren lai bu lai huan shuo bu ding",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "还是 vs 或者"
+ ],
+ "exercises": [
+  {
+   "id": "e_0146_1",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “路过”",
+     "hanzi": "路过",
+     "pinyin": "lù guò",
+     "speech": "路过",
+     "options": [
+      "đi qua hoặc xuyên qua",
+      "phòng khách (phòng để đón khách)",
+      "phong cảnh",
+      "khoảng cách"
+     ],
+     "answer": "đi qua hoặc xuyên qua",
+     "hint": "路过 — lù guò — đi qua hoặc xuyên qua"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “零下”",
+     "hanzi": "零下",
+     "pinyin": "líng xià",
+     "speech": "零下",
+     "options": [
+      "Dưới 0 độ",
+      "phòng khách (phòng để đón khách)",
+      "phong cảnh",
+      "khoảng cách"
+     ],
+     "answer": "Dưới 0 độ",
+     "hint": "零下 — líng xià — Dưới 0 độ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “亮”",
+     "hanzi": "亮",
+     "pinyin": "liàng",
+     "speech": "亮",
+     "options": [
+      "sáng",
+      "phòng khách (phòng để đón khách)",
+      "phong cảnh",
+      "khoảng cách"
+     ],
+     "answer": "sáng",
+     "hint": "亮 — liàng — sáng"
+    }
+   ]
+  },
+  {
+   "id": "e_0146_2",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "另外",
+     "pinyin": "lìng wài",
+     "speech": "另外",
+     "options": [
+      "bổ sung",
+      "Khoa học",
+      "luôn luôn",
+      "Ho hen"
+     ],
+     "answer": "bổ sung",
+     "hint": "另外 — lìng wài — bổ sung"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "零食",
+     "pinyin": "líng shí",
+     "speech": "零食",
+     "options": [
+      "đồ ăn vặt",
+      "Khoa học",
+      "luôn luôn",
+      "Ho hen"
+     ],
+     "answer": "đồ ăn vặt",
+     "hint": "零食 — líng shí — đồ ăn vặt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "流利",
+     "pinyin": "liú lì",
+     "speech": "流利",
+     "options": [
+      "lưu loát",
+      "Khoa học",
+      "luôn luôn",
+      "Ho hen"
+     ],
+     "answer": "lưu loát",
+     "hint": "流利 — liú lì — lưu loát"
+    }
+   ]
+  },
+  {
+   "id": "e_0146_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “路过”",
+     "hanzi": "路过",
+     "pinyin": "lù guò",
+     "speech": "路过",
+     "options": [
+      "đi qua hoặc xuyên qua",
+      "mát",
+      "chấp nhận (đề nghị, trừng phạt, hối lộ, v.v.)",
+      "tiệc họp mặt"
+     ],
+     "answer": "đi qua hoặc xuyên qua",
+     "hint": "路过 — lù guò — đi qua hoặc xuyên qua"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “流”",
+     "hanzi": "流",
+     "pinyin": "liú",
+     "speech": "流",
+     "options": [
+      "chảy",
+      "mát",
+      "chấp nhận (đề nghị, trừng phạt, hối lộ, v.v.)",
+      "tiệc họp mặt"
+     ],
+     "answer": "chảy",
+     "hint": "流 — liú — chảy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “流行”",
+     "hanzi": "流行",
+     "pinyin": "liú xíng",
+     "speech": "流行",
+     "options": [
+      "lây lan",
+      "mát",
+      "chấp nhận (đề nghị, trừng phạt, hối lộ, v.v.)",
+      "tiệc họp mặt"
+     ],
+     "answer": "lây lan",
+     "hint": "流行 — liú xíng — lây lan"
+    }
+   ]
+  },
+  {
+   "id": "e_0146_4",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn chỉnh độ sáng.”",
+     "hanzi": "你想调____度。",
+     "pinyin": "Nǐ xiǎng tiáo liàngdù",
+     "speech": "你想调亮度。",
+     "options": [
+      "亮",
+      "路过",
+      "教学",
+      "开玩笑"
+     ],
+     "answer": "亮",
+     "hint": "Đáp án: 亮 = sáng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đúng lúc đó một người khác cũng vẽ xong con rắn, giằng lấy ấm rượu.”",
+     "hanzi": "这时____一个人也画完了蛇，一把夺过酒壶。",
+     "pinyin": "Zhèshí lìng yí gè rén yě huà wán le shé, yì bǎ duó guò jiǔhú.",
+     "speech": "这时另一个人也画完了蛇，一把夺过酒壶。",
+     "options": [
+      "另",
+      "路过",
+      "教学",
+      "开玩笑"
+     ],
+     "answer": "另",
+     "hint": "Đáp án: 另 = khác"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tại sao nước mắt vẫn rơi xuống”",
+     "hanzi": "为什么眼泪还是____下来",
+     "pinyin": "Wèishénme yǎnlèi háishì liú xiàlái",
+     "speech": "为什么眼泪还是流下来",
+     "options": [
+      "流",
+      "路过",
+      "教学",
+      "开玩笑"
+     ],
+     "answer": "流",
+     "hint": "Đáp án: 流 = chảy"
+    }
+   ]
+  },
+  {
+   "id": "e_0146_5",
+   "type": "shadowing",
+   "feature_id": 25,
+   "prompt": "Nhại theo audio, bắt chước ngữ điệu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “亮”",
+     "hanzi": "亮",
+     "pinyin": "liàng",
+     "speech": "亮",
+     "options": [
+      "sáng",
+      "Kinh kịch",
+      "không có đủ thời gian (làm gì đó)",
+      "một lý tưởng"
+     ],
+     "answer": "sáng",
+     "hint": "亮 — liàng — sáng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “零钱”",
+     "hanzi": "零钱",
+     "pinyin": "líng qián",
+     "speech": "零钱",
+     "options": [
+      "tiền thối",
+      "Kinh kịch",
+      "không có đủ thời gian (làm gì đó)",
+      "một lý tưởng"
+     ],
+     "answer": "tiền thối",
+     "hint": "零钱 — líng qián — tiền thối"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “零食”",
+     "hanzi": "零食",
+     "pinyin": "líng shí",
+     "speech": "零食",
+     "options": [
+      "đồ ăn vặt",
+      "Kinh kịch",
+      "không có đủ thời gian (làm gì đó)",
+      "một lý tưởng"
+     ],
+     "answer": "đồ ăn vặt",
+     "hint": "零食 — líng shí — đồ ăn vặt"
+    }
+   ]
+  },
+  {
+   "id": "e_0146_6",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "路过",
+     "pinyin": "lù guò",
+     "speech": "路过",
+     "options": [
+      "đi qua hoặc xuyên qua",
+      "căng thẳng",
+      "khu danh lam thắng cảnh",
+      "trường hợp"
+     ],
+     "answer": "đi qua hoặc xuyên qua",
+     "hint": "路过 — lù guò — đi qua hoặc xuyên qua"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "留",
+     "pinyin": "liú",
+     "speech": "留",
+     "options": [
+      "để lại (tin nhắn, v.v.)",
+      "căng thẳng",
+      "khu danh lam thắng cảnh",
+      "trường hợp"
+     ],
+     "answer": "để lại (tin nhắn, v.v.)",
+     "hint": "留 — liú — để lại (tin nhắn, v.v.)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "零花钱",
+     "pinyin": "líng huā qián",
+     "speech": "零花钱",
+     "options": [
+      "tiền tiêu vặt",
+      "căng thẳng",
+      "khu danh lam thắng cảnh",
+      "trường hợp"
+     ],
+     "answer": "tiền tiêu vặt",
+     "hint": "零花钱 — líng huā qián — tiền tiêu vặt"
+    }
+   ]
+  },
+  {
+   "id": "e_0146_7",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đúng lúc đó một người khác cũng vẽ xong con rắn, giằng lấy ấm rượu.”",
+     "hanzi": "这时____一个人也画完了蛇，一把夺过酒壶。",
+     "pinyin": "Zhèshí lìng yí gè rén yě huà wán le shé, yì bǎ duó guò jiǔhú.",
+     "speech": "这时另一个人也画完了蛇，一把夺过酒壶。",
+     "options": [
+      "另",
+      "叫作",
+      "举行",
+      "经济"
+     ],
+     "answer": "另",
+     "hint": "Đáp án: 另 = khác"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đôi môi vương lại vệt son ngọt ngào”",
+     "hanzi": "____唇印的嘴",
+     "pinyin": "Liúxià chúnyìn de zuǐ",
+     "speech": "留下唇印的嘴",
+     "options": [
+      "留下",
+      "叫作",
+      "举行",
+      "经济"
+     ],
+     "answer": "留下",
+     "hint": "Đáp án: 留下 = để lại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ lập danh sách.”",
+     "hanzi": "你会____清单。",
+     "pinyin": "Nǐ huì liè qīngdān",
+     "speech": "你会列清单。",
+     "options": [
+      "列",
+      "叫作",
+      "举行",
+      "经济"
+     ],
+     "answer": "列",
+     "hint": "Đáp án: 列 = sắp xếp"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "meaning_choice",
+  "listen_choice",
+  "sentence_builder",
+  "fill_blank",
+  "shadowing",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Kế hoạch cuối tuần & kỳ nghỉ. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 交(jiāo)、交警(jiāo jǐng)、交流(jiāo liú)、交通(jiāo tōng)、郊区(jiāo qū)、骄傲(jiāo ào)、叫作(jiào zuò)、教练(jiào liàn)、教师(jiào shī)、教授(jiào shòu)、教学(jiāo xué)、教育(jiào yù)、接受(jiē shòu)、接着(jiē zhe)、街道(jiē dào)、节假日(jié jià rì)、节约(jié yuē)、结果(jiē guǒ)、结账(jié zhàng)、解释(jiě shì)、今后(jīn hòu)、仅(jǐn)、仅仅(jǐn jǐn)、尽管(jǐn guǎn)、紧张(jǐn zhāng)、进入(jìn rù)、进行(jìn xíng)、禁止(jìn zhǐ)、京剧(Jīng jù)、经济(jīng jì)、经历(jīng lì)、经验(jīng yàn)、精彩(jīng cǎi)、景点(jǐng diǎn)、景区(jǐng qū)、景色(jǐng sè)、警察(jǐng chá)、竞争(jìng zhēng)、竟然(jìng rán)、镜子(jìng zi)、究竟(jiū jìng)、就是(jiù shì)、举(jǔ)、举办(jǔ bàn)、举例(jǔ lì)、举行(jǔ xíng)、拒绝(jù jué)、剧院(jù yuàn)、距离(jù lí)、聚(jù)、聚餐(jù cān)、聚会(jù huì)、开玩笑(kāi wán xiào)、看法(kàn fǎ)、考虑(kǎo lǜ)、考生(kǎo shēng)、烤(kǎo)、科技(kē jì)、科学(kē xué)、棵(kē)、咳(hāi)、咳嗽(ké sou)、可惜(kě xī)、克(Kè)、客气(kè qi)、客厅(kè tīng)、课程(kè chéng)、课堂(kè táng)、肯定(kěn dìng)、空(kōng)、空气(kōng qì)、恐怕(kǒng pà)、口语(kǒu yǔ)、苦(kǔ)、快餐(kuài cān)、快递(kuài dì)、快速(kuài sù)、困(kùn)、困难(kùn nan)、垃圾(lā jī)、拉(lā)、辣(là)、来不及(lái bu jí)、来得及(lái de jí)、懒(lǎn)、浪费(làng fèi)、浪漫(làng màn)、老虎(lǎo hǔ)、老家(lǎo jiā)、老年(lǎo nián)、老是(lǎo shi)、冷静(lěng jìng)、礼貌(lǐ mào)、理发(lǐ fà)、理解(lǐ jiě)、理想(lǐ xiǎng)、力气(lì qi)、厉害(lì hai)、例如(lì rú)、例子(lì zi)、俩(liǎ)、连(Lián)、联系(lián xì)、凉(Liáng)、量(liáng)、亮(liàng)、列(liè)、零花钱(líng huā qián)、零钱(líng qián)、零食(líng shí)、零下(líng xià)、另(lìng)、另外(lìng wài)、留(liú)、留下(liú xià)、流(liú)、流利(liú lì)、流行(liú xíng)、路过(lù guò)、旅馆(lǚ guǎn). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "亮",
+   "pinyin": "liàng"
+  },
+  {
+   "hanzi": "列",
+   "pinyin": "liè"
+  },
+  {
+   "hanzi": "零花钱",
+   "pinyin": "líng huā qián"
+  },
+  {
+   "hanzi": "零钱",
+   "pinyin": "líng qián"
+  },
+  {
+   "hanzi": "零食",
+   "pinyin": "líng shí"
+  },
+  {
+   "hanzi": "零下",
+   "pinyin": "líng xià"
+  },
+  {
+   "hanzi": "另",
+   "pinyin": "lìng"
+  },
+  {
+   "hanzi": "另外",
+   "pinyin": "lìng wài"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Kế hoạch cuối tuần & kỳ nghỉ. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Kế hoạch cuối tuần & kỳ nghỉ. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 1 bộ thủ; nắm: 还是 vs 或者 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 固定短语 — 说不定",
+   "body": "\"固定短语 — 说不定\" thuộc nhóm điểm ngữ pháp (固定短语). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 说不定. Giải thích: Điểm ngữ pháp HSK 3.0 Band 4 (固定短语): 说不定. Ví dụ: 客人来不来还说不定。 — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (固定短语 — 其他): 说不定 Câu mẫu chuẩn: 客人来不来还说不定。 / 说不定路上堵车，再等一会儿吧。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "客人来不来还说不定。",
+     "pinyin": "ke ren lai bu lai huan shuo bu ding",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "亮",
+     "pinyin": "liàng",
+     "vietnamese": "sáng",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: lượng · bộ 亠 · 9 nét · thanh 4 · tần suất #1691",
+     "example": {
+      "hanzi": "你想调亮度。",
+      "pinyin": "Nǐ xiǎng tiáo liàngdù",
+      "vietnamese": "Bạn muốn chỉnh độ sáng."
+     }
+    },
+    {
+     "hanzi": "列",
+     "pinyin": "liè",
+     "vietnamese": "sắp xếp",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: liệt · bộ 刂 · 6 nét · thanh 4 · tần suất #2209",
+     "example": {
+      "hanzi": "你会列清单。",
+      "pinyin": "Nǐ huì liè qīngdān",
+      "vietnamese": "Bạn sẽ lập danh sách."
+     }
+    },
+    {
+     "hanzi": "零花钱",
+     "pinyin": "líng huā qián",
+     "vietnamese": "tiền tiêu vặt",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: linh hoa tiễn · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 30 nét · thanh 2,1,2 · tần suất #19487"
+    },
+    {
+     "hanzi": "零钱",
+     "pinyin": "líng qián",
+     "vietnamese": "tiền thối",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: linh tiễn · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 23 nét · thanh 2,2 · tần suất #13354",
+     "example": {
+      "hanzi": "我想找零钱。",
+      "pinyin": "Wǒ xiǎng zhǎo língqián",
+      "vietnamese": "Tôi muốn nhận tiền thối."
+     }
+    },
+    {
+     "hanzi": "零食",
+     "pinyin": "líng shí",
+     "vietnamese": "đồ ăn vặt",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: linh thực · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 22 nét · thanh 2,2 · tần suất #8964",
+     "example": {
+      "hanzi": "你想吃零食。",
+      "pinyin": "Nǐ xiǎng chī língshí",
+      "vietnamese": "Bạn muốn ăn vặt."
+     }
+    },
+    {
+     "hanzi": "零下",
+     "pinyin": "líng xià",
+     "vietnamese": "Dưới 0 độ",
+     "note": "Hán-Việt: linh hạ · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 16 nét · thanh 2,4 · tần suất #14498"
+    },
+    {
+     "hanzi": "另",
+     "pinyin": "lìng",
+     "vietnamese": "khác",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: lánh · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 5 nét · thanh 4 · tần suất #541"
+    },
+    {
+     "hanzi": "另外",
+     "pinyin": "lìng wài",
+     "vietnamese": "bổ sung",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: lánh ngoại · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 10 nét · thanh 4,4 · tần suất #725"
+    },
+    {
+     "hanzi": "留",
+     "pinyin": "liú",
+     "vietnamese": "để lại (tin nhắn, v.v.)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: lưu · bộ 田 · bộ 田 \"Ruộng đồng\" — Chỉ ruộng đất, nông nghiệp, ranh giới phân lô. · 10 nét · thanh 2 · tần suất #705",
+     "example": {
+      "hanzi": "你想留号码。",
+      "pinyin": "Nǐ xiǎng liú hàomǎ",
+      "vietnamese": "Bạn muốn để lại số."
+     }
+    },
+    {
+     "hanzi": "留下",
+     "pinyin": "liú xià",
+     "vietnamese": "để lại",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: lưu hạ · bộ 田 · bộ 田 \"Ruộng đồng\" — Chỉ ruộng đất, nông nghiệp, ranh giới phân lô. · 13 nét · thanh 2,4 · tần suất #1196"
+    },
+    {
+     "hanzi": "流",
+     "pinyin": "liú",
+     "vietnamese": "chảy",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: lưu · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 10 nét · thanh 2 · tần suất #1337"
+    },
+    {
+     "hanzi": "流利",
+     "pinyin": "liú lì",
+     "vietnamese": "lưu loát",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: lưu lợi · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 17 nét · thanh 2,4 · tần suất #17449",
+     "example": {
+      "hanzi": "他不但会说中文，而且说得非常流利。",
+      "pinyin": "Tā búdàn huì shuō Zhōngwén, érqiě shuō de fēicháng liúlì.",
+      "vietnamese": "Anh ấy không những biết nói tiếng Trung mà còn nói rất lưu loát."
+     }
+    },
+    {
+     "hanzi": "流行",
+     "pinyin": "liú xíng",
+     "vietnamese": "lây lan",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: lưu hành · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 16 nét · thanh 2,2 · tần suất #2724",
+     "example": {
+      "hanzi": "手作文化正在年轻人中流行起来。",
+      "pinyin": "Shǒuzuò wénhuà zhèngzài niánqīng rén zhōng liúxíng qǐlái.",
+      "vietnamese": "Văn hóa thủ công đang trở nên phổ biến trong giới trẻ."
+     }
+    },
+    {
+     "hanzi": "路过",
+     "pinyin": "lù guò",
+     "vietnamese": "đi qua hoặc xuyên qua",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: lộ quá · bộ 足 · bộ 足 \"Bàn chân / Đầy đủ (biến thể ⻊)\" — Chỉ đôi chân, chạy nhảy, bước đi, đá. · 19 nét · thanh 4,4 · tần suất #4118",
+     "example": {
+      "hanzi": "旧地如重游而你也路过",
+      "pinyin": "Jiùdì rú chóngyóu ér nǐ yě lùguò",
+      "vietnamese": "Về lại nơi cũ lần nữa, mà em cũng đi ngang qua"
+     }
+    },
+    {
+     "hanzi": "旅馆",
+     "pinyin": "lǚ guǎn",
+     "vietnamese": "khách sạn",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: lữ quán · bộ 方 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 21 nét · thanh 3,3 · tần suất #5705"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “零花钱” theo âm Hán-Việt “linh” rồi gắn nghĩa “tiền tiêu vặt” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 零花钱 (líng huā qián) = tiền tiêu vặt [Hán-Việt: linh]\n• 零钱 (líng qián) = tiền thối [Hán-Việt: linh]\n• 零食 (líng shí) = đồ ăn vặt [Hán-Việt: linh]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 雨 — Mưa / Thời tiết Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. Mẹo nhớ: 雨 hạt mưa rơi rả rích từ đám mây trên trời. 2. Bộ 艹 — Cỏ cây / Thảo mộc Chỉ các loài hoa, lá trà, rau củ quả, dược liệu thảo mộc. Mẹo nhớ: 艹 hai nhánh cỏ non đâm chồi xanh tốt. 3. Bộ 钅 — Kim loại / Tiền vàng Chỉ tiền tệ, khoáng sản, dụng cụ kim khí sắc bén, chuông đồng. Mẹo nhớ: 钅 quặng vàng kim loại quý chôn giấu trong lòng đất. 4. Bộ 广 — Mái nhà rộng / Tòa nhà Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. Mẹo nhớ: 广 mái hiên rộng che chở bên trên. 5. Bộ 口 — Miệng / Khẩu Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. Mẹo nhớ: 口 trông giống cái miệng đang mở vuông vắn. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 零",
+   "seed": {
+    "hanzi": "零",
+    "pinyin": "líng",
+    "meaning": "Số không (0); không; số không; ký hiệu không",
+    "hanviet": "linh",
+    "defEn": "zero; fragment, fraction",
+    "radical": "雨",
+    "strokes": 13,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "零食",
+     "pinyin": "língshí",
+     "vietnamese": "đồ ăn vặt"
+    },
+    {
+     "hanzi": "零钱",
+     "pinyin": "língqián",
+     "vietnamese": "tiền thối"
+    },
+    {
+     "hanzi": "零下",
+     "pinyin": "líng xià",
+     "vietnamese": "Dưới 0 độ"
+    },
+    {
+     "hanzi": "零花钱",
+     "pinyin": "línghuāqián",
+     "vietnamese": "tiền tiêu vặt"
+    },
+    {
+     "hanzi": "零件",
+     "pinyin": "língjiàn",
+     "vietnamese": "bộ phận"
+    },
+    {
+     "hanzi": "零星",
+     "pinyin": "língxīng",
+     "vietnamese": "rời rạc"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 零钱 (líng qián) — tiền thối 零 = linh \"không\" + 钱 = tiễn \"Tiền bạc\" Âm Hán-Việt ghép: linh tiễn — gợi nhớ rất gần nghĩa thật. 2. 零食 (líng shí) — đồ ăn vặt 零 = linh \"không\" + 食 = thực \"quên ăn quên ngủ\" Âm Hán-Việt ghép: linh thực — gợi nhớ rất gần nghĩa thật. 3. 零下 (líng xià) — Dưới 0 độ 零 = linh \"không\" + 下 = hạ \"Dưới\" Âm Hán-Việt ghép: linh hạ — gợi nhớ rất gần nghĩa thật. 4. 另外 (lìng wài) — bổ sung 另 = lánh \"khác\" + 外 = ngoại \"Bên ngoài\" Âm Hán-Việt ghép: lánh ngoại — gợi nhớ rất gần nghĩa thật. 5. 留下 (liú xià) — để lại 留 = lưu \"giữ lại\" + 下 = hạ \"Dưới\" Âm Hán-Việt ghép: lưu hạ — gợi nhớ rất gần nghĩa thật. 6. 流利 (liú lì) — lưu loát 流 = lưu \"chảy\" + 利 = lợi \"sắc\" Âm Hán-Việt ghép: lưu lợi — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Lỗi người Việt hay mắc — tự sửa trước khi sai thành thói quen",
+   "body": "1. Văn viết ≠ văn nói: sách dùng 书面语 (因此, 然而, 进行), nói dùng 口语 (所以, 不过, 做). Đừng chép nguyên câu văn viết vào hội thoại. 2. 带/戴: 带 = mang theo (带书), 戴 = đeo (戴眼镜, 戴帽子). Phân biệt bằng nghĩa vật đi kèm. 3. 得/的/地 trong câu phức: \"他跑得很快\" (得+bổ ngữ mức độ) — lỗi kinh điển của người Việt vì không có cấu trúc này. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Chợ & siêu thị (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "你可以找零钱吗？",
+     "pinyin": "Nǐ kěyǐ zhǎo língqián ma",
+     "vietnamese": "Bạn có thể nhận tiền thối không?"
+    },
+    {
+     "hanzi": "你喜欢买菜。",
+     "pinyin": "Nǐ xǐhuan mǎi cài",
+     "vietnamese": "Bạn thích mua rau."
+    },
+    {
+     "hanzi": "他们喜欢问价格。",
+     "pinyin": "Tāmen xǐhuan wèn jiàgé",
+     "vietnamese": "Họ thích hỏi giá."
+    },
+    {
+     "hanzi": "咱们喜欢排队结账。",
+     "pinyin": "Zánmen xǐhuan páiduì jiézhàng",
+     "vietnamese": "Chúng mình thích xếp hàng thanh toán."
+    },
+    {
+     "hanzi": "我们喜欢找零钱。",
+     "pinyin": "Wǒmen xǐhuan zhǎo língqián",
+     "vietnamese": "Chúng tôi thích nhận tiền thối."
+    },
+    {
+     "hanzi": "我们不喜欢买菜。",
+     "pinyin": "Wǒmen bù xǐhuan mǎi cài",
+     "vietnamese": "Chúng tôi không thích mua rau."
+    },
+    {
+     "hanzi": "你不喜欢问价格。",
+     "pinyin": "Nǐ bù xǐhuan wèn jiàgé",
+     "vietnamese": "Bạn không thích hỏi giá."
+    },
+    {
+     "hanzi": "他不喜欢排队结账。",
+     "pinyin": "Tā bù xǐhuan páiduì jiézhàng",
+     "vietnamese": "Anh ấy không thích xếp hàng thanh toán."
+    },
+    {
+     "hanzi": "咱们不喜欢找零钱。",
+     "pinyin": "Zánmen bù xǐhuan zhǎo língqián",
+     "vietnamese": "Chúng mình không thích nhận tiền thối."
+    },
+    {
+     "hanzi": "咱们经常买菜。",
+     "pinyin": "Zánmen jīngcháng mǎi cài",
+     "vietnamese": "Chúng mình thường mua rau."
+    },
+    {
+     "hanzi": "我们经常问价格。",
+     "pinyin": "Wǒmen jīngcháng wèn jiàgé",
+     "vietnamese": "Chúng tôi thường hỏi giá."
+    },
+    {
+     "hanzi": "你们经常排队结账。",
+     "pinyin": "Nǐmen jīngcháng páiduì jiézhàng",
+     "vietnamese": "Các bạn thường xếp hàng thanh toán."
+    },
+    {
+     "hanzi": "他经常找零钱。",
+     "pinyin": "Tā jīngcháng zhǎo língqián",
+     "vietnamese": "Anh ấy thường nhận tiền thối."
+    },
+    {
+     "hanzi": "他很少买菜。",
+     "pinyin": "Tā hěn shǎo mǎi cài",
+     "vietnamese": "Anh ấy ít khi mua rau."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "我们正在接待客户。",
+     "pinyin": "Wǒmen zhèngzài jiēdài kèhù",
+     "vietnamese": "Chúng tôi đang tiếp khách."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "他们正在报价。",
+     "pinyin": "Tāmen zhèngzài bào jià",
+     "vietnamese": "Họ đang báo giá."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "咱们已经接待客户了。",
+     "pinyin": "Zánmen yǐjīng jiēdài kèhù le",
+     "vietnamese": "Chúng mình đã tiếp khách rồi."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "你已经报价了。",
+     "pinyin": "Nǐ yǐjīng bào jià le",
+     "vietnamese": "Bạn đã báo giá rồi."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "他昨天接待客户了。",
+     "pinyin": "Tā zuótiān jiēdài kèhù le",
+     "vietnamese": "Anh ấy hôm qua đã tiếp khách."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "我们昨天报价了。",
+     "pinyin": "Wǒmen zuótiān bào jià le",
+     "vietnamese": "Chúng tôi hôm qua đã báo giá."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"另\" (lìng)",
+     "options": [
+      "khác",
+      "Dưới 0 độ",
+      "để lại",
+      "đồ ăn vặt"
+     ],
+     "answer": 0,
+     "explain": "\"另\" = khác. Ví dụ: khác"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"流\" (liú)",
+     "options": [
+      "sáng",
+      "đi qua hoặc xuyên qua",
+      "chảy",
+      "lây lan"
+     ],
+     "answer": 2,
+     "explain": "\"流\" = chảy. Ví dụ: chảy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"另外\" (lìng wài)",
+     "options": [
+      "Dưới 0 độ",
+      "bổ sung",
+      "tiền thối",
+      "đồ ăn vặt"
+     ],
+     "answer": 1,
+     "explain": "\"另外\" = bổ sung. Ví dụ: bổ sung"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"列\"",
+     "options": [
+      "lìng wài",
+      "liè",
+      "liàng",
+      "liú lì"
+     ],
+     "answer": 1,
+     "explain": "\"列\" đọc là liè = sắp xếp."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"流利\"",
+     "options": [
+      "liú lì",
+      "líng qián",
+      "lǚ guǎn",
+      "líng huā qián"
+     ],
+     "answer": 0,
+     "explain": "\"流利\" đọc là liú lì = lưu loát."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们经常问价格。\" nghĩa là gì?",
+     "options": [
+      "Bạn có thể nhận tiền thối không?",
+      "Chúng mình thường mua rau",
+      "Các bạn thường xếp hàng thanh toán",
+      "Chúng tôi thường hỏi giá"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Chúng tôi thường hỏi giá."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你不喜欢问价格。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy không thích xếp hàng thanh toán",
+      "Chúng tôi thường hỏi giá",
+      "Chúng mình không thích nhận tiền thối",
+      "Bạn không thích hỏi giá"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Bạn không thích hỏi giá."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “旧地如重游而你也＿＿” (Về lại nơi cũ lần nữa, mà em cũng đi ngang qua)",
+     "answer": "路过",
+     "explain": "Câu đúng: 旧地如重游而你也路过 (Jiùdì rú chóngyóu ér nǐ yě lùguò) — “路过” = đi qua hoặc xuyên qua."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你想吃＿＿。” (Bạn muốn ăn vặt.)",
+     "answer": "零食",
+     "explain": "Câu đúng: 你想吃零食。 (Nǐ xiǎng chī língshí) — “零食” = đồ ăn vặt."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你想＿＿号码。” (Bạn muốn để lại số.)",
+     "answer": "留",
+     "explain": "Câu đúng: 你想留号码。 (Nǐ xiǎng liú hàomǎ) — “留” = để lại (tin nhắn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “留下” (để lại): “留下” đọc là “＿＿”",
+     "answer": "liú xià",
+     "explain": "留下 đọc là liú xià = để lại."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"固定短语 — 说不定\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 4 (固定短语): 说不定.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"时\" (shí) và \"市\" (shì) chỉ khác thanh điệu. \"市\" nghĩa là gì?",
+     "options": [
+      "khách sạn",
+      "Dưới 0 độ",
+      "tiền thối",
+      "chợ"
+     ],
+     "answer": 3,
+     "explain": "\"时\" = biến thể cũ của 時|时[shi2] · \"市\" = chợ — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"量\" (liáng) và \"亮\" (liàng) chỉ khác thanh điệu. \"亮\" nghĩa là gì?",
+     "options": [
+      "khách sạn",
+      "để lại",
+      "tiền tiêu vặt",
+      "sáng"
+     ],
+     "answer": 3,
+     "explain": "\"量\" = đo lường · \"亮\" = sáng — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 聚会 / 你们昨天参加 / 了。",
+     "answer": "你们昨天参加聚会了。",
+     "explain": "Câu đúng: 你们昨天参加聚会了。 (Nǐmen zuótiān cānjiā jùhuì le) — Các bạn hôm qua đã tham gia tụ họp."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"夕\" (Tịch), tổng 5 nét, âm Hán-Việt \"ngoại\", pinyin bắt đầu \"w\" — là chữ gì?",
+     "answer": "外 (wài) — Bên ngoài",
+     "explain": "Bộ 夕 (Tịch) gợi nghĩa, 5 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ghi âm lại giọng mình đọc 3 câu ví dụ bất kỳ, so sánh với audio mẫu — chú ý thanh điệu và bật hơi.",
+     "answer": "Tự đánh giá: thanh điệu đúng ≥ 80% là đạt.",
+     "explain": "Phát âm đúng sớm quan trọng hơn thuộc nhiều từ — sai âm phải sửa lại rất tốn thời gian."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (固定短语 — 说不定). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Tổng ôn tuần 20: Kế hoạch cuối tuần & kỳ nghỉ — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 固定短语 — 说不定.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 1 bộ thủ; nắm: 还是 vs 或者"
+ ],
+ "summary": "Ngày 146: Kế hoạch cuối tuần & kỳ nghỉ — Tình huống tổng hợp. 15 từ mới + 1 ngữ pháp (亮 列 零花钱 零钱 零食) — ngày mai: Tổng ôn tuần 20: Kế hoạch cuối tuần & kỳ nghỉ; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   4
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

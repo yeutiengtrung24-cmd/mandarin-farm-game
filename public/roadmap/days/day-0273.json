@@ -1,0 +1,1314 @@
+{
+ "meta": {
+  "day_id": 273,
+  "day_code": "0273",
+  "theme": "Kế hoạch tương lai & mục tiêu — Ngữ pháp trọng tâm 2 & nghe–nói",
+  "target_goals": "Thuộc 7 từ mới, 1 bộ thủ; nắm: 会 vs 要",
+  "week_topic": "Kế hoạch tương lai & mục tiêu",
+  "week_global": 37,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "new",
+  "phase": 3,
+  "month": 10,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "毛病",
+   "pinyin": "máo bìng",
+   "hanViet": "mao bệnh",
+   "vietBoi": "mao phinc",
+   "vietnamese": "lỗi",
+   "strokes": 14,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "毛病",
+    "pinyin": "máo bìng",
+    "vietnamese": "lỗi"
+   }
+  },
+  {
+   "hanzi": "矛盾",
+   "pinyin": "máo dùn",
+   "hanViet": "mâu thuẫn",
+   "vietBoi": "mao thun",
+   "vietnamese": "mâu thuẫn",
+   "strokes": 14,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名、动、形",
+   "band": 5,
+   "example": {
+    "hanzi": "因为他的话前后矛盾，自己把自己难倒了。",
+    "pinyin": "Yīnwèi tā de huà qiánhòu máodùn, zìjǐ bǎ zìjǐ nándǎo le.",
+    "vietnamese": "Bởi vì lời chàng ta mâu thuẫn trước sau, tự mình làm khó chính mình."
+   }
+  },
+  {
+   "hanzi": "没法儿",
+   "pinyin": "méifǎr",
+   "hanViet": "một pháp nhân",
+   "vietBoi": "meifar",
+   "vietnamese": "đơn giản là không thể tin được...",
+   "strokes": 17,
+   "tone": 2,
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "没法儿",
+    "pinyin": "méifǎr",
+    "vietnamese": "đơn giản là không thể tin được..."
+   }
+  },
+  {
+   "hanzi": "玫瑰",
+   "pinyin": "méi guī",
+   "hanViet": "mai côi",
+   "vietBoi": "mấy cui",
+   "vietnamese": "cây hồng rugosa (Rosa rugosa)",
+   "strokes": 21,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "玫瑰",
+    "pinyin": "méi guī",
+    "vietnamese": "cây hồng rugosa (Rosa rugosa)"
+   }
+  },
+  {
+   "hanzi": "媒体",
+   "pinyin": "méi tǐ",
+   "hanViet": "môi thể",
+   "vietBoi": "mấy thi",
+   "vietnamese": "truyền thông, đặc biệt là truyền thông tin tức",
+   "strokes": 19,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "媒体",
+    "pinyin": "méi tǐ",
+    "vietnamese": "truyền thông, đặc biệt là truyền thông tin tức"
+   }
+  },
+  {
+   "hanzi": "美术",
+   "pinyin": "měi shù",
+   "hanViet": "mỹ thuật",
+   "vietBoi": "mấy su",
+   "vietnamese": "nghệ thuật",
+   "strokes": 14,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "美术",
+    "pinyin": "měi shù",
+    "vietnamese": "nghệ thuật"
+   }
+  },
+  {
+   "hanzi": "美味",
+   "pinyin": "měi wèi",
+   "hanViet": "mỹ vị",
+   "vietBoi": "mấy wei",
+   "vietnamese": "ngon",
+   "strokes": 17,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "美味",
+    "pinyin": "měi wèi",
+    "vietnamese": "ngon"
+   }
+  },
+  {
+   "hanzi": "魅力",
+   "pinyin": "mèi lì",
+   "hanViet": "mị lực",
+   "vietBoi": "mấy li",
+   "vietnamese": "sự quyến rũ",
+   "strokes": 16,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "魅力",
+    "pinyin": "mèi lì",
+    "vietnamese": "sự quyến rũ"
+   }
+  },
+  {
+   "hanzi": "门诊",
+   "pinyin": "mén zhěn",
+   "hanViet": "môn chẩn",
+   "vietBoi": "men thren",
+   "vietnamese": "dịch vụ ngoại trú",
+   "strokes": 10,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "门诊",
+    "pinyin": "mén zhěn",
+    "vietnamese": "dịch vụ ngoại trú"
+   }
+  },
+  {
+   "hanzi": "迷",
+   "pinyin": "mí",
+   "hanViet": "mê",
+   "vietBoi": "mỉ",
+   "vietnamese": "làm bối rối",
+   "strokes": 9,
+   "tone": 2,
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "美丽我要美丽，我要变成万人迷",
+    "pinyin": "Měilì wǒ yào měilì, wǒ yào biànchéng wànrénmí",
+    "vietnamese": "Xinh đẹp tôi muốn xinh đẹp, tôi muốn trở thành vạn người mê"
+   }
+  },
+  {
+   "hanzi": "迷路",
+   "pinyin": "mí lù",
+   "hanViet": "mê lộ",
+   "vietBoi": "mỉ lu",
+   "vietnamese": "lạc đường",
+   "strokes": 22,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "迷路",
+    "pinyin": "mí lù",
+    "vietnamese": "lạc đường"
+   }
+  },
+  {
+   "hanzi": "秘密",
+   "pinyin": "mì mì",
+   "hanViet": "bí mật",
+   "vietBoi": "mỉ mỉ",
+   "vietnamese": "bí mật",
+   "strokes": 21,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "形、名",
+   "band": 5,
+   "example": {
+    "hanzi": "不能说的秘密",
+    "pinyin": "Bù néng shuō de mìmì",
+    "vietnamese": "Bí mật không thể nói ra"
+   }
+  },
+  {
+   "hanzi": "秘书",
+   "pinyin": "mì shū",
+   "hanViet": "bí thư",
+   "vietBoi": "mỉ su",
+   "vietnamese": "thư ký",
+   "strokes": 14,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "秘书",
+    "pinyin": "mì shū",
+    "vietnamese": "thư ký"
+   }
+  },
+  {
+   "hanzi": "密切",
+   "pinyin": "mì qiè",
+   "hanViet": "mật thiết",
+   "vietBoi": "mỉ xhie",
+   "vietnamese": "gần gũi",
+   "strokes": 15,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "形、动",
+   "band": 5,
+   "example": {
+    "hanzi": "密切",
+    "pinyin": "mì qiè",
+    "vietnamese": "gần gũi"
+   }
+  },
+  {
+   "hanzi": "面积",
+   "pinyin": "miàn jī",
+   "hanViet": "diện tích",
+   "vietBoi": "mian chi",
+   "vietnamese": "diện tích (của sàn, mảnh đất, v.v.)",
+   "strokes": 19,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "面积",
+    "pinyin": "miàn jī",
+    "vietnamese": "diện tích (của sàn, mảnh đất, v.v.)"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0273_1",
+   "title": "特殊句型 — 表示附着：主语+动词+有+宾语",
+   "rule": "Chủ ngữ + 有 / 没有 + Tân ngữ. 有 diễn tả sở hữu hoặc tồn tại; phủ định luôn là 没有.",
+   "example": {
+    "hanzi": "我有很多朋友。",
+    "pinyin": "Wǒ yǒu hěn duō péngyou.",
+    "vietnamese": "Tôi có nhiều bạn."
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "会 vs 要"
+ ],
+ "exercises": [
+  {
+   "id": "e_0273_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “密切”: Xinh đẹp tôi muốn xinh đẹp, tôi muốn trở thành vạn người mê Bởi vì lời chàng ta mâu thuẫn ",
+     "hanzi": "美丽我要美丽，我要变成万人迷因为他的话前后矛盾，自己把自己难倒了。下个星期日我们一起吃火锅吧。他在北京学习汉语，进步很大。",
+     "speech": "美丽我要美丽，我要变成万人迷因为他的话前后矛盾，自己把自己难倒了。下个星期日我们一起吃火锅吧。他在北京学习汉语，进步很大。",
+     "options": [
+      "gần gũi",
+      "nhận",
+      "thăm",
+      "xem như"
+     ],
+     "answer": "gần gũi",
+     "hint": "“密切” = gần gũi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “迷路”: Xinh đẹp tôi muốn xinh đẹp, tôi muốn trở thành vạn người mê Bởi vì lời chàng ta mâu thuẫn ",
+     "hanzi": "美丽我要美丽，我要变成万人迷因为他的话前后矛盾，自己把自己难倒了。下个星期日我们一起吃火锅吧。他在北京学习汉语，进步很大。",
+     "speech": "美丽我要美丽，我要变成万人迷因为他的话前后矛盾，自己把自己难倒了。下个星期日我们一起吃火锅吧。他在北京学习汉语，进步很大。",
+     "options": [
+      "lạc đường",
+      "nhận",
+      "thăm",
+      "xem như"
+     ],
+     "answer": "lạc đường",
+     "hint": "“迷路” = lạc đường"
+    }
+   ]
+  },
+  {
+   "id": "e_0273_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Xinh đẹp tôi muốn xinh đẹp, tôi muốn trở thành vạn người mê”",
+     "hanzi": "美丽我要美丽，我要变成万人____",
+     "pinyin": "Měilì wǒ yào měilì, wǒ yào biànchéng wànrénmí",
+     "speech": "美丽我要美丽，我要变成万人迷",
+     "options": [
+      "迷",
+      "迷路",
+      "面积",
+      "陆地"
+     ],
+     "answer": "迷",
+     "hint": "Đáp án: 迷 = làm bối rối"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bí mật không thể nói ra”",
+     "hanzi": "不能说的____",
+     "pinyin": "Bù néng shuō de mìmì",
+     "speech": "不能说的秘密",
+     "options": [
+      "秘密",
+      "迷",
+      "面积",
+      "陆地"
+     ],
+     "answer": "秘密",
+     "hint": "Đáp án: 秘密 = bí mật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bó hoa hồng nơi tiệm hoa, viết sai tên cũng chẳng hề chi”",
+     "hanzi": "花店____，名字写错也无所谓",
+     "pinyin": "Huādiàn méiguī, míngzi xiě cuò yě wúsuǒwèi",
+     "speech": "花店玫瑰，名字写错也无所谓",
+     "options": [
+      "玫瑰",
+      "迷路",
+      "面积",
+      "陆地"
+     ],
+     "answer": "玫瑰",
+     "hint": "Đáp án: 玫瑰 = cây hồng rugosa (Rosa rugosa)"
+    }
+   ]
+  },
+  {
+   "id": "e_0273_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “矛盾”",
+     "hanzi": "矛盾",
+     "pinyin": "máo dùn",
+     "speech": "矛盾",
+     "options": [
+      "mâu thuẫn",
+      "kiểm soát",
+      "cúm",
+      "ra lệnh"
+     ],
+     "answer": "mâu thuẫn",
+     "hint": "矛盾 — máo dùn — mâu thuẫn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “面积”",
+     "hanzi": "面积",
+     "pinyin": "miàn jī",
+     "speech": "面积",
+     "options": [
+      "diện tích (của sàn, mảnh đất, v.v.)",
+      "kiểm soát",
+      "cúm",
+      "ra lệnh"
+     ],
+     "answer": "diện tích (của sàn, mảnh đất, v.v.)",
+     "hint": "面积 — miàn jī — diện tích (của sàn, mảnh đất, v.v.)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “密切”",
+     "hanzi": "密切",
+     "pinyin": "mì qiè",
+     "speech": "密切",
+     "options": [
+      "gần gũi",
+      "kiểm soát",
+      "cúm",
+      "ra lệnh"
+     ],
+     "answer": "gần gũi",
+     "hint": "密切 — mì qiè — gần gũi"
+    }
+   ]
+  },
+  {
+   "id": "e_0273_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "秘书",
+     "pinyin": "mì shū",
+     "speech": "秘书",
+     "options": [
+      "thư ký",
+      "tương tự",
+      "lý thuyết",
+      "khai thác (tài nguyên)"
+     ],
+     "answer": "thư ký",
+     "hint": "秘书 — mì shū — thư ký"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "密切",
+     "pinyin": "mì qiè",
+     "speech": "密切",
+     "options": [
+      "gần gũi",
+      "tương tự",
+      "lý thuyết",
+      "khai thác (tài nguyên)"
+     ],
+     "answer": "gần gũi",
+     "hint": "密切 — mì qiè — gần gũi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "门诊",
+     "pinyin": "mén zhěn",
+     "speech": "门诊",
+     "options": [
+      "dịch vụ ngoại trú",
+      "tương tự",
+      "lý thuyết",
+      "khai thác (tài nguyên)"
+     ],
+     "answer": "dịch vụ ngoại trú",
+     "hint": "门诊 — mén zhěn — dịch vụ ngoại trú"
+    }
+   ]
+  },
+  {
+   "id": "e_0273_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “矛盾”",
+     "hanzi": "矛盾",
+     "pinyin": "máo dùn",
+     "speech": "矛盾",
+     "options": [
+      "mâu thuẫn",
+      "xentimét",
+      "khai mạc",
+      "gần gũi"
+     ],
+     "answer": "mâu thuẫn",
+     "hint": "矛盾 — máo dùn — mâu thuẫn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “迷路”",
+     "hanzi": "迷路",
+     "pinyin": "mí lù",
+     "speech": "迷路",
+     "options": [
+      "lạc đường",
+      "xentimét",
+      "khai mạc",
+      "gần gũi"
+     ],
+     "answer": "lạc đường",
+     "hint": "迷路 — mí lù — lạc đường"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “迷”",
+     "hanzi": "迷",
+     "pinyin": "mí",
+     "speech": "迷",
+     "options": [
+      "làm bối rối",
+      "xentimét",
+      "khai mạc",
+      "gần gũi"
+     ],
+     "answer": "làm bối rối",
+     "hint": "迷 — mí — làm bối rối"
+    }
+   ]
+  },
+  {
+   "id": "e_0273_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “美术”",
+     "hanzi": "美术",
+     "pinyin": "měi shù",
+     "speech": "美术",
+     "options": [
+      "nghệ thuật",
+      "dựa vào",
+      "thăm",
+      "đang yêu"
+     ],
+     "answer": "nghệ thuật",
+     "hint": "美术 — měi shù — nghệ thuật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “玫瑰”",
+     "hanzi": "玫瑰",
+     "pinyin": "méi guī",
+     "speech": "玫瑰",
+     "options": [
+      "cây hồng rugosa (Rosa rugosa)",
+      "dựa vào",
+      "thăm",
+      "đang yêu"
+     ],
+     "answer": "cây hồng rugosa (Rosa rugosa)",
+     "hint": "玫瑰 — méi guī — cây hồng rugosa (Rosa rugosa)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “面积”",
+     "hanzi": "面积",
+     "pinyin": "miàn jī",
+     "speech": "面积",
+     "options": [
+      "diện tích (của sàn, mảnh đất, v.v.)",
+      "dựa vào",
+      "thăm",
+      "đang yêu"
+     ],
+     "answer": "diện tích (của sàn, mảnh đất, v.v.)",
+     "hint": "面积 — miàn jī — diện tích (của sàn, mảnh đất, v.v.)"
+    }
+   ]
+  },
+  {
+   "id": "e_0273_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "玫瑰",
+     "pinyin": "méi guī",
+     "speech": "玫瑰",
+     "options": [
+      "cây hồng rugosa (Rosa rugosa)",
+      "đang yêu",
+      "ông ngoại (thổ ngữ)",
+      "nguồn (thông tin, v.v.)"
+     ],
+     "answer": "cây hồng rugosa (Rosa rugosa)",
+     "hint": "玫瑰 — méi guī — cây hồng rugosa (Rosa rugosa)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "美味",
+     "pinyin": "měi wèi",
+     "speech": "美味",
+     "options": [
+      "ngon",
+      "đang yêu",
+      "ông ngoại (thổ ngữ)",
+      "nguồn (thông tin, v.v.)"
+     ],
+     "answer": "ngon",
+     "hint": "美味 — měi wèi — ngon"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "美术",
+     "pinyin": "měi shù",
+     "speech": "美术",
+     "options": [
+      "nghệ thuật",
+      "đang yêu",
+      "ông ngoại (thổ ngữ)",
+      "nguồn (thông tin, v.v.)"
+     ],
+     "answer": "nghệ thuật",
+     "hint": "美术 — měi shù — nghệ thuật"
+    }
+   ]
+  },
+  {
+   "id": "e_0273_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Xinh đẹp tôi muốn xinh đẹp, tôi muốn trở thành vạn người mê”",
+     "hanzi": "美丽我要美丽，我要变成万人____",
+     "pinyin": "Měilì wǒ yào měilì, wǒ yào biànchéng wànrénmí",
+     "speech": "美丽我要美丽，我要变成万人迷",
+     "options": [
+      "迷",
+      "老婆",
+      "脸色",
+      "利润"
+     ],
+     "answer": "迷",
+     "hint": "Đáp án: 迷 = làm bối rối"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bí mật không thể nói ra”",
+     "hanzi": "不能说的____",
+     "pinyin": "Bù néng shuō de mìmì",
+     "speech": "不能说的秘密",
+     "options": [
+      "秘密",
+      "老婆",
+      "脸色",
+      "利润"
+     ],
+     "answer": "秘密",
+     "hint": "Đáp án: 秘密 = bí mật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bó hoa hồng nơi tiệm hoa, viết sai tên cũng chẳng hề chi”",
+     "hanzi": "花店____，名字写错也无所谓",
+     "pinyin": "Huādiàn méiguī, míngzi xiě cuò yě wúsuǒwèi",
+     "speech": "花店玫瑰，名字写错也无所谓",
+     "options": [
+      "玫瑰",
+      "老婆",
+      "脸色",
+      "利润"
+     ],
+     "answer": "玫瑰",
+     "hint": "Đáp án: 玫瑰 = cây hồng rugosa (Rosa rugosa)"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Kế hoạch tương lai & mục tiêu. Vai trò ngày: Ngữ pháp trọng tâm 2 & nghe–nói. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 决心(jué xīn)、角色(jué sè)、绝对(jué duì)、开发(kāi fā)、开放(kāi fàng)、开幕(kāi mù)、开幕式(kāi mù shì)、开水(kāi shuǐ)、开通(kāi tōng)、开业(kāi yè)、开展(kāi zhǎn)、看望(kàn wàng)、看作(kàn zuò)、靠(kào)、靠近(kào jìn)、科研(kē yán)、颗(kē)、可见(kě jiàn)、可靠(kě kào)、可怕(kě pà)、克服(kè fú)、客服(kè fú)、客观(kè guān)、客户(kè hù)、空间(kōng jiān)、空中(kōng zhōng)、控制(kòng zhì)、口袋(kǒu dài)、口味(kǒu wèi)、库(kù)、宽(Kuān)、宽度(kuān dù)、亏(kuī)、昆虫(kūn chóng)、扩大(kuò dà)、来源(lái yuán)、劳动(láo dòng)、老百姓(lǎo bǎi xìng)、老板(lǎo bǎn)、老公(lǎo gōng)、老婆(lǎo pó)、姥姥(lǎo lao)、姥爷(lǎo ye)、乐观(lè guān)、乐趣(lè qù)、泪(lèi)、泪水(lèi shuǐ)、类(lèi)、类似(lèi sì)、类型(lèi xíng)、厘米(lí mǐ)、离婚(lí hūn)、离职(lí zhí)、梨(lí)、里头(lǐ tou)、理论(lǐ lùn)、理由(lǐ yóu)、力(Lì)、力量(lì liang)、立即(lì jí)、立刻(lì kè)、利润(lì rùn)、利益(lì yì)、利用(lì yòng)、连接(lián jiē)、连忙(lián máng)、连续(lián xù)、联合(lián hé)、脸色(liǎn sè)、恋爱(liàn ài)、良好(liáng hǎo)、粮食(liáng shi)、了不起(liǎo bu qǐ)、列车(liè chē)、临时(lín shí)、灵活(líng huó)、铃(líng)、领(lǐng)、领带(lǐng dài)、领导(lǐng dǎo)、领取(lǐng qǔ)、领先(lǐng xiān)、领域(lǐng yù)、令(líng)、浏览(liú lǎn)、留言(liú yán)、流传(liú chuán)、流感(liú gǎn)、龙(Lóng)、漏(lòu)、陆地(lù dì)、陆续(lù xù)、录(lù)、录取(lù qǔ)、录音(lù yīn)、路人(lù rén)、路线(lù xiàn)、旅行社(lǚ xíng shè)、论文(lùn wén)、逻辑(luó ji)、骂(mà)、买卖(mǎi mài)、满足(mǎn zú)、忙碌(máng lù)、毛笔(máo bǐ)、毛病(máo bìng)、矛盾(máo dùn)、没法儿(méifǎr)、玫瑰(méi guī)、媒体(méi tǐ)、美术(měi shù)、美味(měi wèi)、魅力(mèi lì)、门诊(mén zhěn)、迷(mí)、迷路(mí lù)、秘密(mì mì)、秘书(mì shū)、密切(mì qiè)、面积(miàn jī). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "毛病",
+   "pinyin": "máo bìng"
+  },
+  {
+   "hanzi": "矛盾",
+   "pinyin": "máo dùn"
+  },
+  {
+   "hanzi": "没法儿",
+   "pinyin": "méifǎr"
+  },
+  {
+   "hanzi": "玫瑰",
+   "pinyin": "méi guī"
+  },
+  {
+   "hanzi": "媒体",
+   "pinyin": "méi tǐ"
+  },
+  {
+   "hanzi": "美术",
+   "pinyin": "měi shù"
+  },
+  {
+   "hanzi": "美味",
+   "pinyin": "měi wèi"
+  },
+  {
+   "hanzi": "魅力",
+   "pinyin": "mèi lì"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Kế hoạch tương lai & mục tiêu. Vai trò ngày: Ngữ pháp trọng tâm 2 & nghe–nói. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Kế hoạch tương lai & mục tiêu. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 7 từ mới, 1 bộ thủ; nắm: 会 vs 要 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 特殊句型 — 表示附着：主语+动词+有+宾语",
+   "body": "\"特殊句型 — 表示附着：主语+动词+有+宾语\" thuộc nhóm điểm ngữ pháp (特殊句型). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 表示附着：主语+动词+有+宾语. Giải thích: Chủ ngữ + 有 / 没有 + Tân ngữ. 有 diễn tả sở hữu hoặc tồn tại; phủ định luôn là 没有. Ví dụ: 我有很多朋友。 (Wǒ yǒu hěn duō péngyou.) — Tôi có nhiều bạn. Theo giáo trình HSK 3.0 (特殊句型 — “有”字句3): 表示附着：主语+动词+有+宾语 Câu mẫu chuẩn: 门关着，墙上挂有“暂停营业”的牌子。 / 这本书的第一页写有作者的名字。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我有很多朋友。",
+     "pinyin": "Wǒ yǒu hěn duō péngyou.",
+     "vietnamese": "Tôi có nhiều bạn.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "毛病",
+     "pinyin": "máo bìng",
+     "vietnamese": "lỗi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mao bệnh · bộ 毛 · bộ 疒 \"Bệnh tật / Đau ốm\" — Hễ thấy mái che có hai chấm bên trái này đều liên quan đến bệnh tật, chữa trị. · 14 nét · thanh 2,4 · tần suất #4966"
+    },
+    {
+     "hanzi": "矛盾",
+     "pinyin": "máo dùn",
+     "vietnamese": "mâu thuẫn",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mâu thuẫn · bộ 矛 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 14 nét · thanh 2,4 · tần suất #2794",
+     "example": {
+      "hanzi": "因为他的话前后矛盾，自己把自己难倒了。",
+      "pinyin": "Yīnwèi tā de huà qiánhòu máodùn, zìjǐ bǎ zìjǐ nándǎo le.",
+      "vietnamese": "Bởi vì lời chàng ta mâu thuẫn trước sau, tự mình làm khó chính mình."
+     }
+    },
+    {
+     "hanzi": "没法儿",
+     "pinyin": "méifǎr",
+     "vietnamese": "đơn giản là không thể tin được...",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: một pháp nhân · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 17 nét · thanh 2 · tần suất #41071"
+    },
+    {
+     "hanzi": "玫瑰",
+     "pinyin": "méi guī",
+     "vietnamese": "cây hồng rugosa",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mai côi · bộ 王 · bộ 王 \"Vua chúa / Đá ngọc quý\" — Chỉ ngọc quý, trang sức, sự hoàn mỹ (gốc từ chữ 玉 bỏ chấm). · 21 nét · thanh 2,1 · tần suất #3964"
+    },
+    {
+     "hanzi": "媒体",
+     "pinyin": "méi tǐ",
+     "vietnamese": "truyền thông, đặc biệt là truyền thông tin tức",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: môi thể · bộ 女 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 19 nét · thanh 2,3 · tần suất #1246"
+    },
+    {
+     "hanzi": "美术",
+     "pinyin": "měi shù",
+     "vietnamese": "nghệ thuật",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mỹ thuật · bộ 羊 · bộ 羊 \"Con dê / Cừu (Cát tường)\" — Chỉ loài dê cừu và những điều tốt đẹp, mỹ mãn (vì dê cổ đại là lễ vật quý). · 14 nét · thanh 3,4 · tần suất #9170"
+    },
+    {
+     "hanzi": "美味",
+     "pinyin": "měi wèi",
+     "vietnamese": "ngon",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mỹ vị · bộ 羊 · bộ 羊 \"Con dê / Cừu (Cát tường)\" — Chỉ loài dê cừu và những điều tốt đẹp, mỹ mãn (vì dê cổ đại là lễ vật quý). · 17 nét · thanh 3,4 · tần suất #4278"
+    },
+    {
+     "hanzi": "魅力",
+     "pinyin": "mèi lì",
+     "vietnamese": "sự quyến rũ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mị lực · bộ 鬼 · bộ 力 \"Sức lực / Nỗ lực\" — Chỉ sức mạnh, cố gắng, lao động, giúp đỡ. · 16 nét · thanh 4,4 · tần suất #2677"
+    },
+    {
+     "hanzi": "门诊",
+     "pinyin": "mén zhěn",
+     "vietnamese": "dịch vụ ngoại trú",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: môn chẩn · bộ 门 · bộ 门 \"Cánh cửa / Cổng vào\" — Chỉ cửa ra vào, hỏi han, khoảng cách giữa hai cánh cửa. · 10 nét · thanh 2,3 · tần suất #9195"
+    },
+    {
+     "hanzi": "迷",
+     "pinyin": "mí",
+     "vietnamese": "làm bối rối",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: mê · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 9 nét · thanh 2 · tần suất #2123",
+     "example": {
+      "hanzi": "美丽我要美丽，我要变成万人迷",
+      "pinyin": "Měilì wǒ yào měilì, wǒ yào biànchéng wànrénmí",
+      "vietnamese": "Xinh đẹp tôi muốn xinh đẹp, tôi muốn trở thành vạn người mê"
+     }
+    },
+    {
+     "hanzi": "迷路",
+     "pinyin": "mí lù",
+     "vietnamese": "lạc đường",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: mê lộ · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 22 nét · thanh 2,4 · tần suất #8871"
+    },
+    {
+     "hanzi": "秘密",
+     "pinyin": "mì mì",
+     "vietnamese": "bí mật",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: bí mật · bộ 禾 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 21 nét · thanh 4,4 · tần suất #1577",
+     "example": {
+      "hanzi": "不能说的秘密",
+      "pinyin": "Bù néng shuō de mìmì",
+      "vietnamese": "Bí mật không thể nói ra"
+     }
+    },
+    {
+     "hanzi": "秘书",
+     "pinyin": "mì shū",
+     "vietnamese": "thư ký",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bí thư · bộ 禾 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 14 nét · thanh 4,1 · tần suất #4599"
+    },
+    {
+     "hanzi": "密切",
+     "pinyin": "mì qiè",
+     "vietnamese": "gần gũi",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: mật thiết · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 15 nét · thanh 4,4 · tần suất #5024"
+    },
+    {
+     "hanzi": "面积",
+     "pinyin": "miàn jī",
+     "vietnamese": "diện tích (của sàn, mảnh đất, v.v.)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: diện tích · bộ 面 · bộ 禾 \"Cây lúa / Mùa màng\" — Chỉ cây lúa, mùa vụ, thời tiết nông nghiệp, sự hài hòa. · 19 nét · thanh 4,1 · tần suất #6252"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “迷路” theo âm Hán-Việt “mê” rồi gắn nghĩa “lạc đường” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 迷路 (mí lù) = lạc đường [Hán-Việt: mê]\n• 玫瑰 (méi guī) = cây hồng rugosa [Hán-Việt: mai]\n• 秘密 (mì mì) = bí mật [Hán-Việt: bí]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 美 (mỹ)",
+   "seed": {
+    "hanzi": "美",
+    "pinyin": "měi",
+    "meaning": "(hình thái kết hợp) Châu Mỹ (viết tắt của 美洲[Mei3 zhou1]); (hình thái kết hợp) Mỹ (viết tắt của 美國|美国[Mei3 guo2]); đẹp; rất thỏa mãn",
+    "hanviet": "mỹ",
+    "defEn": "beautiful, pretty; pleasing",
+    "radical": "羊",
+    "strokes": 9,
+    "level": 4
+   },
+   "items": [
+    {
+     "hanzi": "美味",
+     "pinyin": "měiwèi",
+     "vietnamese": "ngon"
+    },
+    {
+     "hanzi": "美术",
+     "pinyin": "měishù",
+     "vietnamese": "nghệ thuật"
+    },
+    {
+     "hanzi": "美元",
+     "pinyin": "Měi yuán",
+     "vietnamese": "đô la Mỹ"
+    },
+    {
+     "hanzi": "美丽",
+     "pinyin": "měilì",
+     "vietnamese": "đẹp"
+    },
+    {
+     "hanzi": "美好",
+     "pinyin": "měihǎo",
+     "vietnamese": "đẹp"
+    },
+    {
+     "hanzi": "美女",
+     "pinyin": "měi nǚ",
+     "vietnamese": "người phụ nữ đẹp"
+    },
+    {
+     "hanzi": "美金",
+     "pinyin": "Měi jīn",
+     "vietnamese": "đô la Mỹ"
+    },
+    {
+     "hanzi": "美食",
+     "pinyin": "měishí",
+     "vietnamese": "món ngon"
+    },
+    {
+     "hanzi": "美景",
+     "pinyin": "měijǐng",
+     "vietnamese": "phong cảnh đẹp"
+    },
+    {
+     "hanzi": "完美",
+     "pinyin": "wánměi",
+     "vietnamese": "hoàn hảo"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 毛病 (máo bìng) — lỗi 毛 = mao \"tóc\" + 病 = bệnh \"bệnh\" Âm Hán-Việt ghép: mao bệnh — gợi nhớ rất gần nghĩa thật. 2. 矛盾 (máo dùn) — mâu thuẫn 矛 = mâu \"mâu thuẫn\" + 盾 = thuẫn \"hỗ trợ\" Âm Hán-Việt ghép: mâu thuẫn — gợi nhớ rất gần nghĩa thật. 3. 玫瑰 (méi guī) — cây hồng rugosa 玫 = mai \"hoa hồng\" + 瑰 = côi \"đá quý\" Âm Hán-Việt ghép: mai côi — gợi nhớ rất gần nghĩa thật. 4. 媒体 (méi tǐ) — truyền thông, đặc biệt là truyền thông tin tức 媒 = môi \"môi giới\" + 体 = thể \"nói chung\" Âm Hán-Việt ghép: môi thể — gợi nhớ rất gần nghĩa thật. 5. 美术 (měi shù) — nghệ thuật 美 = mỹ \"đẹp\" + 术 = thuật \"công nghệ cao\" Âm Hán-Việt ghép: mỹ thuật — gợi nhớ rất gần nghĩa thật. 6. 美味 (měi wèi) — ngon 美 = mỹ \"đẹp\" + 味 = vị \"vị\" Âm Hán-Việt ghép: mỹ vị — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 氵 — Nước / Chất lỏng (bên trái) 没 (Chưa) · 法 (Pháp) 2. Bộ 王 — Vua chúa / Đá ngọc quý 玫 (hoa hồng) · 瑰 (đá quý) 3. Bộ 大 — To lớn / Vĩ đại 体 (nói chung) · 秘 (bí mật) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -iong/-uang/-uai: \"jiǒng\" (hướng) vs \"jiàng\" (tướng) — âm cuối -ng vs -ng khác khẩu hình. Tập đọc to cả 2. 2. 量词 nâng cao: 次(lần), 顿(bữa), 场(buổi), 件(kiện/món) — mỗi danh từ có lượng từ riêng, học theo cụm từ chứ đừng học lẻ. 3. 书面语 vs 口语 trong đề thi: phần nghe dùng khẩu ngữ ( gonna→要), phần đọc dùng thư ngữ — luyện tai với 2 tốc độ khác nhau. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Truyện: Truyện Band 5 — chủ đề Xin phép & mời mọc (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "他打算提出请求。",
+     "pinyin": "Tā dǎsuàn tíchū qǐngqiú",
+     "vietnamese": "Anh ấy định đưa ra yêu cầu."
+    },
+    {
+     "hanzi": "你们会提出请求。",
+     "pinyin": "Nǐmen huì tíchū qǐngqiú",
+     "vietnamese": "Các bạn sẽ đưa ra yêu cầu."
+    },
+    {
+     "hanzi": "他们喜欢提出请求。",
+     "pinyin": "Tāmen xǐhuan tíchū qǐngqiú",
+     "vietnamese": "Họ thích đưa ra yêu cầu."
+    },
+    {
+     "hanzi": "我们经常提出请求。",
+     "pinyin": "Wǒmen jīngcháng tíchū qǐngqiú",
+     "vietnamese": "Chúng tôi thường đưa ra yêu cầu."
+    },
+    {
+     "hanzi": "他正在提出请求。",
+     "pinyin": "Tā zhèngzài tíchū qǐngqiú",
+     "vietnamese": "Anh ấy đang đưa ra yêu cầu."
+    },
+    {
+     "hanzi": "你们已经提出请求了。",
+     "pinyin": "Nǐmen yǐjīng tíchū qǐngqiú le",
+     "vietnamese": "Các bạn đã đưa ra yêu cầu rồi."
+    },
+    {
+     "hanzi": "我们现在想称赞工作。",
+     "pinyin": "Wǒmen xiànzài xiǎng chēngzàn gōngzuò",
+     "vietnamese": "Chúng tôi bây giờ muốn khen công việc."
+    },
+    {
+     "hanzi": "他们现在想鼓掌。",
+     "pinyin": "Tāmen xiànzài xiǎng gǔzhǎng",
+     "vietnamese": "Họ bây giờ muốn vỗ tay."
+    },
+    {
+     "hanzi": "你们打算说恭喜。",
+     "pinyin": "Nǐmen dǎsuàn shuō gōngxǐ",
+     "vietnamese": "Các bạn định nói chúc mừng."
+    },
+    {
+     "hanzi": "咱们打算称赞工作。",
+     "pinyin": "Zánmen dǎsuàn chēngzàn gōngzuò",
+     "vietnamese": "Chúng mình định khen công việc."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "我们想带孩子玩。",
+     "pinyin": "Wǒmen xiǎng dài háizi wán",
+     "vietnamese": "Chúng tôi muốn dẫn con đi chơi."
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "你想教孩子礼貌。",
+     "pinyin": "Nǐ xiǎng jiāo háizi lǐmào",
+     "vietnamese": "Bạn muốn dạy con lễ phép."
+    },
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "她想表扬孩子。",
+     "pinyin": "Tā xiǎng biǎoyáng háizi",
+     "vietnamese": "Chị ấy muốn khen con."
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "她现在想照顾孩子。",
+     "pinyin": "Tā xiànzài xiǎng zhàogù háizi",
+     "vietnamese": "Chị ấy bây giờ muốn chăm sóc con."
+    },
+    {
+     "speaker": "Đào",
+     "side": "a",
+     "hanzi": "我现在想送孩子上学。",
+     "pinyin": "Wǒ xiànzài xiǎng sòng háizi shàngxué",
+     "vietnamese": "Tôi bây giờ muốn đưa con đi học."
+    },
+    {
+     "speaker": "Cường",
+     "side": "b",
+     "hanzi": "他现在想陪孩子读书。",
+     "pinyin": "Tā xiànzài xiǎng péi háizi dúshū",
+     "vietnamese": "Anh ấy bây giờ muốn đọc sách với con."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"玫瑰\" (méi guī)",
+     "options": [
+      "gần gũi",
+      "nghệ thuật",
+      "cây hồng rugosa",
+      "truyền thông"
+     ],
+     "answer": 2,
+     "explain": "\"玫瑰\" = cây hồng rugosa. Ví dụ: cây hồng rugosa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"面积\" (miàn jī)",
+     "options": [
+      "làm bối rối",
+      "cây hồng rugosa",
+      "diện tích (của sàn",
+      "đơn giản là không thể tin được..."
+     ],
+     "answer": 2,
+     "explain": "\"面积\" = diện tích (của sàn. Ví dụ: diện tích (của sàn, mảnh đất, v.v.)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"秘密\" (mì mì)",
+     "options": [
+      "thư ký",
+      "bí mật",
+      "truyền thông",
+      "sự quyến rũ"
+     ],
+     "answer": 1,
+     "explain": "\"秘密\" = bí mật. Ví dụ: Bí mật không thể nói ra"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"矛盾\"",
+     "options": [
+      "méi guī",
+      "mì mì",
+      "měi wèi",
+      "máo dùn"
+     ],
+     "answer": 3,
+     "explain": "\"矛盾\" đọc là máo dùn = mâu thuẫn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"毛病\"",
+     "options": [
+      "měi shù",
+      "mì qiè",
+      "méi guī",
+      "máo bìng"
+     ],
+     "answer": 3,
+     "explain": "\"毛病\" đọc là máo bìng = lỗi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"咱们打算称赞工作。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy định đưa ra yêu cầu",
+      "Chúng mình định khen công việc",
+      "Chúng tôi bây giờ muốn khen công việc",
+      "Anh ấy đang đưa ra yêu cầu"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Chúng mình định khen công việc."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你们已经提出请求了。\" nghĩa là gì?",
+     "options": [
+      "Các bạn đã đưa ra yêu cầu rồi",
+      "Chúng tôi bây giờ muốn khen công việc",
+      "Anh ấy đang đưa ra yêu cầu",
+      "Các bạn sẽ đưa ra yêu cầu"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Các bạn đã đưa ra yêu cầu rồi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我有很多朋友。\" (ví dụ 特殊句型 — 表示附着：主语+动词+有+宾语) nghĩa là gì?",
+     "options": [
+      "Họ thích đưa ra yêu cầu",
+      "Tôi có nhiều bạn",
+      "Anh ấy định đưa ra yêu cầu",
+      "Các bạn sẽ đưa ra yêu cầu"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 特殊句型 — 表示附着：主语+动词+有+宾语: Chủ ngữ + 有 / 没有 + Tân ngữ. 有 diễn tả sở hữu hoặc tồn tại; phủ định luôn là 没有."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “因为他的话前后＿＿，自己把自己难倒了。” (Bởi vì lời chàng ta mâu thuẫn trước sau, tự mình làm khó chính mình.)",
+     "answer": "矛盾",
+     "explain": "Câu đúng: 因为他的话前后矛盾，自己把自己难倒了。 (Yīnwèi tā de huà qiánhòu máodùn, zìjǐ bǎ zìjǐ nándǎo le.) — “矛盾” = mâu thuẫn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “不能说的＿＿” (Bí mật không thể nói ra)",
+     "answer": "秘密",
+     "explain": "Câu đúng: 不能说的秘密 (Bù néng shuō de mìmì) — “秘密” = bí mật."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “美丽我要美丽，我要变成万人＿＿” (Xinh đẹp tôi muốn xinh đẹp, tôi muốn trở thành vạn người mê)",
+     "answer": "迷",
+     "explain": "Câu đúng: 美丽我要美丽，我要变成万人迷 (Měilì wǒ yào měilì, wǒ yào biànchéng wànrénmí) — “迷” = làm bối rối."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “秘书” (thư ký): “秘书” đọc là “＿＿”",
+     "answer": "mì shū",
+     "explain": "秘书 đọc là mì shū = thư ký."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"特殊句型 — 表示附着：主语+动词+有+宾语\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Chủ ngữ + 有 / 没有 + Tân ngữ. 有 diễn tả sở hữu hoặc tồn tại; phủ định luôn là 没有.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"想\" (xiǎng) và \"香\" (xiāng) chỉ khác thanh điệu. \"香\" nghĩa là gì?",
+     "options": [
+      "dịch vụ ngoại trú",
+      "thơm",
+      "ngon",
+      "đơn giản là không thể tin được..."
+     ],
+     "answer": 1,
+     "explain": "\"想\" = Muốn · \"香\" = thơm — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"认识\" (rènshi) và \"人事\" (rénshì) chỉ khác thanh điệu. \"人事\" nghĩa là gì?",
+     "options": [
+      "cây hồng rugosa",
+      "nhân sự",
+      "gần gũi",
+      "đơn giản là không thể tin được..."
+     ],
+     "answer": 1,
+     "explain": "\"认识\" = Quen biết · \"人事\" = nhân sự — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 因为他的话前后＿＿，自己把自己难倒了。",
+     "options": [
+      "矛盾",
+      "毛病",
+      "秘密",
+      "玫瑰"
+     ],
+     "answer": 0,
+     "explain": "Câu đúng: 因为他的话前后矛盾，自己把自己难倒了。 (Yīnwèi tā de huà qiánhòu máodùn, zìjǐ bǎ zìjǐ nándǎo le.) — Bởi vì lời chàng ta mâu thuẫn trước sau, tự mình làm khó chính mình. · \"矛盾\" = mâu thuẫn."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 奖励 / 他们不喜欢 / 自己。",
+     "answer": "他们不喜欢奖励自己。",
+     "explain": "Câu đúng: 他们不喜欢奖励自己。 (Tāmen bù xǐhuan jiǎnglì zìjǐ) — Họ không thích tự thưởng."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (特殊句型 — 表示附着：主语+动词+有+宾语). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Kế hoạch tương lai & mục tiêu — Đọc / viết ứng dụng — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 特殊句型 — 表示附着：主语+动词+有+宾语.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 7 từ mới, 1 bộ thủ; nắm: 会 vs 要"
+ ],
+ "summary": "Ngày 273: Kế hoạch tương lai & mục tiêu — Ngữ pháp trọng tâm 2 & nghe–nói. 15 từ mới + 1 ngữ pháp (毛病 矛盾 没法儿 玫瑰 媒体) — ngày mai: Kế hoạch tương lai & mục tiêu — Đọc / viết ứng dụng; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

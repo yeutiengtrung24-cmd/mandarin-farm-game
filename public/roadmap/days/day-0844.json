@@ -1,0 +1,1267 @@
+{
+ "meta": {
+  "day_id": 844,
+  "day_code": "0844",
+  "theme": "Cấu trúc bài học thuật — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 12 từ mới; nắm: 本文旨在",
+  "week_topic": "Cấu trúc bài học thuật",
+  "week_global": 113,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 29,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "强盗",
+   "pinyin": "qiáng dào",
+   "hanViet": "cường đạo",
+   "vietBoi": "xhianc tao",
+   "vietnamese": "cướp (bằng vũ lực)",
+   "strokes": 23,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "强盗",
+    "pinyin": "qiáng dào",
+    "vietnamese": "cướp (bằng vũ lực)"
+   }
+  },
+  {
+   "hanzi": "强加",
+   "pinyin": "qiáng jiā",
+   "hanViet": "cường gia",
+   "vietBoi": "xhianc che",
+   "vietnamese": "áp đặt",
+   "strokes": 17,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "强加",
+    "pinyin": "qiáng jiā",
+    "vietnamese": "áp đặt"
+   }
+  },
+  {
+   "hanzi": "强劲",
+   "pinyin": "qiáng jìng",
+   "hanViet": "cường kính",
+   "vietBoi": "xhianc ching",
+   "vietnamese": "mạnh mẽ",
+   "strokes": 19,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "强劲",
+    "pinyin": "qiáng jìng",
+    "vietnamese": "mạnh mẽ"
+   }
+  },
+  {
+   "hanzi": "强势",
+   "pinyin": "qiáng shì",
+   "hanViet": "cường thế",
+   "vietBoi": "xhianc sư",
+   "vietnamese": "mạnh mẽ",
+   "strokes": 20,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "强势",
+    "pinyin": "qiáng shì",
+    "vietnamese": "mạnh mẽ"
+   }
+  },
+  {
+   "hanzi": "强项",
+   "pinyin": "qiáng xiàng",
+   "hanViet": "cường hạng",
+   "vietBoi": "xhianc xianc",
+   "vietnamese": "thế mạnh",
+   "strokes": 21,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "强项",
+    "pinyin": "qiáng xiàng",
+    "vietnamese": "thế mạnh"
+   }
+  },
+  {
+   "hanzi": "强行",
+   "pinyin": "qiáng xíng",
+   "hanViet": "cường hành",
+   "vietBoi": "xhianc xinc",
+   "vietnamese": "làm gì đó bằng vũ lực",
+   "strokes": 18,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "副",
+   "band": 7,
+   "example": {
+    "hanzi": "王母娘娘知道后大怒，派人把织女强行带回天庭。",
+    "pinyin": "Wángmǔ Niángniang zhīdào hòu dà nù, pài rén bǎ Zhīnǚ qiángxíng dài huí tiāntíng.",
+    "vietnamese": "Vương Mẫu Nương Nương biết chuyện nổi giận, sai người đưa Chức Nữ về thiên đình."
+   }
+  },
+  {
+   "hanzi": "强硬",
+   "pinyin": "qiáng yìng",
+   "hanViet": "cường ngạnh",
+   "vietBoi": "xhianc yinc",
+   "vietnamese": "cứng rắn",
+   "strokes": 24,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "强硬",
+    "pinyin": "qiáng yìng",
+    "vietnamese": "cứng rắn"
+   }
+  },
+  {
+   "hanzi": "强占",
+   "pinyin": "qiáng zhàn",
+   "hanViet": "cường chiêm",
+   "vietBoi": "xhianc trạn",
+   "vietnamese": "chiếm đóng bằng vũ lực",
+   "strokes": 17,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "强占",
+    "pinyin": "qiáng zhàn",
+    "vietnamese": "chiếm đóng bằng vũ lực"
+   }
+  },
+  {
+   "hanzi": "强制",
+   "pinyin": "qiáng zhì",
+   "hanViet": "cường chế",
+   "vietBoi": "xhianc thri",
+   "vietnamese": "ép buộc",
+   "strokes": 20,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "强制",
+    "pinyin": "qiáng zhì",
+    "vietnamese": "ép buộc"
+   }
+  },
+  {
+   "hanzi": "抢夺",
+   "pinyin": "qiǎng duó",
+   "hanViet": "thưởng đoạt",
+   "vietBoi": "xhianc tua",
+   "vietnamese": "cướp đoạt",
+   "strokes": 13,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "抢夺",
+    "pinyin": "qiǎng duó",
+    "vietnamese": "cướp đoạt"
+   }
+  },
+  {
+   "hanzi": "抢劫",
+   "pinyin": "qiǎng jié",
+   "hanViet": "thưởng kiếp",
+   "vietBoi": "xhianc xhie",
+   "vietnamese": "cướp bóc",
+   "strokes": 14,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "抢劫",
+    "pinyin": "qiǎng jié",
+    "vietnamese": "cướp bóc"
+   }
+  },
+  {
+   "hanzi": "抢眼",
+   "pinyin": "qiǎng yǎn",
+   "hanViet": "thưởng nhãn",
+   "vietBoi": "xhianc yan",
+   "vietnamese": "bắt mắt",
+   "strokes": 18,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "抢眼",
+    "pinyin": "qiǎng yǎn",
+    "vietnamese": "bắt mắt"
+   }
+  },
+  {
+   "hanzi": "敲诈",
+   "pinyin": "qiāo zhà",
+   "hanViet": "xao trá",
+   "vietBoi": "xhiao thra",
+   "vietnamese": "moi tiền",
+   "strokes": 21,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "敲诈",
+    "pinyin": "qiāo zhà",
+    "vietnamese": "moi tiền"
+   }
+  },
+  {
+   "hanzi": "憔悴",
+   "pinyin": "qiáo cuì",
+   "hanViet": "tiều tụy",
+   "vietBoi": "tiều tụy",
+   "vietnamese": "héo hon và vàng vọt",
+   "strokes": 26,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "憔悴",
+    "pinyin": "qiáo cuì",
+    "vietnamese": "héo hon và vàng vọt"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0844_1",
+   "title": "数的表达法 — 概数表达法1：数词+量词+多",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 2 (数的表达法): 概数表达法1：数词+量词+多.",
+   "example": {
+    "hanzi": "我来中国已经三年多了。",
+    "pinyin": "wo lai zhong guo yi jing san nian duo le",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 14,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "本文旨在"
+ ],
+ "exercises": [
+  {
+   "id": "e_0844_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “强盗”: Vương Mẫu Nương Nương biết chuyện nổi giận, sai người đưa Chức Nữ về thiên đình. Cách đây ",
+     "hanzi": "王母娘娘知道后大怒，派人把织女强行带回天庭。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "speech": "王母娘娘知道后大怒，派人把织女强行带回天庭。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "cướp (bằng vũ lực)",
+      "ảm đạm",
+      "cướp bóc",
+      "khí quản"
+     ],
+     "answer": "cướp (bằng vũ lực)",
+     "hint": "“强盗” = cướp (bằng vũ lực)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “抢眼”: Vương Mẫu Nương Nương biết chuyện nổi giận, sai người đưa Chức Nữ về thiên đình. Cách đây ",
+     "hanzi": "王母娘娘知道后大怒，派人把织女强行带回天庭。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "speech": "王母娘娘知道后大怒，派人把织女强行带回天庭。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "bắt mắt",
+      "ảm đạm",
+      "cướp đoạt",
+      "khí quản"
+     ],
+     "answer": "bắt mắt",
+     "hint": "“抢眼” = bắt mắt"
+    }
+   ]
+  },
+  {
+   "id": "e_0844_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+      "dòng không khí",
+      "Bồ Tát (Phật giáo)",
+      "ấn tượng"
+     ],
+     "answer": "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+     "hint": "服务员，买单！请问可以微信或者支付宝支付吗？"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "明天晚上我要去电影院看新上映的电影。",
+     "options": [
+      "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+      "dòng không khí",
+      "Bồ Tát (Phật giáo)",
+      "ấn tượng"
+     ],
+     "answer": "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+     "hint": "明天晚上我要去电影院看新上映的电影。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。",
+     "options": [
+      "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+      "dòng không khí",
+      "Bồ Tát (Phật giáo)",
+      "ấn tượng"
+     ],
+     "answer": "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。"
+    }
+   ]
+  },
+  {
+   "id": "e_0844_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.”",
+     "options": [
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "王母娘娘知道后大怒，派人把织女强行带回天庭。",
+      "明天晚上我要去电影院看新上映的电影。"
+     ],
+     "answer": "离这里不远有一家非常正宗的中国饭馆。",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。 — Lí zhèlǐ bù yuǎn yǒu yì jiā fēicháng zhèngzhōng de Zhōngguó fànguǎn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?”",
+     "options": [
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "明天晚上我要去电影院看新上映的电影。",
+      "王母娘娘知道后大怒，派人把织女强行带回天庭。",
+      "离这里不远有一家非常正宗的中国饭馆。"
+     ],
+     "answer": "服务员，买单！请问可以微信或者支付宝支付吗？",
+     "hint": "服务员，买单！请问可以微信或者支付宝支付吗？ — Fúwùyuán, mǎidān! Qǐngwèn kěyǐ Wēixìn huòzhě Zhīfùbǎo zhīfù ma?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Vương Mẫu Nương Nương biết chuyện nổi giận, sai người đưa Chức Nữ về thiên đình.”",
+     "options": [
+      "王母娘娘知道后大怒，派人把织女强行带回天庭。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "明天晚上我要去电影院看新上映的电影。"
+     ],
+     "answer": "王母娘娘知道后大怒，派人把织女强行带回天庭。",
+     "hint": "王母娘娘知道后大怒，派人把织女强行带回天庭。 — Wángmǔ Niángniang zhīdào hòu dà nù, pài rén bǎ Zhīnǚ qiángxíng dài huí tiāntíng."
+    }
+   ]
+  },
+  {
+   "id": "e_0844_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Vương Mẫu Nương Nương biết chuyện nổi giận, sai người đưa Chức Nữ về thiên đình.”",
+     "hanzi": "王母娘娘知道后大怒，派人把织女____带回天庭。",
+     "pinyin": "Wángmǔ Niángniang zhīdào hòu dà nù, pài rén bǎ Zhīnǚ qiángxíng dài huí tiāntíng.",
+     "speech": "王母娘娘知道后大怒，派人把织女强行带回天庭。",
+     "options": [
+      "强行",
+      "前线",
+      "气势",
+      "欺负"
+     ],
+     "answer": "强行",
+     "hint": "Đáp án: 强行 = làm gì đó bằng vũ lực"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Trăng răng sóng, người thương gầy yếu”",
+     "hanzi": "狼牙月伊人____",
+     "pinyin": "Lángyá yuè yīrén qiáocuì",
+     "speech": "狼牙月伊人憔悴",
+     "options": [
+      "憔悴",
+      "前线",
+      "气势",
+      "欺负"
+     ],
+     "answer": "憔悴",
+     "hint": "Đáp án: 憔悴 = héo hon và vàng vọt"
+    }
+   ]
+  },
+  {
+   "id": "e_0844_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “强加”",
+     "hanzi": "强加",
+     "pinyin": "qiáng jiā",
+     "speech": "强加",
+     "options": [
+      "áp đặt",
+      "cầu xin",
+      "liên quan",
+      "thiết bị"
+     ],
+     "answer": "áp đặt",
+     "hint": "强加 — qiáng jiā — áp đặt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “强硬”",
+     "hanzi": "强硬",
+     "pinyin": "qiáng yìng",
+     "speech": "强硬",
+     "options": [
+      "cứng rắn",
+      "cầu xin",
+      "liên quan",
+      "thiết bị"
+     ],
+     "answer": "cứng rắn",
+     "hint": "强硬 — qiáng yìng — cứng rắn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “强行”",
+     "hanzi": "强行",
+     "pinyin": "qiáng xíng",
+     "speech": "强行",
+     "options": [
+      "làm gì đó bằng vũ lực",
+      "cầu xin",
+      "liên quan",
+      "thiết bị"
+     ],
+     "answer": "làm gì đó bằng vũ lực",
+     "hint": "强行 — qiáng xíng — làm gì đó bằng vũ lực"
+    }
+   ]
+  },
+  {
+   "id": "e_0844_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “强劲”",
+     "hanzi": "强劲",
+     "pinyin": "qiáng jìng",
+     "speech": "强劲",
+     "options": [
+      "mạnh mẽ",
+      "(về tài liệu viết hoặc nói) dễ hiểu; dễ tiếp cận",
+      "bắt đầu",
+      "giai điệu"
+     ],
+     "answer": "mạnh mẽ",
+     "hint": "强劲 — qiáng jìng — mạnh mẽ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “强占”",
+     "hanzi": "强占",
+     "pinyin": "qiáng zhàn",
+     "speech": "强占",
+     "options": [
+      "chiếm đóng bằng vũ lực",
+      "cố gắng",
+      "sơn",
+      "bộ máy"
+     ],
+     "answer": "chiếm đóng bằng vũ lực",
+     "hint": "强占 — qiáng zhàn — chiếm đóng bằng vũ lực"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “强项”",
+     "hanzi": "强项",
+     "pinyin": "qiáng xiàng",
+     "speech": "强项",
+     "options": [
+      "thế mạnh",
+      "cố gắng",
+      "sơn",
+      "bộ máy"
+     ],
+     "answer": "thế mạnh",
+     "hint": "强项 — qiáng xiàng — thế mạnh"
+    }
+   ]
+  },
+  {
+   "id": "e_0844_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "强盗",
+     "pinyin": "qiáng dào",
+     "speech": "强盗",
+     "options": [
+      "cướp (bằng vũ lực)",
+      "liên quan",
+      "biểu đồ",
+      "chiếm đóng bằng vũ lực"
+     ],
+     "answer": "cướp (bằng vũ lực)",
+     "hint": "强盗 — qiáng dào — cướp (bằng vũ lực)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "抢夺",
+     "pinyin": "qiǎng duó",
+     "speech": "抢夺",
+     "options": [
+      "cướp đoạt",
+      "liên quan",
+      "biểu đồ",
+      "cứng rắn"
+     ],
+     "answer": "cướp đoạt",
+     "hint": "抢夺 — qiǎng duó — cướp đoạt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "抢劫",
+     "pinyin": "qiǎng jié",
+     "speech": "抢劫",
+     "options": [
+      "cướp bóc",
+      "liên quan",
+      "biểu đồ",
+      "cứng rắn"
+     ],
+     "answer": "cướp bóc",
+     "hint": "抢劫 — qiǎng jié — cướp bóc"
+    }
+   ]
+  },
+  {
+   "id": "e_0844_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "强加",
+     "pinyin": "qiáng jiā",
+     "speech": "强加",
+     "options": [
+      "áp đặt",
+      "cứng rắn",
+      "ấn tượng",
+      "bộ máy"
+     ],
+     "answer": "áp đặt",
+     "hint": "强加 — qiáng jiā — áp đặt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "抢劫",
+     "pinyin": "qiǎng jié",
+     "speech": "抢劫",
+     "options": [
+      "cướp bóc",
+      "làm gì đó bằng vũ lực",
+      "ấn tượng",
+      "bộ máy"
+     ],
+     "answer": "cướp bóc",
+     "hint": "抢劫 — qiǎng jié — cướp bóc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "强势",
+     "pinyin": "qiáng shì",
+     "speech": "强势",
+     "options": [
+      "mạnh mẽ",
+      "lên án",
+      "tác phong oai nghiêm",
+      "ép buộc"
+     ],
+     "answer": "mạnh mẽ",
+     "hint": "强势 — qiáng shì — mạnh mẽ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Cấu trúc bài học thuật. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 铺路(pū lù)、菩萨(Pú sà)、朴实(pǔ shí)、谱(pǔ)、瀑布(pù bù)、七嘴八舌(qī zuǐ bā shé)、凄凉(qī liáng)、期盼(qī pàn)、欺负(qī fu)、欺诈(qī zhà)、漆(qī)、漆黑(qī hēi)、蹊跷(qī qiao)、齐心协力(qí xīn xié lì)、奇观(qí guān)、奇妙(qí miào)、奇特(qí tè)、歧视(qí shì)、祈祷(qí dǎo)、崎岖(qí qū)、旗袍(qí páo)、旗帜(qí zhì)、乞丐(qǐ gài)、乞求(qǐ qiú)、乞讨(qǐ tǎo)、岂有此理(qǐ yǒu cǐ lǐ)、企图(qǐ tú)、起步(qǐ bù)、起草(qǐ cǎo)、起程(qǐ chéng)、起伏(qǐ fú)、起哄(qǐ hòng)、起劲(qǐ jìn)、起码(qǐ mǎ)、起跑线(qǐ pǎo xiàn)、起诉(qǐ sù)、气愤(qì fèn)、气管(qì guǎn)、气流(qì liú)、气馁(qì něi)、气派(qì pài)、气泡(qì pào)、气魄(qì pò)、气色(qì sè)、气势(qì shì)、气息(qì xī)、气象(qì xiàng)、气压(qì yā)、迄今(qì jīn)、弃权(qì quán)、契机(qì jī)、契约(qì yuē)、器材(qì cái)、器官(qì guān)、器具(qì jù)、器械(qì xiè)、器重(qì zhòng)、掐(qiā)、洽谈(qià tán)、恰到好处(qià dào hǎo chù)、恰巧(qià qiǎo)、恰如其分(qià rú qí fèn)、千变万化(qiān biàn wàn huà)、千方百计(qiān fāng bǎi jì)、千军万马(qiān jūn wàn mǎ)、千钧一发(qiān jūn yī fà)、迁(qiān)、迁就(qiān jiù)、迁徙(qiān xǐ)、迁移(qiān yí)、牵扯(qiān chě)、牵挂(qiān guà)、牵涉(qiān shè)、牵头(qiān tóu)、牵制(qiān zhì)、谦逊(qiān xùn)、签署(qiān shǔ)、签约(qiān yuē)、前辈(qián bèi)、前程(qián chéng)、前赴后继(qián fù hòu jì)、前任(qián rèn)、前所未有(qián suǒ wèi yǒu)、前台(qián tái)、前无古人(qián wú gǔ rén)、前夕(qián xī)、前线(qián xiàn)、前沿(qián yán)、虔诚(qián chéng)、钱财(qián cái)、潜伏(qián fú)、潜能(qián néng)、潜入(qián rù)、潜水(qián shuǐ)、潜艇(qián tǐng)、潜心(qián xīn)、潜移默化(qián yí mò huà)、潜在(qián zài)、浅显(qiǎn xiǎn)、谴责(qiǎn zé)、欠缺(qiàn quē)、欠条(qiàn tiáo)、歉意(qiàn yì)、呛(qiāng)、枪毙(qiāng bì)、腔(qiāng)、强盗(qiáng dào)、强加(qiáng jiā)、强劲(qiáng jìng)、强势(qiáng shì)、强项(qiáng xiàng)、强行(qiáng xíng)、强硬(qiáng yìng)、强占(qiáng zhàn)、强制(qiáng zhì)、抢夺(qiǎng duó)、抢劫(qiǎng jié)、抢眼(qiǎng yǎn)、敲诈(qiāo zhà)、憔悴(qiáo cuì). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "强盗",
+   "pinyin": "qiáng dào"
+  },
+  {
+   "hanzi": "强加",
+   "pinyin": "qiáng jiā"
+  },
+  {
+   "hanzi": "强劲",
+   "pinyin": "qiáng jìng"
+  },
+  {
+   "hanzi": "强势",
+   "pinyin": "qiáng shì"
+  },
+  {
+   "hanzi": "强项",
+   "pinyin": "qiáng xiàng"
+  },
+  {
+   "hanzi": "强行",
+   "pinyin": "qiáng xíng"
+  },
+  {
+   "hanzi": "强硬",
+   "pinyin": "qiáng yìng"
+  },
+  {
+   "hanzi": "强占",
+   "pinyin": "qiáng zhàn"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Cấu trúc bài học thuật. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Cấu trúc bài học thuật. Hôm nay bạn sẽ học 14 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: 本文旨在 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 数的表达法 — 概数表达法1：数词+量词+多",
+   "body": "\"数的表达法 — 概数表达法1：数词+量词+多\" thuộc nhóm điểm ngữ pháp (数的表达法). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 概数表达法1：数词+量词+多. Giải thích: Điểm ngữ pháp HSK 3.0 Band 2 (数的表达法): 概数表达法1：数词+量词+多. Ví dụ: 我来中国已经三年多了。 — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (量词 — 名量词): 重、截、缕、码、枚、摊、丸、则、幢、宗 Câu mẫu chuẩn: 该项目的延期是由多重原因所导致的，包括预算不足、人员短缺等。 / 她们团队克服重重困难和阻碍，出色地完成了艰巨的任务。 / 他想找一截木头做个镇纸。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我来中国已经三年多了。",
+     "pinyin": "wo lai zhong guo yi jing san nian duo le",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 学而时习之 (Học và ôn tập đúng lúc) (《论语·学而》 (Luận Ngữ)):\n子曰：“学而时习之，不亦说乎？有朋自远方来，不亦乐乎？温故而知新，可以为师矣。”\nZǐ yuē: \"Xué ér shí xí zhī, bú yì yuè hū? Yǒu péng zì yuǎnfāng lái, bú yì lè hū? Wēn gù ér zhī xīn, kěyǐ wéi shī yǐ.\"\nKhổng Tử nói: \"Học rồi thường xuyên ôn tập lại, chẳng phải rất vui sao? Có bạn bè từ phương xa tới, chẳng phải rất hoan hỉ sao? Ôn lại cái cũ mà hiểu ra cái mới, đã có thể làm thầy được rồi.\" Thành ngữ hôm nay — 一之为甚 (yī zhī wéi shèn): một lần là quá đủ (thành ngữ) Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "强盗",
+     "pinyin": "qiáng dào",
+     "vietnamese": "cướp (bằng vũ lực)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cường đạo · bộ 弓 · 23 nét · thanh 2,4 · tần suất #9409"
+    },
+    {
+     "hanzi": "强加",
+     "pinyin": "qiáng jiā",
+     "vietnamese": "áp đặt",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cường gia · bộ 弓 · bộ 力 \"Sức lực / Nỗ lực\" — Chỉ sức mạnh, cố gắng, lao động, giúp đỡ. · 17 nét · thanh 2,1 · tần suất #18555"
+    },
+    {
+     "hanzi": "强劲",
+     "pinyin": "qiáng jìng",
+     "vietnamese": "mạnh mẽ",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: cường kính · bộ 弓 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 19 nét · thanh 2,4 · tần suất #7522"
+    },
+    {
+     "hanzi": "强势",
+     "pinyin": "qiáng shì",
+     "vietnamese": "mạnh mẽ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cường thế · bộ 弓 · bộ 土 \"Đất đai / Thổ nhưỡng\" — Chỉ mặt đất, vị trí địa lý, bờ thành, tường đất. · 20 nét · thanh 2,4 · tần suất #7345"
+    },
+    {
+     "hanzi": "强项",
+     "pinyin": "qiáng xiàng",
+     "vietnamese": "thế mạnh",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cường hạng · bộ 弓 · bộ 页 \"Đầu người / Trang giấy\" — Chỉ phần đầu, khuôn mặt, cổ, suy nghĩ hoặc trang sách. · 21 nét · thanh 2,4 · tần suất #14623"
+    },
+    {
+     "hanzi": "强行",
+     "pinyin": "qiáng xíng",
+     "vietnamese": "làm gì đó bằng vũ lực",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: cường hành · bộ 弓 · 18 nét · thanh 2,2 · tần suất #6872",
+     "example": {
+      "hanzi": "王母娘娘知道后大怒，派人把织女强行带回天庭。",
+      "pinyin": "Wángmǔ Niángniang zhīdào hòu dà nù, pài rén bǎ Zhīnǚ qiángxíng dài huí tiāntíng.",
+      "vietnamese": "Vương Mẫu Nương Nương biết chuyện nổi giận, sai người đưa Chức Nữ về thiên đình."
+     }
+    },
+    {
+     "hanzi": "强硬",
+     "pinyin": "qiáng yìng",
+     "vietnamese": "cứng rắn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: cường ngạnh · bộ 弓 · bộ 石 \"Đá / Đá cứng\" — Chỉ đá, khoáng vật cứng, sự kiên cố hoặc nghiền nát. · 24 nét · thanh 2,4 · tần suất #7618"
+    },
+    {
+     "hanzi": "强占",
+     "pinyin": "qiáng zhàn",
+     "vietnamese": "chiếm đóng bằng vũ lực",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cường chiêm · bộ 弓 · 17 nét · thanh 2,4 · tần suất #39024"
+    },
+    {
+     "hanzi": "强制",
+     "pinyin": "qiáng zhì",
+     "vietnamese": "ép buộc",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cường chế · bộ 弓 · 20 nét · thanh 2,4 · tần suất #5763"
+    },
+    {
+     "hanzi": "抢夺",
+     "pinyin": "qiǎng duó",
+     "vietnamese": "cướp đoạt",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thưởng đoạt · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 13 nét · thanh 3,2 · tần suất #16103"
+    },
+    {
+     "hanzi": "抢劫",
+     "pinyin": "qiǎng jié",
+     "vietnamese": "cướp bóc",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thưởng kiếp · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 14 nét · thanh 3,2 · tần suất #3341"
+    },
+    {
+     "hanzi": "抢眼",
+     "pinyin": "qiǎng yǎn",
+     "vietnamese": "bắt mắt",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: thưởng nhãn · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 18 nét · thanh 3,3 · tần suất #18207"
+    },
+    {
+     "hanzi": "敲诈",
+     "pinyin": "qiāo zhà",
+     "vietnamese": "moi tiền",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: xao trá · bộ 攴 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 21 nét · thanh 1,4 · tần suất #12532"
+    },
+    {
+     "hanzi": "憔悴",
+     "pinyin": "qiáo cuì",
+     "vietnamese": "héo hon và vàng vọt",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tiều tụy · 26 nét · thanh 2,4"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “憔悴” theo âm Hán-Việt “tiều” rồi gắn nghĩa “héo hon và vàng vọt” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 憔悴 (qiáo cuì) = héo hon và vàng vọt [Hán-Việt: tiều]\n• 强硬 (qiáng yìng) = cứng rắn [Hán-Việt: cường]\n• 强盗 (qiáng dào) = cướp (bằng vũ lực) [Hán-Việt: cường]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 强 (cường)",
+   "seed": {
+    "hanzi": "强",
+    "pinyin": "qiáng",
+    "meaning": "họ [Qiang2]; bướng bỉnh; không khuất phục; mạnh",
+    "hanviet": "cường",
+    "defEn": "strong, powerful, energetic",
+    "radical": "弓",
+    "strokes": 12,
+    "level": 4
+   },
+   "items": [
+    {
+     "hanzi": "强制",
+     "pinyin": "qiángzhì",
+     "vietnamese": "ép buộc"
+    },
+    {
+     "hanzi": "强行",
+     "pinyin": "qiángxíng",
+     "vietnamese": "làm gì đó bằng vũ lực"
+    },
+    {
+     "hanzi": "强势",
+     "pinyin": "qiángshì",
+     "vietnamese": "mạnh mẽ"
+    },
+    {
+     "hanzi": "强劲",
+     "pinyin": "qiángjìng",
+     "vietnamese": "mạnh mẽ"
+    },
+    {
+     "hanzi": "强硬",
+     "pinyin": "qiángyìng",
+     "vietnamese": "cứng rắn"
+    },
+    {
+     "hanzi": "强盗",
+     "pinyin": "qiángdào",
+     "vietnamese": "cướp (bằng vũ lực)"
+    },
+    {
+     "hanzi": "强项",
+     "pinyin": "qiángxiàng",
+     "vietnamese": "thế mạnh"
+    },
+    {
+     "hanzi": "强加",
+     "pinyin": "qiángjiā",
+     "vietnamese": "áp đặt"
+    },
+    {
+     "hanzi": "强占",
+     "pinyin": "qiángzhàn",
+     "vietnamese": "chiếm đóng bằng vũ lực"
+    },
+    {
+     "hanzi": "加强",
+     "pinyin": "jiāqiáng",
+     "vietnamese": "củng cố"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 强盗 (qiáng dào) — cướp (bằng vũ lực) 强 = cường \"bướng bỉnh\" + 盗 = đạo \"ăn trộm\" Âm Hán-Việt ghép: cường đạo — gợi nhớ rất gần nghĩa thật. 2. 强加 (qiáng jiā) — áp đặt 强 = cường \"bướng bỉnh\" + 加 = gia \"thêm\" Âm Hán-Việt ghép: cường gia — gợi nhớ rất gần nghĩa thật. 3. 强劲 (qiáng jìng) — mạnh mẽ 强 = cường \"bướng bỉnh\" + 劲 = kính \"sức mạnh\" Âm Hán-Việt ghép: cường kính — gợi nhớ rất gần nghĩa thật. 4. 强势 (qiáng shì) — mạnh mẽ 强 = cường \"bướng bỉnh\" + 势 = thế \"quyền lực\" Âm Hán-Việt ghép: cường thế — gợi nhớ rất gần nghĩa thật. 5. 强项 (qiáng xiàng) — thế mạnh 强 = cường \"bướng bỉnh\" + 项 = hạng \"sau cổ\" Âm Hán-Việt ghép: cường hạng — gợi nhớ rất gần nghĩa thật. 6. 强行 (qiáng xíng) — làm gì đó bằng vũ lực 强 = cường \"bướng bỉnh\" + 行 = hành \"hàng\" Âm Hán-Việt ghép: cường hành — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 力 — Sức lực / Nỗ lực 加 (thêm) · 劫 (cướp) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. 2. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. 3. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Khen ngợi & chúc mừng (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "你能夸奖别人。",
+     "pinyin": "Nǐ néng kuājiǎng biérén",
+     "vietnamese": "Bạn có thể khen người khác."
+    },
+    {
+     "hanzi": "他们能表示祝贺。",
+     "pinyin": "Tāmen néng biǎoshì zhùhè",
+     "vietnamese": "Họ có thể chúc mừng."
+    },
+    {
+     "hanzi": "她能说恭喜。",
+     "pinyin": "Tā néng shuō gōngxǐ",
+     "vietnamese": "Chị ấy có thể nói chúc mừng."
+    },
+    {
+     "hanzi": "我能赞美衣服。",
+     "pinyin": "Wǒ néng zànměi yīfu",
+     "vietnamese": "Tôi có thể khen quần áo."
+    },
+    {
+     "hanzi": "你们能称赞工作。",
+     "pinyin": "Nǐmen néng chēngzàn gōngzuò",
+     "vietnamese": "Các bạn có thể khen công việc."
+    },
+    {
+     "hanzi": "他能送上祝福。",
+     "pinyin": "Tā néng sòngshàng zhùfú",
+     "vietnamese": "Anh ấy có thể gửi lời chúc."
+    },
+    {
+     "hanzi": "咱们能鼓掌。",
+     "pinyin": "Zánmen néng gǔzhǎng",
+     "vietnamese": "Chúng mình có thể vỗ tay."
+    },
+    {
+     "hanzi": "我们可以夸奖别人吗？",
+     "pinyin": "Wǒmen kěyǐ kuājiǎng biérén ma",
+     "vietnamese": "Chúng tôi có thể khen người khác không?"
+    },
+    {
+     "hanzi": "你可以表示祝贺吗？",
+     "pinyin": "Nǐ kěyǐ biǎoshì zhùhè ma",
+     "vietnamese": "Bạn có thể chúc mừng không?"
+    },
+    {
+     "hanzi": "他们可以说恭喜吗？",
+     "pinyin": "Tāmen kěyǐ shuō gōngxǐ ma",
+     "vietnamese": "Họ có thể nói chúc mừng không?"
+    },
+    {
+     "hanzi": "她可以赞美衣服吗？",
+     "pinyin": "Tā kěyǐ zànměi yīfu ma",
+     "vietnamese": "Chị ấy có thể khen quần áo không?"
+    },
+    {
+     "hanzi": "我可以称赞工作吗？",
+     "pinyin": "Wǒ kěyǐ chēngzàn gōngzuò ma",
+     "vietnamese": "Tôi có thể khen công việc không?"
+    },
+    {
+     "hanzi": "你们可以送上祝福吗？",
+     "pinyin": "Nǐmen kěyǐ sòngshàng zhùfú ma",
+     "vietnamese": "Các bạn có thể gửi lời chúc không?"
+    },
+    {
+     "hanzi": "他可以鼓掌吗？",
+     "pinyin": "Tā kěyǐ gǔzhǎng ma",
+     "vietnamese": "Anh ấy có thể vỗ tay không?"
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "控制体重",
+     "pinyin": "kòngzhì tǐzhòng",
+     "vietnamese": "kiểm soát cân nặng"
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "晚饭少吃",
+     "pinyin": "wǎnfàn shǎo chī",
+     "vietnamese": "ăn tối ít"
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "保持水分",
+     "pinyin": "bǎochí shuǐfèn",
+     "vietnamese": "giữ đủ nước"
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "早睡早起",
+     "pinyin": "zǎo shuì zǎo qǐ",
+     "vietnamese": "ngủ sớm dậy sớm"
+    },
+    {
+     "speaker": "Thảo",
+     "side": "a",
+     "hanzi": "感到疲倦",
+     "pinyin": "gǎndào píjuàn",
+     "vietnamese": "cảm thấy mệt"
+    },
+    {
+     "speaker": "Việt",
+     "side": "b",
+     "hanzi": "放松休息",
+     "pinyin": "fàngsōng xiūxi",
+     "vietnamese": "thư giãn nghỉ ngơi"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"强势\" (qiáng shì)",
+     "options": [
+      "mạnh mẽ",
+      "cướp đoạt",
+      "ép buộc",
+      "cướp bóc"
+     ],
+     "answer": 0,
+     "explain": "\"强势\" = mạnh mẽ. Ví dụ: mạnh mẽ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"抢夺\" (qiǎng duó)",
+     "options": [
+      "mạnh mẽ",
+      "cướp đoạt",
+      "áp đặt",
+      "ép buộc"
+     ],
+     "answer": 1,
+     "explain": "\"抢夺\" = cướp đoạt. Ví dụ: cướp đoạt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"强劲\" (qiáng jìng)",
+     "options": [
+      "ép buộc",
+      "mạnh mẽ",
+      "bắt mắt",
+      "cướp (bằng vũ lực)"
+     ],
+     "answer": 1,
+     "explain": "\"强劲\" = mạnh mẽ. Ví dụ: mạnh mẽ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"强势\"",
+     "options": [
+      "qiáng yìng",
+      "qiáng jiā",
+      "qiáng xiàng",
+      "qiáng shì"
+     ],
+     "answer": 3,
+     "explain": "\"强势\" đọc là qiáng shì = mạnh mẽ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"强占\"",
+     "options": [
+      "qiáng zhàn",
+      "qiáng zhì",
+      "qiáng jiā",
+      "qiáo cuì"
+     ],
+     "answer": 0,
+     "explain": "\"强占\" đọc là qiáng zhàn = chiếm đóng bằng vũ lực."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他能送上祝福。\" nghĩa là gì?",
+     "options": [
+      "Họ có thể chúc mừng",
+      "Bạn có thể khen người khác",
+      "Anh ấy có thể gửi lời chúc",
+      "Chúng mình có thể vỗ tay"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Anh ấy có thể gửi lời chúc."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你们可以送上祝福吗？\" nghĩa là gì?",
+     "options": [
+      "Các bạn có thể gửi lời chúc không?",
+      "Tôi có thể khen công việc không?",
+      "Họ có thể chúc mừng",
+      "Tôi có thể khen quần áo"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Các bạn có thể gửi lời chúc không?"
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “王母娘娘知道后大怒，派人把织女＿＿带回天庭。” (Vương Mẫu Nương Nương biết chuyện nổi giận, sai người đưa Chức Nữ về thiên đình.)",
+     "answer": "强行",
+     "explain": "Câu đúng: 王母娘娘知道后大怒，派人把织女强行带回天庭。 (Wángmǔ Niángniang zhīdào hòu dà nù, pài rén bǎ Zhīnǚ qiángxíng dài huí tiāntíng.) — “强行” = làm gì đó bằng vũ lực."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: cướp đoạt",
+     "answer": "抢夺",
+     "explain": "Đáp án: 抢夺 (qiǎng duó) = cướp đoạt."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: thế mạnh",
+     "answer": "强项",
+     "explain": "Đáp án: 强项 (qiáng xiàng) = thế mạnh."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “抢眼” (bắt mắt): “抢眼” đọc là “＿＿”",
+     "answer": "qiǎng yǎn",
+     "explain": "抢眼 đọc là qiǎng yǎn = bắt mắt."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"数的表达法 — 概数表达法1：数词+量词+多\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 2 (数的表达法): 概数表达法1：数词+量词+多.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"须\" (xū) và \"序\" (xù) chỉ khác thanh điệu. \"序\" nghĩa là gì?",
+     "options": [
+      "mạnh mẽ",
+      "(hình vị hạn chế) thứ tự",
+      "áp đặt",
+      "làm gì đó bằng vũ lực"
+     ],
+     "answer": 1,
+     "explain": "\"须\" = phải · \"序\" = (hình vị hạn chế) thứ tự — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"滋味\" (zīwèi) và \"自卫\" (zìwèi) chỉ khác thanh điệu. \"自卫\" nghĩa là gì?",
+     "options": [
+      "tự vệ",
+      "cướp (bằng vũ lực)",
+      "ép buộc",
+      "mạnh mẽ"
+     ],
+     "answer": 0,
+     "explain": "\"滋味\" = mùi vị · \"自卫\" = tự vệ — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 了。 / 你们也开始感到 / 疲倦",
+     "answer": "你们也开始感到疲倦了。",
+     "explain": "Câu đúng: 你们也开始感到疲倦了。 (Nǐmen yě kāishǐ gǎndào píjuàn le) — Các bạn cũng bắt đầu cảm thấy mệt rồi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"贝\" (Vỏ sò / Tiền bạc thời cổ), tổng 7 nét, âm Hán-Việt \"kính\", pinyin bắt đầu \"j\" — là chữ gì?",
+     "answer": "劲 (jìn) — sức mạnh",
+     "explain": "Bộ 贝 (Vỏ sò / Tiền bạc thời cổ) gợi nghĩa, 7 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ghi âm lại giọng mình đọc 3 câu ví dụ bất kỳ, so sánh với audio mẫu — chú ý thanh điệu và bật hơi.",
+     "answer": "Tự đánh giá: thanh điệu đúng ≥ 80% là đạt.",
+     "explain": "Phát âm đúng sớm quan trọng hơn thuộc nhiều từ — sai âm phải sửa lại rất tốn thời gian."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 14 từ mới, 1 điểm ngữ pháp (数的表达法 — 概数表达法1：数词+量词+多). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 14 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Cấu trúc bài học thuật — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 14 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 数的表达法 — 概数表达法1：数词+量词+多.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: 本文旨在"
+ ],
+ "summary": "Ngày 844: Cấu trúc bài học thuật — Đọc / viết ứng dụng. 14 từ mới + 1 ngữ pháp (强盗 强加 强劲 强势 强项) — ngày mai: Cấu trúc bài học thuật — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

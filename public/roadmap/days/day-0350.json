@@ -1,0 +1,988 @@
+{
+ "meta": {
+  "day_id": 350,
+  "day_code": "0350",
+  "theme": "Tổng ôn tuần 47: Viết 80–100 chữ",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Viết 80–100 chữ",
+  "week_global": 47,
+  "level": "HSK 3.0 · Band 5–Band 6",
+  "day_type": "review",
+  "phase": 3,
+  "month": 12,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0350_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “制订”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "xây dựng",
+      "tăng giá trị",
+      "nơi làm việc",
+      "trang trí"
+     ],
+     "answer": "xây dựng",
+     "hint": "“制订” = xây dựng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “中介”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "làm trung gian",
+      "tăng giá trị",
+      "nơi làm việc",
+      "trang trí"
+     ],
+     "answer": "làm trung gian",
+     "hint": "“中介” = làm trung gian"
+    }
+   ]
+  },
+  {
+   "id": "e_0350_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Công nghệ thông minh nâng cao hiệu quả công việc.”",
+     "hanzi": "____技术提高工作效率。",
+     "pinyin": "Zhìnéng jìshù tígāo gōngzuò xiàolǜ.",
+     "speech": "智能技术提高工作效率。",
+     "options": [
+      "智能",
+      "糟糕",
+      "展示",
+      "转变"
+     ],
+     "answer": "智能",
+     "hint": "Đáp án: 智能 = thông minh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Các loại trà ngày càng đa dạng.”",
+     "hanzi": "茶叶的____越来越多。",
+     "pinyin": "Cháyè de zhǒnglèi yuè lái yuè duō.",
+     "speech": "茶叶的种类越来越多。",
+     "options": [
+      "种类",
+      "糟糕",
+      "展示",
+      "转变"
+     ],
+     "answer": "种类",
+     "hint": "Đáp án: 种类 = loại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Nắm tay em, một cảm giác bất chợt xao động lòng mình”",
+     "hanzi": "牵着你的手一____莫名感动",
+     "pinyin": "Qiān zhe nǐ de shǒu yí zhèn mòmíng gǎndòng",
+     "speech": "牵着你的手一阵莫名感动",
+     "options": [
+      "阵",
+      "糟糕",
+      "展示",
+      "转变"
+     ],
+     "answer": "阵",
+     "hint": "Đáp án: 阵 = bố trí quân đội"
+    }
+   ]
+  },
+  {
+   "id": "e_0350_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “早已”",
+     "hanzi": "早已",
+     "pinyin": "zǎo yǐ",
+     "speech": "早已",
+     "options": [
+      "đã từ lâu",
+      "Trung Hoa (tên gọi trang trọng thay thế)",
+      "nhà ở",
+      "một cách tiến triển"
+     ],
+     "answer": "đã từ lâu",
+     "hint": "早已 — zǎo yǐ — đã từ lâu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “正如”",
+     "hanzi": "正如",
+     "pinyin": "zhèng rú",
+     "speech": "正如",
+     "options": [
+      "giống như",
+      "Trung Hoa (tên gọi trang trọng thay thế)",
+      "nhà ở",
+      "một cách tiến triển"
+     ],
+     "answer": "giống như",
+     "hint": "正如 — zhèng rú — giống như"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “治疗”",
+     "hanzi": "治疗",
+     "pinyin": "zhì liáo",
+     "speech": "治疗",
+     "options": [
+      "điều trị (một bệnh)",
+      "Trung Hoa (tên gọi trang trọng thay thế)",
+      "nhà ở",
+      "một cách tiến triển"
+     ],
+     "answer": "điều trị (một bệnh)",
+     "hint": "治疗 — zhì liáo — điều trị (một bệnh)"
+    }
+   ]
+  },
+  {
+   "id": "e_0350_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "占",
+     "pinyin": "zhàn",
+     "speech": "占",
+     "options": [
+      "quan sát",
+      "toàn bộ",
+      "đâm vào",
+      "thông minh"
+     ],
+     "answer": "quan sát",
+     "hint": "占 — zhàn — quan sát"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "竹子",
+     "pinyin": "zhú zi",
+     "speech": "竹子",
+     "options": [
+      "cây tre",
+      "thực thể toàn bộ",
+      "đâm vào",
+      "trí tuệ"
+     ],
+     "answer": "cây tre",
+     "hint": "竹子 — zhú zi — cây tre"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "整体",
+     "pinyin": "zhěng tǐ",
+     "speech": "整体",
+     "options": [
+      "thực thể toàn bộ",
+      "toàn bộ",
+      "đâm vào",
+      "thông minh"
+     ],
+     "answer": "thực thể toàn bộ",
+     "hint": "整体 — zhěng tǐ — thực thể toàn bộ"
+    }
+   ]
+  },
+  {
+   "id": "e_0350_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “中医”",
+     "hanzi": "中医",
+     "pinyin": "Zhōng yī",
+     "speech": "中医",
+     "options": [
+      "y học cổ truyền Trung Quốc",
+      "thông minh",
+      "dần dần",
+      "chiết khấu"
+     ],
+     "answer": "y học cổ truyền Trung Quốc",
+     "hint": "中医 — Zhōng yī — y học cổ truyền Trung Quốc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “职场”",
+     "hanzi": "职场",
+     "pinyin": "zhí chǎng",
+     "speech": "职场",
+     "options": [
+      "nơi làm việc",
+      "hướng dẫn",
+      "thông minh",
+      "phát trực tiếp"
+     ],
+     "answer": "nơi làm việc",
+     "hint": "职场 — zhí chǎng — nơi làm việc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “中华”",
+     "hanzi": "中华",
+     "pinyin": "Zhōng huá",
+     "speech": "中华",
+     "options": [
+      "Trung Hoa (tên gọi trang trọng thay thế)",
+      "dừng",
+      "trí tuệ",
+      "phát trực tiếp"
+     ],
+     "answer": "Trung Hoa (tên gọi trang trọng thay thế)",
+     "hint": "中华 — Zhōng huá — Trung Hoa (tên gọi trang trọng thay thế)"
+    }
+   ]
+  },
+  {
+   "id": "e_0350_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “注重”",
+     "hanzi": "注重",
+     "pinyin": "zhù zhòng",
+     "speech": "注重",
+     "options": [
+      "chú ý đến",
+      "toàn bộ",
+      "nằm ở",
+      "xây dựng"
+     ],
+     "answer": "chú ý đến",
+     "hint": "注重 — zhù zhòng — chú ý đến"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “造”",
+     "hanzi": "造",
+     "pinyin": "zào",
+     "speech": "造",
+     "options": [
+      "làm",
+      "chủ động",
+      "xây dựng",
+      "tình trạng"
+     ],
+     "answer": "làm",
+     "hint": "造 — zào — làm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “制造”",
+     "hanzi": "制造",
+     "pinyin": "zhì zào",
+     "speech": "制造",
+     "options": [
+      "sản xuất",
+      "toàn bộ",
+      "nằm ở",
+      "xây dựng"
+     ],
+     "answer": "sản xuất",
+     "hint": "制造 — zhì zào — sản xuất"
+    }
+   ]
+  },
+  {
+   "id": "e_0350_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "真实",
+     "pinyin": "zhēn shí",
+     "speech": "真实",
+     "options": [
+      "thật",
+      "chủ tịch",
+      "quá tệ",
+      "bã"
+     ],
+     "answer": "thật",
+     "hint": "真实 — zhēn shí — thật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "主持",
+     "pinyin": "zhǔ chí",
+     "speech": "主持",
+     "options": [
+      "phụ trách",
+      "chủ tịch",
+      "quá tệ",
+      "bã"
+     ],
+     "answer": "phụ trách",
+     "hint": "主持 — zhǔ chí — phụ trách"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "住址",
+     "pinyin": "zhù zhǐ",
+     "speech": "住址",
+     "options": [
+      "địa chỉ",
+      "chủ đề",
+      "quá tệ",
+      "bã"
+     ],
+     "answer": "địa chỉ",
+     "hint": "住址 — zhù zhǐ — địa chỉ"
+    }
+   ]
+  },
+  {
+   "id": "e_0350_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Các loại trà ngày càng đa dạng.”",
+     "hanzi": "茶叶的____越来越多。",
+     "pinyin": "Cháyè de zhǒnglèi yuè lái yuè duō.",
+     "speech": "茶叶的种类越来越多。",
+     "options": [
+      "种类",
+      "主持",
+      "直播",
+      "职工"
+     ],
+     "answer": "种类",
+     "hint": "Đáp án: 种类 = loại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Phiếu giảm giá và giảm giá khiến giá trở nên rất rẻ.”",
+     "hanzi": "优惠券和____让价格变得很低。",
+     "pinyin": "Yōuhuìquàn hé zhékuǎràng jiàgé biàn de hěn dī.",
+     "speech": "优惠券和折扣让价格变得很低。",
+     "options": [
+      "折扣",
+      "主持",
+      "职场",
+      "止"
+     ],
+     "answer": "折扣",
+     "hint": "Đáp án: 折扣 = chiết khấu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn gia hạn lưu trú.”",
+     "hanzi": "我想延长____。",
+     "pinyin": "Wǒ xiǎng yáncháng zhùsù",
+     "speech": "我想延长住宿。",
+     "options": [
+      "住宿",
+      "逐渐",
+      "直播",
+      "职工"
+     ],
+     "answer": "住宿",
+     "hint": "Đáp án: 住宿 = ở lại"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Viết 80–100 chữ. CHỈ dùng các từ trong danh sách được phép: 运用(yùn yòng)、在场(zài chǎng)、在乎(zài hu)、在内(zài nèi)、在线(zài xiàn)、在于(zài yú)、赞成(zàn chéng)、糟(zāo)、糟糕(zāo gāo)、早期(zǎo qī)、早晚(zǎo wǎn)、早已(zǎo yǐ)、造(zào)、造成(zào chéng)、增(zēng)、增进(zēng jìn)、增强(zēng qiáng)、赠(zèng)、赠送(zèng sòng)、炸(zhá)、摘(zhāi)、窄(zhǎi)、展出(zhǎn chū)、展开(zhǎn kāi)、展览(zhǎn lǎn)、展示(zhǎn shì)、展现(zhǎn xiàn)、占(zhàn)、占线(zhàn xiàn)、站台(zhàn tái)、涨(zhǎng)、涨价(zhǎng jià)、掌声(zhǎng shēng)、掌握(zhǎng wò)、账号(zhàng hào)、账户(zhàng hù)、着凉(zháo liáng)、召开(zhào kāi)、折扣(zhé kòu)、哲学(zhé xué)、针对(zhēn duì)、珍贵(zhēn guì)、珍惜(zhēn xī)、真诚(zhēn chéng)、真实(zhēn shí)、诊断(zhěn duàn)、阵(zhèn)、争(zhēng)、争取(zhēng qǔ)、整齐(zhěng qí)、整体(zhěng tǐ)、整整(zhěng zhěng)、正如(zhèng rú)、证据(zhèng jù)、证书(zhèng shū)、政府(zhèng fǔ)、政治(zhèng zhì)、挣(zhēng)、支(Zhī)、知名(zhī míng)、执行(zhí xíng)、直(Zhí)、直播(zhí bō)、职场(zhí chǎng)、职工(zhí gōng)、止(zhǐ)、指导(zhǐ dǎo)、至(zhì)、至今(zhì jīn)、志愿者(zhì yuàn zhě)、制订(zhì dìng)、制定(zhì dìng)、制度(zhì dù)、制造(zhì zào)、制作(zhì zuò)、治(zhì)、治疗(zhì liáo)、智慧(zhì huì)、智能(zhì néng)、中华(Zhōng huá)、中华民族(Zhōng huá mín zú)、中级(zhōng jí)、中介(zhōng jiè)、中期(zhōng qī)、中外(zhōng wài)、中心(zhōng xīn)、中药(zhōng yào)、中医(Zhōng yī)、种类(zhǒng lèi)、种子(zhǒng zi)、众多(zhòng duō)、种植(zhòng zhí)、重大(zhòng dà)、重量(zhòng liàng)、周年(zhōu nián)、猪(zhū)、竹子(zhú zi)、逐步(zhú bù)、逐渐(zhú jiàn)、主持(zhǔ chí)、主动(zhǔ dòng)、主观(zhǔ guān)、主人(zhǔ rén)、主任(zhǔ rèn)、主食(zhǔ shí)、主题(zhǔ tí)、主席(zhǔ xí)、住房(zhù fáng)、住宿(zhù sù)、住址(zhù zhǐ)、注册(zhù cè)、注重(zhù zhòng)、抓(zhuā)、抓紧(zhuā jǐn)、转变(zhuǎn biàn)、装饰(zhuāng shì)、装修(zhuāng xiū)、状况(zhuàng kuàng)、状态(zhuàng tài)、撞(zhuàng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "运用",
+   "pinyin": "yùn yòng"
+  },
+  {
+   "hanzi": "在场",
+   "pinyin": "zài chǎng"
+  },
+  {
+   "hanzi": "在乎",
+   "pinyin": "zài hu"
+  },
+  {
+   "hanzi": "在内",
+   "pinyin": "zài nèi"
+  },
+  {
+   "hanzi": "在线",
+   "pinyin": "zài xiàn"
+  },
+  {
+   "hanzi": "在于",
+   "pinyin": "zài yú"
+  },
+  {
+   "hanzi": "赞成",
+   "pinyin": "zàn chéng"
+  },
+  {
+   "hanzi": "糟",
+   "pinyin": "zāo"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Viết 80–100 chữ.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 345, 346, 347, 348, 349). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "逐步",
+     "pinyin": "zhú bù",
+     "vietnamese": "một cách tiến triển",
+     "note": "Hán-Việt: trục bộ",
+     "example": {
+      "hanzi": "城乡差距逐步缩小。",
+      "pinyin": "Chéngxiāng chājù zhúbù suōxiǎo.",
+      "vietnamese": "Khoảng cách thành nông dần được thu hẹp."
+     }
+    },
+    {
+     "hanzi": "政治",
+     "pinyin": "zhèng zhì",
+     "vietnamese": "chính trị",
+     "note": "Hán-Việt: chánh trì"
+    },
+    {
+     "hanzi": "直播",
+     "pinyin": "zhí bō",
+     "vietnamese": "phát trực tiếp",
+     "note": "Hán-Việt: trực bá",
+     "example": {
+      "hanzi": "你会看直播。",
+      "pinyin": "Nǐ huì kàn zhíbō",
+      "vietnamese": "Bạn sẽ xem livestream."
+     }
+    },
+    {
+     "hanzi": "证据",
+     "pinyin": "zhèng jù",
+     "vietnamese": "bằng chứng",
+     "note": "Hán-Việt: chứng cư"
+    },
+    {
+     "hanzi": "住址",
+     "pinyin": "zhù zhǐ",
+     "vietnamese": "địa chỉ",
+     "note": "Hán-Việt: trụ chỉ"
+    },
+    {
+     "hanzi": "职场",
+     "pinyin": "zhí chǎng",
+     "vietnamese": "nơi làm việc",
+     "note": "Hán-Việt: chức tràng"
+    },
+    {
+     "hanzi": "撞",
+     "pinyin": "zhuàng",
+     "vietnamese": "đâm vào",
+     "note": "Hán-Việt: chàng",
+     "example": {
+      "hanzi": "没关系，但你看把我的包撞到了。",
+      "pinyin": "Méi guānxi, dàn nǐ kàn bǎ wǒ de bāo zhuàng dào le.",
+      "vietnamese": "Không sao, nhưng cậu nhìn xem va trúng túi tớ này."
+     }
+    },
+    {
+     "hanzi": "状况",
+     "pinyin": "zhuàng kuàng",
+     "vietnamese": "tình trạng",
+     "note": "Hán-Việt: trạng huống",
+     "example": {
+      "hanzi": "人民健康状况得到改善。",
+      "pinyin": "Rénmín jiànkāng zhuàngkuàng dédào gǎishàn.",
+      "vietnamese": "Tình trạng sức khỏe của người dân được cải thiện."
+     }
+    },
+    {
+     "hanzi": "主席",
+     "pinyin": "zhǔ xí",
+     "vietnamese": "chủ tịch",
+     "note": "Hán-Việt: chủ tịch"
+    },
+    {
+     "hanzi": "主人",
+     "pinyin": "zhǔ rén",
+     "vietnamese": "chủ",
+     "note": "Hán-Việt: chủ nhân"
+    },
+    {
+     "hanzi": "智慧",
+     "pinyin": "zhì huì",
+     "vietnamese": "trí tuệ",
+     "note": "Hán-Việt: trí tuệ",
+     "example": {
+      "hanzi": "智慧城市建设加快推进。",
+      "pinyin": "Zhìhuì chéngshì jiànshè jiākuài tuījìn.",
+      "vietnamese": "Xây dựng thành phố thông minh được thúc đẩy nhanh chóng."
+     }
+    },
+    {
+     "hanzi": "中医",
+     "pinyin": "Zhōng yī",
+     "vietnamese": "y học cổ truyền Trung Quốc",
+     "note": "Hán-Việt: trung y"
+    },
+    {
+     "hanzi": "治",
+     "pinyin": "zhì",
+     "vietnamese": "quản lý",
+     "note": "Hán-Việt: trì"
+    },
+    {
+     "hanzi": "转变",
+     "pinyin": "zhuǎn biàn",
+     "vietnamese": "thay đổi",
+     "note": "Hán-Việt: chuyển biến"
+    },
+    {
+     "hanzi": "整齐",
+     "pinyin": "zhěng qí",
+     "vietnamese": "ngăn nắp",
+     "note": "Hán-Việt: chỉnh tề"
+    },
+    {
+     "hanzi": "整体",
+     "pinyin": "zhěng tǐ",
+     "vietnamese": "thực thể toàn bộ",
+     "note": "Hán-Việt: chỉnh thể"
+    },
+    {
+     "hanzi": "主观",
+     "pinyin": "zhǔ guān",
+     "vietnamese": "chủ quan",
+     "note": "Hán-Việt: chủ quan"
+    },
+    {
+     "hanzi": "职工",
+     "pinyin": "zhí gōng",
+     "vietnamese": "nhân viên",
+     "note": "Hán-Việt: chức công"
+    },
+    {
+     "hanzi": "至今",
+     "pinyin": "zhì jīn",
+     "vietnamese": "cho đến nay",
+     "note": "Hán-Việt: chí kim"
+    },
+    {
+     "hanzi": "证书",
+     "pinyin": "zhèng shū",
+     "vietnamese": "chứng chỉ",
+     "note": "Hán-Việt: chứng thư"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “智慧” theo âm Hán-Việt “trí” rồi gắn nghĩa “trí tuệ” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 智慧 (zhì huì) = trí tuệ [Hán-Việt: trí]\n• 直播 (zhí bō) = phát trực tiếp [Hán-Việt: trực]\n• 整体 (zhěng tǐ) = thực thể toàn bộ [Hán-Việt: chỉnh]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 数的表示法 — 概数表示法3：数词+来+量词\n2. 数的表示法 — 用“大约、左右、前后”表示概数\n3. 数的表示法 — 小数、分数、百分数、倍数的表示法\n4. 类前缀 — 超—、多—、反—、无—、亚—、准—\n5. 类后缀 — —化、—式、—型、—性 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Bài báo: 中国制造业升级",
+   "sentences": [
+    {
+     "hanzi": "中国制造业正在升级转型。",
+     "pinyin": "Zhōngguó zhìzàoyè zhèngzài shēngjí zhuǎnxíng.",
+     "vietnamese": "Ngành công nghiệp chế tạo Trung Quốc đang nâng cấp chuyển đổi."
+    },
+    {
+     "hanzi": "智能制造成为发展方向。",
+     "pinyin": "Zhìnéng zhìzào chéngwéi fāzhǎn fāngxiàng.",
+     "vietnamese": "Sản xuất thông minh trở thành hướng phát triển."
+    },
+    {
+     "hanzi": "产品质量不断提高。",
+     "pinyin": "Chǎnpǐn zhìliàng búduàn tígāo.",
+     "vietnamese": "Chất lượng sản phẩm không ngừng được nâng cao."
+    },
+    {
+     "hanzi": "中国制造在国际市场竞争力增强。",
+     "pinyin": "Zhōngguó zhìzào zài guójì shìchǎng jìngzhēnglì zēngqiáng.",
+     "vietnamese": "Sản xuất Trung Quốc tăng cường năng lực cạnh tranh trên thị trường quốc tế."
+    },
+    {
+     "hanzi": "你可以看直播吗？",
+     "pinyin": "Nǐ kěyǐ kàn zhíbō ma",
+     "vietnamese": "Bạn có thể xem livestream không?",
+     "lvl": 4,
+     "src": "conv",
+     "chars": [
+      "你",
+      "可",
+      "以",
+      "看",
+      "直",
+      "播",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "你可以了解制度吗？",
+     "pinyin": "Nǐ kěyǐ liǎojiě zhìdù ma",
+     "vietnamese": "Bạn có thể tìm hiểu quy định không?",
+     "lvl": 5,
+     "src": "conv",
+     "chars": [
+      "你",
+      "可",
+      "以",
+      "了",
+      "解",
+      "制",
+      "度",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "他可以按计划执行吗？",
+     "pinyin": "Tā kěyǐ àn jìhuà zhíxíng ma",
+     "vietnamese": "Anh ấy có thể làm theo kế hoạch không?",
+     "lvl": 5,
+     "src": "conv",
+     "chars": [
+      "他",
+      "可",
+      "以",
+      "按",
+      "计",
+      "划",
+      "执",
+      "行",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "你们可以制定计划吗？",
+     "pinyin": "Nǐmen kěyǐ zhìdìng jìhuà ma",
+     "vietnamese": "Các bạn có thể lập kế hoạch không?",
+     "lvl": 5,
+     "src": "conv",
+     "chars": [
+      "你",
+      "们",
+      "可",
+      "以",
+      "制",
+      "定",
+      "计",
+      "划",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "她打算主动帮忙。",
+     "pinyin": "Tā dǎsuàn zhǔdòng bāngmáng",
+     "vietnamese": "Chị ấy định chủ động giúp đỡ.",
+     "lvl": 3,
+     "src": "conv",
+     "chars": [
+      "她",
+      "打",
+      "算",
+      "主",
+      "动",
+      "帮",
+      "忙"
+     ]
+    },
+    {
+     "hanzi": "她正在主动帮忙。",
+     "pinyin": "Tā zhèngzài zhǔdòng bāngmáng",
+     "vietnamese": "Chị ấy đang chủ động giúp đỡ.",
+     "lvl": 3,
+     "src": "conv",
+     "chars": [
+      "她",
+      "正",
+      "在",
+      "主",
+      "动",
+      "帮",
+      "忙"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "Tom能说法文吗？",
+     "pinyin": "Tom néng shuō fǎ wén ma ？",
+     "vietnamese": "Tom biết nói tiếng Pháp không?"
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "继续工作！",
+     "pinyin": "jì xù gōng zuò ！",
+     "vietnamese": "Hãy làm việc tiếp đi."
+    },
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "你喜欢唱歌吗？",
+     "pinyin": "nǐ xǐ huān chàng gē ma ？",
+     "vietnamese": "Bạn thích hát không?"
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "我听到电话响了。",
+     "pinyin": "wǒ tīng dào diàn huà xiǎng le 。",
+     "vietnamese": "Tôi có nghe thấy tiếng chuông điện thoại reo."
+    },
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "我不喜欢他讲话的样子。",
+     "pinyin": "wǒ bù xǐ huān tā jiǎng huà de yàng zi 。",
+     "vietnamese": "Tôi không ưa cách anh ta nói chuyện."
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "我们今晚在外面吃饭吧。",
+     "pinyin": "wǒ men jīn wǎn zài wài miàn chī fàn ba 。",
+     "vietnamese": "Chúng ta tối nay đi ăn nhé."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 诊断 (zhěn duàn) — chẩn đoán 诊 = chẩn \"hội chẩn (y tế)\" + 断 = đoạn \"làm gãy\" Âm Hán-Việt ghép: chẩn đoạn — gợi nhớ rất gần nghĩa thật. 2. 争取 (zhēng qǔ) — đấu tranh giành 争 = tranh \"cố gắng giành\" + 取 = thủ \"lấy\" Âm Hán-Việt ghép: tranh thủ — gợi nhớ rất gần nghĩa thật. 3. 整齐 (zhěng qí) — ngăn nắp 整 = chỉnh \"toàn bộ\" + 齐 = tề \"gọn gàng\" Âm Hán-Việt ghép: chỉnh tề — gợi nhớ rất gần nghĩa thật. 4. 整体 (zhěng tǐ) — thực thể toàn bộ 整 = chỉnh \"toàn bộ\" + 体 = thể \"nói chung\" Âm Hán-Việt ghép: chỉnh thể — gợi nhớ rất gần nghĩa thật. 5. 整整 (zhěng zhěng) — toàn bộ 整 = chỉnh \"toàn bộ\" + 整 = chỉnh \"toàn bộ\" Âm Hán-Việt ghép: chỉnh chỉnh — gợi nhớ rất gần nghĩa thật. 6. 正如 (zhèng rú) — giống như 正 = chánh \"thẳng\" + 如 = như \"như\" Âm Hán-Việt ghép: chánh như — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 扌 — Bàn tay (bên trái) 据 · 挣 (kiếm (tiền)) · 播 · 指 (ngón tay) 2. Bộ 亻 — Con người (biến thể bên trái) 导 (truyền) · 作 (công nhân) · 任 (bổ nhiệm) · 住 (Sống) 3. Bộ 人 — Người 诊 (hội chẩn (y tế)) · 今 (bây giờ) · 人 (Người) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 一...就...: cấu trúc \"vừa...đã...\" — \"我一到家就睡觉\". Người Việt hay tách thành 2 câu riêng làm mất quan hệ thời gian. 2. Vần -iong/-uang/-uai: \"jiǒng\" (hướng) vs \"jiàng\" (tướng) — âm cuối -ng vs -ng khác khẩu hình. Tập đọc to cả 2. 3. 量词 nâng cao: 次(lần), 顿(bữa), 场(buổi), 件(kiện/món) — mỗi danh từ có lượng từ riêng, học theo cụm từ chứ đừng học lẻ. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"政治\"?",
+     "options": [
+      "quản lý",
+      "chính trị",
+      "dừng",
+      "thực thể toàn bộ"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: chính trị."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"直播\"?",
+     "options": [
+      "phát trực tiếp",
+      "chủ động",
+      "chủ tịch",
+      "bố trí quân đội"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: phát trực tiếp."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"整齐\"?",
+     "options": [
+      "chủ quan",
+      "chính trị",
+      "dừng",
+      "ngăn nắp"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: ngăn nắp."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"状况\"?",
+     "options": [
+      "tình trạng",
+      "y học cổ truyền Trung Quốc",
+      "bằng chứng",
+      "soạn thảo"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: tình trạng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"证书\"?",
+     "options": [
+      "zhù zhòng",
+      "zhú jiàn",
+      "zhèng shū",
+      "Zhī"
+     ],
+     "answer": 2,
+     "explain": "证书 = zhèng shū."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"至今\"?",
+     "options": [
+      "zhuā",
+      "zhōng yào",
+      "zhì jīn",
+      "zhōng jiè"
+     ],
+     "answer": 2,
+     "explain": "至今 = zhì jīn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"职场\"?",
+     "options": [
+      "zhuāng shì",
+      "zhēng",
+      "zhí chǎng",
+      "Zhōng huá"
+     ],
+     "answer": 2,
+     "explain": "职场 = zhí chǎng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 人民健康＿＿得到改善。",
+     "options": [
+      "证书",
+      "正如",
+      "状况",
+      "政府"
+     ],
+     "answer": 2,
+     "explain": "Câu đúng: 人民健康状况得到改善。 (Rénmín jiànkāng zhuàngkuàng dédào gǎishàn.) — Tình trạng sức khỏe của người dân được cải thiện. · \"状况\" = tình trạng."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"土\" (Đất đai / Thổ nhưỡng), tổng 7 nét, âm Hán-Việt \"chỉ\", pinyin bắt đầu \"z\" — là chữ gì?",
+     "answer": "址 (zhǐ) — địa điểm",
+     "explain": "Bộ 土 (Đất đai / Thổ nhưỡng) gợi nghĩa, 7 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: chính trị",
+     "answer": "政治",
+     "explain": "Đáp án: 政治 (zhèng zhì) = chính trị."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 训练计划。 / 制定 / 你打算",
+     "answer": "你打算制定训练计划。",
+     "explain": "Câu đúng: 你打算制定训练计划。 (Nǐ dǎsuàn zhìdìng xùnliàn jìhuà) — Bạn định lập kế hoạch tập."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 345, 346, 347, 348, 349. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 345, 346, 347, 348, 349.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 350: ôn 5 ngày trước, 20 từ mẫu. 5 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   3
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

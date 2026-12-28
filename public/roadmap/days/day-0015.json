@@ -1,0 +1,1488 @@
+{
+ "meta": {
+  "day_id": 15,
+  "day_code": "0015",
+  "theme": "Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Âm mới & phát âm",
+  "target_goals": "Thuộc 6 từ mới, 2 bộ thủ; nắm: Biến điệu 3+3, 不, 一",
+  "week_topic": "Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi",
+  "week_global": 3,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "new",
+  "phase": 1,
+  "month": 1,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "鸡蛋",
+   "pinyin": "jī dàn",
+   "hanViet": "kê đản",
+   "vietBoi": "chi tan",
+   "vietnamese": "Trứng gà",
+   "strokes": 18,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "鸡蛋",
+    "pinyin": "jī dàn",
+    "vietnamese": "Trứng gà"
+   }
+  },
+  {
+   "hanzi": "几",
+   "pinyin": "jī",
+   "hanViet": "kỷ",
+   "vietBoi": "chỉ",
+   "vietnamese": "Mấy",
+   "strokes": 2,
+   "tone": 1,
+   "pos": "代、数",
+   "band": 1,
+   "example": {
+    "hanzi": "几",
+    "pinyin": "jī",
+    "vietnamese": "Mấy"
+   }
+  },
+  {
+   "hanzi": "家人",
+   "pinyin": "jiā rén",
+   "hanViet": "gia nhân",
+   "vietBoi": "che ren",
+   "vietnamese": "thành viên gia đình",
+   "strokes": 12,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "你会和家人吃饭。",
+    "pinyin": "Nǐ huì hé jiārén chīfàn",
+    "vietnamese": "Bạn sẽ ăn cơm với gia đình."
+   }
+  },
+  {
+   "hanzi": "见",
+   "pinyin": "jiàn",
+   "hanViet": "kiến",
+   "vietBoi": "chen",
+   "vietnamese": "thấy",
+   "strokes": 4,
+   "tone": 4,
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "见",
+    "pinyin": "jiàn",
+    "vietnamese": "thấy"
+   }
+  },
+  {
+   "hanzi": "件",
+   "pinyin": "jiàn",
+   "hanViet": "kiện",
+   "vietBoi": "chen",
+   "vietnamese": "món",
+   "strokes": 6,
+   "tone": 4,
+   "pos": "量",
+   "band": 1,
+   "example": {
+    "hanzi": "件",
+    "pinyin": "jiàn",
+    "vietnamese": "món"
+   }
+  },
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "hanViet": "khiếu",
+   "vietBoi": "cheo",
+   "vietnamese": "Kêu",
+   "strokes": 5,
+   "tone": 4,
+   "pos": "动、（介）",
+   "band": 1,
+   "example": {
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "vietnamese": "Kêu"
+   }
+  },
+  {
+   "hanzi": "姐姐",
+   "pinyin": "jiě jie",
+   "hanViet": "tả tả",
+   "vietBoi": "xhie xhie",
+   "vietnamese": "chị gái",
+   "strokes": 16,
+   "tone": [
+    3,
+    5
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "她是我姐姐。",
+    "pinyin": "Tā shì wǒ jiějie.",
+    "vietnamese": "Cô ấy là chị gái tôi."
+   }
+  },
+  {
+   "hanzi": "今年",
+   "pinyin": "jīn nián",
+   "hanViet": "kim niên",
+   "vietBoi": "chin nian",
+   "vietnamese": "năm nay",
+   "strokes": 10,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "今年",
+    "pinyin": "jīn nián",
+    "vietnamese": "năm nay"
+   }
+  },
+  {
+   "hanzi": "今天",
+   "pinyin": "jīn tiān",
+   "hanViet": "kim thiên",
+   "vietBoi": "chin then",
+   "vietnamese": "Hôm nay",
+   "strokes": 8,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "今天",
+    "pinyin": "jīn tiān",
+    "vietnamese": "Hôm nay"
+   }
+  },
+  {
+   "hanzi": "觉得",
+   "pinyin": "jué de",
+   "hanViet": "giác đắc",
+   "vietBoi": "xhue the",
+   "vietnamese": "nghĩ rằng ...",
+   "strokes": 20,
+   "tone": [
+    2,
+    5
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "觉得",
+    "pinyin": "jué de",
+    "vietnamese": "nghĩ rằng ..."
+   }
+  },
+  {
+   "hanzi": "开",
+   "pinyin": "kāi",
+   "hanViet": "khai",
+   "vietBoi": "khai",
+   "vietnamese": "Mở",
+   "strokes": 4,
+   "tone": 1,
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "开",
+    "pinyin": "kāi",
+    "vietnamese": "Mở"
+   }
+  },
+  {
+   "hanzi": "开车",
+   "pinyin": "kāi chē",
+   "hanViet": "khai xa",
+   "vietBoi": "khai chơ",
+   "vietnamese": "lái xe",
+   "strokes": 8,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "开车",
+    "pinyin": "kāi chē",
+    "vietnamese": "lái xe"
+   }
+  },
+  {
+   "hanzi": "看病",
+   "pinyin": "kàn bìng",
+   "hanViet": "khán bệnh",
+   "vietBoi": "khan phinc",
+   "vietnamese": "đi khám bệnh",
+   "strokes": 19,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "看病",
+    "pinyin": "kàn bìng",
+    "vietnamese": "đi khám bệnh"
+   }
+  },
+  {
+   "hanzi": "看见",
+   "pinyin": "kàn jiàn",
+   "hanViet": "khán kiến",
+   "vietBoi": "khan chen",
+   "vietnamese": "Nhìn thấy",
+   "strokes": 13,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "看见",
+    "pinyin": "kàn jiàn",
+    "vietnamese": "Nhìn thấy"
+   }
+  },
+  {
+   "hanzi": "可以",
+   "pinyin": "kě yǐ",
+   "hanViet": "khả dĩ",
+   "vietBoi": "khở dỉ",
+   "vietnamese": "Có thể",
+   "strokes": 9,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "动、形",
+   "band": 1,
+   "example": {
+    "hanzi": "可以",
+    "pinyin": "kě yǐ",
+    "vietnamese": "Có thể"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0015_1",
+   "title": "Câu hỏi linh hoạt A 不 A",
+   "rule": "Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ.",
+   "example": {
+    "hanzi": "你去不去？",
+    "pinyin": "Nǐ qù bú qù?",
+    "vietnamese": "Bạn có đi không?"
+   }
+  }
+ ],
+ "focus": "Âm mới + nét viết + bộ thủ + từ vựng",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 2,
+ "grammar_points": [
+  "Biến điệu 3+3, 不, 一"
+ ],
+ "exercises": [
+  {
+   "id": "e_0015_1",
+   "type": "tone_listen",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn thanh điệu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “件”",
+     "hanzi": "件",
+     "pinyin": "jiàn",
+     "speech": "件",
+     "options": [
+      "món",
+      "trẻ em",
+      "hát",
+      "Máy bay"
+     ],
+     "answer": "món",
+     "hint": "件 — jiàn — món"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “今天”",
+     "hanzi": "今天",
+     "pinyin": "jīn tiān",
+     "speech": "今天",
+     "options": [
+      "Hôm nay",
+      "trẻ em",
+      "hát",
+      "Máy bay"
+     ],
+     "answer": "Hôm nay",
+     "hint": "今天 — jīn tiān — Hôm nay"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “几”",
+     "hanzi": "几",
+     "pinyin": "jī",
+     "speech": "几",
+     "options": [
+      "Mấy",
+      "trẻ em",
+      "hát",
+      "Máy bay"
+     ],
+     "answer": "Mấy",
+     "hint": "几 — jī — Mấy"
+    }
+   ]
+  },
+  {
+   "id": "e_0015_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn âm tiết bạn vừa nghe.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “看病”",
+     "hanzi": "看病",
+     "pinyin": "kàn bìng",
+     "speech": "看病",
+     "options": [
+      "đi khám bệnh",
+      "Giờ",
+      "món",
+      "tàu hỏa"
+     ],
+     "answer": "đi khám bệnh",
+     "hint": "看病 — kàn bìng — đi khám bệnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “可以”",
+     "hanzi": "可以",
+     "pinyin": "kě yǐ",
+     "speech": "可以",
+     "options": [
+      "Có thể",
+      "Giờ",
+      "món",
+      "tàu hỏa"
+     ],
+     "answer": "Có thể",
+     "hint": "可以 — kě yǐ — Có thể"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “叫”",
+     "hanzi": "叫",
+     "pinyin": "jiào",
+     "speech": "叫",
+     "options": [
+      "Kêu",
+      "Giờ",
+      "món",
+      "tàu hỏa"
+     ],
+     "answer": "Kêu",
+     "hint": "叫 — jiào — Kêu"
+    }
+   ]
+  },
+  {
+   "id": "e_0015_3",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu + thanh điệu thành âm tiết đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “可以”",
+     "hanzi": "可以",
+     "pinyin": "kě yǐ",
+     "speech": "可以",
+     "options": [
+      "Có thể",
+      "Con chó",
+      "bài hát",
+      "Làm việc"
+     ],
+     "answer": "Có thể",
+     "hint": "可以 — kě yǐ — Có thể"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “家人”",
+     "hanzi": "家人",
+     "pinyin": "jiā rén",
+     "speech": "家人",
+     "options": [
+      "thành viên gia đình",
+      "Con chó",
+      "bài hát",
+      "Làm việc"
+     ],
+     "answer": "thành viên gia đình",
+     "hint": "家人 — jiā rén — thành viên gia đình"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “鸡蛋”",
+     "hanzi": "鸡蛋",
+     "pinyin": "jī dàn",
+     "speech": "鸡蛋",
+     "options": [
+      "Trứng gà",
+      "Con chó",
+      "bài hát",
+      "Làm việc"
+     ],
+     "answer": "Trứng gà",
+     "hint": "鸡蛋 — jī dàn — Trứng gà"
+    }
+   ]
+  },
+  {
+   "id": "e_0015_4",
+   "type": "stroke_trace",
+   "feature_id": 32,
+   "prompt": "Viết theo đúng thứ tự nét.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “几”",
+     "hanzi": "几",
+     "pinyin": "jī",
+     "speech": "几",
+     "options": [
+      "Mấy",
+      "đi khám bệnh",
+      "món",
+      "sinh viên đại học"
+     ],
+     "answer": "Mấy",
+     "hint": "几 — jī — Mấy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “可以”",
+     "hanzi": "可以",
+     "pinyin": "kě yǐ",
+     "speech": "可以",
+     "options": [
+      "Có thể",
+      "lái xe",
+      "thấy",
+      "sinh viên đại học"
+     ],
+     "answer": "Có thể",
+     "hint": "可以 — kě yǐ — Có thể"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “看病”",
+     "hanzi": "看病",
+     "pinyin": "kàn bìng",
+     "speech": "看病",
+     "options": [
+      "đi khám bệnh",
+      "lái xe",
+      "thấy",
+      "sinh viên đại học"
+     ],
+     "answer": "đi khám bệnh",
+     "hint": "看病 — kàn bìng — đi khám bệnh"
+    }
+   ]
+  },
+  {
+   "id": "e_0015_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “件”",
+     "hanzi": "件",
+     "pinyin": "jiàn",
+     "speech": "件",
+     "options": [
+      "món",
+      "Tiếng Trung",
+      "mọi người",
+      "Làm việc"
+     ],
+     "answer": "món",
+     "hint": "件 — jiàn — món"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “今天”",
+     "hanzi": "今天",
+     "pinyin": "jīn tiān",
+     "speech": "今天",
+     "options": [
+      "Hôm nay",
+      "Tiếng Trung",
+      "mọi người",
+      "Làm việc"
+     ],
+     "answer": "Hôm nay",
+     "hint": "今天 — jīn tiān — Hôm nay"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “开车”",
+     "hanzi": "开车",
+     "pinyin": "kāi chē",
+     "speech": "开车",
+     "options": [
+      "lái xe",
+      "Tiếng Trung",
+      "mọi người",
+      "Làm việc"
+     ],
+     "answer": "lái xe",
+     "hint": "开车 — kāi chē — lái xe"
+    }
+   ]
+  },
+  {
+   "id": "e_0015_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “看见”",
+     "hanzi": "看见",
+     "pinyin": "kàn jiàn",
+     "speech": "看见",
+     "options": [
+      "Nhìn thấy",
+      "Xin lỗi",
+      "Quyển",
+      "nghĩ rằng ..."
+     ],
+     "answer": "Nhìn thấy",
+     "hint": "看见 — kàn jiàn — Nhìn thấy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “今年”",
+     "hanzi": "今年",
+     "pinyin": "jīn nián",
+     "speech": "今年",
+     "options": [
+      "năm nay",
+      "Xin lỗi",
+      "Quyển",
+      "Mở"
+     ],
+     "answer": "năm nay",
+     "hint": "今年 — jīn nián — năm nay"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “开”",
+     "hanzi": "开",
+     "pinyin": "kāi",
+     "speech": "开",
+     "options": [
+      "Mở",
+      "Xin lỗi",
+      "Quyển",
+      "nghĩ rằng ..."
+     ],
+     "answer": "Mở",
+     "hint": "开 — kāi — Mở"
+    }
+   ]
+  },
+  {
+   "id": "e_0015_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Ghép chữ với bộ thủ tương ứng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “家人”",
+     "hanzi": "家人",
+     "pinyin": "jiā rén",
+     "speech": "家人",
+     "options": [
+      "thành viên gia đình",
+      "Có thể",
+      "vui vẻ",
+      "năm nay"
+     ],
+     "answer": "thành viên gia đình",
+     "hint": "家人 — jiā rén — thành viên gia đình"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “看病”",
+     "hanzi": "看病",
+     "pinyin": "kàn bìng",
+     "speech": "看病",
+     "options": [
+      "đi khám bệnh",
+      "Có thể",
+      "vui vẻ",
+      "chị gái"
+     ],
+     "answer": "đi khám bệnh",
+     "hint": "看病 — kàn bìng — đi khám bệnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “今天”",
+     "hanzi": "今天",
+     "pinyin": "jīn tiān",
+     "speech": "今天",
+     "options": [
+      "Hôm nay",
+      "Có thể",
+      "vui vẻ",
+      "chị gái"
+     ],
+     "answer": "Hôm nay",
+     "hint": "今天 — jīn tiān — Hôm nay"
+    }
+   ]
+  },
+  {
+   "id": "e_0015_8",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "可以",
+     "pinyin": "kě yǐ",
+     "speech": "可以",
+     "options": [
+      "Có thể",
+      "bài hát",
+      "lái xe",
+      "Phim điện ảnh"
+     ],
+     "answer": "Có thể",
+     "hint": "可以 — kě yǐ — Có thể"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "件",
+     "pinyin": "jiàn",
+     "speech": "件",
+     "options": [
+      "món",
+      "bài hát",
+      "đi khám bệnh",
+      "Phim điện ảnh"
+     ],
+     "answer": "món",
+     "hint": "件 — jiàn — món"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "今天",
+     "pinyin": "jīn tiān",
+     "speech": "今天",
+     "options": [
+      "Hôm nay",
+      "bài hát",
+      "đi khám bệnh",
+      "Phim điện ảnh"
+     ],
+     "answer": "Hôm nay",
+     "hint": "今天 — jīn tiān — Hôm nay"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_listen",
+  "minimal_pair",
+  "pinyin_builder",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Vai trò ngày: Âm mới & phát âm. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 爱(ài)、吧(bā)、白天(bái tiān)、百(Bǎi)、半(bàn)、包子(bāo zi)、杯子(bēi zi)、本(běn)、边(biān)、病(bìng)、不客气(bù kè qi)、不要(bù yào)、菜(cài)、唱(chàng)、超市(chāo shì)、车(Chē)、吃(chī)、出租车(chū zū chē)、穿(chuān)、打电话(dǎ diàn huà)、大家(dà jiā)、大学(Dà xué)、大学生(dà xué shēng)、到(dào)、的(de)、弟弟(dì di)、第(dì)、点(diǎn)、电话(diàn huà)、电脑(diàn nǎo)、电视(diàn shì)、电影(diàn yǐng)、电影院(diàn yǐng yuàn)、店(diàn)、东西(dōng xī)、都(Dū)、读(dòu)、读书(dú shū)、对(duì)、对不起(duì bu qǐ)、多(duō)、多少(duō shǎo)、儿子(ér zi)、二(èr)、饭(fàn)、饭店(fàn diàn)、房间(fáng jiān)、飞机(fēi jī)、非常(fēi cháng)、分(fēn)、分钟(fēn zhōng)、高兴(gāo xìng)、哥哥(gē ge)、歌(gē)、个(gě)、给(gěi)、工作(gōng zuò)、公司(gōng sī)、狗(gǒu)、贵(guì)、国(Guó)、还(Huán)、孩子(hái zi)、汉语(Hàn yǔ)、汉字(hàn zì)、好吃(hǎo chī)、好看(hǎo kàn)、好听(hǎo tīng)、好玩儿(hǎo wán r)、号(háo)、和(hé)、后(Hòu)、回(huí)、会(huì)、火车(huǒ chē)、鸡蛋(jī dàn)、几(jī)、家人(jiā rén)、见(jiàn)、件(jiàn)、叫(jiào)、姐姐(jiě jie)、今年(jīn nián)、今天(jīn tiān)、觉得(jué de)、开(kāi)、开车(kāi chē)、看病(kàn bìng)、看见(kàn jiàn)、可以(kě yǐ). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "鸡蛋",
+   "pinyin": "jī dàn"
+  },
+  {
+   "hanzi": "几",
+   "pinyin": "jī"
+  },
+  {
+   "hanzi": "家人",
+   "pinyin": "jiā rén"
+  },
+  {
+   "hanzi": "见",
+   "pinyin": "jiàn"
+  },
+  {
+   "hanzi": "件",
+   "pinyin": "jiàn"
+  },
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào"
+  },
+  {
+   "hanzi": "姐姐",
+   "pinyin": "jiě jie"
+  },
+  {
+   "hanzi": "今年",
+   "pinyin": "jīn nián"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Vai trò ngày: Âm mới & phát âm. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 2 bộ thủ; nắm: Biến điệu 3+3, 不, 一 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: Câu hỏi linh hoạt A 不 A",
+   "body": "Điểm ngữ pháp hôm nay: \"Câu hỏi linh hoạt A 不 A\". Giải thích: Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ. Ví dụ: 你去不去？ (Nǐ qù bú qù?) — Bạn có đi không?. Theo giáo trình HSK 3.0 (副词 — 否定副词): 不、没（有）、不要 Câu mẫu chuẩn: 她不是老师。 / 我没看电视。 / 她去超市了，我没有去。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "你去不去？",
+     "pinyin": "Nǐ qù bú qù?",
+     "vietnamese": "Bạn có đi không?",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "鸡蛋",
+     "pinyin": "jī dàn",
+     "vietnamese": "Trứng gà",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: kê đản · bộ 鸟 · bộ 鸟 \"Loài chim\" — Chỉ các loài chim và gia cầm có lông vũ. · 18 nét · thanh 1,4 · tần suất #3501"
+    },
+    {
+     "hanzi": "几",
+     "pinyin": "jī",
+     "vietnamese": "Mấy",
+     "pos": "đại từ",
+     "note": "đại từ — Thay danh từ — chú ý ngôi lịch sự (您) và số nhiều (们). · Hán-Việt: kỷ · bộ 几 · 2 nét · thanh 1 · tần suất #178"
+    },
+    {
+     "hanzi": "家人",
+     "pinyin": "jiā rén",
+     "vietnamese": "thành viên gia đình",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: gia nhân · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 12 nét · thanh 1,2 · tần suất #1562",
+     "example": {
+      "hanzi": "你会和家人吃饭。",
+      "pinyin": "Nǐ huì hé jiārén chīfàn",
+      "vietnamese": "Bạn sẽ ăn cơm với gia đình."
+     }
+    },
+    {
+     "hanzi": "见",
+     "pinyin": "jiàn",
+     "vietnamese": "thấy",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: kiến · bộ 见 · 4 nét · thanh 4 · tần suất #178"
+    },
+    {
+     "hanzi": "件",
+     "pinyin": "jiàn",
+     "vietnamese": "món",
+     "pos": "lượng từ",
+     "note": "lượng từ — Đơn vị đếm — đứng giữa số từ và danh từ: 三本书. · Hán-Việt: kiện · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 6 nét · thanh 4 · tần suất #292"
+    },
+    {
+     "hanzi": "叫",
+     "pinyin": "jiào",
+     "vietnamese": "Kêu",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khiếu · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 5 nét · thanh 4 · tần suất #200"
+    },
+    {
+     "hanzi": "姐姐",
+     "pinyin": "jiě jie",
+     "vietnamese": "chị gái",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tả tả · bộ 女 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 16 nét · thanh 3,5 · tần suất #1513",
+     "example": {
+      "hanzi": "她是我姐姐。",
+      "pinyin": "Tā shì wǒ jiějie.",
+      "vietnamese": "Cô ấy là chị gái tôi."
+     }
+    },
+    {
+     "hanzi": "今年",
+     "pinyin": "jīn nián",
+     "vietnamese": "năm nay",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: kim niên · bộ 人 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 10 nét · thanh 1,2 · tần suất #851"
+    },
+    {
+     "hanzi": "今天",
+     "pinyin": "jīn tiān",
+     "vietnamese": "Hôm nay",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: kim thiên · bộ 人 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 8 nét · thanh 1,1 · tần suất #155"
+    },
+    {
+     "hanzi": "觉得",
+     "pinyin": "jué de",
+     "vietnamese": "nghĩ rằng...",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: giác đắc · bộ 见 · bộ 彳 \"Bước đi / Đường phố\" — Chỉ bước đi, hành động di chuyển, chờ đợi, luật lệ. · 20 nét · thanh 2,5 · tần suất #161"
+    },
+    {
+     "hanzi": "开",
+     "pinyin": "kāi",
+     "vietnamese": "Mở",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khai · bộ 廾 · 4 nét · thanh 1 · tần suất #195"
+    },
+    {
+     "hanzi": "开车",
+     "pinyin": "kāi chē",
+     "vietnamese": "lái xe",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khai xa · bộ 廾 · bộ 车 \"Xe cộ\" — Chỉ xe cộ, vận chuyển, bánh xe, giao thông. · 8 nét · thanh 1,1 · tần suất #2670"
+    },
+    {
+     "hanzi": "看病",
+     "pinyin": "kàn bìng",
+     "vietnamese": "đi khám bệnh",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khán bệnh · bộ 目 · bộ 目 \"Đôi mắt / Mục tiêu\" — Chỉ mắt, tầm nhìn, quan sát, giấc ngủ. · 19 nét · thanh 4,4 · tần suất #7705"
+    },
+    {
+     "hanzi": "看见",
+     "pinyin": "kàn jiàn",
+     "vietnamese": "Nhìn thấy",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khán kiến · bộ 目 · bộ 目 \"Đôi mắt / Mục tiêu\" — Chỉ mắt, tầm nhìn, quan sát, giấc ngủ. · 13 nét · thanh 4,4 · tần suất #870"
+    },
+    {
+     "hanzi": "可以",
+     "pinyin": "kě yǐ",
+     "vietnamese": "Có thể",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khả dĩ · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 9 nét · thanh 3,3 · tần suất #58"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “觉得” theo âm Hán-Việt “giác” rồi gắn nghĩa “nghĩ rằng...” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 觉得 (jué de) = nghĩ rằng... [Hán-Việt: giác]\n• 看病 (kàn bìng) = đi khám bệnh [Hán-Việt: khán]\n• 鸡蛋 (jī dàn) = Trứng gà [Hán-Việt: kê]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 鸟 — Loài chim Chỉ các loài chim và gia cầm có lông vũ. Mẹo nhớ: 鸟 đầu chim có mào, mắt và bộ đuôi. 2. Bộ 虫 — Côn trùng / Sâu bọ Chỉ côn trùng, rắn, bướm, ong, tôm cua. Mẹo nhớ: 虫 con sâu đang uốn mình bò. 3. Bộ 宀 — Mái nhà che chở Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. Mẹo nhớ: 宀 mái nhà chữ A úp xuống. 4. Bộ 人 — Người Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). Mẹo nhớ: 人 hình dáng một người đang sải bước đi bằng hai chân. 5. Bộ 亻 — Con người (biến thể bên trái) Chỉ người, hành động của con người, đại từ nhân xưng. Mẹo nhớ: 亻 người đứng thẳng lưng bên trái chữ. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 见 (kiến)",
+   "seed": {
+    "hanzi": "见",
+    "pinyin": "jiàn",
+    "meaning": "thấy; gặp; dường như; phỏng vấn",
+    "hanviet": "kiến",
+    "defEn": "see, observe, behold; perceive",
+    "radical": "见",
+    "strokes": 4,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "看见",
+     "pinyin": "kànjiàn",
+     "vietnamese": "Nhìn thấy"
+    },
+    {
+     "hanzi": "听见",
+     "pinyin": "tīngjiàn",
+     "vietnamese": "nghe thấy"
+    },
+    {
+     "hanzi": "见到",
+     "pinyin": "jiàn dào",
+     "vietnamese": "nhìn thấy"
+    },
+    {
+     "hanzi": "不见",
+     "pinyin": "bújiàn",
+     "vietnamese": "không gặp"
+    },
+    {
+     "hanzi": "常见",
+     "pinyin": "cháng jiàn",
+     "vietnamese": "thường thấy"
+    },
+    {
+     "hanzi": "少见",
+     "pinyin": "shǎojiàn",
+     "vietnamese": "hiếm"
+    },
+    {
+     "hanzi": "可见",
+     "pinyin": "kějiàn",
+     "vietnamese": "có thể thấy rõ (rằng điều này đúng)"
+    },
+    {
+     "hanzi": "会见",
+     "pinyin": "huìjiàn",
+     "vietnamese": "gặp gỡ (ai đó đang viếng thăm)"
+    },
+    {
+     "hanzi": "看得见",
+     "pinyin": "kàn dé jiàn",
+     "vietnamese": "có thể thấy"
+    },
+    {
+     "hanzi": "不见得",
+     "pinyin": "bújiàndé",
+     "vietnamese": "không nhất thiết"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 鸡蛋 (jī dàn) — Trứng gà 鸡 = kê \"gia cầm\" + 蛋 = đản \"trứng\" Âm Hán-Việt ghép: kê đản — gợi nhớ rất gần nghĩa thật. 2. 家人 (jiā rén) — thành viên gia đình 家 = gia \"Nhà\" + 人 = nhân \"Người\" Âm Hán-Việt ghép: gia nhân — gợi nhớ rất gần nghĩa thật. 3. 姐姐 (jiě jie) — chị gái 姐 = tả \"chị gái\" + 姐 = tả \"chị gái\" Âm Hán-Việt ghép: tả tả — gợi nhớ rất gần nghĩa thật. 4. 今年 (jīn nián) — năm nay 今 = kim \"bây giờ\" + 年 = niên \"Năm\" Âm Hán-Việt ghép: kim niên — gợi nhớ rất gần nghĩa thật. 5. 今天 (jīn tiān) — Hôm nay 今 = kim \"bây giờ\" + 天 = thiên \"ngày\" Âm Hán-Việt ghép: kim thiên — gợi nhớ rất gần nghĩa thật. 6. 觉得 (jué de) — nghĩ rằng... 觉 = giác \"một giấc ngủ\" + 得 = đắc \"được\" Âm Hán-Việt ghép: giác đắc — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 人 — Người 人 (Người) · 今 (bây giờ) · 以 (sử dụng) 2. Bộ 口 — Miệng / Khẩu 叫 (Kêu) · 可 (có thể) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". 2. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 3. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — câu thật chỉ dùng chữ đã học, đọc to theo pinyin",
+   "sentences": [
+    {
+     "hanzi": "你会不会开车？",
+     "pinyin": "Nǐ huì bu huì kāichē?",
+     "vietnamese": "Bạn biết lái xe không?",
+     "lvl": 2,
+     "src": "grammar_ex",
+     "chars": [
+      "你",
+      "会",
+      "不",
+      "会",
+      "开",
+      "车"
+     ]
+    },
+    {
+     "hanzi": "他今天不见得会来。",
+     "pinyin": "tā jīn tiān bú jiàn de huì lái 。",
+     "vietnamese": "Anh ấy hôm nay chưa chắc sẽ đến.",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "他",
+      "今",
+      "天",
+      "不",
+      "见",
+      "得",
+      "会",
+      "来"
+     ]
+    },
+    {
+     "hanzi": "学学你姐姐。",
+     "pinyin": "xué xué nǐ jiě jiě 。",
+     "vietnamese": "Mày học chị mày đi.",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "学",
+      "学",
+      "你",
+      "姐",
+      "姐"
+     ]
+    },
+    {
+     "hanzi": "她是我姐姐。",
+     "pinyin": "Tā shì wǒ jiějie.",
+     "vietnamese": "Cô ấy là chị gái tôi.",
+     "lvl": 2,
+     "src": "grammar_ex",
+     "chars": [
+      "她",
+      "是",
+      "我",
+      "姐",
+      "姐"
+     ]
+    },
+    {
+     "hanzi": "我很少开会。",
+     "pinyin": "Wǒ hěn shǎo kāi huì",
+     "vietnamese": "Tôi ít khi họp.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "很",
+      "少",
+      "开",
+      "会"
+     ]
+    },
+    {
+     "hanzi": "我很少看病。",
+     "pinyin": "Wǒ hěn shǎo kàn bìng",
+     "vietnamese": "Tôi ít khi khám bệnh.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "很",
+      "少",
+      "看",
+      "病"
+     ]
+    },
+    {
+     "hanzi": "你会和家人吃饭。",
+     "pinyin": "Nǐ huì hé jiārén chīfàn",
+     "vietnamese": "Bạn sẽ ăn cơm với gia đình.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "你",
+      "会",
+      "和",
+      "家",
+      "人",
+      "吃",
+      "饭"
+     ]
+    },
+    {
+     "hanzi": "她很少和家人吃饭。",
+     "pinyin": "Tā hěn shǎo hé jiārén chīfàn",
+     "vietnamese": "Chị ấy ít khi ăn cơm với gia đình.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "她",
+      "很",
+      "少",
+      "和",
+      "家",
+      "人",
+      "吃",
+      "饭"
+     ]
+    },
+    {
+     "hanzi": "他给我一本书。",
+     "pinyin": "Tā gěi wǒ yì běn shū.",
+     "vietnamese": "Anh ấy cho tôi một cuốn sách.",
+     "lvl": 2,
+     "src": "grammar_ex",
+     "chars": [
+      "他",
+      "给",
+      "我",
+      "一",
+      "本",
+      "书"
+     ]
+    },
+    {
+     "hanzi": "我的房间号是多少？",
+     "pinyin": "wǒ de fáng jiān hào shì duō shǎo ？",
+     "vietnamese": "Số phòng của tôi là số nào?",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "我",
+      "的",
+      "房",
+      "间",
+      "号",
+      "是",
+      "多",
+      "少"
+     ]
+    },
+    {
+     "hanzi": "我爱我的家。",
+     "pinyin": "Wǒ ài wǒ de jiā.",
+     "vietnamese": "Tôi yêu gia đình tôi.",
+     "lvl": 1,
+     "src": "story",
+     "chars": [
+      "我",
+      "爱",
+      "我",
+      "的",
+      "家"
+     ]
+    },
+    {
+     "hanzi": "我的爱好很多。",
+     "pinyin": "Wǒ de àihào hěn duō.",
+     "vietnamese": "Sở thích của tôi rất nhiều.",
+     "lvl": 2,
+     "src": "story",
+     "chars": [
+      "我",
+      "的",
+      "爱",
+      "好",
+      "很",
+      "多"
+     ]
+    },
+    {
+     "hanzi": "她会打电话。",
+     "pinyin": "Tā huì dǎ diànhuà",
+     "vietnamese": "Chị ấy sẽ gọi điện thoại.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "她",
+      "会",
+      "打",
+      "电",
+      "话"
+     ]
+    },
+    {
+     "hanzi": "我不是工人。",
+     "pinyin": "wǒ bú shì gōng rén 。",
+     "vietnamese": "Tôi không phải là công nhân.",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "我",
+      "不",
+      "是",
+      "工",
+      "人"
+     ]
+    },
+    {
+     "hanzi": "你去不去？",
+     "pinyin": "Nǐ qù bú qù?",
+     "vietnamese": "Bạn có đi không?"
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "学学你姐姐。",
+     "pinyin": "xué xué nǐ jiě jiě 。",
+     "vietnamese": "Mày học chị mày đi."
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "谢谢你。",
+     "pinyin": "Xièxie nǐ.",
+     "vietnamese": "Cảm ơn bạn."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "你是对的。",
+     "pinyin": "Nǐ shì duì de.",
+     "vietnamese": "Bạn đúng."
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "他会生气。",
+     "pinyin": "Tā huì shēngqì",
+     "vietnamese": "Anh ấy sẽ tức giận."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "她会打电话。",
+     "pinyin": "Tā huì dǎ diànhuà",
+     "vietnamese": "Chị ấy sẽ gọi điện thoại."
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "你很少回电话。",
+     "pinyin": "Nǐ hěn shǎo huí diànhuà",
+     "vietnamese": "Bạn ít khi gọi lại."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"今年\" (jīn nián)",
+     "options": [
+      "năm nay",
+      "đi khám bệnh",
+      "Kêu",
+      "Mấy"
+     ],
+     "answer": 0,
+     "explain": "\"今年\" = năm nay. Ví dụ: năm nay"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"开车\" (kāi chē)",
+     "options": [
+      "nghĩ rằng...",
+      "lái xe",
+      "thành viên gia đình",
+      "Có thể"
+     ],
+     "answer": 1,
+     "explain": "\"开车\" = lái xe. Ví dụ: lái xe"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"可以\" (kě yǐ)",
+     "options": [
+      "Mở",
+      "Kêu",
+      "nghĩ rằng...",
+      "Có thể"
+     ],
+     "answer": 3,
+     "explain": "\"可以\" = Có thể. Ví dụ: Có thể"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"姐姐\"",
+     "options": [
+      "kāi",
+      "jiě jie",
+      "kāi chē",
+      "kě yǐ"
+     ],
+     "answer": 1,
+     "explain": "\"姐姐\" đọc là jiě jie = chị gái."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"几\"",
+     "options": [
+      "kàn jiàn",
+      "jīn nián",
+      "jī",
+      "jī dàn"
+     ],
+     "answer": 2,
+     "explain": "\"几\" đọc là jī = Mấy."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"她很少和家人吃饭。\" nghĩa là gì?",
+     "options": [
+      "Chị ấy ít khi ăn cơm với gia đình",
+      "Tôi ít khi họp",
+      "Bạn biết lái xe không?",
+      "Tôi không phải là công nhân"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Chị ấy ít khi ăn cơm với gia đình."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你会和家人吃饭。\" nghĩa là gì?",
+     "options": [
+      "Mày học chị mày đi",
+      "Bạn sẽ ăn cơm với gia đình",
+      "Tôi ít khi khám bệnh",
+      "Số phòng của tôi là số nào?"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Bạn sẽ ăn cơm với gia đình."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你去不去？\" (ví dụ Câu hỏi linh hoạt A 不 A) nghĩa là gì?",
+     "options": [
+      "Bạn biết lái xe không?",
+      "Mày học chị mày đi",
+      "Anh ấy hôm nay chưa chắc sẽ đến",
+      "Bạn có đi không?"
+     ],
+     "answer": 3,
+     "explain": "Đây là ví dụ của Câu hỏi linh hoạt A 不 A: Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “她是我＿＿。” (Cô ấy là chị gái tôi.)",
+     "answer": "姐姐",
+     "explain": "Câu đúng: 她是我姐姐。 (Tā shì wǒ jiějie.) — “姐姐” = chị gái."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你会和＿＿吃饭。” (Bạn sẽ ăn cơm với gia đình.)",
+     "answer": "家人",
+     "explain": "Câu đúng: 你会和家人吃饭。 (Nǐ huì hé jiārén chīfàn) — “家人” = thành viên gia đình."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: 他＿＿不见得会来。",
+     "answer": "今天",
+     "explain": "Câu đúng: 他今天不见得会来。 (tā jīn tiān bú jiàn de huì lái 。) — Anh ấy hôm nay chưa chắc sẽ đến. · \"今天\" = Hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “见” (thấy): “见” đọc là “＿＿”",
+     "answer": "jiàn",
+     "explain": "见 đọc là jiàn = thấy."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"Câu hỏi linh hoạt A 不 A\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"件\" (jiàn) và \"间\" (jiān) chỉ khác thanh điệu. \"间\" nghĩa là gì?",
+     "options": [
+      "giữa",
+      "đi khám bệnh",
+      "năm nay",
+      "nghĩ rằng..."
+     ],
+     "answer": 0,
+     "explain": "\"件\" = món · \"间\" = giữa — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"见\" (jiàn) và \"间\" (jiān) chỉ khác thanh điệu. \"间\" nghĩa là gì?",
+     "options": [
+      "giữa",
+      "Kêu",
+      "lái xe",
+      "món"
+     ],
+     "answer": 0,
+     "explain": "\"见\" = thấy · \"间\" = giữa — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 她是我＿＿。",
+     "options": [
+      "家人",
+      "可以",
+      "开车",
+      "姐姐"
+     ],
+     "answer": 3,
+     "explain": "Câu đúng: 她是我姐姐。 (Tā shì wǒ jiějie.) — Cô ấy là chị gái tôi. · \"姐姐\" = chị gái."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 中国 / 。 / 我是 / 中国 / 人，我爱",
+     "answer": "我是中国人，我爱中国。",
+     "explain": "Câu đúng: 我是中国人，我爱中国。 (wǒ shì zhōng guó rén ， wǒ ài zhōng guó 。) — Tôi là người Trung Quốc và tôi yêu Trung Quốc."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (Câu hỏi linh hoạt A 不 A). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Âm mới & luyện phân biệt — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được Câu hỏi linh hoạt A 不 A.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 2 bộ thủ; nắm: Biến điệu 3+3, 不, 一"
+ ],
+ "summary": "Ngày 15: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Âm mới & phát âm. 15 từ mới + 1 ngữ pháp (鸡蛋 几 家人 见 件) — ngày mai: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Âm mới & luyện phân biệt; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

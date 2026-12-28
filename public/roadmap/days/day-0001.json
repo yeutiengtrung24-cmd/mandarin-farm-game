@@ -1,0 +1,844 @@
+{
+ "meta": {
+  "day_id": 1,
+  "day_code": "0001",
+  "theme": "Làm quen 4 thanh điệu & 6 vận mẫu đơn",
+  "target_goals": "Phân biệt được 4 thanh điệu khi nghe và khi đọc; đọc đúng 6 vận mẫu đơn a o e i u ü; thuộc 6 từ mới; viết đúng 2 nét 横 và 竖",
+  "week_topic": "Thanh điệu & thanh mẫu: 4 thanh, 6 vận mẫu đơn, b p m f · d t n l · g k h · j q x · zh ch sh r · z c s",
+  "week_global": 1,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "new",
+  "phase": 1,
+  "month": 1,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 0,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "妈",
+   "pinyin": "mā",
+   "hanViet": "ma",
+   "vietBoi": "ma",
+   "vietnamese": "mẹ",
+   "strokes": 6,
+   "tone": 1,
+   "example": {
+    "hanzi": "妈",
+    "pinyin": "mā",
+    "vietnamese": "mẹ"
+   }
+  },
+  {
+   "hanzi": "人",
+   "pinyin": "rén",
+   "hanViet": "nhân",
+   "vietBoi": "rấn",
+   "vietnamese": "người",
+   "strokes": 2,
+   "tone": 2,
+   "example": {
+    "hanzi": "人",
+    "pinyin": "rén",
+    "vietnamese": "người"
+   }
+  },
+  {
+   "hanzi": "马",
+   "pinyin": "mǎ",
+   "hanViet": "mã",
+   "vietBoi": "mả",
+   "vietnamese": "ngựa",
+   "strokes": 3,
+   "tone": 3,
+   "example": {
+    "hanzi": "马",
+    "pinyin": "mǎ",
+    "vietnamese": "ngựa"
+   }
+  },
+  {
+   "hanzi": "爸",
+   "pinyin": "bà",
+   "hanViet": "bả",
+   "vietBoi": "pa",
+   "vietnamese": "bố, ba",
+   "strokes": 8,
+   "tone": 4,
+   "example": {
+    "hanzi": "爸",
+    "pinyin": "bà",
+    "vietnamese": "bố, ba"
+   }
+  },
+  {
+   "hanzi": "八",
+   "pinyin": "bā",
+   "hanViet": "bát",
+   "vietBoi": "pa",
+   "vietnamese": "tám (số 8)",
+   "strokes": 2,
+   "tone": 1,
+   "example": {
+    "hanzi": "八",
+    "pinyin": "bā",
+    "vietnamese": "tám (số 8)"
+   }
+  },
+  {
+   "hanzi": "好",
+   "pinyin": "hǎo",
+   "hanViet": "hảo",
+   "vietBoi": "hảo",
+   "vietnamese": "tốt, hay, khỏe",
+   "strokes": 6,
+   "tone": 3,
+   "example": {
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "vietnamese": "tốt, hay, khỏe"
+   }
+  }
+ ],
+ "pinyin_focus": {
+  "finals": [
+   {
+    "final": "a",
+    "viet_hint": "như 'a' trong tiếng Việt, miệng mở to"
+   },
+   {
+    "final": "o",
+    "viet_hint": "gần 'ô' tròn môi, hơi có đuôi 'ua'"
+   },
+   {
+    "final": "e",
+    "viet_hint": "giữa 'ơ' và 'ưa', môi không tròn"
+   },
+   {
+    "final": "i",
+    "viet_hint": "như 'i' tiếng Việt"
+   },
+   {
+    "final": "u",
+    "viet_hint": "như 'u' tiếng Việt, môi tròn"
+   },
+   {
+    "final": "ü",
+    "viet_hint": "phát 'i' nhưng tròn môi (gần 'uy' kéo dài)"
+   }
+  ],
+  "tones": [
+   {
+    "tone": 1,
+    "name": "Thanh 1 (ngang cao)",
+    "mark": "ā",
+    "contour": "55",
+    "viet_hint": "giữ giọng cao, đều"
+   },
+   {
+    "tone": 2,
+    "name": "Thanh 2 (lên)",
+    "mark": "á",
+    "contour": "35",
+    "viet_hint": "giống dấu sắc, như hỏi 'hả?'"
+   },
+   {
+    "tone": 3,
+    "name": "Thanh 3 (xuống rồi lên)",
+    "mark": "ǎ",
+    "contour": "214",
+    "viet_hint": "giống dấu hỏi, trầm sâu rồi nhích lên"
+   },
+   {
+    "tone": 4,
+    "name": "Thanh 4 (xuống mạnh)",
+    "mark": "à",
+    "contour": "51",
+    "viet_hint": "giống dấu nặng nhưng cao và dứt khoát"
+   }
+  ]
+ },
+ "strokes": [
+  {
+   "stroke": "横",
+   "name": "héng",
+   "viet": "nét ngang",
+   "example": "一"
+  },
+  {
+   "stroke": "竖",
+   "name": "shù",
+   "viet": "nét sổ",
+   "example": "十"
+  }
+ ],
+ "radicals": [
+  {
+   "radical": "女",
+   "pinyin": "nǚ",
+   "hanViet": "nữ",
+   "meaning": "phụ nữ",
+   "appears_in": [
+    "妈",
+    "好"
+   ]
+  },
+  {
+   "radical": "马",
+   "pinyin": "mǎ",
+   "hanViet": "mã",
+   "meaning": "ngựa",
+   "appears_in": [
+    "马",
+    "妈"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g_0001_1",
+   "title": "Thanh điệu quyết định nghĩa của từ",
+   "rule": "Cùng âm 'ma' nhưng 妈 mā (mẹ), 麻 má (tê), 马 mǎ (ngựa), 骂 mà (mắng) có nghĩa khác nhau hoàn toàn.",
+   "example": {
+    "hanzi": "妈 · 麻 · 马 · 骂",
+    "pinyin": "mā · má · mǎ · mà",
+    "vietnamese": "mẹ · tê · ngựa · mắng"
+   }
+  },
+  {
+   "id": "g_0001_2",
+   "title": "Vị trí đánh dấu thanh",
+   "rule": "Dấu thanh đặt trên nguyên âm chính theo thứ tự a > o, e > i, u, ü. Khi i và u đứng cạnh nhau, dấu đặt trên chữ đứng sau.",
+   "example": {
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "vietnamese": "dấu đặt trên 'a', không đặt trên 'o'"
+   }
+  }
+ ],
+ "focus": "Nền tảng: thanh điệu, vận mẫu, nét viết",
+ "vocab_quota": 6,
+ "idiom_quota": 0,
+ "radical_quota": 2,
+ "grammar_points": [
+  "Thanh điệu quyết định nghĩa của từ",
+  "Vị trí đánh dấu thanh"
+ ],
+ "exercises": [
+  {
+   "id": "e_0001_1",
+   "type": "tone_listen",
+   "feature_id": 4,
+   "prompt": "Nghe âm và chọn thanh điệu đúng.",
+   "choices": [
+    "Thanh 1",
+    "Thanh 2",
+    "Thanh 3",
+    "Thanh 4"
+   ],
+   "items": [
+    {
+     "audio_text": "mā",
+     "answer": 1,
+     "audio_hanzi": "妈"
+    },
+    {
+     "audio_text": "má",
+     "answer": 2,
+     "audio_hanzi": "麻"
+    },
+    {
+     "audio_text": "mǎ",
+     "answer": 3,
+     "audio_hanzi": "马"
+    },
+    {
+     "audio_text": "mà",
+     "answer": 4,
+     "audio_hanzi": "骂"
+    }
+   ]
+  },
+  {
+   "id": "e_0001_2",
+   "type": "tone_contour",
+   "feature_id": 4,
+   "prompt": "Vẽ đường nét thanh điệu cho từng chữ rồi so với mẫu.",
+   "items": [
+    {
+     "hanzi": "妈",
+     "answer": 1
+    },
+    {
+     "hanzi": "人",
+     "answer": 2
+    },
+    {
+     "hanzi": "马",
+     "answer": 3
+    },
+    {
+     "hanzi": "爸",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "id": "e_0001_3",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn âm tiết bạn vừa nghe.",
+   "items": [
+    {
+     "audio_text": "mà",
+     "choices": [
+      "mā",
+      "mà"
+     ],
+     "answer": "mà",
+     "audio_hanzi": "骂"
+    },
+    {
+     "audio_text": "má",
+     "choices": [
+      "má",
+      "mǎ"
+     ],
+     "answer": "má",
+     "audio_hanzi": "麻"
+    },
+    {
+     "audio_text": "bā",
+     "choices": [
+      "bā",
+      "bà"
+     ],
+     "answer": "bā",
+     "audio_hanzi": "八"
+    }
+   ]
+  },
+  {
+   "id": "e_0001_4",
+   "type": "pinyin_flashcard",
+   "feature_id": 9,
+   "prompt": "Lật thẻ: nhìn vận mẫu, nhớ cách phát âm.",
+   "items": [
+    {
+     "front": "a",
+     "back": "mở miệng to như 'a'"
+    },
+    {
+     "front": "o",
+     "back": "tròn môi, gần 'ô'"
+    },
+    {
+     "front": "e",
+     "back": "giữa 'ơ' và 'ưa'"
+    },
+    {
+     "front": "i",
+     "back": "như 'i'"
+    },
+    {
+     "front": "u",
+     "back": "như 'u'"
+    },
+    {
+     "front": "ü",
+     "back": "'i' tròn môi"
+    }
+   ]
+  },
+  {
+   "id": "e_0001_5",
+   "type": "stroke_trace",
+   "feature_id": 10,
+   "prompt": "Viết theo mẫu: 横 (ngang) và 竖 (sổ).",
+   "items": [
+    {
+     "stroke": "横",
+     "name": "héng",
+     "example": "一"
+    },
+    {
+     "stroke": "竖",
+     "name": "shù",
+     "example": "十"
+    }
+   ]
+  },
+  {
+   "id": "e_0001_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của chữ.",
+   "items": [
+    {
+     "hanzi": "妈",
+     "choices": [
+      "mẹ",
+      "bố",
+      "ngựa",
+      "tám"
+     ],
+     "answer": "mẹ"
+    },
+    {
+     "hanzi": "马",
+     "choices": [
+      "người",
+      "ngựa",
+      "tốt",
+      "bố"
+     ],
+     "answer": "ngựa"
+    },
+    {
+     "hanzi": "爸",
+     "choices": [
+      "mẹ",
+      "tám",
+      "bố, ba",
+      "người"
+     ],
+     "answer": "bố, ba"
+    },
+    {
+     "hanzi": "八",
+     "choices": [
+      "tám",
+      "tốt",
+      "người",
+      "ngựa"
+     ],
+     "answer": "tám"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_listen",
+  "tone_contour",
+  "minimal_pair",
+  "pinyin_flashcard",
+  "stroke_trace",
+  "meaning_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư phát âm tiếng Trung thân thiện cho người Việt học ngày đầu tiên. Người học vừa học 4 thanh điệu và các từ 妈 mā, 人 rén, 马 mǎ, 爸 bà, 八 bā, 好 hǎo. Hãy yêu cầu họ đọc từng từ (mỗi lần một từ), nhận xét NGẮN bằng tiếng Việt xem thanh điệu đúng hay sai và sửa bằng so sánh với dấu tiếng Việt (sắc/hỏi/nặng). Chỉ dùng đúng 6 từ trên, không giới thiệu từ mới. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "妈",
+   "pinyin": "mā"
+  },
+  {
+   "hanzi": "人",
+   "pinyin": "rén"
+  },
+  {
+   "hanzi": "马",
+   "pinyin": "mǎ"
+  },
+  {
+   "hanzi": "爸",
+   "pinyin": "bà"
+  },
+  {
+   "hanzi": "八",
+   "pinyin": "bā"
+  },
+  {
+   "hanzi": "好",
+   "pinyin": "hǎo"
+  }
+ ],
+ "prompt_brief": "Ôn 6 từ nền tảng và các điểm ngữ pháp của ngày.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Pinyin là gì — tấm bản đồ âm của tiếng Trung",
+   "body": "Chữ Hán (汉字) là chữ tượng hình: nhìn 妈 không đoán được đọc thế nào. Người Trung Quốc giải quyết việc này bằng Pinyin (汉语拼音) — hệ Latinh hóa âm tiết, dùng chính bảng chữ cái La Tinh để ghi âm tiếng Trung. Mỗi âm tiết Pinyin gồm TỐI ĐA 3 phần: [thanh mẫu] + [vận mẫu] + [thanh điệu] - Thanh mẫu (声母): phụ âm đứng đầu — b, p, m, f, d, t… (học từ ngày 2).\n- Vận mẫu (韵母): phần nguyên âm phía sau — a, o, e, i, u, ü… (hôm nay học).\n- Thanh điệu (声调): cao độ của cả âm tiết — 4 thanh (hôm nay học). Ví dụ âm tiết mā (妈): m = thanh mẫu, a = vận mẫu, dấu ngang (¯) = thanh 1. ⚠️ Pinyin KHÔNG phải chữ Hán — nó chỉ là công cụ phiên âm. Khi đọc to, bạn đọc pinyin; khi viết, bạn viết chữ Hán. Hai thứ luôn đi cùng nhau: 妈 = mā.",
+   "examples": [
+    {
+     "hanzi": "妈",
+     "pinyin": "mā",
+     "vietnamese": "mẹ",
+     "note": "m(thanh mẫu) + a(vận mẫu) + thanh 1"
+    },
+    {
+     "hanzi": "人",
+     "pinyin": "rén",
+     "vietnamese": "người",
+     "note": "r + e + thanh 2 (dấu sắc)"
+    },
+    {
+     "hanzi": "马",
+     "pinyin": "mǎ",
+     "vietnamese": "ngựa",
+     "note": "m + a + thanh 3 (dấu hỏi)"
+    },
+    {
+     "hanzi": "爸",
+     "pinyin": "bà",
+     "vietnamese": "bố, ba",
+     "note": "b + a + thanh 4 (dấu huyền)"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "2. Sáu vận mẫu đơn: a · o · e · i · u · ü",
+   "body": "Vận mẫu là “phần hát” của âm tiết — quyết định miệng mở thế nào. Sáu nguyên âm đơn nền tảng: a — miệng mở to như “a” tiếng Việt: mā, bà.\no — môi tròn, gần “ô” nhưng kéo dài: bó, mò.\ne — giữa “ê” và “ơ”, môi không tròn: de, me.\ni — như “i” tiếng Việt: mi, ni.\nu — như “u” tiếng Việt, môi tròn: mu, nu.\nü — phát âm gần “i” nhưng môi TRÒN như “u” (đọc “uy” kéo dài): nữ, lǜ. Mẹo phân biệt i và ü: cùng khẩu hình lưỡi như “i”, khác nhau ở môi — i thì môi dẹt, ü thì môi tròn. Người Việt rất dễ nhầm vì tiếng Việt không có âm này; luyện chậm trước gương.",
+   "examples": [
+    {
+     "hanzi": "八",
+     "pinyin": "bā",
+     "vietnamese": "tám (số 8)",
+     "note": "vận mẫu a"
+    },
+    {
+     "hanzi": "好",
+     "pinyin": "hǎo",
+     "vietnamese": "tốt, hay, khỏe",
+     "note": "vận mẫu ao (nguyên âm đôi — học kỹ ngày 8)"
+    },
+    {
+     "hanzi": "女",
+     "pinyin": "nǚ",
+     "vietnamese": "phụ nữ, con gái",
+     "note": "vận mẫu ü — môi tròn"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Bốn thanh điệu — linh hồn của tiếng Trung",
+   "body": "Cùng một âm “ma” nhưng khác thanh là khác nghĩa hoàn toàn: mā (thanh 1, ngang) = mẹ 妈 má (thanh 2, sắc/lên) = tê 麻 mǎ (thanh 3, hỏi/xuống-lên) = ngựa 马 mà (thanh 4, huyền/xuống mạnh) = mắng 骂 Đường đi của giọng:\n- Thanh 1 “ngang”: 55 — giữ cao, phẳng, đều như hát nốt dài.\n- Thanh 2 “lên”: 35 — bắt đầu giữa, vút lên như giọng hỏi “hả?”.\n- Thanh 3 “hỏi”: 214 — xuống sâu rồi nhích lên (đọc nhanh thường chỉ nghe phần xuống).\n- Thanh 4 “huyền”: 51 — từ cao rơi xuống mạnh, dứt khoát như dấu nặng nhưng sắc hơn. Tiếng Việt cũng có thanh điệu nên bạn có lợi thế: thanh 1≈ngang, thanh 2≈sắc, thanh 3≈hỏi, thanh 4≈nặng — chỉ khác ở chỗ tiếng Trung bắt buộc phải đúng, sai thanh = sai từ.",
+   "examples": [
+    {
+     "hanzi": "妈",
+     "pinyin": "mā",
+     "vietnamese": "mẹ",
+     "note": "thanh 1 — ngang"
+    },
+    {
+     "hanzi": "麻",
+     "pinyin": "má",
+     "vietnamese": "tê, tê dại (麻)",
+     "note": "thanh 2 — lên"
+    },
+    {
+     "hanzi": "马",
+     "pinyin": "mǎ",
+     "vietnamese": "ngựa",
+     "note": "thanh 3 — xuống rồi lên"
+    },
+    {
+     "hanzi": "骂",
+     "pinyin": "mà",
+     "vietnamese": "mắng",
+     "note": "thanh 4 — xuống mạnh"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "4. Quy tắc đặt dấu thanh — bắt buộc thuộc",
+   "body": "Dấu thanh KHÔNG đặt tùy ý — có thứ tự ưu tiên: a > o > e > (i · u · ü còn lại) Tức là: có a thì đặt trên a; không có a mà có o thì đặt trên o; không có a/o thì đặt trên e; chỉ khi chỉ còn i/u/ü mới đặt trên chúng. Ngoại lệ duy nhất cần nhớ sớm: cụm iu và ui — dấu đặt trên chữ đứng SAU. Ví dụ:\n- 好 = hǎo: có cả a và o → đặt trên a.\n- 女 = nǚ: chỉ có ü → đặt trên ü.\n- 马 = mǎ: chỉ có a → đặt trên a. Mẹo nhớ: “a o e trước, i u ü sau” — giống quy tắc tìm nguyên âm chính.",
+   "examples": [
+    {
+     "hanzi": "好",
+     "pinyin": "hǎo",
+     "vietnamese": "tốt",
+     "note": "dấu trên a (ưu tiên cao nhất)"
+    },
+    {
+     "hanzi": "爸",
+     "pinyin": "bà",
+     "vietnamese": "bố",
+     "note": "dấu trên a"
+    },
+    {
+     "hanzi": "人",
+     "pinyin": "rén",
+     "vietnamese": "người",
+     "note": "dấu trên e"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Sáu chữ Hán đầu tiên — học kèm pinyin & thanh",
+   "items": [
+    {
+     "hanzi": "妈",
+     "pinyin": "mā",
+     "vietnamese": "mẹ",
+     "note": "thanh 1 · 6 nét · bộ 女 (nữ) + 马 (mã) · Hán-Việt: mụ · bộ 女 \"Nữ giới\" · tần suất #517 · bộ 女 \"Nữ giới\" · bộ 女 \"Nữ giới\"",
+     "example": {
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "vietnamese": "mẹ (gọi thân mật, lặp chữ)"
+     }
+    },
+    {
+     "hanzi": "人",
+     "pinyin": "rén",
+     "vietnamese": "người",
+     "note": "thanh 2 · 2 nét — nét 人 là nét cơ bản nhất · Hán-Việt: nhân · bộ 人 \"Người\" · tần suất #19 · bộ 人 \"Người\" · bộ 人 \"Người\"",
+     "example": {
+      "hanzi": "好人",
+      "pinyin": "hǎo rén",
+      "vietnamese": "người tốt"
+     }
+    },
+    {
+     "hanzi": "马",
+     "pinyin": "mǎ",
+     "vietnamese": "ngựa",
+     "note": "thanh 3 · bộ 马 (mã) · Hán-Việt: mã · bộ 马 \"Con ngựa\" · 3 nét · tần suất #605 · bộ 马 \"Con ngựa\" · bộ 马 \"Con ngựa\"",
+     "example": {
+      "hanzi": "马上",
+      "pinyin": "mǎshàng",
+      "vietnamese": "ngay lập tức (马上 = trên lưng ngựa → ngay)"
+     }
+    },
+    {
+     "hanzi": "爸",
+     "pinyin": "bà",
+     "vietnamese": "bố, ba",
+     "note": "thanh 4 · 8 nét · 巴 + 父 · tần suất #1142",
+     "example": {
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "vietnamese": "bố (gọi thân mật)"
+     }
+    },
+    {
+     "hanzi": "八",
+     "pinyin": "bā",
+     "vietnamese": "tám (số 8)",
+     "note": "thanh 1 · 2 nét — số học đầu tiên · Hán-Việt: bát · tần suất #1362",
+     "example": {
+      "hanzi": "八个",
+      "pinyin": "bā ge",
+      "vietnamese": "tám cái (个 học sau)"
+     }
+    },
+    {
+     "hanzi": "好",
+     "pinyin": "hǎo",
+     "vietnamese": "tốt, hay, khỏe",
+     "note": "thanh 3 · 6 nét · 女 + 子 · Hán-Việt: hảo · bộ 女 \"Nữ giới\" · tần suất #20 · bộ 女 \"Nữ giới\" · bộ 女 \"Nữ giới\"",
+     "example": {
+      "hanzi": "很好",
+      "pinyin": "hěn hǎo",
+      "vietnamese": "rất tốt (很 học ngày 3)"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc đầu tiên — chỉ dùng 6 chữ hôm nay",
+   "sentences": [
+    {
+     "hanzi": "妈",
+     "pinyin": "Mā.",
+     "vietnamese": "Mẹ."
+    },
+    {
+     "hanzi": "爸",
+     "pinyin": "Bà.",
+     "vietnamese": "Bố."
+    },
+    {
+     "hanzi": "人",
+     "pinyin": "Rén.",
+     "vietnamese": "Người."
+    },
+    {
+     "hanzi": "马",
+     "pinyin": "Mǎ.",
+     "vietnamese": "Ngựa."
+    },
+    {
+     "hanzi": "八",
+     "pinyin": "Bā.",
+     "vietnamese": "Tám."
+    },
+    {
+     "hanzi": "好",
+     "pinyin": "Hǎo.",
+     "vietnamese": "Tốt."
+    },
+    {
+     "hanzi": "好人",
+     "pinyin": "Hǎo rén.",
+     "vietnamese": "Người tốt."
+    },
+    {
+     "hanzi": "妈妈好。",
+     "pinyin": "Māma hǎo.",
+     "vietnamese": "Mẹ khỏe."
+    },
+    {
+     "hanzi": "爸爸好。",
+     "pinyin": "Bàba hǎo.",
+     "vietnamese": "Bố khỏe."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — nhận diện thanh & vận mẫu",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Âm tiết nào đọc bằng THANH 3 (hỏi)?",
+     "options": [
+      "mā",
+      "má",
+      "mǎ",
+      "mà"
+     ],
+     "answer": 2,
+     "explain": "mǎ có dấu hỏi (ˇ) = thanh 3. mā ngang, má sắc, mà huyền."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chữ “妈” (mẹ) có thanh điệu nào?",
+     "options": [
+      "Thanh 1 — ngang",
+      "Thanh 2 — lên",
+      "Thanh 3 — hỏi",
+      "Thanh 4 — huyền"
+     ],
+     "answer": 0,
+     "explain": "妈 = mā, dấu ngang trên a = thanh 1."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Âm tiết nào có vận mẫu “e”?",
+     "options": [
+      "mā",
+      "rén",
+      "mǎ",
+      "bā"
+     ],
+     "answer": 1,
+     "explain": "rén = r + e + thanh 2. Các âm còn lại đều có vận mẫu a."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dấu thanh trong “好 hǎo” đặt trên nguyên âm nào?",
+     "options": [
+      "trên o",
+      "trên a",
+      "trên cả hai",
+      "không đặt"
+     ],
+     "answer": 1,
+     "explain": "Quy tắc a > o > e: có a thì dấu đặt trên a."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền dấu thanh còn thiếu: 爸 đọc là “b___” (thanh 4, bố).",
+     "answer": "bà",
+     "explain": "爸 = bà — thanh 4 dùng dấu huyền (ˋ) trên a."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền chữ Hán: “ngựa” đọc là mǎ.",
+     "answer": "马",
+     "explain": "马 = mǎ (thanh 3). Phân biệt với 妈 mā (mẹ) và 骂 mà (mắng) — cùng âm “ma”, khác thanh, khác nghĩa."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp cấu trúc âm tiết “mā” theo đúng thứ tự.",
+     "answer": "thanh mẫu m → vận mẫu a → thanh điệu 1",
+     "explain": "Cấu trúc Pinyin: [thanh mẫu] + [vận mẫu] + [thanh điệu]."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đọc to 4 âm mā · má · mǎ · mà và tự ghi lại: thanh nào dễ nhất, thanh nào dễ nhầm nhất với tiếng Việt?",
+     "answer": "Gợi ý: thanh 1≈ngang, 2≈sắc, 3≈hỏi, 4≈nặng. Nhiều người nhầm thanh 3 vì nó xuống-rồi-lên chứ không chỉ “hỏi” đơn giản.",
+     "explain": "Hãy thu âm lại giọng mình đọc 妈麻马骂 — so sánh với mẫu trong phần lý thuyết."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Phụ âm x = /ɕ/ nhọn hơn s — phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối khác nhau hoàn toàn: \"tian\" vs \"tiang\" — đừng nuốt âm ng. 3. Thanh 2 (hỏi) đi LÊN không phải xuống như thanh hỏi tiếng Việt. Đây là các lỗi đặc trưng của người Việt. Mỗi ngày 3 lỗi — ôn lại trong đầu, khi nói chú ý không lặp lại. 1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay."
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “爸” theo âm Hán-Việt “bả” rồi gắn nghĩa “bố” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 爸 (bà) = bố [Hán-Việt: bả]\n• 妈 (mā) = mẹ [Hán-Việt: ma]\n• 好 (hǎo) = tốt [Hán-Việt: hảo]"
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 3. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 3. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 3. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 3. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 3. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 3. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 3. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 女 — Nữ giới 妈 (mẹ) · 好 (Tốt) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 3. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  }
+ ],
+ "objectives": [
+  "Hiểu Pinyin là gì và cấu trúc một âm tiết tiếng Trung: thanh mẫu + vận mẫu + thanh điệu.",
+  "Phát âm đúng 6 vận mẫu đơn a · o · e · i · u · ü.",
+  "Phân biệt và đọc đúng 4 thanh điệu, biết quy tắc đặt dấu thanh.",
+  "Ghi nhớ 6 chữ Hán đầu tiên: 妈 人 马 爸 八 好."
+ ],
+ "summary": "Bạn vừa học nền móng của toàn bộ tiếng Trung: Pinyin là hệ Latinh phiên âm, mỗi âm tiết = thanh mẫu + vận mẫu + thanh điệu. Đã thuộc 6 vận mẫu đơn (a o e i u ü), 4 thanh điệu với đường nét 55/35/214/51, và quy tắc đặt dấu a>o>e>i>u>ü. 6 chữ đầu tiên: 妈 mā (mẹ), 人 rén (người), 马 mǎ (ngựa), 爸 bà (bố), 八 bā (tám), 好 hǎo (tốt). Ngày mai bắt đầu học thanh mẫu — các phụ âm đứng đầu âm tiết.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

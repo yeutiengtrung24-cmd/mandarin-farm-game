@@ -1,0 +1,1285 @@
+{
+ "meta": {
+  "day_id": 902,
+  "day_code": "0902",
+  "theme": "Thị trường & chứng khoán — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 12 từ mới; nắm: 股票 / 基金 / 涨跌",
+  "week_topic": "Thị trường & chứng khoán",
+  "week_global": 121,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 31,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "水汽",
+   "pinyin": "shuǐ qì",
+   "hanViet": "thủy khí",
+   "vietBoi": "thủy khí",
+   "vietnamese": "hơi nước",
+   "strokes": 11,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "水汽",
+    "pinyin": "shuǐ qì",
+    "vietnamese": "hơi nước"
+   }
+  },
+  {
+   "hanzi": "水土",
+   "pinyin": "shuǐ tǔ",
+   "hanViet": "thủy thổ",
+   "vietBoi": "thủy thổ",
+   "vietnamese": "nước và đất",
+   "strokes": 7,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "水土",
+    "pinyin": "shuǐ tǔ",
+    "vietnamese": "nước và đất"
+   }
+  },
+  {
+   "hanzi": "水域",
+   "pinyin": "shuǐ yù",
+   "hanViet": "thủy vực",
+   "vietBoi": "suẩy yu",
+   "vietnamese": "vùng nước",
+   "strokes": 15,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "水域",
+    "pinyin": "shuǐ yù",
+    "vietnamese": "vùng nước"
+   }
+  },
+  {
+   "hanzi": "水源",
+   "pinyin": "shuǐ yuán",
+   "hanViet": "thủy nguyên",
+   "vietBoi": "suẩy doan",
+   "vietnamese": "nguồn nước",
+   "strokes": 17,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "水源",
+    "pinyin": "shuǐ yuán",
+    "vietnamese": "nguồn nước"
+   }
+  },
+  {
+   "hanzi": "水涨船高",
+   "pinyin": "shuǐ zhǎng chuán gāo",
+   "hanViet": "thủy trướng thuyền cao",
+   "vietBoi": "suẩy thranc xhuan cao",
+   "vietnamese": "nước lên thì thuyền lên (thành ngữ)",
+   "strokes": 35,
+   "tone": [
+    3,
+    3,
+    2,
+    1
+   ],
+   "pos": "Động từ",
+   "band": 7,
+   "example": {
+    "hanzi": "水涨船高",
+    "pinyin": "shuǐ zhǎng chuán gāo",
+    "vietnamese": "nước lên thì thuyền lên (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "水准",
+   "pinyin": "shuǐ zhǔn",
+   "hanViet": "thủy chuẩn",
+   "vietBoi": "suẩy chuẩn",
+   "vietnamese": "mức độ (thành tựu,...)",
+   "strokes": 14,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "水准",
+    "pinyin": "shuǐ zhǔn",
+    "vietnamese": "mức độ (thành tựu,...)"
+   }
+  },
+  {
+   "hanzi": "税收",
+   "pinyin": "shuì shōu",
+   "hanViet": "thuế thu",
+   "vietBoi": "suẩy sou",
+   "vietnamese": "thuế, sự thu thuế",
+   "strokes": 18,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "税收",
+    "pinyin": "shuì shōu",
+    "vietnamese": "thuế, sự thu thuế"
+   }
+  },
+  {
+   "hanzi": "税务",
+   "pinyin": "shuì wù",
+   "hanViet": "thuế vụ",
+   "vietBoi": "suẩy wu",
+   "vietnamese": "dịch vụ thuế",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "税务",
+    "pinyin": "shuì wù",
+    "vietnamese": "dịch vụ thuế"
+   }
+  },
+  {
+   "hanzi": "睡袋",
+   "pinyin": "shuì dài",
+   "hanViet": "thụy đại",
+   "vietBoi": "suẩy thai",
+   "vietnamese": "túi ngủ",
+   "strokes": 24,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "睡袋",
+    "pinyin": "shuì dài",
+    "vietnamese": "túi ngủ"
+   }
+  },
+  {
+   "hanzi": "顺差",
+   "pinyin": "shùn chā",
+   "hanViet": "thuận soa",
+   "vietBoi": "sun tra",
+   "vietnamese": "(thặng dư thương mại hoặc ngân sách)",
+   "strokes": 18,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "顺差",
+    "pinyin": "shùn chā",
+    "vietnamese": "(thặng dư thương mại hoặc ngân sách)"
+   }
+  },
+  {
+   "hanzi": "顺畅",
+   "pinyin": "shùn chàng",
+   "hanViet": "thuận sướng",
+   "vietBoi": "sun trảng",
+   "vietnamese": "trôi chảy và thông suốt",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "顺畅",
+    "pinyin": "shùn chàng",
+    "vietnamese": "trôi chảy và thông suốt"
+   }
+  },
+  {
+   "hanzi": "顺从",
+   "pinyin": "shùn cóng",
+   "hanViet": "thuận tòng",
+   "vietBoi": "sun xonc",
+   "vietnamese": "ngoan ngoãn",
+   "strokes": 13,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "顺从",
+    "pinyin": "shùn cóng",
+    "vietnamese": "ngoan ngoãn"
+   }
+  },
+  {
+   "hanzi": "顺理成章",
+   "pinyin": "shùn lǐ chéng zhāng",
+   "hanViet": "thuận lý thành chương",
+   "vietBoi": "sun li trấng thranc",
+   "vietnamese": "hợp lý, tất yếu, theo lẽ tự nhiên",
+   "strokes": 37,
+   "tone": [
+    4,
+    3,
+    2,
+    1
+   ],
+   "pos": "Động từ",
+   "band": 7,
+   "example": {
+    "hanzi": "顺理成章",
+    "pinyin": "shùn lǐ chéng zhāng",
+    "vietnamese": "hợp lý, tất yếu, theo lẽ tự nhiên"
+   }
+  },
+  {
+   "hanzi": "顺路",
+   "pinyin": "shùn lù",
+   "hanViet": "thuận lộ",
+   "vietBoi": "sun lu",
+   "vietnamese": "nhân tiện",
+   "strokes": 22,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "副、形",
+   "band": 7,
+   "example": {
+    "hanzi": "顺路",
+    "pinyin": "shùn lù",
+    "vietnamese": "nhân tiện"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0902_1",
+   "title": "复句 — ……，也……",
+   "rule": "也 / 都 + Động từ. 也 nghĩa là \"cũng\", 都 nghĩa là \"đều\", cả hai đứng sau chủ ngữ và trước động từ.",
+   "example": {
+    "hanzi": "我们也想去。",
+    "pinyin": "Wǒmen yě xiǎng qù.",
+    "vietnamese": "Chúng tôi cũng muốn đi."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 14,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "股票 / 基金 / 涨跌"
+ ],
+ "exercises": [
+  {
+   "id": "e_0902_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “税务”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "options": [
+      "dịch vụ thuế",
+      "trong tay",
+      "trường nhìn",
+      "thuế, sự thu thuế"
+     ],
+     "answer": "dịch vụ thuế",
+     "hint": "“税务” = dịch vụ thuế"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “顺理成章”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "options": [
+      "hợp lý, tất yếu, theo lẽ tự nhiên",
+      "trong tay",
+      "trường nhìn",
+      "thuế, sự thu thuế"
+     ],
+     "answer": "hợp lý, tất yếu, theo lẽ tự nhiên",
+     "hint": "“顺理成章” = hợp lý, tất yếu, theo lẽ tự nhiên"
+    }
+   ]
+  },
+  {
+   "id": "e_0902_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "明天晚上我要去电影院看新上映的电影。",
+     "options": [
+      "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+      "có lợi cho cả hai bên",
+      "chơi đùa",
+      "thăm dò"
+     ],
+     "answer": "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+     "hint": "明天晚上我要去电影院看新上映的电影。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+      "có lợi cho cả hai bên",
+      "chơi đùa",
+      "thăm dò"
+     ],
+     "answer": "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+     "hint": "服务员，买单！请问可以微信或者支付宝支付吗？"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。",
+     "options": [
+      "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+      "có lợi cho cả hai bên",
+      "chơi đùa",
+      "thăm dò"
+     ],
+     "answer": "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。"
+    }
+   ]
+  },
+  {
+   "id": "e_0902_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Hôm nay tuyết rơi rồi, khung cảnh bên ngoài một màu trắng xóa ngút ngàn.”",
+     "options": [
+      "今天下雪了，外面的世界白茫茫的一片。",
+      "明天晚上我要去电影院看新上映的电影。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "离这里不远有一家非常正宗的中国饭馆。"
+     ],
+     "answer": "今天下雪了，外面的世界白茫茫的一片。",
+     "hint": "今天下雪了，外面的世界白茫茫的一片。 — Jīntiān xià xuě le, wàimiàn de shìjiè bái mángmáng de yí piàn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?”",
+     "options": [
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "明天晚上我要去电影院看新上映的电影。",
+      "今天下雪了，外面的世界白茫茫的一片。",
+      "离这里不远有一家非常正宗的中国饭馆。"
+     ],
+     "answer": "服务员，买单！请问可以微信或者支付宝支付吗？",
+     "hint": "服务员，买单！请问可以微信或者支付宝支付吗？ — Fúwùyuán, mǎidān! Qǐngwèn kěyǐ Wēixìn huòzhě Zhīfùbǎo zhīfù ma?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.”",
+     "options": [
+      "明天晚上我要去电影院看新上映的电影。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "今天下雪了，外面的世界白茫茫的一片。",
+      "离这里不远有一家非常正宗的中国饭馆。"
+     ],
+     "answer": "明天晚上我要去电影院看新上映的电影。",
+     "hint": "明天晚上我要去电影院看新上映的电影。 — Míngtiān wǎnshang wǒ yào qù diànyǐngyuàn kàn xīn shàngyìng de diànyǐng."
+    }
+   ]
+  },
+  {
+   "id": "e_0902_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “顺畅”",
+     "hanzi": "顺畅",
+     "pinyin": "shùn chàng",
+     "speech": "顺畅",
+     "options": [
+      "trôi chảy và thông suốt",
+      "tiếp nhận xử lý vụ án",
+      "thuỷ lợi",
+      "sao nhãng"
+     ],
+     "answer": "trôi chảy và thông suốt",
+     "hint": "顺畅 — shùn chàng — trôi chảy và thông suốt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “水源”",
+     "hanzi": "水源",
+     "pinyin": "shuǐ yuán",
+     "speech": "水源",
+     "options": [
+      "nguồn nước",
+      "tiếp nhận xử lý vụ án",
+      "thuỷ lợi",
+      "sao nhãng"
+     ],
+     "answer": "nguồn nước",
+     "hint": "水源 — shuǐ yuán — nguồn nước"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “水汽”",
+     "hanzi": "水汽",
+     "pinyin": "shuǐ qì",
+     "speech": "水汽",
+     "options": [
+      "hơi nước",
+      "tiếp nhận xử lý vụ án",
+      "thuỷ lợi",
+      "sao nhãng"
+     ],
+     "answer": "hơi nước",
+     "hint": "水汽 — shuǐ qì — hơi nước"
+    }
+   ]
+  },
+  {
+   "id": "e_0902_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “顺理成章”",
+     "hanzi": "顺理成章",
+     "pinyin": "shùn lǐ chéng zhāng",
+     "speech": "顺理成章",
+     "options": [
+      "hợp lý, tất yếu, theo lẽ tự nhiên",
+      "điểm thử nghiệm",
+      "chờ đợi",
+      "khôi phục (lãnh thổ đã mất, v.v.)"
+     ],
+     "answer": "hợp lý, tất yếu, theo lẽ tự nhiên",
+     "hint": "顺理成章 — shùn lǐ chéng zhāng — hợp lý, tất yếu, theo lẽ tự nhiên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “水涨船高”",
+     "hanzi": "水涨船高",
+     "pinyin": "shuǐ zhǎng chuán gāo",
+     "speech": "水涨船高",
+     "options": [
+      "nước lên thì thuyền lên (thành ngữ)",
+      "điểm thử nghiệm",
+      "chờ đợi",
+      "khôi phục (lãnh thổ đã mất, v.v.)"
+     ],
+     "answer": "nước lên thì thuyền lên (thành ngữ)",
+     "hint": "水涨船高 — shuǐ zhǎng chuán gāo — nước lên thì thuyền lên (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “水源”",
+     "hanzi": "水源",
+     "pinyin": "shuǐ yuán",
+     "speech": "水源",
+     "options": [
+      "nguồn nước",
+      "điểm thử nghiệm",
+      "chờ đợi",
+      "khôi phục (lãnh thổ đã mất, v.v.)"
+     ],
+     "answer": "nguồn nước",
+     "hint": "水源 — shuǐ yuán — nguồn nước"
+    }
+   ]
+  },
+  {
+   "id": "e_0902_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “睡袋”",
+     "hanzi": "睡袋",
+     "pinyin": "shuì dài",
+     "speech": "睡袋",
+     "options": [
+      "túi ngủ",
+      "nước lên thì thuyền lên (thành ngữ)",
+      "sao nhãng",
+      "phân tán"
+     ],
+     "answer": "túi ngủ",
+     "hint": "睡袋 — shuì dài — túi ngủ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “水源”",
+     "hanzi": "水源",
+     "pinyin": "shuǐ yuán",
+     "speech": "水源",
+     "options": [
+      "nguồn nước",
+      "mức độ (thành tựu,...)",
+      "sao nhãng",
+      "phân tán"
+     ],
+     "answer": "nguồn nước",
+     "hint": "水源 — shuǐ yuán — nguồn nước"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “顺从”",
+     "hanzi": "顺从",
+     "pinyin": "shùn cóng",
+     "speech": "顺从",
+     "options": [
+      "ngoan ngoãn",
+      "nước lên thì thuyền lên (thành ngữ)",
+      "sao nhãng",
+      "phân tán"
+     ],
+     "answer": "ngoan ngoãn",
+     "hint": "顺从 — shùn cóng — ngoan ngoãn"
+    }
+   ]
+  },
+  {
+   "id": "e_0902_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "税收",
+     "pinyin": "shuì shōu",
+     "speech": "税收",
+     "options": [
+      "thuế, sự thu thuế",
+      "người đứng đầu (nhà nước)",
+      "nạn nhân",
+      "ánh sáng đầu tiên của bình minh"
+     ],
+     "answer": "thuế, sự thu thuế",
+     "hint": "税收 — shuì shōu — thuế, sự thu thuế"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "顺畅",
+     "pinyin": "shùn chàng",
+     "speech": "顺畅",
+     "options": [
+      "trôi chảy và thông suốt",
+      "người đứng đầu (nhà nước)",
+      "nạn nhân",
+      "ánh sáng đầu tiên của bình minh"
+     ],
+     "answer": "trôi chảy và thông suốt",
+     "hint": "顺畅 — shùn chàng — trôi chảy và thông suốt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "睡袋",
+     "pinyin": "shuì dài",
+     "speech": "睡袋",
+     "options": [
+      "túi ngủ",
+      "người đứng đầu (nhà nước)",
+      "nạn nhân",
+      "ánh sáng đầu tiên của bình minh"
+     ],
+     "answer": "túi ngủ",
+     "hint": "睡袋 — shuì dài — túi ngủ"
+    }
+   ]
+  },
+  {
+   "id": "e_0902_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "顺畅",
+     "pinyin": "shùn chàng",
+     "speech": "顺畅",
+     "options": [
+      "trôi chảy và thông suốt",
+      "chải",
+      "radio",
+      "trở nên xa cách"
+     ],
+     "answer": "trôi chảy và thông suốt",
+     "hint": "顺畅 — shùn chàng — trôi chảy và thông suốt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "水土",
+     "pinyin": "shuǐ tǔ",
+     "speech": "水土",
+     "options": [
+      "nước và đất",
+      "chải",
+      "radio",
+      "trở nên xa cách"
+     ],
+     "answer": "nước và đất",
+     "hint": "水土 — shuǐ tǔ — nước và đất"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "顺差",
+     "pinyin": "shùn chā",
+     "speech": "顺差",
+     "options": [
+      "(thặng dư thương mại hoặc ngân sách)",
+      "chải",
+      "radio",
+      "trở nên xa cách"
+     ],
+     "answer": "(thặng dư thương mại hoặc ngân sách)",
+     "hint": "顺差 — shùn chā — (thặng dư thương mại hoặc ngân sách)"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Thị trường & chứng khoán. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 侍候(shì hòu)、试点(shì diǎn)、试探(shì tàn)、试行(shì xíng)、视察(shì chá)、视角(shì jiǎo)、视线(shì xiàn)、视野(shì yě)、柿子(shì zi)、是非(shì fēi)、适量(shì liàng)、适时(shì shí)、逝世(shì shì)、嗜好(shì hào)、收复(shōu fù)、收割(shōu gē)、收据(shōu jù)、收敛(shōu liǎn)、收留(shōu liú)、收买(shōu mǎi)、收视率(shōu shì lǜ)、收缩(shōu suō)、收养(shōu yǎng)、收音机(shōu yīn jī)、收支(shōu zhī)、手册(shǒu cè)、手动(shǒu dòng)、手脚(shǒu jiǎo)、手帕(shǒu pà)、手枪(shǒu qiāng)、手头(shǒu tóu)、手腕(shǒu wàn)、手艺(shǒu yì)、手掌(shǒu zhǎng)、守候(shǒu hòu)、守护(shǒu hù)、守信(shǒu xìn)、守株待兔(shǒu zhū dài tù)、首创(shǒu chuàng)、首府(shǒu fǔ)、首付(shǒu fù)、首脑(shǒu nǎo)、首批(shǒu pī)、首饰(shǒu shì)、首席(shǒu xí)、受挫(shòu cuò)、受害(shòu hài)、受害人(shòu hài rén)、受贿(shòu huì)、受惊(shòu jīng)、受苦(shòu kǔ)、受理(shòu lǐ)、受骗(shòu piàn)、受益(shòu yì)、受罪(shòu zuì)、授权(shòu quán)、授予(shòu yǔ)、书记(shū ji)、抒情(shū qíng)、枢纽(shū niǔ)、梳(shū)、梳理(shū lǐ)、梳子(shū zi)、舒畅(shū chàng)、舒展(shū zhǎn)、疏导(shū dǎo)、疏忽(shū hu)、疏散(shū sàn)、疏通(shū tōng)、疏远(shū yuǎn)、输血(shū xuè)、输液(shū yè)、赎(shú)、属相(shǔ xiàng)、属性(shǔ xìng)、曙光(shǔ guāng)、束缚(shù fù)、树干(shù gàn)、树梢(shù shāo)、树荫(shù yīn)、竖立(shù lì)、数额(shù é)、数据库(shù jù kù)、数码(shù mǎ)、刷新(shuā xīn)、耍(Shuǎ)、耍赖(shuǎ lài)、衰减(shuāi jiǎn)、衰竭(shuāi jié)、衰落(shuāi luò)、衰弱(shuāi ruò)、衰退(shuāi tuì)、拴(shuān)、双胞胎(shuāng bāo tāi)、双边(shuāng biān)、双重(shuāng chóng)、双向(shuāng xiàng)、双赢(shuāng yíng)、霜(shuāng)、爽(shuǎng)、爽快(shuǎng kuai)、水产(shuǐ chǎn)、水晶(shuǐ jīng)、水利(shuǐ lì)、水龙头(shuǐ lóng tóu)、水落石出(shuǐ luò shí chū)、水汽(shuǐ qì)、水土(shuǐ tǔ)、水域(shuǐ yù)、水源(shuǐ yuán)、水涨船高(shuǐ zhǎng chuán gāo)、水准(shuǐ zhǔn)、税收(shuì shōu)、税务(shuì wù)、睡袋(shuì dài)、顺差(shùn chā)、顺畅(shùn chàng)、顺从(shùn cóng)、顺理成章(shùn lǐ chéng zhāng)、顺路(shùn lù). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "水汽",
+   "pinyin": "shuǐ qì"
+  },
+  {
+   "hanzi": "水土",
+   "pinyin": "shuǐ tǔ"
+  },
+  {
+   "hanzi": "水域",
+   "pinyin": "shuǐ yù"
+  },
+  {
+   "hanzi": "水源",
+   "pinyin": "shuǐ yuán"
+  },
+  {
+   "hanzi": "水涨船高",
+   "pinyin": "shuǐ zhǎng chuán gāo"
+  },
+  {
+   "hanzi": "水准",
+   "pinyin": "shuǐ zhǔn"
+  },
+  {
+   "hanzi": "税收",
+   "pinyin": "shuì shōu"
+  },
+  {
+   "hanzi": "税务",
+   "pinyin": "shuì wù"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Thị trường & chứng khoán. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Thị trường & chứng khoán. Hôm nay bạn sẽ học 14 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: 股票 / 基金 / 涨跌 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 复句 — ……，也……",
+   "body": "\"复句 — ……，也……\" thuộc nhóm điểm ngữ pháp (复句). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: ……，也……. Giải thích: 也 / 都 + Động từ. 也 nghĩa là \"cũng\", 都 nghĩa là \"đều\", cả hai đứng sau chủ ngữ và trước động từ. Ví dụ: 我们也想去。 (Wǒmen yě xiǎng qù.) — Chúng tôi cũng muốn đi. Theo giáo trình HSK 3.0 (简单复句 — 递进复句): 别说……，都/也…… Câu mẫu chuẩn: 这本书别说本科生了，研究生读起来都费劲。 / 他现在没有收入来源，别说10万，就是一万块现在也拿不出。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我们也想去。",
+     "pinyin": "Wǒmen yě xiǎng qù.",
+     "vietnamese": "Chúng tôi cũng muốn đi.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 精卫填海 (Tinh Vệ lấp biển — Ngụ ngôn Cổ văn) (《山海经·北山经》 (Sơn Hải Kinh)):\n炎帝之少女，名曰女娃。女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。\nYándì zhī shàonǚ, míng yuē Nǚwá. Nǚwá yóu yú Dōnghǎi, nì ér bù fǎn, gù wéi Jīngwèi, cháng xián Xīshān zhī mùshí, yǐ yīn yú Dōnghǎi.\nCon gái út của Viêm Đế tên là Nữ Oa. Nàng đi chơi ở biển Đông bị chìm mà không trở về, hóa thành chim Tinh Vệ, thường ngậm cành cây và đá ở núi Tây để lấp biển Đông. Thành ngữ hôm nay — 一枪命中 (yī qiāng mìng zhòng): (thành ngữ) bắn trúng ngay phát đầu tiên Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "水汽",
+     "pinyin": "shuǐ qì",
+     "vietnamese": "hơi nước",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thủy khí · bộ 水 · bộ 水 \"Nước (biến thể 氵 ba chấm thủy)\" — Chỉ chất lỏng, sông suối, đại dương, rửa sạch, khát nước. · 11 nét · thanh 3,4"
+    },
+    {
+     "hanzi": "水土",
+     "pinyin": "shuǐ tǔ",
+     "vietnamese": "nước và đất",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thủy thổ · bộ 水 · bộ 水 \"Nước (biến thể 氵 ba chấm thủy)\" — Chỉ chất lỏng, sông suối, đại dương, rửa sạch, khát nước. · 7 nét · thanh 3,3"
+    },
+    {
+     "hanzi": "水域",
+     "pinyin": "shuǐ yù",
+     "vietnamese": "vùng nước",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thủy vực · bộ 水 · bộ 水 \"Nước (biến thể 氵 ba chấm thủy)\" — Chỉ chất lỏng, sông suối, đại dương, rửa sạch, khát nước. · 15 nét · thanh 3,4 · tần suất #13197"
+    },
+    {
+     "hanzi": "水源",
+     "pinyin": "shuǐ yuán",
+     "vietnamese": "nguồn nước",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thủy nguyên · bộ 水 · bộ 水 \"Nước (biến thể 氵 ba chấm thủy)\" — Chỉ chất lỏng, sông suối, đại dương, rửa sạch, khát nước. · 17 nét · thanh 3,2 · tần suất #9615"
+    },
+    {
+     "hanzi": "水涨船高",
+     "pinyin": "shuǐ zhǎng chuán gāo",
+     "vietnamese": "nước lên thì thuyền lên (thành ngữ)",
+     "note": "Hán-Việt: thủy trướng thuyền cao · bộ 水 · bộ 水 \"Nước (biến thể 氵 ba chấm thủy)\" — Chỉ chất lỏng, sông suối, đại dương, rửa sạch, khát nước. · 35 nét · thanh 3,3,2,1 · tần suất #40619"
+    },
+    {
+     "hanzi": "水准",
+     "pinyin": "shuǐ zhǔn",
+     "vietnamese": "mức độ (thành tựu,...)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thủy chuẩn · bộ 水 · bộ 水 \"Nước (biến thể 氵 ba chấm thủy)\" — Chỉ chất lỏng, sông suối, đại dương, rửa sạch, khát nước. · 14 nét · thanh 3,3 · tần suất #7494"
+    },
+    {
+     "hanzi": "税收",
+     "pinyin": "shuì shōu",
+     "vietnamese": "thuế, sự thu thuế",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thuế thu · bộ 禾 · bộ 禾 \"Cây lúa / Mùa màng\" — Chỉ cây lúa, mùa vụ, thời tiết nông nghiệp, sự hài hòa. · 18 nét · thanh 4,1 · tần suất #7717"
+    },
+    {
+     "hanzi": "税务",
+     "pinyin": "shuì wù",
+     "vietnamese": "dịch vụ thuế",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thuế vụ · bộ 禾 · bộ 禾 \"Cây lúa / Mùa màng\" — Chỉ cây lúa, mùa vụ, thời tiết nông nghiệp, sự hài hòa. · 17 nét · thanh 4,4 · tần suất #9952"
+    },
+    {
+     "hanzi": "睡袋",
+     "pinyin": "shuì dài",
+     "vietnamese": "túi ngủ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thụy đại · bộ 目 · bộ 目 \"Đôi mắt / Mục tiêu\" — Chỉ mắt, tầm nhìn, quan sát, giấc ngủ. · 24 nét · thanh 4,4 · tần suất #23812"
+    },
+    {
+     "hanzi": "顺差",
+     "pinyin": "shùn chā",
+     "vietnamese": "(thặng dư thương mại hoặc ngân sách)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thuận soa · bộ 页 · bộ 页 \"Đầu người / Trang giấy\" — Chỉ phần đầu, khuôn mặt, cổ, suy nghĩ hoặc trang sách. · 18 nét · thanh 4,1 · tần suất #54122"
+    },
+    {
+     "hanzi": "顺畅",
+     "pinyin": "shùn chàng",
+     "vietnamese": "trôi chảy và thông suốt",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: thuận sướng · bộ 页 · bộ 页 \"Đầu người / Trang giấy\" — Chỉ phần đầu, khuôn mặt, cổ, suy nghĩ hoặc trang sách. · 17 nét · thanh 4,4 · tần suất #14501"
+    },
+    {
+     "hanzi": "顺从",
+     "pinyin": "shùn cóng",
+     "vietnamese": "ngoan ngoãn",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thuận tòng · bộ 页 · bộ 页 \"Đầu người / Trang giấy\" — Chỉ phần đầu, khuôn mặt, cổ, suy nghĩ hoặc trang sách. · 13 nét · thanh 4,2 · tần suất #17272"
+    },
+    {
+     "hanzi": "顺理成章",
+     "pinyin": "shùn lǐ chéng zhāng",
+     "vietnamese": "hợp lý, tất yếu, theo lẽ tự nhiên",
+     "note": "Hán-Việt: thuận lý thành chương · bộ 页 · bộ 页 \"Đầu người / Trang giấy\" — Chỉ phần đầu, khuôn mặt, cổ, suy nghĩ hoặc trang sách. · 37 nét · thanh 4,3,2,1 · tần suất #21854"
+    },
+    {
+     "hanzi": "顺路",
+     "pinyin": "shùn lù",
+     "vietnamese": "nhân tiện",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: thuận lộ · bộ 页 · bộ 页 \"Đầu người / Trang giấy\" — Chỉ phần đầu, khuôn mặt, cổ, suy nghĩ hoặc trang sách. · 22 nét · thanh 4,4 · tần suất #20368"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “顺理成章” theo âm Hán-Việt “thuận” rồi gắn nghĩa “hợp lý” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 顺理成章 (shùn lǐ chéng zhāng) = hợp lý [Hán-Việt: thuận]\n• 水涨船高 (shuǐ zhǎng chuán gāo) = nước lên thì thuyền lên (thành ngữ) [Hán-Việt: thủy]\n• 睡袋 (shuì dài) = túi ngủ [Hán-Việt: thụy]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 水 (thủy)",
+   "seed": {
+    "hanzi": "水",
+    "pinyin": "shuǐ",
+    "meaning": "Nước; họ [Shui3]; nước; sông",
+    "hanviet": "thủy",
+    "defEn": "water, liquid, lotion, juice",
+    "radical": "水",
+    "strokes": 4,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "水准",
+     "pinyin": "shuǐzhǔn",
+     "vietnamese": "mức độ (thành tựu,...)"
+    },
+    {
+     "hanzi": "水源",
+     "pinyin": "shuǐyuán",
+     "vietnamese": "nguồn nước"
+    },
+    {
+     "hanzi": "水域",
+     "pinyin": "shuǐyù",
+     "vietnamese": "vùng nước"
+    },
+    {
+     "hanzi": "水涨船高",
+     "pinyin": "shuǐzhǎng-chuángāo",
+     "vietnamese": "nước lên thì thuyền lên (thành ngữ)"
+    },
+    {
+     "hanzi": "水汽",
+     "pinyin": "shuǐqì",
+     "vietnamese": "water vapor"
+    },
+    {
+     "hanzi": "水土",
+     "pinyin": "shuǐtǔ",
+     "vietnamese": "water and soil"
+    },
+    {
+     "hanzi": "水果",
+     "pinyin": "shuǐguǒ",
+     "vietnamese": "Hoa quả"
+    },
+    {
+     "hanzi": "药水",
+     "pinyin": "Yào shuǐ",
+     "vietnamese": "Yaksu ở Bắc Triều Tiên, gần biên giới với tỉnh Liêu Ninh và Cát Lâm"
+    },
+    {
+     "hanzi": "水平",
+     "pinyin": "shuǐpíng",
+     "vietnamese": "Trình độ"
+    },
+    {
+     "hanzi": "矿泉水",
+     "pinyin": "kuàngquánshuǐ",
+     "vietnamese": "nước khoáng"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 水汽 (shuǐ qì) — hơi nước 水 = thủy \"Nước\" + 汽 = khí \"xe buýt\" Âm Hán-Việt ghép: thủy khí — gợi nhớ rất gần nghĩa thật. 2. 水土 (shuǐ tǔ) — nước và đất 水 = thủy \"Nước\" + 土 = thổ \"nhóm dân tộc Thổ\" Âm Hán-Việt ghép: thủy thổ — gợi nhớ rất gần nghĩa thật. 3. 水域 (shuǐ yù) — vùng nước 水 = thủy \"Nước\" + 域 = vực \"lĩnh vực\" Âm Hán-Việt ghép: thủy vực — gợi nhớ rất gần nghĩa thật. 4. 水源 (shuǐ yuán) — nguồn nước 水 = thủy \"Nước\" + 源 = nguyên \"nguồn điện\" Âm Hán-Việt ghép: thủy nguyên — gợi nhớ rất gần nghĩa thật. 5. 水准 (shuǐ zhǔn) — mức độ (thành tựu,...) 水 = thủy \"Nước\" + 准 = chuẩn \"cho phép\" Âm Hán-Việt ghép: thủy chuẩn — gợi nhớ rất gần nghĩa thật. 6. 税收 (shuì shōu) — thuế, sự thu thuế 税 = thuế \"thuế\" + 收 = thu \"nhận\" Âm Hán-Việt ghép: thuế thu — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 土 — Đất đai / Thổ nhưỡng 土 (nhóm dân tộc Thổ) · 域 (lĩnh vực) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 2. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 3. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Khách sạn & homestay (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "你明天也要安静房间。",
+     "pinyin": "Nǐ míngtiān yě yào ānjìng fángjiān",
+     "vietnamese": "Bạn ngày mai cũng phòng yên tĩnh."
+    },
+    {
+     "hanzi": "他们会问 WiFi 密码。",
+     "pinyin": "Tāmen huì wèn WiFi mìmǎ",
+     "vietnamese": "Họ sẽ hỏi mật khẩu WiFi."
+    },
+    {
+     "hanzi": "她明天也要热水。",
+     "pinyin": "Tā míngtiān yě yào rèshuǐ",
+     "vietnamese": "Chị ấy ngày mai cũng xin nước nóng."
+    },
+    {
+     "hanzi": "我会报修空调。",
+     "pinyin": "Wǒ huì bàoxiū kōngtiáo",
+     "vietnamese": "Tôi sẽ báo hỏng điều hòa."
+    },
+    {
+     "hanzi": "你们会延长住宿。",
+     "pinyin": "Nǐmen huì yáncháng zhùsù",
+     "vietnamese": "Các bạn sẽ gia hạn lưu trú."
+    },
+    {
+     "hanzi": "他会办理退房。",
+     "pinyin": "Tā huì bànlǐ tuìfáng",
+     "vietnamese": "Anh ấy sẽ trả phòng."
+    },
+    {
+     "hanzi": "他能订房间。",
+     "pinyin": "Tā néng dìng fángjiān",
+     "vietnamese": "Anh ấy có thể đặt phòng."
+    },
+    {
+     "hanzi": "咱们能办理入住。",
+     "pinyin": "Zánmen néng bànlǐ rùzhù",
+     "vietnamese": "Chúng mình có thể nhận phòng."
+    },
+    {
+     "hanzi": "我们真的要安静房间。",
+     "pinyin": "Wǒmen zhēn de yào ānjìng fángjiān",
+     "vietnamese": "Chúng tôi thật sự phòng yên tĩnh."
+    },
+    {
+     "hanzi": "你能问 WiFi 密码。",
+     "pinyin": "Nǐ néng wèn WiFi mìmǎ",
+     "vietnamese": "Bạn có thể hỏi mật khẩu WiFi."
+    },
+    {
+     "hanzi": "他们真的要热水。",
+     "pinyin": "Tāmen zhēn de yào rèshuǐ",
+     "vietnamese": "Họ thật sự xin nước nóng."
+    },
+    {
+     "hanzi": "她能报修空调。",
+     "pinyin": "Tā néng bàoxiū kōngtiáo",
+     "vietnamese": "Chị ấy có thể báo hỏng điều hòa."
+    },
+    {
+     "hanzi": "我能延长住宿。",
+     "pinyin": "Wǒ néng yáncháng zhùsù",
+     "vietnamese": "Tôi có thể gia hạn lưu trú."
+    },
+    {
+     "hanzi": "你们能办理退房。",
+     "pinyin": "Nǐmen néng bànlǐ tuìfáng",
+     "vietnamese": "Các bạn có thể trả phòng."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "爱你的感觉，胜过一切语言",
+     "pinyin": "Ài nǐ de gǎnjué, shèngguò yíqiè yǔyán",
+     "vietnamese": "Cảm giác yêu em vượt lên trên mọi lời nói nơi đầu môi"
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "只要你在身边，每天都是晴天",
+     "pinyin": "Zhǐyào nǐ zài shēnbiān, měitiān dōu shì qíngtiān",
+     "vietnamese": "Chỉ cần có em bên cạnh, mỗi ngày đều là một ngày nắng ấm"
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "素胚勾勒出青花笔锋浓转淡",
+     "pinyin": "Sù pēi gōulè chū qīnghuā bǐfēng nóng zhuǎn dàn",
+     "vietnamese": "Phôi mộc vẽ nét hoa thanh, ngọn bút từ đậm đà chuyển sang thanh nhạt"
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "瓶身描绘的牡丹一如你初妆",
+     "pinyin": "Píng shēn miáohuì de mǔdan yīrú nǐ chū zhuāng",
+     "vietnamese": "Đóa mẫu đơn vẽ trên thân bình hệt như nét điểm trang thuở đầu của nàng"
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "宣纸上走笔至此搁一半",
+     "pinyin": "Xuānzhǐ shàng zǒubǐ zhìcǐ gē yíbàn",
+     "vietnamese": "Mực loang trên giấy Tuyên Thành, bút đến đây đành gác lại một nửa"
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "你的美一缕飘散，去到我去不了的地方",
+     "pinyin": "Nǐ de měi yì lǚ piāosàn, qù dào wǒ qù bù liǎo de dìfang",
+     "vietnamese": "Nhan sắc nàng như làn gió thoảng, bay đến nơi ta chẳng thể nào với tới"
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"税务\" (shuì wù)",
+     "options": [
+      "trôi chảy và thông suốt",
+      "mức độ (thành tựu",
+      "dịch vụ thuế",
+      "ngoan ngoãn"
+     ],
+     "answer": 2,
+     "explain": "\"税务\" = dịch vụ thuế. Ví dụ: dịch vụ thuế"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"水源\" (shuǐ yuán)",
+     "options": [
+      "nguồn nước",
+      "dịch vụ thuế",
+      "vùng nước",
+      "(thặng dư thương mại hoặc ngân sách)"
+     ],
+     "answer": 0,
+     "explain": "\"水源\" = nguồn nước. Ví dụ: nguồn nước"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"水域\" (shuǐ yù)",
+     "options": [
+      "dịch vụ thuế",
+      "nguồn nước",
+      "ngoan ngoãn",
+      "vùng nước"
+     ],
+     "answer": 3,
+     "explain": "\"水域\" = vùng nước. Ví dụ: vùng nước"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"水涨船高\"",
+     "options": [
+      "shuǐ zhǎng chuán gāo",
+      "shuǐ qì",
+      "shuì dài",
+      "shùn chàng"
+     ],
+     "answer": 0,
+     "explain": "\"水涨船高\" đọc là shuǐ zhǎng chuán gāo = nước lên thì thuyền lên (thành ngữ)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"水域\"",
+     "options": [
+      "shuì shōu",
+      "shuǐ yù",
+      "shùn chā",
+      "shùn chàng"
+     ],
+     "answer": 1,
+     "explain": "\"水域\" đọc là shuǐ yù = vùng nước."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"她明天也要热水。\" nghĩa là gì?",
+     "options": [
+      "Các bạn sẽ gia hạn lưu trú",
+      "Chị ấy ngày mai cũng xin nước nóng",
+      "Bạn ngày mai cũng phòng yên tĩnh",
+      "Bạn có thể hỏi mật khẩu WiFi"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Chị ấy ngày mai cũng xin nước nóng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我能延长住宿。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy có thể đặt phòng",
+      "Tôi có thể gia hạn lưu trú",
+      "Các bạn sẽ gia hạn lưu trú",
+      "Họ thật sự xin nước nóng"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Tôi có thể gia hạn lưu trú."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们也想去。\" (ví dụ 复句 — ……，也……) nghĩa là gì?",
+     "options": [
+      "Chị ấy ngày mai cũng xin nước nóng",
+      "Chúng tôi cũng muốn đi",
+      "Họ sẽ hỏi mật khẩu WiFi",
+      "Bạn ngày mai cũng phòng yên tĩnh"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 复句 — ……，也……: 也 / 都 + Động từ. 也 nghĩa là \"cũng\", 都 nghĩa là \"đều\", cả hai đứng sau chủ ngữ và trước động từ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: mức độ (thành tựu",
+     "answer": "水准",
+     "explain": "Đáp án: 水准 (shuǐ zhǔn) = mức độ (thành tựu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: nước lên thì thuyền lên (thành ngữ)",
+     "answer": "水涨船高",
+     "explain": "Đáp án: 水涨船高 (shuǐ zhǎng chuán gāo) = nước lên thì thuyền lên (thành ngữ)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: ngoan ngoãn",
+     "answer": "顺从",
+     "explain": "Đáp án: 顺从 (shùn cóng) = ngoan ngoãn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “水涨船高” (nước lên thì thuyền lên (thành ngữ)): “水涨船高” đọc là “＿＿”",
+     "answer": "shuǐ zhǎng chuán gāo",
+     "explain": "水涨船高 đọc là shuǐ zhǎng chuán gāo = nước lên thì thuyền lên (thành ngữ)."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"复句 — ……，也……\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: 也 / 都 + Động từ. 也 nghĩa là \"cũng\", 都 nghĩa là \"đều\", cả hai đứng sau chủ ngữ và trước động từ.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"步\" (bù) và \"捕\" (bǔ) chỉ khác thanh điệu. \"捕\" nghĩa là gì?",
+     "options": [
+      "ngoan ngoãn",
+      "nguồn nước",
+      "trôi chảy và thông suốt",
+      "bắt"
+     ],
+     "answer": 3,
+     "explain": "\"步\" = họ [Bu4] · \"捕\" = bắt — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"低\" (dī) và \"弟\" (dì) chỉ khác thanh điệu. \"弟\" nghĩa là gì?",
+     "options": [
+      "trôi chảy và thông suốt",
+      "nhân tiện",
+      "em trai",
+      "dịch vụ thuế"
+     ],
+     "answer": 2,
+     "explain": "\"低\" = thấp · \"弟\" = em trai — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 施加 / 充电基础设 / 快建设。",
+     "answer": "充电基础设施加快建设。",
+     "explain": "Câu đúng: 充电基础设施加快建设。 (Chōngdiàn jīchǔ shèshī jiākuài jiànshè.) — Cơ sở hạ tầng trạm sạc được xây dựng nhanh chóng."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"工\" (Công), tổng 9 nét, âm Hán-Việt \"soa\", pinyin bắt đầu \"c\" — là chữ gì?",
+     "answer": "差 (chà) — sự khác biệt",
+     "explain": "Bộ 工 (Công) gợi nghĩa, 9 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 14 từ mới, 1 điểm ngữ pháp (复句 — ……，也……). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 14 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Thị trường & chứng khoán — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 14 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 复句 — ……，也…….",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: 股票 / 基金 / 涨跌"
+ ],
+ "summary": "Ngày 902: Thị trường & chứng khoán — Ngữ pháp trọng tâm 1. 14 từ mới + 1 ngữ pháp (水汽 水土 水域 水源 水涨船高) — ngày mai: Thị trường & chứng khoán — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

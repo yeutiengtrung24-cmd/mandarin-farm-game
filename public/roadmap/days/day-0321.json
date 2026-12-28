@@ -1,0 +1,794 @@
+{
+ "meta": {
+  "day_id": 321,
+  "day_code": "0321",
+  "theme": "Xả hơi: văn hóa & game nhẹ — Công nghệ, mạng xã hội, app",
+  "target_goals": "Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm",
+  "week_topic": "Công nghệ, mạng xã hội, app",
+  "week_global": 43,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "relax",
+  "phase": 3,
+  "month": 11,
+  "week": 3,
+  "total_minutes": 25,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 5,
+  "items_count": 8,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Đọc/nghe văn hóa, truyện cười, podcast ngắn (không kiểm tra)",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0321_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “胃”: Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp. Cô giáo dạy tiếng Trung của bạn vô cù",
+     "hanzi": "他是我的好朋友，也是我的同学。你的汉语老师非常漂亮。我早上八点去上班。请给我一杯热水，谢谢！",
+     "speech": "他是我的好朋友，也是我的同学。你的汉语老师非常漂亮。我早上八点去上班。请给我一杯热水，谢谢！",
+     "options": [
+      "dạ dày",
+      "Hyundai, công ty Hàn Quốc",
+      "hoàn chỉnh",
+      "tương lai"
+     ],
+     "answer": "dạ dày",
+     "hint": "“胃” = dạ dày"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “现代化”: Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp. Cô giáo dạy tiếng Trung của bạn vô cù",
+     "hanzi": "他是我的好朋友，也是我的同学。你的汉语老师非常漂亮。我早上八点去上班。请给我一杯热水，谢谢！",
+     "speech": "他是我的好朋友，也是我的同学。你的汉语老师非常漂亮。我早上八点去上班。请给我一杯热水，谢谢！",
+     "options": [
+      "hiện đại hóa",
+      "hiện trường (của vụ án, tai nạn, v.v.)",
+      "hoàn chỉnh",
+      "tương lai"
+     ],
+     "answer": "hiện đại hóa",
+     "hint": "“现代化” = hiện đại hóa"
+    }
+   ]
+  },
+  {
+   "id": "e_0321_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi làm 3 năm trong lĩnh vực TMĐT xuyên biên giới, không chỉ am hiểu quảng bá thị trường mà còn có thể đàm phán độc lập với nhà cung cấp bằng tiếng Trung.”",
+     "hanzi": "我在跨境电商领域工作了三年，不仅熟悉市场____，而且能用中文独立和供应商谈判。",
+     "pinyin": "Wǒ zài kuàjìng diànshāng lǐngyù gōngzuò le sān nián, bùjǐn shúxī shìchǎng tuīguǎng, érqiě néng yòng Zhōngwén dúlì hé gōngyìngshāng tánpàn.",
+     "speech": "我在跨境电商领域工作了三年，不仅熟悉市场推广，而且能用中文独立和供应商谈判。",
+     "options": [
+      "推广",
+      "系统",
+      "舞蹈",
+      "显示"
+     ],
+     "answer": "推广",
+     "hint": "Đáp án: 推广 = mở rộng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Hệ thống tài chính Trung Quốc duy trì ổn định.”",
+     "hanzi": "中国金融体系保持____。",
+     "pinyin": "Zhōngguó jīnróng tǐxì bǎochí wěndìng.",
+     "speech": "中国金融体系保持稳定。",
+     "options": [
+      "稳定",
+      "系统",
+      "舞蹈",
+      "显示"
+     ],
+     "answer": "稳定",
+     "hint": "Đáp án: 稳定 = vững vàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Nghe nói đối thủ là con rùa, thỏ không nhịn được cười ha hả.”",
+     "hanzi": "____一听说对手是乌龟，忍不住哈哈大笑。",
+     "pinyin": "Tùzǐ yì tīngshuō duìshǒu shì wūguī, rěn bú zhù hāhā dà xiào.",
+     "speech": "兔子一听说对手是乌龟，忍不住哈哈大笑。",
+     "options": [
+      "兔子",
+      "系统",
+      "舞蹈",
+      "显示"
+     ],
+     "answer": "兔子",
+     "hint": "Đáp án: 兔子 = thỏ"
+    }
+   ]
+  },
+  {
+   "id": "e_0321_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “微笑”",
+     "hanzi": "微笑",
+     "pinyin": "wēi xiào",
+     "speech": "微笑",
+     "options": [
+      "cười",
+      "đề xuất",
+      "lên",
+      "hiện tượng"
+     ],
+     "answer": "cười",
+     "hint": "微笑 — wēi xiào — cười"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “五颜六色”",
+     "hanzi": "五颜六色",
+     "pinyin": "wǔ yán liù sè",
+     "speech": "五颜六色",
+     "options": [
+      "nhiều màu sắc",
+      "đề xuất",
+      "lên",
+      "hiện tượng"
+     ],
+     "answer": "nhiều màu sắc",
+     "hint": "五颜六色 — wǔ yán liù sè — nhiều màu sắc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “无效”",
+     "hanzi": "无效",
+     "pinyin": "wú xiào",
+     "speech": "无效",
+     "options": [
+      "không hợp lệ",
+      "đề xuất",
+      "lên",
+      "hiện tượng"
+     ],
+     "answer": "không hợp lệ",
+     "hint": "无效 — wú xiào — không hợp lệ"
+    }
+   ]
+  },
+  {
+   "id": "e_0321_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "吸收",
+     "pinyin": "xī shōu",
+     "speech": "吸收",
+     "options": [
+      "hấp thụ",
+      "bộ vest",
+      "đề xuất",
+      "một vở kịch"
+     ],
+     "answer": "hấp thụ",
+     "hint": "吸收 — xī shōu — hấp thụ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "土地",
+     "pinyin": "tǔ dì",
+     "speech": "土地",
+     "options": [
+      "đất",
+      "ống nhỏ giọt",
+      "thúc đẩy",
+      "một vở kịch"
+     ],
+     "answer": "đất",
+     "hint": "土地 — tǔ dì — đất"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "物业",
+     "pinyin": "wù yè",
+     "speech": "物业",
+     "options": [
+      "tài sản",
+      "ống nhỏ giọt",
+      "đề xuất",
+      "một vở kịch"
+     ],
+     "answer": "tài sản",
+     "hint": "物业 — wù yè — tài sản"
+    }
+   ]
+  },
+  {
+   "id": "e_0321_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “停留”",
+     "hanzi": "停留",
+     "pinyin": "tíng liú",
+     "speech": "停留",
+     "options": [
+      "ở lại tạm thời",
+      "mục",
+      "tương tự",
+      "(thông tục) ông ngoại"
+     ],
+     "answer": "ở lại tạm thời",
+     "hint": "停留 — tíng liú — ở lại tạm thời"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “系统”",
+     "hanzi": "系统",
+     "pinyin": "xì tǒng",
+     "speech": "系统",
+     "options": [
+      "hệ thống",
+      "mục",
+      "tương tự",
+      "bên ngoài"
+     ],
+     "answer": "hệ thống",
+     "hint": "系统 — xì tǒng — hệ thống"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “投”",
+     "hanzi": "投",
+     "pinyin": "tóu",
+     "speech": "投",
+     "options": [
+      "ném (thứ gì theo hướng cụ thể: bóng, lao, lựu đạn, v.v.)",
+      "mục",
+      "tương tự",
+      "(thông tục) ông ngoại"
+     ],
+     "answer": "ném (thứ gì theo hướng cụ thể: bóng, lao, lựu đạn, v.v.)",
+     "hint": "投 — tóu — ném (thứ gì theo hướng cụ thể: bóng, lao, lựu đạn, v.v.)"
+    }
+   ]
+  },
+  {
+   "id": "e_0321_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “同一”",
+     "hanzi": "同一",
+     "pinyin": "tóng yī",
+     "speech": "同一",
+     "options": [
+      "giống hệt",
+      "đấu trường",
+      "nhiều màu sắc",
+      "đi qua"
+     ],
+     "answer": "giống hệt",
+     "hint": "同一 — tóng yī — giống hệt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “外公”",
+     "hanzi": "外公",
+     "pinyin": "wài gōng",
+     "speech": "外公",
+     "options": [
+      "(thông tục) ông ngoại",
+      "đấu trường",
+      "nhiều màu sắc",
+      "đi qua"
+     ],
+     "answer": "(thông tục) ông ngoại",
+     "hint": "外公 — wài gōng — (thông tục) ông ngoại"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “卧室”",
+     "hanzi": "卧室",
+     "pinyin": "wò shì",
+     "speech": "卧室",
+     "options": [
+      "phòng ngủ",
+      "đấu trường",
+      "nhiều màu sắc",
+      "đi qua"
+     ],
+     "answer": "phòng ngủ",
+     "hint": "卧室 — wò shì — phòng ngủ"
+    }
+   ]
+  },
+  {
+   "id": "e_0321_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "推动",
+     "pinyin": "tuī dòng",
+     "speech": "推动",
+     "options": [
+      "thúc đẩy (ví dụ: để chấp nhận một kế hoạch)",
+      "vị trí",
+      "đau đớn",
+      "liên quan"
+     ],
+     "answer": "thúc đẩy (ví dụ: để chấp nhận một kế hoạch)",
+     "hint": "推动 — tuī dòng — thúc đẩy (ví dụ: để chấp nhận một kế hoạch)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "拖鞋",
+     "pinyin": "tuō xié",
+     "speech": "拖鞋",
+     "options": [
+      "dép lê",
+      "vị trí",
+      "đau đớn",
+      "liên quan"
+     ],
+     "answer": "dép lê",
+     "hint": "拖鞋 — tuō xié — dép lê"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "无奈",
+     "pinyin": "wú nài",
+     "speech": "无奈",
+     "options": [
+      "không có lựa chọn nào khác",
+      "nằm ở",
+      "đau đớn",
+      "liên quan"
+     ],
+     "answer": "không có lựa chọn nào khác",
+     "hint": "无奈 — wú nài — không có lựa chọn nào khác"
+    }
+   ]
+  },
+  {
+   "id": "e_0321_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi học ở thư viện.”",
+     "hanzi": "我在____馆学习。",
+     "pinyin": "Wǒ zài túshūguǎn xuéxí.",
+     "speech": "我在图书馆学习。",
+     "options": [
+      "图书",
+      "图画",
+      "文学",
+      "投"
+     ],
+     "answer": "图书",
+     "hint": "Đáp án: 图书 = sách (trong thư viện hoặc hiệu sách)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn nhớ người nhà.”",
+     "hanzi": "你____家人。",
+     "pinyin": "Nǐ xiǎngniàn jiārén",
+     "speech": "你想念家人。",
+     "options": [
+      "想念",
+      "图画",
+      "温暖",
+      "投"
+     ],
+     "answer": "想念",
+     "hint": "Đáp án: 想念 = nhớ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Gương mặt mỉm cười của em”",
+     "hanzi": "你____的脸",
+     "pinyin": "Nǐ wēixiào de liǎn",
+     "speech": "你微笑的脸",
+     "options": [
+      "微笑",
+      "图画",
+      "文学",
+      "投"
+     ],
+     "answer": "微笑",
+     "hint": "Đáp án: 微笑 = cười"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Trò chuyện thoải mái, không sửa lỗi, kết thúc bằng lời hẹn ngày mai. CHỈ dùng các từ trong danh sách được phép: 跳高(tiào gāo)、跳远(tiào yuǎn)、贴(tiē)、铁路(tiě lù)、停留(tíng liú)、通常(tōng cháng)、通行(tōng xíng)、同(tóng)、同情(tóng qíng)、同一(tóng yī)、统计(tǒng jì)、统一(tǒng yī)、痛苦(tòng kǔ)、投(tóu)、投入(tóu rù)、突出(tū chū)、图画(tú huà)、图书(tú shū)、土地(tǔ dì)、土豆(tǔ dòu)、兔子(tù zi)、团(tuán)、团队(tuán duì)、推动(tuī dòng)、推广(tuī guǎng)、推荐(tuī jiàn)、推进(tuī jìn)、退(tuì)、退出(tuì chū)、退还(tuì huán)、退休(tuì xiū)、拖鞋(tuō xié)、外部(wài bù)、外公(wài gōng)、外观(wài guān)、外婆(wài pó)、外形(wài xíng)、完美(wán měi)、完善(wán shàn)、完整(wán zhěng)、玩具(wán jù)、万一(wàn yī)、网络(Wǎng luò)、往返(wǎng fǎn)、危害(wēi hài)、威胁(wēi xié)、微笑(wēi xiào)、违法(wéi fǎ)、违反(wéi fǎn)、围(Wéi)、围巾(wéi jīn)、围绕(wéi rào)、唯一(wéi yī)、维持(wéi chí)、维修(wéi xiū)、伟大(wěi dà)、尾巴(wěi ba)、未来(wèi lái)、位于(wèi yú)、位置(wèi zhi)、胃(wèi)、温暖(wēn nuǎn)、文学(wén xué)、稳定(wěn dìng)、问卷(wèn juàn)、卧室(wò shì)、握(wò)、握手(wò shǒu)、无关(wú guān)、无奈(wú nài)、无数(wú shù)、无限(wú xiàn)、无效(wú xiào)、五颜六色(wǔ yán liù sè)、武术(wǔ shù)、舞蹈(wǔ dǎo)、舞台(wǔ tái)、物价(wù jià)、物理(wù lǐ)、物品(wù pǐn)、物业(wù yè)、物质(wù zhì)、雾(wù)、西餐(xī cān)、西装(xī zhuāng)、吸管(xī guǎn)、吸收(xī shōu)、戏(xì)、戏剧(xì jù)、系统(xì tǒng)、细节(xì jié)、下载(xià zǎi)、先后(xiān hòu)、先进(xiān jìn)、闲(xián)、显得(xiǎn de)、显然(xiǎn rán)、显示(xiǎn shì)、县(xiàn)、现场(xiàn chǎng)、现代(Xiàn dài)、现代化(xiàn dài huà)、现实(xiàn shí)、现象(xiàn xiàng)、现状(xiàn zhuàng)、限制(xiàn zhì)、线路(xiàn lù)、乡(xiāng)、乡村(xiāng cūn)、相处(xiāng chǔ)、相当(xiāng dāng)、相对(xiāng duì)、相关(xiāng guān)、相似(xiāng sì)、享受(xiǎng shòu)、响声(xiǎng shēng)、想念(xiǎng niàn)、想象(xiǎng xiàng)、向上(xiàng shàng)、项目(xiàng mù). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "跳高",
+   "pinyin": "tiào gāo"
+  },
+  {
+   "hanzi": "跳远",
+   "pinyin": "tiào yuǎn"
+  },
+  {
+   "hanzi": "贴",
+   "pinyin": "tiē"
+  },
+  {
+   "hanzi": "铁路",
+   "pinyin": "tiě lù"
+  },
+  {
+   "hanzi": "停留",
+   "pinyin": "tíng liú"
+  },
+  {
+   "hanzi": "通常",
+   "pinyin": "tōng cháng"
+  },
+  {
+   "hanzi": "通行",
+   "pinyin": "tōng xíng"
+  },
+  {
+   "hanzi": "同",
+   "pinyin": "tóng"
+  }
+ ],
+ "prompt_brief": "Trò chuyện thoải mái, không sửa lỗi, kết thúc bằng lời hẹn ngày mai.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày thư giãn — hấp thụ không áp lực",
+   "body": "Hôm nay là ngày relax (25 phút): không từ mới bắt buộc, không bài kiểm tra nặng. Mục tiêu: giữ thói quen học đều, nghe lại âm đã học, và làm quen văn hóa Trung Quốc. Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm"
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ghi chú văn hóa",
+   "body": "Văn hoá mạng và thành ngữ sống Người Trung dùng 微博, 抖音 (Douyin/TikTok bản nội), 微信 hàng ngày. Tiếng lóng mạng biến hóa nhanh — 看剧刷剧, 内卷, 摆烂… Giới trẻ còn \"hiển thị\" văn hoá qua 表情包 (emoji/sticker) và 短视频. 网络 (wǎngluò) mạng · 手机 (shǒujī) điện thoại"
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc nhẹ nhàng",
+   "sentences": [
+    {
+     "hanzi": "他们会一起吃饭。",
+     "pinyin": "Tāmen huì yìqǐ chīfàn",
+     "vietnamese": "Họ sẽ cùng ăn cơm.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "他",
+      "们",
+      "会",
+      "一",
+      "起",
+      "吃",
+      "饭"
+     ]
+    },
+    {
+     "hanzi": "我想说谢谢。",
+     "pinyin": "Wǒ xiǎng shuō xièxie",
+     "vietnamese": "Tôi muốn nói cảm ơn.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "想",
+      "说",
+      "谢",
+      "谢"
+     ]
+    },
+    {
+     "hanzi": "你能说今天很热。",
+     "pinyin": "Nǐ néng shuō jīntiān hěn rè",
+     "vietnamese": "Bạn có thể nói hôm nay nóng.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "你",
+      "能",
+      "说",
+      "今",
+      "天",
+      "很",
+      "热"
+     ]
+    },
+    {
+     "hanzi": "他想吃水果。",
+     "pinyin": "Tā xiǎng chī shuǐguǒ",
+     "vietnamese": "Anh ấy muốn ăn trái cây.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "他",
+      "想",
+      "吃",
+      "水",
+      "果"
+     ]
+    },
+    {
+     "hanzi": "我睡了个好觉。",
+     "pinyin": "wǒ shuì le gè hǎo jué 。",
+     "vietnamese": "Tôi đã có một giấc ngủ ngon.",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "我",
+      "睡",
+      "了",
+      "个",
+      "好",
+      "觉"
+     ]
+    },
+    {
+     "hanzi": "我认识这些学生。",
+     "pinyin": "wǒ rèn shí zhè xiē xué shēng 。",
+     "vietnamese": "Tôi biết những sinh viên này.",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "我",
+      "认",
+      "识",
+      "这",
+      "些",
+      "学",
+      "生"
+     ]
+    },
+    {
+     "hanzi": "你真的喜欢读书。",
+     "pinyin": "Nǐ zhēn de xǐhuan dúshū",
+     "vietnamese": "Bạn thật sự thích đọc sách.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "你",
+      "真",
+      "的",
+      "喜",
+      "欢",
+      "读",
+      "书"
+     ]
+    },
+    {
+     "hanzi": "你正在便宜一点。",
+     "pinyin": "Nǐ zhèngzài piányi yìdiǎn",
+     "vietnamese": "Bạn đang rẻ hơn một chút.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "你",
+      "正",
+      "在",
+      "便",
+      "宜",
+      "一",
+      "点"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "title": "Lời bài hát: Bạch Nương Tử Truyền Kỳ — 高胜美 (Cao Thắng Mỹ) (nghe & đọc theo)",
+   "sentences": [
+    {
+     "hanzi": "千年等一回",
+     "pinyin": "Qiānnián děng yì huí",
+     "vietnamese": "Ngàn năm đợi một lần"
+    },
+    {
+     "hanzi": "等一回啊",
+     "pinyin": "Děng yì huí a",
+     "vietnamese": "Đợi một lần nha"
+    },
+    {
+     "hanzi": "千年等一回",
+     "pinyin": "Qiānnián děng yì huí",
+     "vietnamese": "Ngàn năm đợi một lần"
+    },
+    {
+     "hanzi": "我无悔啊",
+     "pinyin": "Wǒ wúhuǐ a",
+     "vietnamese": "Tôi không hối tiếc nha"
+    },
+    {
+     "hanzi": "是谁在耳边",
+     "pinyin": "Shì shuí zài ěrbiān",
+     "vietnamese": "Ai đang bên tai"
+    },
+    {
+     "hanzi": "说爱我永不变",
+     "pinyin": "Shuō ài wǒ yǒng bú biàn",
+     "vietnamese": "Nói yêu tôi mãi không đổi"
+    },
+    {
+     "hanzi": "只为这一句",
+     "pinyin": "Zhǐ wèi zhè yí jù",
+     "vietnamese": "Chỉ vì câu này"
+    },
+    {
+     "hanzi": "还是没变",
+     "pinyin": "Háishì méi biàn",
+     "vietnamese": "Vẫn chưa thay đổi"
+    },
+    {
+     "hanzi": "西湖的水",
+     "pinyin": "Xīhú de shuǐ",
+     "vietnamese": "Nước Tây Hồ"
+    },
+    {
+     "hanzi": "千年等一回",
+     "pinyin": "Qiānnián děng yì huí",
+     "vietnamese": "Ngàn năm đợi một lần"
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại nghe nhẹ: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "他们昨天问线路了。",
+     "pinyin": "Tāmen zuótiān wèn xiànlù le",
+     "vietnamese": "Họ hôm qua đã hỏi tuyến xe."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "她昨天招手打车了。",
+     "pinyin": "Tā zuótiān zhāoshǒu dǎchē le",
+     "vietnamese": "Chị ấy hôm qua đã vẫy taxi."
+    },
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "我昨天说目的地了。",
+     "pinyin": "Wǒ zuótiān shuō mùdìdì le",
+     "vietnamese": "Tôi hôm qua đã nói nơi đến."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "你们昨天打表了。",
+     "pinyin": "Nǐmen zuótiān dǎ biǎo le",
+     "vietnamese": "Các bạn hôm qua đã bật đồng hồ."
+    },
+    {
+     "speaker": "Yến",
+     "side": "a",
+     "hanzi": "他昨天绕路了。",
+     "pinyin": "Tā zuótiān rào lù le",
+     "vietnamese": "Anh ấy hôm qua đã đi đường vòng."
+    },
+    {
+     "speaker": "Bảo",
+     "side": "b",
+     "hanzi": "咱们昨天开发票了。",
+     "pinyin": "Zánmen zuótiān kāi fāpiào le",
+     "vietnamese": "Chúng mình hôm qua đã xuất hóa đơn."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Thành ngữ hay gặp — học chơi mà nhớ lâu",
+   "body": "一分为二 (yī fēn wéi èr) — một chia thành hai 一言九鼎 (yī yán jiǔ dǐng) — một lời đáng chín đỉnh thiêng (thành ngữ); lời nói rất có trọng lượng 不念旧恶 (bù niàn jiù è) — không nhớ thù xưa (thành ngữ, từ Luận Ngữ); tha thứ và quên đi 1. 开夜车 (kāi yèchē) — Thức khuya cày việc / ôn thi xuyên đêm Nghĩa đen: Lái xe ban đêm Ví dụ: 明天要交论文，我今晚得开夜车了。 — Mai phải nộp tiểu luận rồi, tối nay tôi phải thức đêm cày thôi. 2. 走后门 (zǒu hòumén) — Chạy chọt, dùng quan hệ riêng để đạt mục đích Nghĩa đen: Đi cửa sau Ví dụ: 他凭真本事考上的，绝对没有走后门。 — Anh ấy thi đỗ bằng thực lực, tuyệt đối không đi cửa sau. 3. 碰钉子 (pèng dīngzi) — Bị từ chối phũ phàng hoặc gặp trở ngại bất ngờ Nghĩa đen: Đụng phải cái đinh Ví dụ: 没有提前预约就去拜访，结果碰了个钉子。 — Không hẹn trước mà tới thăm, kết quả bị từ chối thẳng thừng. 4. 泥菩萨过江——自身难保 (Ní púsà guò jiāng — zìshēn nán bǎo) — Thân mình còn lo chưa xong, không giúp được người khác Nghĩa đen: Bồ tát bằng đất qua sông — tự thân khó bảo toàn Ví dụ: 我现在也欠了一堆任务，真是泥菩萨过江——自身难保啊。 — Giờ tôi cũng ngập đầu công việc, đúng là ốc chẳng mang nổi mình ốc."
+  },
+  {
+   "kind": "theory",
+   "title": "Lỗi người Việt hay mắc — tự sửa trước khi sai thành thói quen",
+   "body": "1. Vần -iong/-uang/-uai: \"jiǒng\" (hướng) vs \"jiàng\" (tướng) — âm cuối -ng vs -ng khác khẩu hình. Tập đọc to cả 2. 2. 量词 nâng cao: 次(lần), 顿(bữa), 场(buổi), 件(kiện/món) — mỗi danh từ có lượng từ riêng, học theo cụm từ chứ đừng học lẻ. 3. 书面语 vs 口语 trong đề thi: phần nghe dùng khẩu ngữ ( gonna→要), phần đọc dùng thư ngữ — luyện tai với 2 tốc độ khác nhau. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Hoạt động nhẹ",
+   "items": [
+    {
+     "kind": "self",
+     "prompt": "Đọc to ghi chú văn hóa 2 lần, ghi lại 1 điều thú vị bạn học được về Trung Quốc.",
+     "answer": "Không có đáp án đúng — tự ghi nhận.",
+     "explain": "Văn hóa giúp ghi nhớ từ vựng lâu hơn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn nhẹ: \"五颜六色\" nghĩa là gì?",
+     "options": [
+      "tiếng ồn",
+      "vi phạm (pháp luật)",
+      "nhiều màu sắc",
+      "đóng kín"
+     ],
+     "answer": 2,
+     "explain": "Ôn lại từ ngày trước: 五颜六色 = nhiều màu sắc."
+    },
+    {
+     "kind": "self",
+     "prompt": "Nghe lại 3 từ đã học hôm trước, đánh dấu từ nào sắp quên để ôn lại ngày mai.",
+     "answer": "Tự đánh giá.",
+     "explain": "Ôn đều đặn quan trọng hơn học nhiều."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ngày relax hoàn thành — nghỉ ngơi và sạc lại năng lượng. Mai quay lại bài học chính."
+  }
+ ],
+ "objectives": [
+  "Nghỉ ngơi, giữ streak học tập.",
+  "Làm quen văn hóa và từ thưởng.",
+  "Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm"
+ ],
+ "summary": "Ngày relax 321: văn hóa + 0 từ thưởng. Nghỉ ngơi hợp lý cũng là một phần của việc học.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   3
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

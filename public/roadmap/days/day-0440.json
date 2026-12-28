@@ -1,0 +1,858 @@
+{
+ "meta": {
+  "day_id": 440,
+  "day_code": "0440",
+  "theme": "Tổng ôn tuần 59: Công nghệ, AI & thương mại điện tử",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Công nghệ, AI & thương mại điện tử",
+  "week_global": 59,
+  "level": "HSK 3.0 · Band 6",
+  "day_type": "review",
+  "phase": 4,
+  "month": 15,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0440_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “扩展”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "mở rộng",
+      "quay video",
+      "vật liệu",
+      "mục"
+     ],
+     "answer": "mở rộng",
+     "hint": "“扩展” = mở rộng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “快捷”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "nhanh",
+      "quay video",
+      "vật liệu",
+      "mẫu mã"
+     ],
+     "answer": "nhanh",
+     "hint": "“快捷” = nhanh"
+    }
+   ]
+  },
+  {
+   "id": "e_0440_2",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "录制",
+     "pinyin": "lù zhì",
+     "speech": "录制",
+     "options": [
+      "ghi âm hoặc ghi hình (video hoặc âm thanh)",
+      "tình trạng đường (vd. bề mặt, lưu lượng giao thông, v.v.)",
+      "liên kết (trên một trang web)",
+      "khoa trương"
+     ],
+     "answer": "ghi âm hoặc ghi hình (video hoặc âm thanh)",
+     "hint": "录制 — lù zhì — ghi âm hoặc ghi hình (video hoặc âm thanh)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "看重",
+     "pinyin": "kàn zhòng",
+     "speech": "看重",
+     "options": [
+      "coi là quan trọng",
+      "tình trạng đường (vd. bề mặt, lưu lượng giao thông, v.v.)",
+      "song phương",
+      "kế toán"
+     ],
+     "answer": "coi là quan trọng",
+     "hint": "看重 — kàn zhòng — coi là quan trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "亏损",
+     "pinyin": "kuī sǔn",
+     "speech": "亏损",
+     "options": [
+      "thâm hụt",
+      "tình trạng đường (vd. bề mặt, lưu lượng giao thông, v.v.)",
+      "song phương",
+      "khoa trương"
+     ],
+     "answer": "thâm hụt",
+     "hint": "亏损 — kuī sǔn — thâm hụt"
+    }
+   ]
+  },
+  {
+   "id": "e_0440_3",
+   "type": "synonym_choice",
+   "feature_id": 25,
+   "prompt": "Chọn từ đồng nghĩa.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “可行”",
+     "hanzi": "可行",
+     "pinyin": "kě xíng",
+     "speech": "可行",
+     "options": [
+      "khả thi",
+      "hạt",
+      "nhanh",
+      "thích"
+     ],
+     "answer": "khả thi",
+     "hint": "可行 — kě xíng — khả thi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “露”",
+     "hanzi": "露",
+     "pinyin": "Lù",
+     "speech": "露",
+     "options": [
+      "thể hiện",
+      "ngoại lệ",
+      "kế toán",
+      "thích"
+     ],
+     "answer": "thể hiện",
+     "hint": "露 — Lù — thể hiện"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “口头”",
+     "hanzi": "口头",
+     "pinyin": "kǒu tóu",
+     "speech": "口头",
+     "options": [
+      "bằng lời",
+      "hạt",
+      "nhanh",
+      "thích"
+     ],
+     "answer": "bằng lời",
+     "hint": "口头 — kǒu tóu — bằng lời"
+    }
+   ]
+  },
+  {
+   "id": "e_0440_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Kiên nhẫn chờ đợi ngày hội ngộ ở kiếp luân hồi sau”",
+     "hanzi": "等待相遇在下个____回",
+     "pinyin": "Děngdài xiāngyù zài xià ge lúnhuí",
+     "speech": "等待相遇在下个轮回",
+     "options": [
+      "轮",
+      "类别",
+      "兰花",
+      "考验"
+     ],
+     "answer": "轮",
+     "hint": "Đáp án: 轮 = bánh xe"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ngưu Lang Chức Nữ bị thiên hà chia cắt, chỉ đương đối nhau mà rơi lệ.”",
+     "hanzi": "牛郎织女被天河隔开，只能在____相对流泪。",
+     "pinyin": "Niúláng Zhīnǚ bèi tiānhé gé kāi, zhǐ néng zài liǎng àn xiāngduì liúlèi.",
+     "speech": "牛郎织女被天河隔开，只能在两岸相对流泪。",
+     "options": [
+      "两岸",
+      "类别",
+      "兰花",
+      "考验"
+     ],
+     "answer": "两岸",
+     "hint": "Đáp án: 两岸 = song phương"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Con sói tha con cừu nhỏ nhất đi ăn thịt.”",
+     "hanzi": "____把一只最小的羊叼走吃掉了。",
+     "pinyin": "Láng bǎ yì zhī zuì xiǎo de yáng diāo zǒu chī diào le.",
+     "speech": "狼把一只最小的羊叼走吃掉了。",
+     "options": [
+      "狼",
+      "理",
+      "兰花",
+      "考验"
+     ],
+     "answer": "狼",
+     "hint": "Đáp án: 狼 = sói"
+    }
+   ]
+  },
+  {
+   "id": "e_0440_5",
+   "type": "sentence_order",
+   "feature_id": 25,
+   "prompt": "Sắp xếp các câu thành đoạn mạch lạc.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “可怜”",
+     "hanzi": "可怜",
+     "pinyin": "kě lián",
+     "speech": "可怜",
+     "options": [
+      "đáng thương",
+      "cài",
+      "ngành học",
+      "sẵn lòng (làm gì đó)"
+     ],
+     "answer": "đáng thương",
+     "hint": "可怜 — kě lián — đáng thương"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “空闲”",
+     "hanzi": "空闲",
+     "pinyin": "kòng xián",
+     "speech": "空闲",
+     "options": [
+      "thời gian rảnh rỗi",
+      "cài",
+      "ngành học",
+      "sẵn lòng (làm gì đó)"
+     ],
+     "answer": "thời gian rảnh rỗi",
+     "hint": "空闲 — kòng xián — thời gian rảnh rỗi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “联想”",
+     "hanzi": "联想",
+     "pinyin": "Lián xiǎng",
+     "speech": "联想",
+     "options": [
+      "Lenovo",
+      "bằng lời",
+      "ngành học",
+      "bà lão (tôn kính)"
+     ],
+     "answer": "Lenovo",
+     "hint": "联想 — Lián xiǎng — Lenovo"
+    }
+   ]
+  },
+  {
+   "id": "e_0440_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “可怜”",
+     "hanzi": "可怜",
+     "pinyin": "kě lián",
+     "speech": "可怜",
+     "options": [
+      "đáng thương",
+      "khảo cổ",
+      "ngoại lệ",
+      "năm dương lịch"
+     ],
+     "answer": "đáng thương",
+     "hint": "可怜 — kě lián — đáng thương"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “淋”",
+     "hanzi": "淋",
+     "pinyin": "lín",
+     "speech": "淋",
+     "options": [
+      "tưới nhỏ giọt",
+      "khảo cổ",
+      "lãi (trên khoản vay)",
+      "trải qua"
+     ],
+     "answer": "tưới nhỏ giọt",
+     "hint": "淋 — lín — tưới nhỏ giọt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “落后”",
+     "hanzi": "落后",
+     "pinyin": "luò hòu",
+     "speech": "落后",
+     "options": [
+      "tụt hậu",
+      "khảo cổ",
+      "lãi (trên khoản vay)",
+      "trải qua"
+     ],
+     "answer": "tụt hậu",
+     "hint": "落后 — luò hòu — tụt hậu"
+    }
+   ]
+  },
+  {
+   "id": "e_0440_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "辣椒",
+     "pinyin": "là jiāo",
+     "speech": "辣椒",
+     "options": [
+      "ớt cay",
+      "bà lão (tôn kính)",
+      "đọc to lên",
+      "khao khát"
+     ],
+     "answer": "ớt cay",
+     "hint": "辣椒 — là jiāo — ớt cay"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "立场",
+     "pinyin": "lì chǎng",
+     "speech": "立场",
+     "options": [
+      "lập trường",
+      "chuột",
+      "sói",
+      "khao khát"
+     ],
+     "answer": "lập trường",
+     "hint": "立场 — lì chǎng — lập trường"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "可口",
+     "pinyin": "kě kǒu",
+     "speech": "可口",
+     "options": [
+      "ngon",
+      "bà lão (tôn kính)",
+      "đọc to lên",
+      "xe khách"
+     ],
+     "answer": "ngon",
+     "hint": "可口 — kě kǒu — ngon"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "dictation",
+  "synonym_choice",
+  "cloze",
+  "sentence_order",
+  "meaning_choice",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Công nghệ, AI & thương mại điện tử. CHỈ dùng các từ trong danh sách được phép: 看中(kàn zhòng)、看重(kàn zhòng)、康复(kāng fù)、考察(kǎo chá)、考古(kǎo gǔ)、考核(kǎo hé)、考验(kǎo yàn)、科(kē)、科幻(kē huàn)、科目(kē mù)、科普(kē pǔ)、可口(kě kǒu)、可怜(kě lián)、可行(kě xíng)、渴望(kě wàng)、客车(kè chē)、课题(kè tí)、肯(kěn)、恐惧(kǒng jù)、空地(kōng dì)、空闲(kòng xián)、口感(kǒu gǎn)、口号(kǒu hào)、口腔(kǒu qiāng)、口头(kǒu tóu)、扣(kòu)、枯燥(kū zào)、酷(kù)、夸(kuā)、夸奖(kuā jiǎng)、夸张(kuā zhāng)、会计(kuài jì)、快捷(kuài jié)、款(kuǎn)、款式(kuǎn shì)、亏损(kuī sǔn)、困扰(kùn rǎo)、扩展(kuò zhǎn)、辣椒(là jiāo)、来临(lái lín)、来往(lái wǎng)、赖(Lài)、兰花(lán huā)、拦(lán)、栏(lán)、烂(làn)、狼(láng)、朗读(lǎng dú)、劳动力(láo dòng lì)、牢(láo)、老实(lǎo shi)、老鼠(lǎo shǔ)、老太太(lǎo tài tai)、乐于(lè yú)、雷(Léi)、类别(lèi bié)、理(lǐ)、理财(lǐ cái)、理科(lǐ kē)、理念(lǐ niàn)、理性(lǐ xìng)、力度(lì dù)、历经(lì jīng)、历年(lìn i án)、立(Lì)、立场(lì chǎng)、利息(lì xī)、例外(lì wài)、粒(lì)、联合国(Lián hé guó)、联网(lián wǎng)、联想(Lián xiǎng)、链接(liàn jiē)、两岸(liǎng àn)、两极(liǎng jí)、晾(liàng)、料(liào)、淋(lín)、凌晨(líng chén)、浏览器(liú lǎn qì)、流程(liú chéng)、流动(liú dòng)、流量(liú liàng)、流入(liú rù)、流通(liú tōng)、楼道(lóu dào)、漏洞(lòu dòng)、露(Lù)、录像(lù xiàng)、录用(lù yòng)、录制(lù zhì)、路程(lù chéng)、路况(lù kuàng)、路面(lù miàn)、旅程(lǚ chéng)、旅途(lǚ tú)、履行(lǚ xíng)、率(lǜ)、绿化(lǜ huà)、轮(lún)、轮船(lún chuán)、轮流(lún liú)、轮椅(lún yǐ)、轮子(lún zi)、论坛(lùn tán)、落地(luò dì)、落后(luò hòu)、马虎(mǎ hu)、码头(mǎ tóu)、蚂蚁(mǎ yǐ)、嘛(má)、埋(mái)、迈(mài)、麦克风(mài kè fēng)、漫长(màn cháng)、漫画(màn huà)、盲人(máng rén)、冒(mào)、冒险(mào xiǎn)、贸易(mào yì). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "看中",
+   "pinyin": "kàn zhòng"
+  },
+  {
+   "hanzi": "看重",
+   "pinyin": "kàn zhòng"
+  },
+  {
+   "hanzi": "康复",
+   "pinyin": "kāng fù"
+  },
+  {
+   "hanzi": "考察",
+   "pinyin": "kǎo chá"
+  },
+  {
+   "hanzi": "考古",
+   "pinyin": "kǎo gǔ"
+  },
+  {
+   "hanzi": "考核",
+   "pinyin": "kǎo hé"
+  },
+  {
+   "hanzi": "考验",
+   "pinyin": "kǎo yàn"
+  },
+  {
+   "hanzi": "科",
+   "pinyin": "kē"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Công nghệ, AI & thương mại điện tử.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 435, 436, 437, 438, 439). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "冒",
+     "pinyin": "mào",
+     "vietnamese": "phát ra",
+     "note": "Hán-Việt: mạo"
+    },
+    {
+     "hanzi": "两岸",
+     "pinyin": "liǎng àn",
+     "vietnamese": "song phương",
+     "note": "Hán-Việt: lạng ngạn",
+     "example": {
+      "hanzi": "牛郎织女被天河隔开，只能在两岸相对流泪。",
+      "pinyin": "Niúláng Zhīnǚ bèi tiānhé gé kāi, zhǐ néng zài liǎng àn xiāngduì liúlèi.",
+      "vietnamese": "Ngưu Lang Chức Nữ bị thiên hà chia cắt, chỉ đương đối nhau mà rơi lệ."
+     }
+    },
+    {
+     "hanzi": "联网",
+     "pinyin": "lián wǎng",
+     "vietnamese": "kết nối (hoặc được kết nối) mạng",
+     "note": "Hán-Việt: liên võng",
+     "example": {
+      "hanzi": "移动互联网普及率很高。",
+      "pinyin": "Yídòng hùliánwǎng pǔjílǐ hěn gāo.",
+      "vietnamese": "Tỷ lệ phổ biến internet di động rất cao."
+     }
+    },
+    {
+     "hanzi": "轮流",
+     "pinyin": "lún liú",
+     "vietnamese": "luân phiên",
+     "note": "Hán-Việt: luân lưu"
+    },
+    {
+     "hanzi": "理科",
+     "pinyin": "lǐ kē",
+     "vietnamese": "khoa học tự nhiên (đối lập với nhân văn 文科)",
+     "note": "Hán-Việt: lý khoa"
+    },
+    {
+     "hanzi": "老实",
+     "pinyin": "lǎo shi",
+     "vietnamese": "thật thà",
+     "note": "Hán-Việt: lão thật"
+    },
+    {
+     "hanzi": "率",
+     "pinyin": "lǜ",
+     "vietnamese": "tỉ lệ",
+     "note": "Hán-Việt: suất",
+     "example": {
+      "hanzi": "城市绿化覆盖率提高。",
+      "pinyin": "Chéngshì lǜhuà fùgàilǜ tígāo.",
+      "vietnamese": "Tỷ lệ phủ xanh đô thị được nâng cao."
+     }
+    },
+    {
+     "hanzi": "理财",
+     "pinyin": "lǐ cái",
+     "vietnamese": "quản lý tài sản",
+     "note": "Hán-Việt: lý tài"
+    },
+    {
+     "hanzi": "劳动力",
+     "pinyin": "láo dòng lì",
+     "vietnamese": "lực lượng lao động",
+     "note": "Hán-Việt: lao động lực"
+    },
+    {
+     "hanzi": "盲人",
+     "pinyin": "máng rén",
+     "vietnamese": "người mù",
+     "note": "Hán-Việt: manh nhân"
+    },
+    {
+     "hanzi": "理念",
+     "pinyin": "lǐ niàn",
+     "vietnamese": "ý tưởng",
+     "note": "Hán-Việt: lý niệm"
+    },
+    {
+     "hanzi": "凌晨",
+     "pinyin": "líng chén",
+     "vietnamese": "rất sớm vào buổi sáng",
+     "note": "Hán-Việt: lăng thần"
+    },
+    {
+     "hanzi": "绿化",
+     "pinyin": "lǜ huà",
+     "vietnamese": "phủ xanh bằng cây trồng",
+     "note": "Hán-Việt: lục hóa",
+     "example": {
+      "hanzi": "城市绿化覆盖率提高。",
+      "pinyin": "Chéngshì lǜhuà fùgàilǜ tígāo.",
+      "vietnamese": "Tỷ lệ phủ xanh đô thị được nâng cao."
+     }
+    },
+    {
+     "hanzi": "论坛",
+     "pinyin": "lùn tán",
+     "vietnamese": "diễn đàn (để thảo luận)",
+     "note": "Hán-Việt: luận đàn"
+    },
+    {
+     "hanzi": "轮子",
+     "pinyin": "lún zi",
+     "vietnamese": "bánh xe",
+     "note": "Hán-Việt: luân tử"
+    },
+    {
+     "hanzi": "路况",
+     "pinyin": "lù kuàng",
+     "vietnamese": "tình trạng đường (vd. bề mặt",
+     "note": "Hán-Việt: lộ huống"
+    },
+    {
+     "hanzi": "楼道",
+     "pinyin": "lóu dào",
+     "vietnamese": "hành lang",
+     "note": "Hán-Việt: lâu đạo"
+    },
+    {
+     "hanzi": "狼",
+     "pinyin": "láng",
+     "vietnamese": "sói",
+     "note": "Hán-Việt: lang"
+    },
+    {
+     "hanzi": "雷",
+     "pinyin": "Léi",
+     "vietnamese": "sấm sét",
+     "note": "Hán-Việt: lôi"
+    },
+    {
+     "hanzi": "录像",
+     "pinyin": "lù xiàng",
+     "vietnamese": "quay video",
+     "note": "Hán-Việt: lục tượng"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “楼道” theo âm Hán-Việt “lâu” rồi gắn nghĩa “hành lang” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 楼道 (lóu dào) = hành lang [Hán-Việt: lâu]\n• 凌晨 (líng chén) = rất sớm vào buổi sáng [Hán-Việt: lăng]\n• 录像 (lù xiàng) = quay video [Hán-Việt: lục]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 量词 — 重、截、缕、码、枚、摊、丸、则、幢、宗\n2. 量词 — 人次\n3. 副词 — 大体、概、皆、尽、均、通通、统统、唯、唯独、唯有、无非、一概 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Xin việc & phỏng vấn",
+   "sentences": [
+    {
+     "hanzi": "你们已经谈福利了。",
+     "pinyin": "Nǐmen yǐjīng tán fúlì le",
+     "vietnamese": "Các bạn đã thảo luận phúc lợi rồi."
+    },
+    {
+     "hanzi": "他已经收到录用通知了。",
+     "pinyin": "Tā yǐjīng shōudào lùyòng tōngzhī le",
+     "vietnamese": "Anh ấy đã nhận thông báo trúng tuyển rồi."
+    },
+    {
+     "hanzi": "咱们已经拒绝offer了。",
+     "pinyin": "Zánmen yǐjīng jùjué offer le",
+     "vietnamese": "Chúng mình đã từ chối lời mời rồi."
+    },
+    {
+     "hanzi": "咱们昨天投简历了。",
+     "pinyin": "Zánmen zuótiān tóu jiǎnlì le",
+     "vietnamese": "Chúng mình hôm qua đã gửi hồ sơ."
+    },
+    {
+     "hanzi": "我们昨天写简历了。",
+     "pinyin": "Wǒmen zuótiān xiě jiǎnlì le",
+     "vietnamese": "Chúng tôi hôm qua đã viết CV."
+    },
+    {
+     "hanzi": "你昨天参加面试了。",
+     "pinyin": "Nǐ zuótiān cānjiā miànshì le",
+     "vietnamese": "Bạn hôm qua đã đi phỏng vấn."
+    },
+    {
+     "hanzi": "他们昨天介绍经验了。",
+     "pinyin": "Tāmen zuótiān jièshào jīngyàn le",
+     "vietnamese": "Họ hôm qua đã giới thiệu kinh nghiệm."
+    },
+    {
+     "hanzi": "我昨天谈福利了。",
+     "pinyin": "Wǒ zuótiān tán fúlì le",
+     "vietnamese": "Tôi hôm qua đã thảo luận phúc lợi."
+    },
+    {
+     "hanzi": "你们昨天收到录用通知了。",
+     "pinyin": "Nǐmen zuótiān shōudào lùyòng tōngzhī le",
+     "vietnamese": "Các bạn hôm qua đã nhận thông báo trúng tuyển."
+    },
+    {
+     "hanzi": "他昨天拒绝offer了。",
+     "pinyin": "Tā zuótiān jùjué offer le",
+     "vietnamese": "Anh ấy hôm qua đã từ chối lời mời."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "我们会放松心情。",
+     "pinyin": "Wǒmen huì fàngsōng xīnqíng",
+     "vietnamese": "Chúng tôi sẽ thư giãn."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "你会表达担心。",
+     "pinyin": "Nǐ huì biǎodá dānxīn",
+     "vietnamese": "Bạn sẽ bày tỏ lo lắng."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "他们明天也觉得惊讶。",
+     "pinyin": "Tāmen míngtiān yě juéde jīngyà",
+     "vietnamese": "Họ ngày mai cũng cảm thấy ngạc nhiên."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "她明天也保持平静。",
+     "pinyin": "Tā míngtiān yě bǎochí píngjìng",
+     "vietnamese": "Chị ấy ngày mai cũng giữ bình tĩnh."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "她真的感到开心。",
+     "pinyin": "Tā zhēn de gǎndào kāixīn",
+     "vietnamese": "Chị ấy thật sự cảm thấy vui."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "我真的感到难过。",
+     "pinyin": "Wǒ zhēn de gǎndào nánguò",
+     "vietnamese": "Tôi thật sự cảm thấy buồn."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 朗读 (lǎng dú) — đọc to lên 朗 = lãng \"mở và rõ ràng\" + 读 = độc \"Đọc\" Âm Hán-Việt ghép: lãng độc — gợi nhớ rất gần nghĩa thật. 2. 老实 (lǎo shi) — thật thà 老 = lão \"già (người)\" + 实 = thật \"thật\" Âm Hán-Việt ghép: lão thật — gợi nhớ rất gần nghĩa thật. 3. 老鼠 (lǎo shǔ) — chuột 老 = lão \"già (người)\" + 鼠 = thử \"chuột\" Âm Hán-Việt ghép: lão thử — gợi nhớ rất gần nghĩa thật. 4. 乐于 (lè yú) — sẵn lòng (làm gì đó) 乐 = nhạc \"vui\" + 于 = vu \"đi\" Âm Hán-Việt ghép: nhạc vu — gợi nhớ rất gần nghĩa thật. 5. 类别 (lèi bié) — phân loại 类 = loại \"loại\" + 别 = biệt \"rời khỏi\" Âm Hán-Việt ghép: loại biệt — gợi nhớ rất gần nghĩa thật. 6. 理财 (lǐ cái) — quản lý tài sản 理 = lý \"kết cấu\" + 财 = tài \"tài sản\" Âm Hán-Việt ghép: lý tài — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 土 — Đất đai / Thổ nhưỡng 场 (sân phơi) · 坛 (bàn thờ) · 地 (đất) · 埋 (chôn) 2. Bộ 木 — Cây cối / Gỗ 例 (ví dụ) · 极 (cực kỳ) · 楼 (tầng) · 况 (tình hình chung) 3. Bộ 氵 — Nước / Chất lỏng (bên trái) 淋 (tưới nhỏ giọt) · 浏 (xem lướt) · 流 (chảy) · 漏 (rò rỉ) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Câu dài nhiều lớp: tiếng Trung xếp bổ ngữ SAU trung tâm (我昨天在学校和朋友吃了饭) — đừng cắt câu theo kiểu Việt. 2. 书面语 nâng cao: 予以, 鉴于, 综上所述 — chỉ gặp trong văn bản trang trọng, không dùng trong hội thoại. 3. Phân biệt 知道/认识/了解: 知道 = biết thông tin, 认识 = quen biết người, 了解 = hiểu rõ vấn đề. Ba từ đều dịch \"biết\" trong tiếng Việt. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"老实\"?",
+     "options": [
+      "tàu thủy",
+      "thật thà",
+      "chôn",
+      "Lenovo"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: thật thà."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"率\"?",
+     "options": [
+      "trợ từ biểu thị điều gì đó hiển nhiên",
+      "tỉ lệ",
+      "kết nối (hoặc được kết nối) mạng",
+      "tụt hậu"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: tỉ lệ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"理念\"?",
+     "options": [
+      "người mù",
+      "bề mặt đường",
+      "mạo hiểm",
+      "ý tưởng"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: ý tưởng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"理财\"?",
+     "options": [
+      "bề mặt đường",
+      "sấm sét",
+      "chảy vào",
+      "quản lý tài sản"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: quản lý tài sản."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"两岸\"?",
+     "options": [
+      "liǎng àn",
+      "máng rén",
+      "lǐ niàn",
+      "Lù"
+     ],
+     "answer": 0,
+     "explain": "两岸 = liǎng àn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"冒\"?",
+     "options": [
+      "mào",
+      "lù kuàng",
+      "mǎ hu",
+      "lì dù"
+     ],
+     "answer": 0,
+     "explain": "冒 = mào."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"绿化\"?",
+     "options": [
+      "luò hòu",
+      "lì jīng",
+      "liú tōng",
+      "lǜ huà"
+     ],
+     "answer": 3,
+     "explain": "绿化 = lǜ huà."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 牛郎织女被天河隔开，只能在＿＿相对流泪。",
+     "options": [
+      "历年",
+      "类别",
+      "历经",
+      "两岸"
+     ],
+     "answer": 3,
+     "explain": "Câu đúng: 牛郎织女被天河隔开，只能在两岸相对流泪。 (Niúláng Zhīnǚ bèi tiānhé gé kāi, zhǐ néng zài liǎng àn xiāngduì liúlèi.) — Ngưu Lang Chức Nữ bị thiên hà chia cắt, chỉ đương đối nhau mà rơi lệ. · \"两岸\" = song phương."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"力\" (Sức lực / Nỗ lực), tổng 2 nét, âm Hán-Việt \"lực\", pinyin bắt đầu \"l\" — là chữ gì?",
+     "answer": "力 (lì) — sức mạnh",
+     "explain": "Bộ 力 (Sức lực / Nỗ lực) gợi nghĩa, 2 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “移动互＿＿普及率很高。” (Tỷ lệ phổ biến internet di động rất cao.)",
+     "answer": "联网",
+     "explain": "Câu đúng: 移动互联网普及率很高。 (Yídòng hùliánwǎng pǔjílǐ hěn gāo.) — “联网” = kết nối (hoặc được kết nối) mạng."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 。 / 链接 / 你们不喜欢分享",
+     "answer": "你们不喜欢分享链接。",
+     "explain": "Câu đúng: 你们不喜欢分享链接。 (Nǐmen bù xǐhuan fēnxiǎng liànjiē) — Các bạn không thích chia sẻ liên kết."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 435, 436, 437, 438, 439. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 435, 436, 437, 438, 439.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 440: ôn 5 ngày trước, 20 từ mẫu. 3 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   4
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

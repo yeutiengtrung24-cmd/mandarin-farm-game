@@ -1,0 +1,1298 @@
+{
+ "meta": {
+  "day_id": 953,
+  "day_code": "0953",
+  "theme": "Viết sáng tạo 300–400 chữ — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 12 từ mới; nắm: Miêu tả, tự sự, biện pháp tu từ",
+  "week_topic": "Viết sáng tạo 300–400 chữ",
+  "week_global": 128,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 32,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "无线",
+   "pinyin": "wú xiàn",
+   "hanViet": "vô tuyến",
+   "vietBoi": "wu xian",
+   "vietnamese": "không dây",
+   "strokes": 12,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "无线",
+    "pinyin": "wú xiàn",
+    "vietnamese": "không dây"
+   }
+  },
+  {
+   "hanzi": "无形",
+   "pinyin": "wú xíng",
+   "hanViet": "vô hình",
+   "vietBoi": "wu xinc",
+   "vietnamese": "phi vật thể",
+   "strokes": 11,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "形、副",
+   "band": 7,
+   "example": {
+    "hanzi": "无形",
+    "pinyin": "wú xíng",
+    "vietnamese": "phi vật thể"
+   }
+  },
+  {
+   "hanzi": "无须",
+   "pinyin": "wú xū",
+   "hanViet": "vô tu",
+   "vietBoi": "wu xu",
+   "vietnamese": "không cần",
+   "strokes": 13,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "副",
+   "band": 7,
+   "example": {
+    "hanzi": "无须",
+    "pinyin": "wú xū",
+    "vietnamese": "không cần"
+   }
+  },
+  {
+   "hanzi": "无意",
+   "pinyin": "wú yì",
+   "hanViet": "vô ý",
+   "vietBoi": "wu di",
+   "vietnamese": "không cố ý",
+   "strokes": 17,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动、副",
+   "band": 7,
+   "example": {
+    "hanzi": "无意",
+    "pinyin": "wú yì",
+    "vietnamese": "không cố ý"
+   }
+  },
+  {
+   "hanzi": "无忧无虑",
+   "pinyin": "wú yōu wú lǜ",
+   "hanViet": "vô ưu vô lự",
+   "vietBoi": "wu dẩu wu lu",
+   "vietnamese": "vô tư vô lo (thành ngữ)",
+   "strokes": 25,
+   "tone": [
+    2,
+    1,
+    2,
+    4
+   ],
+   "pos": "Động từ",
+   "band": 7,
+   "example": {
+    "hanzi": "无忧无虑",
+    "pinyin": "wú yōu wú lǜ",
+    "vietnamese": "vô tư vô lo (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "无缘",
+   "pinyin": "wú yuán",
+   "hanViet": "vô duyến",
+   "vietBoi": "wu doan",
+   "vietnamese": "không có cơ hội",
+   "strokes": 16,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "动、副",
+   "band": 7,
+   "example": {
+    "hanzi": "有一天，那匹马无缘无故地跑到塞外，丢掉了。",
+    "pinyin": "Yǒu yì tiān, nà pǐ mǎ wúyuán wúgù de pǎo dào sàiwài, diū diào le.",
+    "vietnamese": "Một hôm, con ngựa ấy không rõ lý do chạy ra ngoài ải, mất tích."
+   }
+  },
+  {
+   "hanzi": "无知",
+   "pinyin": "wú zhī",
+   "hanViet": "vô tri",
+   "vietBoi": "wu thri",
+   "vietnamese": "ngu dốt",
+   "strokes": 12,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "无知",
+    "pinyin": "wú zhī",
+    "vietnamese": "ngu dốt"
+   }
+  },
+  {
+   "hanzi": "五官",
+   "pinyin": "wǔ guān",
+   "hanViet": "ngũ quan",
+   "vietBoi": "ngũ quan",
+   "vietnamese": "năm cơ quan cảm giác trong y học cổ truyền (mũi, mắt, môi, lưỡi, tai 鼻目口舌耳)",
+   "strokes": 12,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "五官",
+    "pinyin": "wǔ guān",
+    "vietnamese": "năm cơ quan cảm giác trong y học cổ truyền (mũi, mắt, môi, lưỡi, tai 鼻目口舌耳)"
+   }
+  },
+  {
+   "hanzi": "五花八门",
+   "pinyin": "wǔ huā bā mén",
+   "hanViet": "ngũ hoa bát môn",
+   "vietBoi": "wu hoa ba men",
+   "vietnamese": "muôn hình vạn trạng",
+   "strokes": 16,
+   "tone": [
+    3,
+    1,
+    1,
+    2
+   ],
+   "pos": "Thành ngữ / Cụm từ cố định",
+   "band": 7,
+   "example": {
+    "hanzi": "五花八门",
+    "pinyin": "wǔ huā bā mén",
+    "vietnamese": "muôn hình vạn trạng"
+   }
+  },
+  {
+   "hanzi": "武力",
+   "pinyin": "wǔ lì",
+   "hanViet": "vũ lực",
+   "vietBoi": "wu li",
+   "vietnamese": "lực lượng quân sự",
+   "strokes": 10,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "武力",
+    "pinyin": "wǔ lì",
+    "vietnamese": "lực lượng quân sự"
+   }
+  },
+  {
+   "hanzi": "武侠",
+   "pinyin": "wǔ xiá",
+   "hanViet": "vũ hiệp",
+   "vietBoi": "wu xia",
+   "vietnamese": "hiệp sĩ võ thuật (thể loại văn học, sân khấu và điện ảnh Trung Quốc)",
+   "strokes": 16,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "武侠",
+    "pinyin": "wǔ xiá",
+    "vietnamese": "hiệp sĩ võ thuật (thể loại văn học, sân khấu và điện ảnh Trung Quốc)"
+   }
+  },
+  {
+   "hanzi": "武装",
+   "pinyin": "wǔ zhuāng",
+   "hanViet": "vũ trang",
+   "vietBoi": "wu thruanc",
+   "vietnamese": "vũ khí",
+   "strokes": 20,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "名、动",
+   "band": 7,
+   "example": {
+    "hanzi": "武装",
+    "pinyin": "wǔ zhuāng",
+    "vietnamese": "vũ khí"
+   }
+  },
+  {
+   "hanzi": "侮辱",
+   "pinyin": "wǔ rǔ",
+   "hanViet": "vũ nhục",
+   "vietBoi": "wu ru",
+   "vietnamese": "xúc phạm",
+   "strokes": 19,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "侮辱",
+    "pinyin": "wǔ rǔ",
+    "vietnamese": "xúc phạm"
+   }
+  },
+  {
+   "hanzi": "舞",
+   "pinyin": "wǔ",
+   "hanViet": "vũ",
+   "vietBoi": "wu",
+   "vietnamese": "nhảy múa",
+   "strokes": 14,
+   "tone": 3,
+   "pos": "名、动",
+   "band": 7,
+   "example": {
+    "hanzi": "两人立刻披衣起床，拿着剑到院子里舞了起来。",
+    "pinyin": "Liǎng rén lìkè pī yì qǐchuáng, názhe jiàn dào yuànzǐ lǐ wǔ le qǐlái.",
+    "vietnamese": "Hai người vội khoác áo xuống giường, cầm kiếm ra sân múa võ ngay."
+   }
+  },
+  {
+   "hanzi": "勿",
+   "pinyin": "wù",
+   "hanViet": "vật",
+   "vietBoi": "wu",
+   "vietnamese": "đừng",
+   "strokes": 4,
+   "tone": 4,
+   "pos": "副",
+   "band": 7,
+   "example": {
+    "hanzi": "勿",
+    "pinyin": "wù",
+    "vietnamese": "đừng"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0953_1",
+   "title": "时间表示法 — 钟点表示法",
+   "rule": "Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+   "example": {
+    "hanzi": "我学了三年中文。",
+    "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+    "vietnamese": "Tôi học tiếng Trung ba năm."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "Miêu tả, tự sự, biện pháp tu từ"
+ ],
+ "exercises": [
+  {
+   "id": "e_0953_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “无忧无虑”: Chàng ta linh cơ nhất động, nghĩ ra một cách khích lệ tinh thần binh sĩ. Một hôm, con ngựa",
+     "hanzi": "他灵机一动，想出了一个鼓舞士气的好办法。有一天，那匹马无缘无故地跑到塞外，丢掉了。两人立刻披衣起床，拿着剑到院子里舞了起来。",
+     "speech": "他灵机一动，想出了一个鼓舞士气的好办法。有一天，那匹马无缘无故地跑到塞外，丢掉了。两人立刻披衣起床，拿着剑到院子里舞了起来。",
+     "options": [
+      "vô tư vô lo (thành ngữ)",
+      "màu xanh biếc",
+      "yếu",
+      "con muỗi"
+     ],
+     "answer": "vô tư vô lo (thành ngữ)",
+     "hint": "“无忧无虑” = vô tư vô lo (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “武力”: Chàng ta linh cơ nhất động, nghĩ ra một cách khích lệ tinh thần binh sĩ. Một hôm, con ngựa",
+     "hanzi": "他灵机一动，想出了一个鼓舞士气的好办法。有一天，那匹马无缘无故地跑到塞外，丢掉了。两人立刻披衣起床，拿着剑到院子里舞了起来。",
+     "speech": "他灵机一动，想出了一个鼓舞士气的好办法。有一天，那匹马无缘无故地跑到塞外，丢掉了。两人立刻披衣起床，拿着剑到院子里舞了起来。",
+     "options": [
+      "lực lượng quân sự",
+      "màu xanh biếc",
+      "yếu",
+      "con muỗi"
+     ],
+     "answer": "lực lượng quân sự",
+     "hint": "“武力” = lực lượng quân sự"
+    }
+   ]
+  },
+  {
+   "id": "e_0953_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他灵机一动，想出了一个鼓舞士气的好办法。",
+     "options": [
+      "Chàng ta linh cơ nhất động, nghĩ ra một cách khích lệ tinh thần binh sĩ.",
+      "mái hiên",
+      "tao nhã",
+      "muôn hình vạn trạng"
+     ],
+     "answer": "Chàng ta linh cơ nhất động, nghĩ ra một cách khích lệ tinh thần binh sĩ.",
+     "hint": "他灵机一动，想出了一个鼓舞士气的好办法。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "有一天，那匹马无缘无故地跑到塞外，丢掉了。",
+     "options": [
+      "Một hôm, con ngựa ấy không rõ lý do chạy ra ngoài ải, mất tích.",
+      "mái hiên",
+      "tao nhã",
+      "muôn hình vạn trạng"
+     ],
+     "answer": "Một hôm, con ngựa ấy không rõ lý do chạy ra ngoài ải, mất tích.",
+     "hint": "有一天，那匹马无缘无故地跑到塞外，丢掉了。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "两人立刻披衣起床，拿着剑到院子里舞了起来。",
+     "options": [
+      "Hai người vội khoác áo xuống giường, cầm kiếm ra sân múa võ ngay.",
+      "mái hiên",
+      "tao nhã",
+      "muôn hình vạn trạng"
+     ],
+     "answer": "Hai người vội khoác áo xuống giường, cầm kiếm ra sân múa võ ngay.",
+     "hint": "两人立刻披衣起床，拿着剑到院子里舞了起来。"
+    }
+   ]
+  },
+  {
+   "id": "e_0953_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Hai người vội khoác áo xuống giường, cầm kiếm ra sân múa võ ngay.”",
+     "options": [
+      "两人立刻披衣起床，拿着剑到院子里舞了起来。",
+      "有一天，那匹马无缘无故地跑到塞外，丢掉了。",
+      "他灵机一动，想出了一个鼓舞士气的好办法。"
+     ],
+     "answer": "两人立刻披衣起床，拿着剑到院子里舞了起来。",
+     "hint": "两人立刻披衣起床，拿着剑到院子里舞了起来。 — Liǎng rén lìkè pī yì qǐchuáng, názhe jiàn dào yuànzǐ lǐ wǔ le qǐlái."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Một hôm, con ngựa ấy không rõ lý do chạy ra ngoài ải, mất tích.”",
+     "options": [
+      "有一天，那匹马无缘无故地跑到塞外，丢掉了。",
+      "两人立刻披衣起床，拿着剑到院子里舞了起来。",
+      "他灵机一动，想出了一个鼓舞士气的好办法。"
+     ],
+     "answer": "有一天，那匹马无缘无故地跑到塞外，丢掉了。",
+     "hint": "有一天，那匹马无缘无故地跑到塞外，丢掉了。 — Yǒu yì tiān, nà pǐ mǎ wúyuán wúgù de pǎo dào sàiwài, diū diào le."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Chàng ta linh cơ nhất động, nghĩ ra một cách khích lệ tinh thần binh sĩ.”",
+     "options": [
+      "他灵机一动，想出了一个鼓舞士气的好办法。",
+      "两人立刻披衣起床，拿着剑到院子里舞了起来。",
+      "有一天，那匹马无缘无故地跑到塞外，丢掉了。"
+     ],
+     "answer": "他灵机一动，想出了一个鼓舞士气的好办法。",
+     "hint": "他灵机一动，想出了一个鼓舞士气的好办法。 — Tā língjī yí dòng, xiǎng chū le yí gè gǔwǔ shìqì de hǎo bànfǎ."
+    }
+   ]
+  },
+  {
+   "id": "e_0953_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Một hôm, con ngựa ấy không rõ lý do chạy ra ngoài ải, mất tích.”",
+     "hanzi": "有一天，那匹马____无故地跑到塞外，丢掉了。",
+     "pinyin": "Yǒu yì tiān, nà pǐ mǎ wúyuán wúgù de pǎo dào sàiwài, diū diào le.",
+     "speech": "有一天，那匹马无缘无故地跑到塞外，丢掉了。",
+     "options": [
+      "无缘",
+      "文人",
+      "无可奈何",
+      "瘟疫"
+     ],
+     "answer": "无缘",
+     "hint": "Đáp án: 无缘 = không có cơ hội"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Hai người vội khoác áo xuống giường, cầm kiếm ra sân múa võ ngay.”",
+     "hanzi": "两人立刻披衣起床，拿着剑到院子里____了起来。",
+     "pinyin": "Liǎng rén lìkè pī yì qǐchuáng, názhe jiàn dào yuànzǐ lǐ wǔ le qǐlái.",
+     "speech": "两人立刻披衣起床，拿着剑到院子里舞了起来。",
+     "options": [
+      "舞",
+      "文人",
+      "无可奈何",
+      "瘟疫"
+     ],
+     "answer": "舞",
+     "hint": "Đáp án: 舞 = nhảy múa"
+    }
+   ]
+  },
+  {
+   "id": "e_0953_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “无忧无虑”",
+     "hanzi": "无忧无虑",
+     "pinyin": "wú yōu wú lǜ",
+     "speech": "无忧无虑",
+     "options": [
+      "vô tư vô lo (thành ngữ)",
+      "đoạn kết",
+      "thổn thức",
+      "màn chống muỗi"
+     ],
+     "answer": "vô tư vô lo (thành ngữ)",
+     "hint": "无忧无虑 — wú yōu wú lǜ — vô tư vô lo (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “无缘”",
+     "hanzi": "无缘",
+     "pinyin": "wú yuán",
+     "speech": "无缘",
+     "options": [
+      "không có cơ hội",
+      "đoạn kết",
+      "thổn thức",
+      "màn chống muỗi"
+     ],
+     "answer": "không có cơ hội",
+     "hint": "无缘 — wú yuán — không có cơ hội"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “无知”",
+     "hanzi": "无知",
+     "pinyin": "wú zhī",
+     "speech": "无知",
+     "options": [
+      "ngu dốt",
+      "đoạn kết",
+      "thổn thức",
+      "màn chống muỗi"
+     ],
+     "answer": "ngu dốt",
+     "hint": "无知 — wú zhī — ngu dốt"
+    }
+   ]
+  },
+  {
+   "id": "e_0953_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “武力”",
+     "hanzi": "武力",
+     "pinyin": "wǔ lì",
+     "speech": "武力",
+     "options": [
+      "lực lượng quân sự",
+      "không cố ý",
+      "không có gì để nói (thành ngữ)",
+      "vững vàng"
+     ],
+     "answer": "lực lượng quân sự",
+     "hint": "武力 — wǔ lì — lực lượng quân sự"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “无缘”",
+     "hanzi": "无缘",
+     "pinyin": "wú yuán",
+     "speech": "无缘",
+     "options": [
+      "không có cơ hội",
+      "không cố ý",
+      "không có gì để nói (thành ngữ)",
+      "vững vàng"
+     ],
+     "answer": "không có cơ hội",
+     "hint": "无缘 — wú yuán — không có cơ hội"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “武装”",
+     "hanzi": "武装",
+     "pinyin": "wǔ zhuāng",
+     "speech": "武装",
+     "options": [
+      "vũ khí",
+      "không cố ý",
+      "không có gì để nói (thành ngữ)",
+      "vững vàng"
+     ],
+     "answer": "vũ khí",
+     "hint": "武装 — wǔ zhuāng — vũ khí"
+    }
+   ]
+  },
+  {
+   "id": "e_0953_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "无形",
+     "pinyin": "wú xíng",
+     "speech": "无形",
+     "options": [
+      "phi vật thể",
+      "bày tỏ sự cảm thông, thăm hỏi, an ủi v.v.",
+      "nhiệt kế",
+      "văn bằng"
+     ],
+     "answer": "phi vật thể",
+     "hint": "无形 — wú xíng — phi vật thể"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "舞",
+     "pinyin": "wǔ",
+     "speech": "舞",
+     "options": [
+      "nhảy múa",
+      "bày tỏ sự cảm thông, thăm hỏi, an ủi v.v.",
+      "nhiệt kế",
+      "văn bằng"
+     ],
+     "answer": "nhảy múa",
+     "hint": "舞 — wǔ — nhảy múa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "无线",
+     "pinyin": "wú xiàn",
+     "speech": "无线",
+     "options": [
+      "không dây",
+      "bày tỏ sự cảm thông, thăm hỏi, an ủi v.v.",
+      "nhiệt kế",
+      "văn bằng"
+     ],
+     "answer": "không dây",
+     "hint": "无线 — wú xiàn — không dây"
+    }
+   ]
+  },
+  {
+   "id": "e_0953_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "无线",
+     "pinyin": "wú xiàn",
+     "speech": "无线",
+     "options": [
+      "không dây",
+      "vô song",
+      "không có tác dụng",
+      "theo mọi cách có thể (thành ngữ)"
+     ],
+     "answer": "không dây",
+     "hint": "无线 — wú xiàn — không dây"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "武侠",
+     "pinyin": "wǔ xiá",
+     "speech": "武侠",
+     "options": [
+      "hiệp sĩ võ thuật (thể loại văn học, sân khấu và điện ảnh Trung Quốc)",
+      "vô song",
+      "không có tác dụng",
+      "theo mọi cách có thể (thành ngữ)"
+     ],
+     "answer": "hiệp sĩ võ thuật (thể loại văn học, sân khấu và điện ảnh Trung Quốc)",
+     "hint": "武侠 — wǔ xiá — hiệp sĩ võ thuật (thể loại văn học, sân khấu và điện ảnh Trung Quốc)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "勿",
+     "pinyin": "wù",
+     "speech": "勿",
+     "options": [
+      "đừng",
+      "vô song",
+      "không có tác dụng",
+      "theo mọi cách có thể (thành ngữ)"
+     ],
+     "answer": "đừng",
+     "hint": "勿 — wù — đừng"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Viết sáng tạo 300–400 chữ. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 威望(wēi wàng)、威信(Wēi xìn)、微(wēi)、微波炉(wēi bō lú)、微不足道(wēi bù zú dào)、微观(wēi guān)、微妙(wēi miào)、微弱(wēi ruò)、微生物(wēi shēng wù)、微微(wēi wēi)、微型(wēi xíng)、为人(wéi rén)、违背(wéi bèi)、违约(wéi yuē)、违章(wéi zhāng)、围观(wéi guān)、围墙(wéi qiáng)、唯(wéi)、唯独(wéi dú)、唯有(wéi yǒu)、维权(wéi quán)、尾气(wěi qì)、尾声(wěi shēng)、纬度(wěi dù)、委婉(wěi wǎn)、委员(wěi yuán)、委员会(wěi yuán huì)、萎缩(wěi suō)、卫视(wèi shì)、卫星(wèi xīng)、未免(wèi miǎn)、未知数(wèi zhī shù)、位子(wèi zi)、味精(wèi jīng)、畏惧(wèi jù)、畏缩(wèi suō)、喂养(wèi yǎng)、蔚蓝(wèi lán)、慰劳(wèi láo)、慰问(wèi wèn)、温差(wēn chà)、温带(wēn dài)、温度计(wēn dù jì)、温泉(Wēn quán)、温室(wēn shì)、温习(wēn xí)、温馨(wēn xīn)、瘟疫(wēn yì)、文(Wén)、文盲(wén máng)、文凭(wén píng)、文人(wén rén)、文雅(wén yǎ)、蚊帐(wén zhàng)、蚊子(wén zi)、吻(wěn)、吻合(wěn hé)、紊乱(wěn luàn)、稳(wěn)、稳固(wěn gù)、稳健(wěn jiàn)、稳妥(wěn tuǒ)、稳重(wěn zhòng)、问候(wèn hòu)、问世(wèn shì)、窝(wō)、卧(wò)、卧铺(wò pù)、乌云(wū yún)、污秽(wū huì)、污蔑(wū miè)、呜咽(wū yè)、诬陷(wū xiàn)、屋檐(wū yán)、无比(wú bǐ)、无不(wú bù)、无偿(wú cháng)、无耻(wú chǐ)、无从(wú cóng)、无敌(wú dí)、无动于衷(wú dòng yú zhōng)、无非(wú fēi)、无辜(wú gū)、无故(wú gù)、无关紧要(wú guān jǐn yào)、无话可说(wú huà kě shuō)、无济于事(wú jì yú shì)、无家可归(wú jiā kě guī)、无价之宝(wú jià zhī bǎo)、无精打采(wú jīng dǎ cǎi)、无可厚非(wú kě hòu fēi)、无可奈何(wú kě nài hé)、无赖(wú lài)、无理(wú lǐ)、无力(wú lì)、无论如何(wú lùn rú hé)、无能(wú néng)、无能为力(wú néng wéi lì)、无情(wú qíng)、无穷(wú qióng)、无私(wú sī)、无所事事(wú suǒ shì shì)、无所作为(wú suǒ zuò wéi)、无条件(wú tiáo jiàn)、无微不至(wú wēi bù zhì)、无线(wú xiàn)、无形(wú xíng)、无须(wú xū)、无意(wú yì)、无忧无虑(wú yōu wú lǜ)、无缘(wú yuán)、无知(wú zhī)、五官(wǔ guān)、五花八门(wǔ huā bā mén)、武力(wǔ lì)、武侠(wǔ xiá)、武装(wǔ zhuāng)、侮辱(wǔ rǔ)、舞(wǔ)、勿(wù). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "无线",
+   "pinyin": "wú xiàn"
+  },
+  {
+   "hanzi": "无形",
+   "pinyin": "wú xíng"
+  },
+  {
+   "hanzi": "无须",
+   "pinyin": "wú xū"
+  },
+  {
+   "hanzi": "无意",
+   "pinyin": "wú yì"
+  },
+  {
+   "hanzi": "无忧无虑",
+   "pinyin": "wú yōu wú lǜ"
+  },
+  {
+   "hanzi": "无缘",
+   "pinyin": "wú yuán"
+  },
+  {
+   "hanzi": "无知",
+   "pinyin": "wú zhī"
+  },
+  {
+   "hanzi": "五官",
+   "pinyin": "wǔ guān"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Viết sáng tạo 300–400 chữ. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Viết sáng tạo 300–400 chữ. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: Miêu tả, tự sự, biện pháp tu từ Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 时间表示法 — 钟点表示法",
+   "body": "\"时间表示法 — 钟点表示法\" thuộc nhóm cách diễn đạt thời gian (时间表示法). Tiếng Trung diễn đạt thời gian rất trực quan: 点 chỉ giờ, 分 chỉ phút, 半 chỉ nửa, 刻 chỉ 15 phút. Thứ tự thời gian luôn là LỚN → NHỎ: 年→月→日→点→分, giống \"2025年3月5日下午3点\" — đọc từ năm xuống phút. Ngày trong tuần: 星期一 đến 星期日; lễ: 春节, 中秋节. Mẫu câu: Thời gian lớn → nhỏ: 年 → 月 → 日 → 点 → 分. Giải thích: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu. Ví dụ: 我学了三年中文。 (Wǒ xué le sān nián Zhōngwén.) — Tôi học tiếng Trung ba năm. ⚠️ Lỗi kinh điển: đọc thời gian sai thứ tự — phải lớn → nhỏ (3月5日 chứ không 5日3月). Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我学了三年中文。",
+     "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+     "vietnamese": "Tôi học tiếng Trung ba năm.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 静夜思 (Tĩnh Dạ Tứ — Cảm nghĩ đêm thanh tĩnh) (《静夜思》 — Lý Bạch (李白)):\n床前明月光，疑是地上霜。举头望明月，低头思故乡。\nChuáng qián míngyuè guāng, yí shì dìshàng shuāng. Jǔ tóu wàng míngyuè, dī tóu sī gùxiāng.\nÁnh trăng sáng rọi đầu giường, ngỡ là sương muối phủ mặt đất. Ngẩng đầu ngắm vầng trăng sáng, cúi đầu nhớ quê hương. Thành ngữ hôm nay — 一言难尽 (yī yán nán jìn): khó giải thích trong vài lời (thành ngữ); phức tạp và không dễ diễn đạt ngắn gọn Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "无线",
+     "pinyin": "wú xiàn",
+     "vietnamese": "không dây",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: vô tuyến · bộ 无 · bộ 纟 \"Sợi tơ / Dây dệt lụa\" — Chỉ sợi vải, sự gắn kết, dệt may, màu sắc may mặc. · 12 nét · thanh 2,4 · tần suất #5601"
+    },
+    {
+     "hanzi": "无形",
+     "pinyin": "wú xíng",
+     "vietnamese": "phi vật thể",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: vô hình · bộ 无 · 11 nét · thanh 2,2 · tần suất #10714"
+    },
+    {
+     "hanzi": "无须",
+     "pinyin": "wú xū",
+     "vietnamese": "không cần",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: vô tu · bộ 无 · 13 nét · thanh 2,1 · tần suất #11845"
+    },
+    {
+     "hanzi": "无意",
+     "pinyin": "wú yì",
+     "vietnamese": "không cố ý",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: vô ý · bộ 无 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 17 nét · thanh 2,4 · tần suất #6944"
+    },
+    {
+     "hanzi": "无忧无虑",
+     "pinyin": "wú yōu wú lǜ",
+     "vietnamese": "vô tư vô lo (thành ngữ)",
+     "note": "Hán-Việt: vô ưu vô lự · bộ 无 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 25 nét · thanh 2,1,2,4 · tần suất #19001"
+    },
+    {
+     "hanzi": "无缘",
+     "pinyin": "wú yuán",
+     "vietnamese": "không có cơ hội",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: vô duyến · bộ 无 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 16 nét · thanh 2,2 · tần suất #13331",
+     "example": {
+      "hanzi": "有一天，那匹马无缘无故地跑到塞外，丢掉了。",
+      "pinyin": "Yǒu yì tiān, nà pǐ mǎ wúyuán wúgù de pǎo dào sàiwài, diū diào le.",
+      "vietnamese": "Một hôm, con ngựa ấy không rõ lý do chạy ra ngoài ải, mất tích."
+     }
+    },
+    {
+     "hanzi": "无知",
+     "pinyin": "wú zhī",
+     "vietnamese": "ngu dốt",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: vô tri · bộ 无 · 12 nét · thanh 2,1 · tần suất #7484"
+    },
+    {
+     "hanzi": "五官",
+     "pinyin": "wǔ guān",
+     "vietnamese": "năm cơ quan cảm giác trong y học cổ truyền (mũi, mắt, môi, lưỡi, tai 鼻目口舌耳)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: ngũ quan · bộ 二 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 12 nét · thanh 3,1"
+    },
+    {
+     "hanzi": "五花八门",
+     "pinyin": "wǔ huā bā mén",
+     "vietnamese": "muôn hình vạn trạng",
+     "pos": "thành ngữ/cụm cố định",
+     "note": "thành ngữ/cụm cố định — Học nguyên cụm — không tách rời từng chữ. · Hán-Việt: ngũ hoa bát môn · bộ 二 · bộ 艹 \"Cỏ cây / Thảo mộc\" — Chỉ các loài hoa, lá trà, rau củ quả, dược liệu thảo mộc. · 16 nét · thanh 3,1,1,2 · tần suất #27751"
+    },
+    {
+     "hanzi": "武力",
+     "pinyin": "wǔ lì",
+     "vietnamese": "lực lượng quân sự",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: vũ lực · bộ 止 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 10 nét · thanh 3,4 · tần suất #10347"
+    },
+    {
+     "hanzi": "武侠",
+     "pinyin": "wǔ xiá",
+     "vietnamese": "hiệp sĩ võ thuật (thể loại văn học, sân khấu và điện ảnh Trung Quốc)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: vũ hiệp · bộ 止 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 16 nét · thanh 3,2 · tần suất #49963"
+    },
+    {
+     "hanzi": "武装",
+     "pinyin": "wǔ zhuāng",
+     "vietnamese": "vũ khí",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: vũ trang · bộ 止 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 20 nét · thanh 3,1 · tần suất #3152"
+    },
+    {
+     "hanzi": "侮辱",
+     "pinyin": "wǔ rǔ",
+     "vietnamese": "xúc phạm",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: vũ nhục · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 19 nét · thanh 3,3 · tần suất #6712"
+    },
+    {
+     "hanzi": "舞",
+     "pinyin": "wǔ",
+     "vietnamese": "nhảy múa",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: vũ · bộ 舛 · 14 nét · thanh 3 · tần suất #1675",
+     "example": {
+      "hanzi": "两人立刻披衣起床，拿着剑到院子里舞了起来。",
+      "pinyin": "Liǎng rén lìkè pī yì qǐchuáng, názhe jiàn dào yuànzǐ lǐ wǔ le qǐlái.",
+      "vietnamese": "Hai người vội khoác áo xuống giường, cầm kiếm ra sân múa võ ngay."
+     }
+    },
+    {
+     "hanzi": "勿",
+     "pinyin": "wù",
+     "vietnamese": "đừng",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: vật · bộ 勹 · 4 nét · thanh 4 · tần suất #6999"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “无忧无虑” theo âm Hán-Việt “vô” rồi gắn nghĩa “vô tư vô lo (thành ngữ)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 无忧无虑 (wú yōu wú lǜ) = vô tư vô lo (thành ngữ) [Hán-Việt: vô]\n• 五花八门 (wǔ huā bā mén) = muôn hình vạn trạng [Hán-Việt: ngũ]\n• 武装 (wǔ zhuāng) = vũ khí [Hán-Việt: vũ]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 无 (vô)",
+   "seed": {
+    "hanzi": "无",
+    "pinyin": "wú",
+    "meaning": "không có; không; không có gì; thiếu",
+    "hanviet": "vô",
+    "defEn": "negative, no, not; Kangxi radical 71",
+    "radical": "无",
+    "strokes": 4,
+    "level": 4
+   },
+   "items": [
+    {
+     "hanzi": "无线",
+     "pinyin": "wúxiàn",
+     "vietnamese": "không dây"
+    },
+    {
+     "hanzi": "无意",
+     "pinyin": "wúyì",
+     "vietnamese": "không cố ý"
+    },
+    {
+     "hanzi": "无知",
+     "pinyin": "wúzhī",
+     "vietnamese": "ngu dốt"
+    },
+    {
+     "hanzi": "无形",
+     "pinyin": "wúxíng",
+     "vietnamese": "phi vật thể"
+    },
+    {
+     "hanzi": "无须",
+     "pinyin": "wúxū",
+     "vietnamese": "không cần"
+    },
+    {
+     "hanzi": "无缘",
+     "pinyin": "wúyuán",
+     "vietnamese": "không có cơ hội"
+    },
+    {
+     "hanzi": "无忧无虑",
+     "pinyin": "wúyōu-wúlǜ",
+     "vietnamese": "vô tư vô lo (thành ngữ)"
+    },
+    {
+     "hanzi": "无法",
+     "pinyin": "wúfǎ",
+     "vietnamese": "không thể"
+    },
+    {
+     "hanzi": "无论",
+     "pinyin": "wúlùn",
+     "vietnamese": "Bất luận"
+    },
+    {
+     "hanzi": "无聊",
+     "pinyin": "wúliáo",
+     "vietnamese": "chán"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 无线 (wú xiàn) — không dây 无 = vô \"không có\" + 线 = tuyến \"chỉ\" Âm Hán-Việt ghép: vô tuyến — gợi nhớ rất gần nghĩa thật. 2. 无形 (wú xíng) — phi vật thể 无 = vô \"không có\" + 形 = hình \"xuất hiện\" Âm Hán-Việt ghép: vô hình — gợi nhớ rất gần nghĩa thật. 3. 无须 (wú xū) — không cần 无 = vô \"không có\" + 须 = tu \"phải\" Âm Hán-Việt ghép: vô tu — gợi nhớ rất gần nghĩa thật. 4. 无意 (wú yì) — không cố ý 无 = vô \"không có\" + 意 = ý \"\" Âm Hán-Việt ghép: vô ý — gợi nhớ rất gần nghĩa thật. 5. 无缘 (wú yuán) — không có cơ hội 无 = vô \"không có\" + 缘 = duyến \"cạnh\" Âm Hán-Việt ghép: vô duyến — gợi nhớ rất gần nghĩa thật. 6. 无知 (wú zhī) — ngu dốt 无 = vô \"không có\" + 知 = tri \"không biết\" Âm Hán-Việt ghép: vô tri — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 彡 — Sam 形 (xuất hiện) · 须 (phải) 2. Bộ 木 — Cây cối / Gỗ 意 () · 武 (vũ khí hạt nhân) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. 2. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 3. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Lương & phúc lợi (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "你正在报销费用。",
+     "pinyin": "Nǐ zhèngzài bàoxiāo fèiyòng",
+     "vietnamese": "Bạn đang báo chi phí."
+    },
+    {
+     "hanzi": "他们正在申请加薪。",
+     "pinyin": "Tāmen zhèngzài shēnqǐng jiāxīn",
+     "vietnamese": "Họ đang xin tăng lương."
+    },
+    {
+     "hanzi": "她正在签劳动合同。",
+     "pinyin": "Tā zhèngzài qiān láodòng hétong",
+     "vietnamese": "Chị ấy đang ký hợp đồng lao động."
+    },
+    {
+     "hanzi": "我正在了解制度。",
+     "pinyin": "Wǒ zhèngzài liǎojiě zhìdù",
+     "vietnamese": "Tôi đang tìm hiểu quy định."
+    },
+    {
+     "hanzi": "我已经发工资了。",
+     "pinyin": "Wǒ yǐjīng fā gōngzī le",
+     "vietnamese": "Tôi đã trả lương rồi."
+    },
+    {
+     "hanzi": "你们已经问奖金了。",
+     "pinyin": "Nǐmen yǐjīng wèn jiǎngjīn le",
+     "vietnamese": "Các bạn đã hỏi thưởng rồi."
+    },
+    {
+     "hanzi": "他已经交社保了。",
+     "pinyin": "Tā yǐjīng jiāo shèbǎo le",
+     "vietnamese": "Anh ấy đã đóng bảo hiểm rồi."
+    },
+    {
+     "hanzi": "咱们已经请假了。",
+     "pinyin": "Zánmen yǐjīng qǐngjià le",
+     "vietnamese": "Chúng mình đã xin nghỉ phép rồi."
+    },
+    {
+     "hanzi": "我们已经报销费用了。",
+     "pinyin": "Wǒmen yǐjīng bàoxiāo fèiyòng le",
+     "vietnamese": "Chúng tôi đã báo chi phí rồi."
+    },
+    {
+     "hanzi": "你已经申请加薪了。",
+     "pinyin": "Nǐ yǐjīng shēnqǐng jiāxīn le",
+     "vietnamese": "Bạn đã xin tăng lương rồi."
+    },
+    {
+     "hanzi": "他们已经签劳动合同了。",
+     "pinyin": "Tāmen yǐjīng qiān láodòng hétong le",
+     "vietnamese": "Họ đã ký hợp đồng lao động rồi."
+    },
+    {
+     "hanzi": "她已经了解制度了。",
+     "pinyin": "Tā yǐjīng liǎojiě zhìdù le",
+     "vietnamese": "Chị ấy đã tìm hiểu quy định rồi."
+    },
+    {
+     "hanzi": "她昨天发工资了。",
+     "pinyin": "Tā zuótiān fā gōngzī le",
+     "vietnamese": "Chị ấy hôm qua đã trả lương."
+    },
+    {
+     "hanzi": "我昨天问奖金了。",
+     "pinyin": "Wǒ zuótiān wèn jiǎngjīn le",
+     "vietnamese": "Tôi hôm qua đã hỏi thưởng."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我打算请教同事。",
+     "pinyin": "Wǒ dǎsuàn qǐngjiào tóngshì",
+     "vietnamese": "Tôi định hỏi đồng nghiệp."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你们打算加班。",
+     "pinyin": "Nǐmen dǎsuàn jiābān",
+     "vietnamese": "Các bạn định làm thêm giờ."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你们会打卡上班。",
+     "pinyin": "Nǐmen huì dǎkǎ shàngbān",
+     "vietnamese": "Các bạn sẽ chấm công."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他会开早会。",
+     "pinyin": "Tā huì kāi zǎohuì",
+     "vietnamese": "Anh ấy sẽ họp sáng."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "咱们会做汇报。",
+     "pinyin": "Zánmen huì zuò huìbào",
+     "vietnamese": "Chúng mình sẽ báo cáo."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "我们会发邮件。",
+     "pinyin": "Wǒmen huì fā yóujiàn",
+     "vietnamese": "Chúng tôi sẽ gửi email."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"武侠\" (wǔ xiá)",
+     "options": [
+      "phi vật thể",
+      "lực lượng quân sự",
+      "nhảy múa",
+      "hiệp sĩ võ thuật (thể loại văn học"
+     ],
+     "answer": 3,
+     "explain": "\"武侠\" = hiệp sĩ võ thuật (thể loại văn học. Ví dụ: hiệp sĩ võ thuật (thể loại văn học, sân khấu và điện ảnh Trung Quốc)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"武力\" (wǔ lì)",
+     "options": [
+      "ngu dốt",
+      "năm cơ quan cảm giác trong y học cổ truyền (mũi",
+      "lực lượng quân sự",
+      "hiệp sĩ võ thuật (thể loại văn học"
+     ],
+     "answer": 2,
+     "explain": "\"武力\" = lực lượng quân sự. Ví dụ: lực lượng quân sự"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"无缘\" (wú yuán)",
+     "options": [
+      "không cố ý",
+      "vũ khí",
+      "không có cơ hội",
+      "lực lượng quân sự"
+     ],
+     "answer": 2,
+     "explain": "\"无缘\" = không có cơ hội. Ví dụ: Một hôm, con ngựa ấy không rõ lý do chạy ra ngoài ải, mất tích."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"无意\"",
+     "options": [
+      "wǔ zhuāng",
+      "wú yì",
+      "wú xíng",
+      "wú yōu wú lǜ"
+     ],
+     "answer": 1,
+     "explain": "\"无意\" đọc là wú yì = không cố ý."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"武装\"",
+     "options": [
+      "wú yuán",
+      "wǔ zhuāng",
+      "wǔ guān",
+      "wú xū"
+     ],
+     "answer": 1,
+     "explain": "\"武装\" đọc là wǔ zhuāng = vũ khí."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他已经交社保了。\" nghĩa là gì?",
+     "options": [
+      "Chị ấy đang ký hợp đồng lao động",
+      "Anh ấy đã đóng bảo hiểm rồi",
+      "Tôi đang tìm hiểu quy định",
+      "Chúng mình đã xin nghỉ phép rồi"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Anh ấy đã đóng bảo hiểm rồi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"她昨天发工资了。\" nghĩa là gì?",
+     "options": [
+      "Chị ấy hôm qua đã trả lương",
+      "Tôi hôm qua đã hỏi thưởng",
+      "Bạn đang báo chi phí",
+      "Bạn đã xin tăng lương rồi"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Chị ấy hôm qua đã trả lương."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我学了三年中文。\" (ví dụ 时间表示法 — 钟点表示法) nghĩa là gì?",
+     "options": [
+      "Tôi học tiếng Trung ba năm",
+      "Họ đang xin tăng lương",
+      "Bạn đang báo chi phí",
+      "Chị ấy đang ký hợp đồng lao động"
+     ],
+     "answer": 0,
+     "explain": "Đây là ví dụ của 时间表示法 — 钟点表示法: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “有一天，那匹马＿＿无故地跑到塞外，丢掉了。” (Một hôm, con ngựa ấy không rõ lý do chạy ra ngoài ải, mất tích.)",
+     "answer": "无缘",
+     "explain": "Câu đúng: 有一天，那匹马无缘无故地跑到塞外，丢掉了。 (Yǒu yì tiān, nà pǐ mǎ wúyuán wúgù de pǎo dào sàiwài, diū diào le.) — “无缘” = không có cơ hội."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “两人立刻披衣起床，拿着剑到院子里＿＿了起来。” (Hai người vội khoác áo xuống giường, cầm kiếm ra sân múa võ ngay.)",
+     "answer": "舞",
+     "explain": "Câu đúng: 两人立刻披衣起床，拿着剑到院子里舞了起来。 (Liǎng rén lìkè pī yì qǐchuáng, názhe jiàn dào yuànzǐ lǐ wǔ le qǐlái.) — “舞” = nhảy múa."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: không dây",
+     "answer": "无线",
+     "explain": "Đáp án: 无线 (wú xiàn) = không dây."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “无知” (ngu dốt): “无知” đọc là “＿＿”",
+     "answer": "wú zhī",
+     "explain": "无知 đọc là wú zhī = ngu dốt."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"时间表示法 — 钟点表示法\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"输\" (shū) và \"鼠\" (shǔ) chỉ khác thanh điệu. \"鼠\" nghĩa là gì?",
+     "options": [
+      "vũ khí",
+      "(hình thức kết hợp) chuột",
+      "không cần",
+      "vô tư vô lo (thành ngữ)"
+     ],
+     "answer": 1,
+     "explain": "\"输\" = thua · \"鼠\" = (hình thức kết hợp) chuột — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"无理\" (wúlǐ) và \"武力\" (wǔlì) chỉ khác thanh điệu. \"武力\" nghĩa là gì?",
+     "options": [
+      "vũ khí",
+      "không có cơ hội",
+      "không dây",
+      "lực lượng quân sự"
+     ],
+     "answer": 3,
+     "explain": "\"无理\" = không hợp lý · \"武力\" = lực lượng quân sự — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 人造 / 卫星 / 从河内上空飞过。",
+     "answer": "人造卫星从河内上空飞过。",
+     "explain": "Câu đúng: 人造卫星从河内上空飞过。 (rén zào wèi xīng cóng hé nèi shàng kōng fēi guò 。) — Vệ tinh nhân tạo đã bay qua Hà Nội."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"辶\" (Bước đi / Di chuyển trên đường), tổng 12 nét, âm Hán-Việt \"duyến\", pinyin bắt đầu \"y\" — là chữ gì?",
+     "answer": "缘 (yuán) — cạnh",
+     "explain": "Bộ 辶 (Bước đi / Di chuyển trên đường) gợi nghĩa, 12 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (时间表示法 — 钟点表示法). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Viết sáng tạo 300–400 chữ — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 时间表示法 — 钟点表示法.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: Miêu tả, tự sự, biện pháp tu từ"
+ ],
+ "summary": "Ngày 953: Viết sáng tạo 300–400 chữ — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (无线 无形 无须 无意 无忧无虑) — ngày mai: Viết sáng tạo 300–400 chữ — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Lantern sway">
+<title>Lantern sway</title>
+<defs>
+  <linearGradient id="lanternRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#F98B72"/>
+    <stop offset="0.55" stop-color="#E24E3C"/>
+    <stop offset="1" stop-color="#B8322A"/>
+  </linearGradient>
+  <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="6" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<circle cx="120" cy="96" r="62" fill="#FFD98A" opacity="0.16"><animate attributeName="opacity" values="0.1;0.24;0.1" dur="3.4s" repeatCount="indefinite"/></circle>
+<g transform="translate(120 12)">
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-6 0 0;6 0 0;-6 0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="3.4s" repeatCount="indefinite"/>
+    <line x1="0" y1="0" x2="0" y2="38" stroke="#49352D" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="-17" y="38" width="34" height="11" rx="4" fill="#F2C35D" stroke="#49352D" stroke-width="2"/>
+    <path d="M-46 64 C-46 46 -28 48 0 48 C28 48 46 46 46 64 L44 94 C44 116 24 124 0 124 C-24 124 -44 116 -44 94 Z" fill="url(#lanternRed)" stroke="#49352D" stroke-width="2.4"/>
+    <path d="M-26 52 C-34 78 -32 104 -22 118 M26 52 C34 78 32 104 22 118 M-10 50 C-14 80 -13 106 -9 122 M10 50 C14 80 13 106 9 122" stroke="#F2C35D" stroke-width="2" fill="none" opacity="0.75"/>
+    <rect x="-17" y="122" width="34" height="11" rx="4" fill="#F2C35D" stroke="#49352D" stroke-width="2"/>
+    <line x1="0" y1="133" x2="0" y2="154" stroke="#49352D" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M-8 154 L8 154 L5 178 C4 183 -4 183 -5 178 Z" fill="#F2C35D" stroke="#49352D" stroke-width="1.8"/>
+    <path d="M-3 160 L-3 178 M3 160 L3 178" stroke="#E24E3C" stroke-width="1.6"/>
+    <g transform="translate(0 82)"><text x="0" y="8" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#FFE9B8" opacity="0.95">福</text></g>
+  </g>
+</g>
+</svg>

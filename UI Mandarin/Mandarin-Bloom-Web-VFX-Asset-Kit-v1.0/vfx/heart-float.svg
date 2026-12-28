@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Heart float">
+<title>Heart float</title>
+<defs>
+  <path id="heart" d="M0 14 C-20 0 -18 -16 -8 -18 C-3 -19 0 -15 0 -12 C0 -15 3 -19 8 -18 C18 -16 20 0 0 14Z"/>
+</defs>
+<g transform="translate(120 200)">
+  <g transform="translate(-54 0)"><g><animateTransform attributeName="transform" type="translate" values="0 22; -10 -50; -4 -150" dur="3.8s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.85;0" keyTimes="0;0.18;0.72;1" dur="3.8s" repeatCount="indefinite"/><use href="#heart" fill="#F17863" transform="scale(0.72)"/></g></g>
+  <g transform="translate(-14 0)"><g><animateTransform attributeName="transform" type="translate" values="0 34; 12 -40; 2 -160" dur="4.4s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.9;0" keyTimes="0;0.2;0.7;1" dur="4.4s" repeatCount="indefinite"/><use href="#heart" fill="#F2A6B6" transform="scale(0.95)"/></g></g>
+  <g transform="translate(34 0)"><g><animateTransform attributeName="transform" type="translate" values="0 26; -14 -46; -6 -140" dur="4.1s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.85;0" keyTimes="0;0.18;0.72;1" dur="4.1s" repeatCount="indefinite"/><use href="#heart" fill="#FF9B86" transform="scale(0.68)"/></g></g>
+  <g transform="translate(70 0)"><g><animateTransform attributeName="transform" type="translate" values="0 40; 16 -34; 8 -128" dur="4.8s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.2;0.7;1" dur="4.8s" repeatCount="indefinite"/><use href="#heart" fill="#F2C35D" transform="scale(0.52)"/></g></g>
+  <g transform="translate(-88 0)"><g><animateTransform attributeName="transform" type="translate" values="0 30; 10 -42; 4 -118" dur="5s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0.6;0" keyTimes="0;0.2;0.7;1" dur="5s" repeatCount="indefinite"/><use href="#heart" fill="#F7BEC9" transform="scale(0.48)"/></g></g>
+</g>
+<g fill="#F2C35D">
+  <circle cx="48" cy="120" r="2.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="190" cy="88" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.9s" begin="0.5s" repeatCount="indefinite"/></circle>
+</g>
+</svg>

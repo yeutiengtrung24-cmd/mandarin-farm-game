@@ -1,0 +1,1370 @@
+{
+ "meta": {
+  "day_id": 16,
+  "day_code": "0016",
+  "theme": "Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Âm mới & luyện phân biệt",
+  "target_goals": "Thuộc 6 từ mới, 2 bộ thủ; nắm: Biến điệu 3+3, 不, 一",
+  "week_topic": "Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi",
+  "week_global": 3,
+  "level": "HSK 3.0 · Band 1",
+  "day_type": "new",
+  "phase": 1,
+  "month": 1,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "课",
+   "pinyin": "kè",
+   "hanViet": "khóa",
+   "vietBoi": "khựa",
+   "vietnamese": "môn học",
+   "strokes": 10,
+   "tone": 4,
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "课",
+    "pinyin": "kè",
+    "vietnamese": "môn học"
+   }
+  },
+  {
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "hanViet": "khẩu",
+   "vietBoi": "khou",
+   "vietnamese": "miệng",
+   "strokes": 3,
+   "tone": 3,
+   "pos": "名、量",
+   "band": 1,
+   "example": {
+    "hanzi": "口",
+    "pinyin": "kǒu",
+    "vietnamese": "miệng"
+   }
+  },
+  {
+   "hanzi": "块",
+   "pinyin": "kuài",
+   "hanViet": "khối",
+   "vietBoi": "khoai",
+   "vietnamese": "Đồng (tiền tệ)",
+   "strokes": 7,
+   "tone": 4,
+   "pos": "量",
+   "band": 1,
+   "example": {
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "vietnamese": "Đồng (tiền tệ)"
+   }
+  },
+  {
+   "hanzi": "老师",
+   "pinyin": "lǎo shī",
+   "hanViet": "lão sư",
+   "vietBoi": "lảo sư",
+   "vietnamese": "Thầy cô giáo",
+   "strokes": 12,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "他是我的老师。",
+    "pinyin": "Tā shì wǒ de lǎoshī.",
+    "vietnamese": "Ông ấy là thầy giáo của tôi."
+   }
+  },
+  {
+   "hanzi": "了",
+   "pinyin": "le",
+   "hanViet": "liễu",
+   "vietBoi": "lơ",
+   "vietnamese": "Rồi (trợ từ hoàn thành)",
+   "strokes": 2,
+   "tone": 5,
+   "pos": "助",
+   "band": 1,
+   "example": {
+    "hanzi": "了",
+    "pinyin": "le",
+    "vietnamese": "Rồi (trợ từ hoàn thành)"
+   }
+  },
+  {
+   "hanzi": "冷",
+   "pinyin": "Lěng",
+   "hanViet": "lãnh",
+   "vietBoi": "lẩng",
+   "vietnamese": "Lạnh",
+   "strokes": 7,
+   "tone": 3,
+   "pos": "形",
+   "band": 1,
+   "example": {
+    "hanzi": "今天不冷。",
+    "pinyin": "Jīntiān bù lěng.",
+    "vietnamese": "Hôm nay không lạnh."
+   }
+  },
+  {
+   "hanzi": "里",
+   "pinyin": "lǐ",
+   "hanViet": "lý",
+   "vietBoi": "lỉ",
+   "vietnamese": "Trong",
+   "strokes": 7,
+   "tone": 3,
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "里",
+    "pinyin": "lǐ",
+    "vietnamese": "Trong"
+   }
+  },
+  {
+   "hanzi": "两",
+   "pinyin": "liǎng",
+   "hanViet": "lạng",
+   "vietBoi": "liảng",
+   "vietnamese": "hai",
+   "strokes": 7,
+   "tone": 3,
+   "pos": "数",
+   "band": 1,
+   "example": {
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "vietnamese": "hai"
+   }
+  },
+  {
+   "hanzi": "零",
+   "pinyin": "líng",
+   "hanViet": "linh",
+   "vietBoi": "líng",
+   "vietnamese": "Số không (0)",
+   "strokes": 13,
+   "tone": 2,
+   "pos": "数",
+   "band": 1,
+   "example": {
+    "hanzi": "零",
+    "pinyin": "líng",
+    "vietnamese": "Số không (0)"
+   }
+  },
+  {
+   "hanzi": "六",
+   "pinyin": "liù",
+   "hanViet": "lục",
+   "vietBoi": "liu",
+   "vietnamese": "Sáu (6)",
+   "strokes": 4,
+   "tone": 4,
+   "pos": "数",
+   "band": 1,
+   "example": {
+    "hanzi": "六",
+    "pinyin": "liù",
+    "vietnamese": "Sáu (6)"
+   }
+  },
+  {
+   "hanzi": "妈妈",
+   "pinyin": "mā ma",
+   "hanViet": "mụ mụ",
+   "vietBoi": "ma ma",
+   "vietnamese": "Mẹ",
+   "strokes": 12,
+   "tone": [
+    1,
+    5
+   ],
+   "pos": "名",
+   "band": 1,
+   "example": {
+    "hanzi": "妈妈",
+    "pinyin": "mā ma",
+    "vietnamese": "Mẹ"
+   }
+  },
+  {
+   "hanzi": "吗",
+   "pinyin": "má",
+   "hanViet": "mạ",
+   "vietBoi": "ma",
+   "vietnamese": "Không? (trợ từ nghi vấn)",
+   "strokes": 6,
+   "tone": 2,
+   "pos": "助",
+   "band": 1,
+   "example": {
+    "hanzi": "吗",
+    "pinyin": "má",
+    "vietnamese": "Không? (trợ từ nghi vấn)"
+   }
+  },
+  {
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "hanViet": "mãi",
+   "vietBoi": "mải",
+   "vietnamese": "Mua",
+   "strokes": 6,
+   "tone": 3,
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "vietnamese": "Mua"
+   }
+  },
+  {
+   "hanzi": "卖",
+   "pinyin": "mài",
+   "hanViet": "mại",
+   "vietBoi": "mai",
+   "vietnamese": "bán",
+   "strokes": 8,
+   "tone": 4,
+   "pos": "动",
+   "band": 1,
+   "example": {
+    "hanzi": "卖",
+    "pinyin": "mài",
+    "vietnamese": "bán"
+   }
+  },
+  {
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "hanViet": "mang",
+   "vietBoi": "máng",
+   "vietnamese": "Bận rộn",
+   "strokes": 6,
+   "tone": 2,
+   "pos": "形、动",
+   "band": 1,
+   "example": {
+    "hanzi": "我今天很忙。",
+    "pinyin": "Wǒ jīntiān hěn máng.",
+    "vietnamese": "Hôm nay tôi rất bận."
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0016_1",
+   "title": "Câu hỏi linh hoạt A 不 A",
+   "rule": "Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ.",
+   "example": {
+    "hanzi": "你去不去？",
+    "pinyin": "Nǐ qù bú qù?",
+    "vietnamese": "Bạn có đi không?"
+   }
+  }
+ ],
+ "focus": "Âm mới + nét viết + bộ thủ + từ vựng",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 2,
+ "grammar_points": [
+  "Biến điệu 3+3, 不, 一"
+ ],
+ "exercises": [
+  {
+   "id": "e_0016_1",
+   "type": "tone_listen",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn thanh điệu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “卖”",
+     "hanzi": "卖",
+     "pinyin": "mài",
+     "speech": "卖",
+     "options": [
+      "bán",
+      "Mua",
+      "Công ty",
+      "Kêu"
+     ],
+     "answer": "bán",
+     "hint": "卖 — mài — bán"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “两”",
+     "hanzi": "两",
+     "pinyin": "liǎng",
+     "speech": "两",
+     "options": [
+      "hai",
+      "bán",
+      "Công ty",
+      "Kêu"
+     ],
+     "answer": "hai",
+     "hint": "两 — liǎng — hai"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “零”",
+     "hanzi": "零",
+     "pinyin": "líng",
+     "speech": "零",
+     "options": [
+      "Số không (0)",
+      "bán",
+      "Công ty",
+      "Kêu"
+     ],
+     "answer": "Số không (0)",
+     "hint": "零 — líng — Số không (0)"
+    }
+   ]
+  },
+  {
+   "id": "e_0016_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn âm tiết bạn vừa nghe.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “口”",
+     "hanzi": "口",
+     "pinyin": "kǒu",
+     "speech": "口",
+     "options": [
+      "miệng",
+      "Cái",
+      "lái xe",
+      "Và"
+     ],
+     "answer": "miệng",
+     "hint": "口 — kǒu — miệng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “买”",
+     "hanzi": "买",
+     "pinyin": "mǎi",
+     "speech": "买",
+     "options": [
+      "Mua",
+      "Cái",
+      "lái xe",
+      "Và"
+     ],
+     "answer": "Mua",
+     "hint": "买 — mǎi — Mua"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “冷”",
+     "hanzi": "冷",
+     "pinyin": "Lěng",
+     "speech": "冷",
+     "options": [
+      "Lạnh",
+      "Cái",
+      "lái xe",
+      "Và"
+     ],
+     "answer": "Lạnh",
+     "hint": "冷 — Lěng — Lạnh"
+    }
+   ]
+  },
+  {
+   "id": "e_0016_3",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu + thanh điệu thành âm tiết đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “了”",
+     "hanzi": "了",
+     "pinyin": "le",
+     "speech": "了",
+     "options": [
+      "Rồi (trợ từ hoàn thành)",
+      "Quyển",
+      "Và",
+      "Không? (trợ từ nghi vấn)"
+     ],
+     "answer": "Rồi (trợ từ hoàn thành)",
+     "hint": "了 — le — Rồi (trợ từ hoàn thành)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “口”",
+     "hanzi": "口",
+     "pinyin": "kǒu",
+     "speech": "口",
+     "options": [
+      "miệng",
+      "Quyển",
+      "Và",
+      "Không? (trợ từ nghi vấn)"
+     ],
+     "answer": "miệng",
+     "hint": "口 — kǒu — miệng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “块”",
+     "hanzi": "块",
+     "pinyin": "kuài",
+     "speech": "块",
+     "options": [
+      "Đồng (tiền tệ)",
+      "Quyển",
+      "Và",
+      "Không? (trợ từ nghi vấn)"
+     ],
+     "answer": "Đồng (tiền tệ)",
+     "hint": "块 — kuài — Đồng (tiền tệ)"
+    }
+   ]
+  },
+  {
+   "id": "e_0016_4",
+   "type": "stroke_trace",
+   "feature_id": 32,
+   "prompt": "Viết theo đúng thứ tự nét.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “吗”",
+     "hanzi": "吗",
+     "pinyin": "má",
+     "speech": "吗",
+     "options": [
+      "Không? (trợ từ nghi vấn)",
+      "Lạnh",
+      "chữ Hán",
+      "Ăn"
+     ],
+     "answer": "Không? (trợ từ nghi vấn)",
+     "hint": "吗 — má — Không? (trợ từ nghi vấn)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “里”",
+     "hanzi": "里",
+     "pinyin": "lǐ",
+     "speech": "里",
+     "options": [
+      "Trong",
+      "Lạnh",
+      "chữ Hán",
+      "Ăn"
+     ],
+     "answer": "Trong",
+     "hint": "里 — lǐ — Trong"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “妈妈”",
+     "hanzi": "妈妈",
+     "pinyin": "mā ma",
+     "speech": "妈妈",
+     "options": [
+      "Mẹ",
+      "Lạnh",
+      "chữ Hán",
+      "Ăn"
+     ],
+     "answer": "Mẹ",
+     "hint": "妈妈 — mā ma — Mẹ"
+    }
+   ]
+  },
+  {
+   "id": "e_0016_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “块”",
+     "hanzi": "块",
+     "pinyin": "kuài",
+     "speech": "块",
+     "options": [
+      "Đồng (tiền tệ)",
+      "Máy tính",
+      "trẻ em",
+      "Quyển"
+     ],
+     "answer": "Đồng (tiền tệ)",
+     "hint": "块 — kuài — Đồng (tiền tệ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “老师”",
+     "hanzi": "老师",
+     "pinyin": "lǎo shī",
+     "speech": "老师",
+     "options": [
+      "Thầy cô giáo",
+      "Máy tính",
+      "trẻ em",
+      "Quyển"
+     ],
+     "answer": "Thầy cô giáo",
+     "hint": "老师 — lǎo shī — Thầy cô giáo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “零”",
+     "hanzi": "零",
+     "pinyin": "líng",
+     "speech": "零",
+     "options": [
+      "Số không (0)",
+      "Máy tính",
+      "trẻ em",
+      "Quyển"
+     ],
+     "answer": "Số không (0)",
+     "hint": "零 — líng — Số không (0)"
+    }
+   ]
+  },
+  {
+   "id": "e_0016_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “老师”",
+     "hanzi": "老师",
+     "pinyin": "lǎo shī",
+     "speech": "老师",
+     "options": [
+      "Thầy cô giáo",
+      "thành viên gia đình",
+      "Không? (trợ từ nghi vấn)",
+      "Yêu"
+     ],
+     "answer": "Thầy cô giáo",
+     "hint": "老师 — lǎo shī — Thầy cô giáo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “六”",
+     "hanzi": "六",
+     "pinyin": "liù",
+     "speech": "六",
+     "options": [
+      "Sáu (6)",
+      "thành viên gia đình",
+      "Không? (trợ từ nghi vấn)",
+      "Yêu"
+     ],
+     "answer": "Sáu (6)",
+     "hint": "六 — liù — Sáu (6)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “吗”",
+     "hanzi": "吗",
+     "pinyin": "má",
+     "speech": "吗",
+     "options": [
+      "Không? (trợ từ nghi vấn)",
+      "thành viên gia đình",
+      "Mẹ",
+      "Yêu"
+     ],
+     "answer": "Không? (trợ từ nghi vấn)",
+     "hint": "吗 — má — Không? (trợ từ nghi vấn)"
+    }
+   ]
+  },
+  {
+   "id": "e_0016_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Ghép chữ với bộ thủ tương ứng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “块”",
+     "hanzi": "块",
+     "pinyin": "kuài",
+     "speech": "块",
+     "options": [
+      "Đồng (tiền tệ)",
+      "đọc sách",
+      "Xin lỗi",
+      "món"
+     ],
+     "answer": "Đồng (tiền tệ)",
+     "hint": "块 — kuài — Đồng (tiền tệ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “两”",
+     "hanzi": "两",
+     "pinyin": "liǎng",
+     "speech": "两",
+     "options": [
+      "hai",
+      "đọc sách",
+      "Xin lỗi",
+      "món"
+     ],
+     "answer": "hai",
+     "hint": "两 — liǎng — hai"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “口”",
+     "hanzi": "口",
+     "pinyin": "kǒu",
+     "speech": "口",
+     "options": [
+      "miệng",
+      "đọc sách",
+      "Xin lỗi",
+      "món"
+     ],
+     "answer": "miệng",
+     "hint": "口 — kǒu — miệng"
+    }
+   ]
+  },
+  {
+   "id": "e_0016_8",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "口",
+     "pinyin": "kǒu",
+     "speech": "口",
+     "options": [
+      "miệng",
+      "cho",
+      "Vui vẻ",
+      "Đọc"
+     ],
+     "answer": "miệng",
+     "hint": "口 — kǒu — miệng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "吗",
+     "pinyin": "má",
+     "speech": "吗",
+     "options": [
+      "Không? (trợ từ nghi vấn)",
+      "cho",
+      "Vui vẻ",
+      "Đọc"
+     ],
+     "answer": "Không? (trợ từ nghi vấn)",
+     "hint": "吗 — má — Không? (trợ từ nghi vấn)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "买",
+     "pinyin": "mǎi",
+     "speech": "买",
+     "options": [
+      "Mua",
+      "cho",
+      "Vui vẻ",
+      "Đọc"
+     ],
+     "answer": "Mua",
+     "hint": "买 — mǎi — Mua"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_listen",
+  "minimal_pair",
+  "pinyin_builder",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Vai trò ngày: Âm mới & luyện phân biệt. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 爱(ài)、吧(bā)、白天(bái tiān)、百(Bǎi)、半(bàn)、包子(bāo zi)、杯子(bēi zi)、本(běn)、边(biān)、病(bìng)、不客气(bù kè qi)、不要(bù yào)、菜(cài)、唱(chàng)、超市(chāo shì)、车(Chē)、吃(chī)、出租车(chū zū chē)、穿(chuān)、打电话(dǎ diàn huà)、大家(dà jiā)、大学(Dà xué)、大学生(dà xué shēng)、到(dào)、的(de)、弟弟(dì di)、第(dì)、点(diǎn)、电话(diàn huà)、电脑(diàn nǎo)、电视(diàn shì)、电影(diàn yǐng)、电影院(diàn yǐng yuàn)、店(diàn)、东西(dōng xī)、都(Dū)、读(dòu)、读书(dú shū)、对(duì)、对不起(duì bu qǐ)、多(duō)、多少(duō shǎo)、儿子(ér zi)、二(èr)、饭(fàn)、饭店(fàn diàn)、房间(fáng jiān)、飞机(fēi jī)、非常(fēi cháng)、分(fēn)、分钟(fēn zhōng)、高兴(gāo xìng)、哥哥(gē ge)、歌(gē)、个(gě)、给(gěi)、工作(gōng zuò)、公司(gōng sī)、狗(gǒu)、贵(guì)、国(Guó)、还(Huán)、孩子(hái zi)、汉语(Hàn yǔ)、汉字(hàn zì)、好吃(hǎo chī)、好看(hǎo kàn)、好听(hǎo tīng)、好玩儿(hǎo wán r)、号(háo)、和(hé)、后(Hòu)、回(huí)、会(huì)、火车(huǒ chē)、鸡蛋(jī dàn)、几(jī)、家人(jiā rén)、见(jiàn)、件(jiàn)、叫(jiào)、姐姐(jiě jie)、今年(jīn nián)、今天(jīn tiān)、觉得(jué de)、开(kāi)、开车(kāi chē)、看病(kàn bìng)、看见(kàn jiàn)、可以(kě yǐ)、课(kè)、口(kǒu)、块(kuài)、老师(lǎo shī)、了(le)、冷(Lěng)、里(lǐ)、两(liǎng)、零(líng)、六(liù)、妈妈(mā ma)、吗(má)、买(mǎi)、卖(mài)、忙(máng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "课",
+   "pinyin": "kè"
+  },
+  {
+   "hanzi": "口",
+   "pinyin": "kǒu"
+  },
+  {
+   "hanzi": "块",
+   "pinyin": "kuài"
+  },
+  {
+   "hanzi": "老师",
+   "pinyin": "lǎo shī"
+  },
+  {
+   "hanzi": "了",
+   "pinyin": "le"
+  },
+  {
+   "hanzi": "冷",
+   "pinyin": "Lěng"
+  },
+  {
+   "hanzi": "里",
+   "pinyin": "lǐ"
+  },
+  {
+   "hanzi": "两",
+   "pinyin": "liǎng"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Vai trò ngày: Âm mới & luyện phân biệt. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 2 bộ thủ; nắm: Biến điệu 3+3, 不, 一 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: Câu hỏi linh hoạt A 不 A",
+   "body": "Điểm ngữ pháp hôm nay: \"Câu hỏi linh hoạt A 不 A\". Giải thích: Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ. Ví dụ: 你去不去？ (Nǐ qù bú qù?) — Bạn có đi không?. Theo giáo trình HSK 3.0 (副词 — 否定副词): 不、没（有）、不要 Câu mẫu chuẩn: 她不是老师。 / 我没看电视。 / 她去超市了，我没有去。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "你去不去？",
+     "pinyin": "Nǐ qù bú qù?",
+     "vietnamese": "Bạn có đi không?",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "课",
+     "pinyin": "kè",
+     "vietnamese": "môn học",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khóa · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 10 nét · thanh 4 · tần suất #1517"
+    },
+    {
+     "hanzi": "口",
+     "pinyin": "kǒu",
+     "vietnamese": "miệng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: khẩu · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 3 nét · thanh 3 · tần suất #637"
+    },
+    {
+     "hanzi": "块",
+     "pinyin": "kuài",
+     "vietnamese": "Đồng (tiền tệ)",
+     "pos": "lượng từ",
+     "note": "lượng từ — Đơn vị đếm — đứng giữa số từ và danh từ: 三本书. · Hán-Việt: khối · bộ 土 · bộ 土 \"Đất đai / Thổ nhưỡng\" — Chỉ mặt đất, vị trí địa lý, bờ thành, tường đất. · 7 nét · thanh 4 · tần suất #483"
+    },
+    {
+     "hanzi": "老师",
+     "pinyin": "lǎo shī",
+     "vietnamese": "Thầy cô giáo",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: lão sư · bộ 老 · bộ 厂 \"Vách đá / Nhà xưởng\" — Chỉ vách núi, nhà máy, công xưởng rộng lớn. · 12 nét · thanh 3,1 · tần suất #799",
+     "example": {
+      "hanzi": "他是我的老师。",
+      "pinyin": "Tā shì wǒ de lǎoshī.",
+      "vietnamese": "Ông ấy là thầy giáo của tôi."
+     }
+    },
+    {
+     "hanzi": "了",
+     "pinyin": "le",
+     "vietnamese": "Rồi (trợ từ hoàn thành)",
+     "pos": "trợ từ",
+     "note": "trợ từ — Hư từ đánh dấu ngữ pháp — 的/了/着/得/地… · Hán-Việt: liễu · bộ 亅 · 2 nét · thanh 5 · tần suất #3"
+    },
+    {
+     "hanzi": "冷",
+     "pinyin": "Lěng",
+     "vietnamese": "Lạnh",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: lãnh · bộ 冫 · 7 nét · thanh 3 · tần suất #1027",
+     "example": {
+      "hanzi": "今天不冷。",
+      "pinyin": "Jīntiān bù lěng.",
+      "vietnamese": "Hôm nay không lạnh."
+     }
+    },
+    {
+     "hanzi": "里",
+     "pinyin": "lǐ",
+     "vietnamese": "Trong",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: lý · bộ 里 · 7 nét · thanh 3 · tần suất #75"
+    },
+    {
+     "hanzi": "两",
+     "pinyin": "liǎng",
+     "vietnamese": "hai",
+     "pos": "số từ",
+     "note": "số từ — Số đếm — hai dùng 两 khi đếm vật; số thứ tự có 第. · Hán-Việt: lạng · bộ 一 · 7 nét · thanh 3 · tần suất #81"
+    },
+    {
+     "hanzi": "零",
+     "pinyin": "líng",
+     "vietnamese": "Số không (0)",
+     "pos": "số từ",
+     "note": "số từ — Số đếm — hai dùng 两 khi đếm vật; số thứ tự có 第. · Hán-Việt: linh · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 13 nét · thanh 2 · tần suất #3623"
+    },
+    {
+     "hanzi": "六",
+     "pinyin": "liù",
+     "vietnamese": "Sáu (6)",
+     "pos": "số từ",
+     "note": "số từ — Số đếm — hai dùng 两 khi đếm vật; số thứ tự có 第. · Hán-Việt: lục · bộ 八 · 4 nét · thanh 4 · tần suất #802"
+    },
+    {
+     "hanzi": "妈妈",
+     "pinyin": "mā ma",
+     "vietnamese": "Mẹ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: mụ mụ · bộ 女 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 12 nét · thanh 1,5 · tần suất #527"
+    },
+    {
+     "hanzi": "吗",
+     "pinyin": "má",
+     "vietnamese": "Không? (trợ từ nghi vấn)",
+     "pos": "trợ từ",
+     "note": "trợ từ — Hư từ đánh dấu ngữ pháp — 的/了/着/得/地… · Hán-Việt: mạ · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 6 nét · thanh 2 · tần suất #83"
+    },
+    {
+     "hanzi": "买",
+     "pinyin": "mǎi",
+     "vietnamese": "Mua",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: mãi · bộ 大 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 6 nét · thanh 3 · tần suất #240"
+    },
+    {
+     "hanzi": "卖",
+     "pinyin": "mài",
+     "vietnamese": "bán",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: mại · bộ 十 · 8 nét · thanh 4 · tần suất #590"
+    },
+    {
+     "hanzi": "忙",
+     "pinyin": "máng",
+     "vietnamese": "Bận rộn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: mang · bộ 忄 · bộ 忄 \"Tâm trạng / Cảm xúc (bên trái)\" — Chỉ cảm xúc, tâm lý, tính tình, thói quen. · 6 nét · thanh 2 · tần suất #859",
+     "example": {
+      "hanzi": "我今天很忙。",
+      "pinyin": "Wǒ jīntiān hěn máng.",
+      "vietnamese": "Hôm nay tôi rất bận."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “老师” theo âm Hán-Việt “lão” rồi gắn nghĩa “Thầy cô giáo” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 老师 (lǎo shī) = Thầy cô giáo [Hán-Việt: lão]\n• 妈妈 (mā ma) = Mẹ [Hán-Việt: mụ]\n• 零 (líng) = Số không (0) [Hán-Việt: linh]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 讠 — Lời nói / Ngôn ngữ Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. Mẹo nhớ: 讠 làn sóng âm thanh phát ra khi mở lời nói chuyện. 2. Bộ 口 — Miệng / Khẩu Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. Mẹo nhớ: 口 trông giống cái miệng đang mở vuông vắn. 3. Bộ 土 — Đất đai / Thổ nhưỡng Chỉ mặt đất, vị trí địa lý, bờ thành, tường đất. Mẹo nhớ: 土 mầm cây vươn lên từ lòng đất mẹ. 4. Bộ 厂 — Vách đá / Nhà xưởng Chỉ vách núi, nhà máy, công xưởng rộng lớn. Mẹo nhớ: 厂 mái đá nhô ra che chắn bên dưới. 5. Bộ 雨 — Mưa / Thời tiết Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. Mẹo nhớ: 雨 hạt mưa rơi rả rích từ đám mây trên trời. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 口 (khẩu)",
+   "seed": {
+    "hanzi": "口",
+    "pinyin": "kǒu",
+    "meaning": "miệng; lượng từ cho những thứ có miệng (người, động vật nuôi, đại bác, giếng, v.v.); lượng từ cho vết cắn hoặc ngụm",
+    "hanviet": "khẩu",
+    "defEn": "mouth; open end; entrance, gate",
+    "radical": "口",
+    "strokes": 3,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "出口",
+     "pinyin": "chūkǒu",
+     "vietnamese": "lối ra"
+    },
+    {
+     "hanzi": "口语",
+     "pinyin": "kǒuyǔ",
+     "vietnamese": "lời nói thông thường"
+    },
+    {
+     "hanzi": "人口",
+     "pinyin": "rénkǒu",
+     "vietnamese": "dân số"
+    },
+    {
+     "hanzi": "口号",
+     "pinyin": "kǒuhào",
+     "vietnamese": "khẩu hiệu"
+    },
+    {
+     "hanzi": "一口气",
+     "pinyin": "yìkǒuqì",
+     "vietnamese": "một hơi"
+    },
+    {
+     "hanzi": "可口",
+     "pinyin": "kěkǒu",
+     "vietnamese": "ngon"
+    },
+    {
+     "hanzi": "开口",
+     "pinyin": "kāi kǒu",
+     "vietnamese": "mở miệng"
+    },
+    {
+     "hanzi": "口气",
+     "pinyin": "kǒuqì",
+     "vietnamese": "tông giọng"
+    },
+    {
+     "hanzi": "口子",
+     "pinyin": "kǒuzi",
+     "vietnamese": "lỗ"
+    },
+    {
+     "hanzi": "两口子",
+     "pinyin": "liǎngkǒuzi",
+     "vietnamese": "vợ chồng"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 口 — Miệng / Khẩu 口 (miệng) · 吗 () Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thanh 3 (hỏi): đọc NGẮN và bật hơi — không kéo dài thành nặng như thanh Việt. Nhiều bạn đọc 3 thành nặng → sai nghĩa (买 mǎi vs 了 le). 2. Không chia động từ: đừng thêm \"đã/sẽ/đang\" kiểu Việt — thời gian dùng 了/过/着 hoặc từ chỉ thời gian (昨天, 明天). 3. Phụ âm f/h: người Việt đọc f = /f/ nhưng hầu như không dùng — \"fēn\" (phần) hay bị đọc thành \"hēn\". Tập đọc f nhẹ, răng chạm môi. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Số điện thoại & liên lạc (chỉ dùng chữ đã học, đọc to theo pinyin) — kèm câu luyện tập mở rộng",
+   "sentences": [
+    {
+     "hanzi": "谢谢你。",
+     "pinyin": "Xièxie nǐ.",
+     "vietnamese": "Cảm ơn bạn."
+    },
+    {
+     "hanzi": "你是对的。",
+     "pinyin": "Nǐ shì duì de.",
+     "vietnamese": "Bạn đúng."
+    },
+    {
+     "hanzi": "她会打电话。",
+     "pinyin": "Tā huì dǎ diànhuà",
+     "vietnamese": "Chị ấy sẽ gọi điện thoại."
+    },
+    {
+     "hanzi": "你可以打电话吗？",
+     "pinyin": "Nǐ kěyǐ dǎ diànhuà ma",
+     "vietnamese": "Bạn có thể gọi điện thoại không?"
+    },
+    {
+     "hanzi": "你很少回电话。",
+     "pinyin": "Nǐ hěn shǎo huí diànhuà",
+     "vietnamese": "Bạn ít khi gọi lại."
+    },
+    {
+     "hanzi": "他是不是老师？",
+     "pinyin": "Tā shì bú shì lǎoshī?",
+     "vietnamese": "Anh ấy có phải giáo viên không?",
+     "lvl": 2,
+     "src": "grammar_ex",
+     "chars": [
+      "他",
+      "是",
+      "不",
+      "是",
+      "老",
+      "师"
+     ]
+    },
+    {
+     "hanzi": "妈妈给我打电话了。",
+     "pinyin": "Māma gěi wǒ dǎ diànhuà le.",
+     "vietnamese": "Mẹ đã gọi điện cho tôi.",
+     "lvl": 2,
+     "src": "grammar_ex",
+     "chars": [
+      "妈",
+      "妈",
+      "给",
+      "我",
+      "打",
+      "电",
+      "话",
+      "了"
+     ]
+    },
+    {
+     "hanzi": "他是我的老师。",
+     "pinyin": "Tā shì wǒ de lǎoshī.",
+     "vietnamese": "Ông ấy là thầy giáo của tôi.",
+     "lvl": 2,
+     "src": "grammar_ex",
+     "chars": [
+      "他",
+      "是",
+      "我",
+      "的",
+      "老",
+      "师"
+     ]
+    },
+    {
+     "hanzi": "你可以唱歌吗？",
+     "pinyin": "Nǐ kěyǐ chàngē ma",
+     "vietnamese": "Bạn có thể hát không?",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "你",
+      "可",
+      "以",
+      "唱",
+      "歌",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "她可以看电子书吗？",
+     "pinyin": "Tā kěyǐ kàn diànzǐ shū ma",
+     "vietnamese": "Chị ấy có thể đọc sách điện tử không?",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "她",
+      "可",
+      "以",
+      "看",
+      "电",
+      "子",
+      "书",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "她可以回家吗？",
+     "pinyin": "Tā kěyǐ huí jiā ma",
+     "vietnamese": "Chị ấy có thể về nhà không?",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "她",
+      "可",
+      "以",
+      "回",
+      "家",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "我可以买杯子吗？",
+     "pinyin": "Wǒ kěyǐ mǎi bēizi ma",
+     "vietnamese": "Tôi có thể mua cốc không?",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "可",
+      "以",
+      "买",
+      "杯",
+      "子",
+      "吗"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại chủ đề: Cảm xúc cơ bản",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我可以生气吗？",
+     "pinyin": "Wǒ kěyǐ shēngqì ma",
+     "vietnamese": "Tôi có thể tức giận không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他会生气。",
+     "pinyin": "Tā huì shēngqì",
+     "vietnamese": "Anh ấy sẽ tức giận."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "谢谢你。",
+     "pinyin": "Xièxie nǐ.",
+     "vietnamese": "Cảm ơn bạn."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你是对的。",
+     "pinyin": "Nǐ shì duì de.",
+     "vietnamese": "Bạn đúng."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"冷\" (Lěng)",
+     "options": [
+      "Mua",
+      "Lạnh",
+      "Trong",
+      "môn học"
+     ],
+     "answer": 1,
+     "explain": "\"冷\" = Lạnh. Ví dụ: Hôm nay không lạnh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"老师\" (lǎo shī)",
+     "options": [
+      "Thầy cô giáo",
+      "Sáu (6)",
+      "môn học",
+      "hai"
+     ],
+     "answer": 0,
+     "explain": "\"老师\" = Thầy cô giáo. Ví dụ: Ông ấy là thầy giáo của tôi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"吗\" (má)",
+     "options": [
+      "Số không (0)",
+      "Bận rộn",
+      "Không? (trợ từ nghi vấn)",
+      "hai"
+     ],
+     "answer": 2,
+     "explain": "\"吗\" = Không? (trợ từ nghi vấn). Ví dụ: Không? (trợ từ nghi vấn)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"冷\"",
+     "options": [
+      "má",
+      "liǎng",
+      "Lěng",
+      "lǎo shī"
+     ],
+     "answer": 2,
+     "explain": "\"冷\" đọc là Lěng = Lạnh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"老师\"",
+     "options": [
+      "kè",
+      "lǎo shī",
+      "kǒu",
+      "mā ma"
+     ],
+     "answer": 1,
+     "explain": "\"老师\" đọc là lǎo shī = Thầy cô giáo."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他是我的老师。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy có phải giáo viên không?",
+      "Ông ấy là thầy giáo của tôi",
+      "Tôi có thể mua cốc không?",
+      "Bạn có thể hát không?"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Ông ấy là thầy giáo của tôi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"她可以回家吗？\" nghĩa là gì?",
+     "options": [
+      "Bạn ít khi gọi lại",
+      "Chị ấy có thể về nhà không?",
+      "Cảm ơn bạn",
+      "Anh ấy có phải giáo viên không?"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Chị ấy có thể về nhà không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你去不去？\" (ví dụ Câu hỏi linh hoạt A 不 A) nghĩa là gì?",
+     "options": [
+      "Bạn có đi không?",
+      "Bạn đúng",
+      "Chị ấy sẽ gọi điện thoại",
+      "Cảm ơn bạn"
+     ],
+     "answer": 0,
+     "explain": "Đây là ví dụ của Câu hỏi linh hoạt A 不 A: Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “今天不＿＿。” (Hôm nay không lạnh.)",
+     "answer": "冷",
+     "explain": "Câu đúng: 今天不冷。 (Jīntiān bù lěng.) — “冷” = Lạnh."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “他是我的＿＿。” (Ông ấy là thầy giáo của tôi.)",
+     "answer": "老师",
+     "explain": "Câu đúng: 他是我的老师。 (Tā shì wǒ de lǎoshī.) — “老师” = Thầy cô giáo."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我今天很＿＿。” (Hôm nay tôi rất bận.)",
+     "answer": "忙",
+     "explain": "Câu đúng: 我今天很忙。 (Wǒ jīntiān hěn máng.) — “忙” = Bận rộn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “两”: “两” đọc là “＿＿”",
+     "answer": "liǎng",
+     "explain": "两 đọc là liǎng = hai."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"Câu hỏi linh hoạt A 不 A\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + 不 + Động từ？. Lặp động từ với 不 ở giữa để tạo câu hỏi, thường dùng trong khẩu ngữ.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"买\" (mǎi) và \"卖\" (mài) chỉ khác thanh điệu. \"卖\" nghĩa là gì?",
+     "options": [
+      "Trong",
+      "môn học",
+      "Lạnh",
+      "bán"
+     ],
+     "answer": 3,
+     "explain": "\"买\" = Mua · \"卖\" = bán — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"买\" (mǎi) và \"卖\" (mài) chỉ khác thanh điệu. \"卖\" nghĩa là gì?",
+     "options": [
+      "Thầy cô giáo",
+      "bán",
+      "Trong",
+      "Đồng (tiền tệ)"
+     ],
+     "answer": 1,
+     "explain": "\"买\" = Mua · \"卖\" = bán — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 他是不是＿＿？",
+     "options": [
+      "老师",
+      "里",
+      "口",
+      "了"
+     ],
+     "answer": 0,
+     "explain": "Câu đúng: 他是不是老师？ (Tā shì bú shì lǎoshī?) — Anh ấy có phải giáo viên không? · \"老师\" = Thầy cô giáo."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 打电话 / 电话 / 可以",
+     "answer": "你可以打电话吗？",
+     "explain": "Câu đúng: 你可以打电话吗？ (Nǐ kěyǐ dǎ diànhuà ma) — Bạn có thể gọi điện thoại không?"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (Câu hỏi linh hoạt A 不 A). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Từ vựng & chữ Hán — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được Câu hỏi linh hoạt A 不 A.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 2 bộ thủ; nắm: Biến điệu 3+3, 不, 一"
+ ],
+ "summary": "Ngày 16: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Âm mới & luyện phân biệt. 15 từ mới + 1 ngữ pháp (课 口 块 老师 了) — ngày mai: Biến điệu, cặp âm dễ nhầm, số đếm 0–10, chào hỏi — Từ vựng & chữ Hán; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

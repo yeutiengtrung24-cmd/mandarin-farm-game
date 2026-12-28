@@ -1,0 +1,1339 @@
+{
+ "meta": {
+  "day_id": 279,
+  "day_code": "0279",
+  "theme": "Xin việc & phỏng vấn đơn giản — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 7 từ mới, 1 bộ thủ; nắm: 简历 / 经验 / 应聘",
+  "week_topic": "Xin việc & phỏng vấn đơn giản",
+  "week_global": 38,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "new",
+  "phase": 3,
+  "month": 10,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "跑道",
+   "pinyin": "pǎo dào",
+   "hanViet": "bào đạo",
+   "vietBoi": "phao tao",
+   "vietnamese": "đường chạy",
+   "strokes": 24,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "跑道",
+    "pinyin": "pǎo dào",
+    "vietnamese": "đường chạy"
+   }
+  },
+  {
+   "hanzi": "陪伴",
+   "pinyin": "péi bàn",
+   "hanViet": "bồi bạn",
+   "vietBoi": "phei phan",
+   "vietnamese": "đồng hành",
+   "strokes": 17,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "好歌如知己，陪伴我们走过春夏秋冬",
+    "pinyin": "Hǎo gē rú zhījǐ, péibàn wǒmen zǒuguò chūn xià qiū dōng",
+    "vietnamese": "Bài hát hay tựa tri kỷ, đồng hành cùng ta qua bốn mùa xuân hạ thu đông"
+   }
+  },
+  {
+   "hanzi": "培训",
+   "pinyin": "péi xùn",
+   "hanViet": "bồi huấn",
+   "vietBoi": "phei xun",
+   "vietnamese": "nuôi dưỡng",
+   "strokes": 16,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "你想接受培训。",
+    "pinyin": "Nǐ xiǎng jiēshòu péixùn",
+    "vietnamese": "Bạn muốn nhận đào tạo."
+   }
+  },
+  {
+   "hanzi": "培养",
+   "pinyin": "péi yǎng",
+   "hanViet": "bồi dưỡng",
+   "vietBoi": "phei yanc",
+   "vietnamese": "nuôi dưỡng",
+   "strokes": 20,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "我会培养习惯。",
+    "pinyin": "Wǒ huì péiyǎng xíguàn",
+    "vietnamese": "Tôi sẽ hình thành thói quen."
+   }
+  },
+  {
+   "hanzi": "赔",
+   "pinyin": "péi",
+   "hanViet": "bồi",
+   "vietBoi": "phei",
+   "vietnamese": "bồi thường tổn thất",
+   "strokes": 12,
+   "tone": 2,
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "这样吧，我赔你一个新的？",
+    "pinyin": "Zhèyàng ba, wǒ péi nǐ yí ge xīn de?",
+    "vietnamese": "Thế này nhé, tớ đền cậu một cái mới được không?"
+   }
+  },
+  {
+   "hanzi": "配",
+   "pinyin": "pèi",
+   "hanViet": "phối",
+   "vietBoi": "phei",
+   "vietnamese": "kết hợp",
+   "strokes": 10,
+   "tone": 4,
+   "pos": "动、形",
+   "band": 5,
+   "example": {
+    "hanzi": "配",
+    "pinyin": "pèi",
+    "vietnamese": "kết hợp"
+   }
+  },
+  {
+   "hanzi": "配合",
+   "pinyin": "pèi hé",
+   "hanViet": "phối hợp",
+   "vietBoi": "phei hưa",
+   "vietnamese": "phù hợp",
+   "strokes": 16,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "该配合你演出的我演视而不见",
+    "pinyin": "Gāi pèihé nǐ yǎnchū de wǒ yǎn shì'érbùjiàn",
+    "vietnamese": "Người nên phối hợp diễn xuất cùng em lại chọn cách giả vờ như không thấy"
+   }
+  },
+  {
+   "hanzi": "配送",
+   "pinyin": "pèi sòng",
+   "hanViet": "phối tống",
+   "vietBoi": "phei sonc",
+   "vietnamese": "giao hàng",
+   "strokes": 19,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "物流配送效率不断提高。",
+    "pinyin": "Wùliú pèisòng xiàolǜ búduàn tígāo.",
+    "vietnamese": "Hiệu suất giao hàng vận chuyển không ngừng được nâng cao."
+   }
+  },
+  {
+   "hanzi": "盆",
+   "pinyin": "pén",
+   "hanViet": "bồn",
+   "vietBoi": "phen",
+   "vietnamese": "chậu",
+   "strokes": 9,
+   "tone": 2,
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "盆",
+    "pinyin": "pén",
+    "vietnamese": "chậu"
+   }
+  },
+  {
+   "hanzi": "碰",
+   "pinyin": "pèng",
+   "hanViet": "bính",
+   "vietBoi": "phấng",
+   "vietnamese": "chạm",
+   "strokes": 13,
+   "tone": 4,
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "碰",
+    "pinyin": "pèng",
+    "vietnamese": "chạm"
+   }
+  },
+  {
+   "hanzi": "碰见",
+   "pinyin": "pèng jiàn",
+   "hanViet": "bính kiến",
+   "vietBoi": "phấng chen",
+   "vietnamese": "tình cờ gặp",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "碰见",
+    "pinyin": "pèng jiàn",
+    "vietnamese": "tình cờ gặp"
+   }
+  },
+  {
+   "hanzi": "批",
+   "pinyin": "pī",
+   "hanViet": "phê",
+   "vietBoi": "phi",
+   "vietnamese": "xác minh",
+   "strokes": 7,
+   "tone": 1,
+   "pos": "量",
+   "band": 5,
+   "example": {
+    "hanzi": "批",
+    "pinyin": "pī",
+    "vietnamese": "xác minh"
+   }
+  },
+  {
+   "hanzi": "批准",
+   "pinyin": "pī zhǔn",
+   "hanViet": "phê chuẩn",
+   "vietBoi": "phi chuẩn",
+   "vietnamese": "phê duyệt",
+   "strokes": 17,
+   "tone": [
+    1,
+    3
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "批准",
+    "pinyin": "pī zhǔn",
+    "vietnamese": "phê duyệt"
+   }
+  },
+  {
+   "hanzi": "匹",
+   "pinyin": "pī",
+   "hanViet": "thất",
+   "vietBoi": "phi",
+   "vietnamese": "bạn đời",
+   "strokes": 4,
+   "tone": 1,
+   "pos": "量",
+   "band": 5,
+   "example": {
+    "hanzi": "匹",
+    "pinyin": "pī",
+    "vietnamese": "bạn đời"
+   }
+  },
+  {
+   "hanzi": "骗",
+   "pinyin": "piàn",
+   "hanViet": "phiến",
+   "vietBoi": "phén",
+   "vietnamese": "lừa gạt",
+   "strokes": 12,
+   "tone": 4,
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "你哭着对我说，童话里都是骗人的",
+    "pinyin": "Nǐ kū zhe duì wǒ shuō, tónghuà lǐ dōu shì piàn rén de",
+    "vietnamese": "Em khóc và nói với anh, trong truyện cổ tích toàn là lừa người"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0279_1",
+   "title": "特殊句型 — A+形容词+B+数量补语",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 5 (特殊句型): A+形容词+B+数量补语.",
+   "example": {
+    "hanzi": "他高我一头。",
+    "pinyin": "ta gao wo yi tou",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "简历 / 经验 / 应聘"
+ ],
+ "exercises": [
+  {
+   "id": "e_0279_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “配送”: Bạn định phân công nhiệm vụ. Họ sẽ phân công nhiệm vụ. Bạn thích phân công nhiệm vụ. Bạn t",
+     "hanzi": "你打算分配任务。他们会分配任务。你喜欢分配任务。你经常分配任务。",
+     "speech": "你打算分配任务。他们会分配任务。你喜欢分配任务。你经常分配任务。",
+     "options": [
+      "giao hàng",
+      "chụp (ảnh)",
+      "xem lướt",
+      "rồng"
+     ],
+     "answer": "giao hàng",
+     "hint": "“配送” = giao hàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “配”: Bạn định phân công nhiệm vụ. Họ sẽ phân công nhiệm vụ. Bạn thích phân công nhiệm vụ. Bạn t",
+     "hanzi": "你打算分配任务。他们会分配任务。你喜欢分配任务。你经常分配任务。",
+     "speech": "你打算分配任务。他们会分配任务。你喜欢分配任务。你经常分配任务。",
+     "options": [
+      "kết hợp",
+      "để lại lời nhắn",
+      "ngâm nga",
+      "miền"
+     ],
+     "answer": "kết hợp",
+     "hint": "“配” = kết hợp"
+    }
+   ]
+  },
+  {
+   "id": "e_0279_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Thế này nhé, tớ đền cậu một cái mới được không?”",
+     "hanzi": "这样吧，我____你一个新的？",
+     "pinyin": "Zhèyàng ba, wǒ péi nǐ yí ge xīn de?",
+     "speech": "这样吧，我赔你一个新的？",
+     "options": [
+      "赔",
+      "连接",
+      "粮食",
+      "农业"
+     ],
+     "answer": "赔",
+     "hint": "Đáp án: 赔 = bồi thường tổn thất"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bài hát hay tựa tri kỷ, đồng hành cùng ta qua bốn mùa xuân hạ thu đông”",
+     "hanzi": "好歌如知己，____我们走过春夏秋冬",
+     "pinyin": "Hǎo gē rú zhījǐ, péibàn wǒmen zǒuguò chūn xià qiū dōng",
+     "speech": "好歌如知己，陪伴我们走过春夏秋冬",
+     "options": [
+      "陪伴",
+      "连接",
+      "粮食",
+      "农业"
+     ],
+     "answer": "陪伴",
+     "hint": "Đáp án: 陪伴 = đồng hành"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Mọi người đều gọi cụ là Tại Ông, nhà cụ nuôi một con ngựa tốt.”",
+     "hanzi": "大家都叫他塞翁，他家养了一____好马。",
+     "pinyin": "Dàjiā dōu jiào tā Sàiwēng, tā jiā yǎng le yì pǐ hǎo mǎ.",
+     "speech": "大家都叫他塞翁，他家养了一匹好马。",
+     "options": [
+      "匹",
+      "连接",
+      "粮食",
+      "农业"
+     ],
+     "answer": "匹",
+     "hint": "Đáp án: 匹 = bạn đời"
+    }
+   ]
+  },
+  {
+   "id": "e_0279_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “跑道”",
+     "hanzi": "跑道",
+     "pinyin": "pǎo dào",
+     "speech": "跑道",
+     "options": [
+      "đường chạy",
+      "dẫn dắt",
+      "kết hợp",
+      "thương hiệu nổi tiếng"
+     ],
+     "answer": "đường chạy",
+     "hint": "跑道 — pǎo dào — đường chạy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “配送”",
+     "hanzi": "配送",
+     "pinyin": "pèi sòng",
+     "speech": "配送",
+     "options": [
+      "giao hàng",
+      "dẫn dắt",
+      "bồi thường tổn thất",
+      "thương hiệu nổi tiếng"
+     ],
+     "answer": "giao hàng",
+     "hint": "配送 — pèi sòng — giao hàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “批”",
+     "hanzi": "批",
+     "pinyin": "pī",
+     "speech": "批",
+     "options": [
+      "xác minh",
+      "dẫn dắt",
+      "bồi thường tổn thất",
+      "thương hiệu nổi tiếng"
+     ],
+     "answer": "xác minh",
+     "hint": "批 — pī — xác minh"
+    }
+   ]
+  },
+  {
+   "id": "e_0279_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "配送",
+     "pinyin": "pèi sòng",
+     "speech": "配送",
+     "options": [
+      "giao hàng",
+      "đầu năm",
+      "mơ hồ",
+      "tên (của một sự vật)"
+     ],
+     "answer": "giao hàng",
+     "hint": "配送 — pèi sòng — giao hàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "跑道",
+     "pinyin": "pǎo dào",
+     "speech": "跑道",
+     "options": [
+      "đường chạy",
+      "đầu năm",
+      "mơ hồ",
+      "tên (của một sự vật)"
+     ],
+     "answer": "đường chạy",
+     "hint": "跑道 — pǎo dào — đường chạy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "碰",
+     "pinyin": "pèng",
+     "speech": "碰",
+     "options": [
+      "chạm",
+      "đầu năm",
+      "mơ hồ",
+      "tên (của một sự vật)"
+     ],
+     "answer": "chạm",
+     "hint": "碰 — pèng — chạm"
+    }
+   ]
+  },
+  {
+   "id": "e_0279_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “配送”",
+     "hanzi": "配送",
+     "pinyin": "pèi sòng",
+     "speech": "配送",
+     "options": [
+      "giao hàng",
+      "lạ",
+      "chụp (ảnh)",
+      "cúm"
+     ],
+     "answer": "giao hàng",
+     "hint": "配送 — pèi sòng — giao hàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “配合”",
+     "hanzi": "配合",
+     "pinyin": "pèi hé",
+     "speech": "配合",
+     "options": [
+      "phù hợp",
+      "lạ",
+      "chụp (ảnh)",
+      "cúm"
+     ],
+     "answer": "phù hợp",
+     "hint": "配合 — pèi hé — phù hợp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “赔”",
+     "hanzi": "赔",
+     "pinyin": "péi",
+     "speech": "赔",
+     "options": [
+      "bồi thường tổn thất",
+      "lạ",
+      "chụp (ảnh)",
+      "cúm"
+     ],
+     "answer": "bồi thường tổn thất",
+     "hint": "赔 — péi — bồi thường tổn thất"
+    }
+   ]
+  },
+  {
+   "id": "e_0279_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “盆”",
+     "hanzi": "盆",
+     "pinyin": "pén",
+     "speech": "盆",
+     "options": [
+      "chậu",
+      "tốt",
+      "ngon",
+      "công ty du lịch"
+     ],
+     "answer": "chậu",
+     "hint": "盆 — pén — chậu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “配”",
+     "hanzi": "配",
+     "pinyin": "pèi",
+     "speech": "配",
+     "options": [
+      "kết hợp",
+      "phụ nữ",
+      "sắp xếp theo thứ tự",
+      "ngon"
+     ],
+     "answer": "kết hợp",
+     "hint": "配 — pèi — kết hợp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “培养”",
+     "hanzi": "培养",
+     "pinyin": "péi yǎng",
+     "speech": "培养",
+     "options": [
+      "nuôi dưỡng",
+      "đậm",
+      "chụp (ảnh)",
+      "nghệ thuật"
+     ],
+     "answer": "nuôi dưỡng",
+     "hint": "培养 — péi yǎng — nuôi dưỡng"
+    }
+   ]
+  },
+  {
+   "id": "e_0279_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "跑道",
+     "pinyin": "pǎo dào",
+     "speech": "跑道",
+     "options": [
+      "đường chạy",
+      "công ty du lịch",
+      "ồn ào",
+      "đơn giản là không thể tin được..."
+     ],
+     "answer": "đường chạy",
+     "hint": "跑道 — pǎo dào — đường chạy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "批准",
+     "pinyin": "pī zhǔn",
+     "speech": "批准",
+     "options": [
+      "phê duyệt",
+      "công ty du lịch",
+      "ồn ào",
+      "đơn giản là không thể tin được..."
+     ],
+     "answer": "phê duyệt",
+     "hint": "批准 — pī zhǔn — phê duyệt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "匹",
+     "pinyin": "pī",
+     "speech": "匹",
+     "options": [
+      "bạn đời",
+      "công ty du lịch",
+      "ồn ào",
+      "đơn giản là không thể tin được..."
+     ],
+     "answer": "bạn đời",
+     "hint": "匹 — pī — bạn đời"
+    }
+   ]
+  },
+  {
+   "id": "e_0279_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Mọi người đều gọi cụ là Tại Ông, nhà cụ nuôi một con ngựa tốt.”",
+     "hanzi": "大家都叫他塞翁，他家养了一____好马。",
+     "pinyin": "Dàjiā dōu jiào tā Sàiwēng, tā jiā yǎng le yì pǐ hǎo mǎ.",
+     "speech": "大家都叫他塞翁，他家养了一匹好马。",
+     "options": [
+      "匹",
+      "内部",
+      "女子",
+      "领域"
+     ],
+     "answer": "匹",
+     "hint": "Đáp án: 匹 = bạn đời"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ hình thành thói quen.”",
+     "hanzi": "我会____习惯。",
+     "pinyin": "Wǒ huì péiyǎng xíguàn",
+     "speech": "我会培养习惯。",
+     "options": [
+      "培养",
+      "内部",
+      "女子",
+      "领域"
+     ],
+     "answer": "培养",
+     "hint": "Đáp án: 培养 = nuôi dưỡng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng tôi muốn phối thắt lưng.”",
+     "hanzi": "我们想____腰带。",
+     "pinyin": "Wǒmen xiǎng pèi yāodài",
+     "speech": "我们想配腰带。",
+     "options": [
+      "配",
+      "内部",
+      "女子",
+      "领域"
+     ],
+     "answer": "配",
+     "hint": "Đáp án: 配 = kết hợp"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Xin việc & phỏng vấn đơn giản. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 立刻(lì kè)、利润(lì rùn)、利益(lì yì)、利用(lì yòng)、连接(lián jiē)、连忙(lián máng)、连续(lián xù)、联合(lián hé)、脸色(liǎn sè)、恋爱(liàn ài)、良好(liáng hǎo)、粮食(liáng shi)、了不起(liǎo bu qǐ)、列车(liè chē)、临时(lín shí)、灵活(líng huó)、铃(líng)、领(lǐng)、领带(lǐng dài)、领导(lǐng dǎo)、领取(lǐng qǔ)、领先(lǐng xiān)、领域(lǐng yù)、令(líng)、浏览(liú lǎn)、留言(liú yán)、流传(liú chuán)、流感(liú gǎn)、龙(Lóng)、漏(lòu)、陆地(lù dì)、陆续(lù xù)、录(lù)、录取(lù qǔ)、录音(lù yīn)、路人(lù rén)、路线(lù xiàn)、旅行社(lǚ xíng shè)、论文(lùn wén)、逻辑(luó ji)、骂(mà)、买卖(mǎi mài)、满足(mǎn zú)、忙碌(máng lù)、毛笔(máo bǐ)、毛病(máo bìng)、矛盾(máo dùn)、没法儿(méifǎr)、玫瑰(méi guī)、媒体(méi tǐ)、美术(měi shù)、美味(měi wèi)、魅力(mèi lì)、门诊(mén zhěn)、迷(mí)、迷路(mí lù)、秘密(mì mì)、秘书(mì shū)、密切(mì qiè)、面积(miàn jī)、面临(miàn lín)、面向(miàn xiàng)、描述(miáo shù)、敏感(mǐn gǎn)、名称(míng chēng)、名牌(míng pái)、名片(míng piàn)、明确(míng què)、明显(míng xiǎn)、明星(míng xīng)、命(mìng)、命运(mìng yùn)、摸(mō)、模糊(mó hu)、模式(mó shì)、陌生(mò shēng)、某(mǒu)、木头(mù tou)、目光(mù guāng)、哪怕(nǎ pà)、男子(nán zǐ)、难得(nán dé)、难度(nán dù)、难以(nán yǐ)、闹(nào)、闹钟(nào zhōng)、内部(nèi bù)、能干(néng gàn)、年初(nián chū)、年代(nián dài)、年纪(nián jì)、年夜饭(nián yè fàn)、念(niàn)、牛仔裤(niú zǎi kù)、农民(nóng mín)、农业(nóng yè)、浓(nóng)、女子(nǚ zǐ)、哦(é)、欧洲(Oū zhōu)、偶然(ǒu rán)、拍摄(pāi shè)、排列(pái liè)、派(pài)、派出所(pài chū suǒ)、跑道(pǎo dào)、陪伴(péi bàn)、培训(péi xùn)、培养(péi yǎng)、赔(péi)、配(pèi)、配合(pèi hé)、配送(pèi sòng)、盆(pén)、碰(pèng)、碰见(pèng jiàn)、批(pī)、批准(pī zhǔn)、匹(pī)、骗(piàn). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "跑道",
+   "pinyin": "pǎo dào"
+  },
+  {
+   "hanzi": "陪伴",
+   "pinyin": "péi bàn"
+  },
+  {
+   "hanzi": "培训",
+   "pinyin": "péi xùn"
+  },
+  {
+   "hanzi": "培养",
+   "pinyin": "péi yǎng"
+  },
+  {
+   "hanzi": "赔",
+   "pinyin": "péi"
+  },
+  {
+   "hanzi": "配",
+   "pinyin": "pèi"
+  },
+  {
+   "hanzi": "配合",
+   "pinyin": "pèi hé"
+  },
+  {
+   "hanzi": "配送",
+   "pinyin": "pèi sòng"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Xin việc & phỏng vấn đơn giản. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Xin việc & phỏng vấn đơn giản. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 7 từ mới, 1 bộ thủ; nắm: 简历 / 经验 / 应聘 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 特殊句型 — A+形容词+B+数量补语",
+   "body": "\"特殊句型 — A+形容词+B+数量补语\" thuộc nhóm điểm ngữ pháp (特殊句型). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: A+形容词+B+数量补语. Giải thích: Điểm ngữ pháp HSK 3.0 Band 5 (特殊句型): A+形容词+B+数量补语. Ví dụ: 他高我一头。 — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (特殊句型 — 比较句4): A+形容词+B+数量补语 Câu mẫu chuẩn: 他高我一头。 / 姐姐重我两公斤。 / 哥哥早我两年上学。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "他高我一头。",
+     "pinyin": "ta gao wo yi tou",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "跑道",
+     "pinyin": "pǎo dào",
+     "vietnamese": "đường chạy",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bào đạo · bộ 足 · bộ 足 \"Bàn chân / Đầy đủ (biến thể ⻊)\" — Chỉ đôi chân, chạy nhảy, bước đi, đá. · 24 nét · thanh 3,4 · tần suất #10727"
+    },
+    {
+     "hanzi": "陪伴",
+     "pinyin": "péi bàn",
+     "vietnamese": "đồng hành",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bồi bạn · bộ 阝 · bộ 阝 \"Đồi núi (trái) / Vùng đất (phải)\" — Đứng bên trái chỉ đồi núi/bậc thang (院, 阳, 阴); đứng bên phải chỉ địa danh/thành thị (都, 邮, 那). · 17 nét · thanh 2,4 · tần suất #5677",
+     "example": {
+      "hanzi": "好歌如知己，陪伴我们走过春夏秋冬",
+      "pinyin": "Hǎo gē rú zhījǐ, péibàn wǒmen zǒuguò chūn xià qiū dōng",
+      "vietnamese": "Bài hát hay tựa tri kỷ, đồng hành cùng ta qua bốn mùa xuân hạ thu đông"
+     }
+    },
+    {
+     "hanzi": "培训",
+     "pinyin": "péi xùn",
+     "vietnamese": "nuôi dưỡng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bồi huấn · bộ 土 · bộ 土 \"Đất đai / Thổ nhưỡng\" — Chỉ mặt đất, vị trí địa lý, bờ thành, tường đất. · 16 nét · thanh 2,4 · tần suất #3619",
+     "example": {
+      "hanzi": "你想接受培训。",
+      "pinyin": "Nǐ xiǎng jiēshòu péixùn",
+      "vietnamese": "Bạn muốn nhận đào tạo."
+     }
+    },
+    {
+     "hanzi": "培养",
+     "pinyin": "péi yǎng",
+     "vietnamese": "nuôi dưỡng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bồi dưỡng · bộ 土 · bộ 土 \"Đất đai / Thổ nhưỡng\" — Chỉ mặt đất, vị trí địa lý, bờ thành, tường đất. · 20 nét · thanh 2,3 · tần suất #3133",
+     "example": {
+      "hanzi": "我会培养习惯。",
+      "pinyin": "Wǒ huì péiyǎng xíguàn",
+      "vietnamese": "Tôi sẽ hình thành thói quen."
+     }
+    },
+    {
+     "hanzi": "赔",
+     "pinyin": "péi",
+     "vietnamese": "bồi thường tổn thất",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bồi · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 12 nét · thanh 2 · tần suất #5207",
+     "example": {
+      "hanzi": "这样吧，我赔你一个新的？",
+      "pinyin": "Zhèyàng ba, wǒ péi nǐ yí ge xīn de?",
+      "vietnamese": "Thế này nhé, tớ đền cậu một cái mới được không?"
+     }
+    },
+    {
+     "hanzi": "配",
+     "pinyin": "pèi",
+     "vietnamese": "kết hợp",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phối · bộ 酉 · 10 nét · thanh 4 · tần suất #1557"
+    },
+    {
+     "hanzi": "配合",
+     "pinyin": "pèi hé",
+     "vietnamese": "phù hợp",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phối hợp · bộ 酉 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 16 nét · thanh 4,2 · tần suất #2349",
+     "example": {
+      "hanzi": "该配合你演出的我演视而不见",
+      "pinyin": "Gāi pèihé nǐ yǎnchū de wǒ yǎn shì'érbùjiàn",
+      "vietnamese": "Người nên phối hợp diễn xuất cùng em lại chọn cách giả vờ như không thấy"
+     }
+    },
+    {
+     "hanzi": "配送",
+     "pinyin": "pèi sòng",
+     "vietnamese": "giao hàng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phối tống · bộ 酉 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 19 nét · thanh 4,4 · tần suất #21165",
+     "example": {
+      "hanzi": "物流配送效率不断提高。",
+      "pinyin": "Wùliú pèisòng xiàolǜ búduàn tígāo.",
+      "vietnamese": "Hiệu suất giao hàng vận chuyển không ngừng được nâng cao."
+     }
+    },
+    {
+     "hanzi": "盆",
+     "pinyin": "pén",
+     "vietnamese": "chậu",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: bồn · bộ 皿 · 9 nét · thanh 2 · tần suất #6022"
+    },
+    {
+     "hanzi": "碰",
+     "pinyin": "pèng",
+     "vietnamese": "chạm",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bính · bộ 石 · bộ 石 \"Đá / Đá cứng\" — Chỉ đá, khoáng vật cứng, sự kiên cố hoặc nghiền nát. · 13 nét · thanh 4 · tần suất #2829"
+    },
+    {
+     "hanzi": "碰见",
+     "pinyin": "pèng jiàn",
+     "vietnamese": "tình cờ gặp",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: bính kiến · bộ 石 · bộ 石 \"Đá / Đá cứng\" — Chỉ đá, khoáng vật cứng, sự kiên cố hoặc nghiền nát. · 17 nét · thanh 4,4 · tần suất #13656"
+    },
+    {
+     "hanzi": "批",
+     "pinyin": "pī",
+     "vietnamese": "xác minh",
+     "pos": "lượng từ",
+     "note": "lượng từ — Đơn vị đếm — đứng giữa số từ và danh từ: 三本书. · Hán-Việt: phê · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 7 nét · thanh 1 · tần suất #2398"
+    },
+    {
+     "hanzi": "批准",
+     "pinyin": "pī zhǔn",
+     "vietnamese": "phê duyệt",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phê chuẩn · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 17 nét · thanh 1,3 · tần suất #2614"
+    },
+    {
+     "hanzi": "匹",
+     "pinyin": "pī",
+     "vietnamese": "bạn đời",
+     "pos": "lượng từ",
+     "note": "lượng từ — Đơn vị đếm — đứng giữa số từ và danh từ: 三本书. · Hán-Việt: thất · bộ 匸 · 4 nét · thanh 1 · tần suất #3794"
+    },
+    {
+     "hanzi": "骗",
+     "pinyin": "piàn",
+     "vietnamese": "lừa gạt",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phiến · bộ 马 · bộ 马 \"Con ngựa\" — Chỉ loài ngựa, sự cưỡi, tốc độ, vận chuyển. · 12 nét · thanh 4 · tần suất #1935",
+     "example": {
+      "hanzi": "你哭着对我说，童话里都是骗人的",
+      "pinyin": "Nǐ kū zhe duì wǒ shuō, tónghuà lǐ dōu shì piàn rén de",
+      "vietnamese": "Em khóc và nói với anh, trong truyện cổ tích toàn là lừa người"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “跑道” theo âm Hán-Việt “bào” rồi gắn nghĩa “đường chạy” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 跑道 (pǎo dào) = đường chạy [Hán-Việt: bào]\n• 培养 (péi yǎng) = nuôi dưỡng [Hán-Việt: bồi]\n• 配送 (pèi sòng) = giao hàng [Hán-Việt: phối]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 配 (phối)",
+   "seed": {
+    "hanzi": "配",
+    "pinyin": "pèi",
+    "meaning": "kết hợp; phù hợp; giao phối; trộn",
+    "hanviet": "phối",
+    "defEn": "match, pair; equal; blend",
+    "radical": "酉",
+    "strokes": 10,
+    "level": 5
+   },
+   "items": [
+    {
+     "hanzi": "配合",
+     "pinyin": "pèihé",
+     "vietnamese": "phù hợp"
+    },
+    {
+     "hanzi": "配送",
+     "pinyin": "pèisòng",
+     "vietnamese": "ghép đơn và giao hàng (tức là 配貨|配货[pei4 huo4] và 送貨|送货[song4 huo4])"
+    },
+    {
+     "hanzi": "分配",
+     "pinyin": "fēnpèi",
+     "vietnamese": "phân phối"
+    },
+    {
+     "hanzi": "配备",
+     "pinyin": "pèibèi",
+     "vietnamese": "phân bổ"
+    },
+    {
+     "hanzi": "配套",
+     "pinyin": "pèitào",
+     "vietnamese": "hình thành một bộ hoàn chỉnh"
+    },
+    {
+     "hanzi": "匹配",
+     "pinyin": "pǐpèi",
+     "vietnamese": "phối hoặc kết hôn"
+    },
+    {
+     "hanzi": "支配",
+     "pinyin": "zhīpèi",
+     "vietnamese": "kiểm soát"
+    },
+    {
+     "hanzi": "配件",
+     "pinyin": "pèijiàn",
+     "vietnamese": "linh kiện"
+    },
+    {
+     "hanzi": "配偶",
+     "pinyin": "pèi’ǒu",
+     "vietnamese": "vợ hoặc chồng"
+    },
+    {
+     "hanzi": "配音",
+     "pinyin": "pèiyīn",
+     "vietnamese": "lồng tiếng (làm phim)"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 跑道 (pǎo dào) — đường chạy 跑 = bào \"cào (mặt đất)\" + 道 = đạo \"đường\" Âm Hán-Việt ghép: bào đạo — gợi nhớ rất gần nghĩa thật. 2. 陪伴 (péi bàn) — đồng hành 陪 = bồi \"đi cùng\" + 伴 = bạn \"bạn đồng hành\" Âm Hán-Việt ghép: bồi bạn — gợi nhớ rất gần nghĩa thật. 3. 培训 (péi xùn) — nuôi dưỡng 培 = bồi \"đắp đất\" + 训 = huấn \"dạy\" Âm Hán-Việt ghép: bồi huấn — gợi nhớ rất gần nghĩa thật. 4. 培养 (péi yǎng) — nuôi dưỡng 培 = bồi \"đắp đất\" + 养 = dưỡng \"nuôi (động vật)\" Âm Hán-Việt ghép: bồi dưỡng — gợi nhớ rất gần nghĩa thật. 5. 配合 (pèi hé) — phù hợp 配 = phối \"kết hợp\" + 合 = hợp \"đóng\" Âm Hán-Việt ghép: phối hợp — gợi nhớ rất gần nghĩa thật. 6. 配送 (pèi sòng) — giao hàng 配 = phối \"kết hợp\" + 送 = tống \"Tặng\" Âm Hán-Việt ghép: phối tống — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 辶 — Bước đi / Di chuyển trên đường 道 (đường) · 送 (Tặng) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Vần -iong/-uang/-uai: \"jiǒng\" (hướng) vs \"jiàng\" (tướng) — âm cuối -ng vs -ng khác khẩu hình. Tập đọc to cả 2. 2. 量词 nâng cao: 次(lần), 顿(bữa), 场(buổi), 件(kiện/món) — mỗi danh từ có lượng từ riêng, học theo cụm từ chứ đừng học lẻ. 3. 书面语 vs 口语 trong đề thi: phần nghe dùng khẩu ngữ ( gonna→要), phần đọc dùng thư ngữ — luyện tai với 2 tốc độ khác nhau. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Thăng chức & đánh giá (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "我同意你的看法。",
+     "pinyin": "Wǒ tóngyì nǐ de kànfǎ.",
+     "vietnamese": "Tôi đồng ý với bạn."
+    },
+    {
+     "hanzi": "我准备好了。",
+     "pinyin": "Wǒ zhǔnbèi hǎo le.",
+     "vietnamese": "Tôi đã sẵn sàng."
+    },
+    {
+     "hanzi": "咱们想得到好评。",
+     "pinyin": "Zánmen xiǎng dédào hǎopíng",
+     "vietnamese": "Chúng mình muốn nhận đánh giá tốt."
+    },
+    {
+     "hanzi": "你想接受培训。",
+     "pinyin": "Nǐ xiǎng jiēshòu péixùn",
+     "vietnamese": "Bạn muốn nhận đào tạo."
+    },
+    {
+     "hanzi": "他们想改进不足。",
+     "pinyin": "Tāmen xiǎng gǎijìn bùzú",
+     "vietnamese": "Họ muốn cải thiện điểm yếu."
+    },
+    {
+     "hanzi": "她想设定KPI。",
+     "pinyin": "Tā xiǎng shèdìng KPI",
+     "vietnamese": "Chị ấy muốn đặt KPI."
+    },
+    {
+     "hanzi": "我想得到奖励。",
+     "pinyin": "Wǒ xiǎng dédào jiǎnglì",
+     "vietnamese": "Tôi muốn nhận thưởng."
+    },
+    {
+     "hanzi": "你们想规划职业。",
+     "pinyin": "Nǐmen xiǎng guīhuà zhíyè",
+     "vietnamese": "Các bạn muốn hoạch định nghề nghiệp."
+    },
+    {
+     "hanzi": "他现在想得到好评。",
+     "pinyin": "Tā xiànzài xiǎng dédào hǎopíng",
+     "vietnamese": "Anh ấy bây giờ muốn nhận đánh giá tốt."
+    },
+    {
+     "hanzi": "我们现在想接受培训。",
+     "pinyin": "Wǒmen xiànzài xiǎng jiēshòu péixùn",
+     "vietnamese": "Chúng tôi bây giờ muốn nhận đào tạo."
+    },
+    {
+     "hanzi": "你现在想改进不足。",
+     "pinyin": "Nǐ xiànzài xiǎng gǎijìn bùzú",
+     "vietnamese": "Bạn bây giờ muốn cải thiện điểm yếu."
+    },
+    {
+     "hanzi": "他们现在想设定KPI。",
+     "pinyin": "Tāmen xiànzài xiǎng shèdìng KPI",
+     "vietnamese": "Họ bây giờ muốn đặt KPI."
+    },
+    {
+     "hanzi": "她现在想得到奖励。",
+     "pinyin": "Tā xiànzài xiǎng dédào jiǎnglì",
+     "vietnamese": "Chị ấy bây giờ muốn nhận thưởng."
+    },
+    {
+     "hanzi": "我现在想规划职业。",
+     "pinyin": "Wǒ xiànzài xiǎng guīhuà zhíyè",
+     "vietnamese": "Tôi bây giờ muốn hoạch định nghề nghiệp."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "他们打算清理内存。",
+     "pinyin": "Tāmen dǎsuàn qīnglǐ nèicún",
+     "vietnamese": "Họ định dọn bộ nhớ."
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "我打算设闹钟。",
+     "pinyin": "Wǒ dǎsuàn shè nàozhōng",
+     "vietnamese": "Tôi định đặt báo thức."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "你们打算开热点。",
+     "pinyin": "Nǐmen dǎsuàn kāi rèdiǎn",
+     "vietnamese": "Các bạn định bật phát wifi."
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "他打算备份照片。",
+     "pinyin": "Tā dǎsuàn bèifèn zhàopiàn",
+     "vietnamese": "Anh ấy định sao lưu ảnh."
+    },
+    {
+     "speaker": "Lan",
+     "side": "a",
+     "hanzi": "他会下载应用。",
+     "pinyin": "Tā huì xiàzài yìngyòng",
+     "vietnamese": "Anh ấy sẽ tải ứng dụng."
+    },
+    {
+     "speaker": "Minh",
+     "side": "b",
+     "hanzi": "我们会更新系统。",
+     "pinyin": "Wǒmen huì gēngxīn xìtǒng",
+     "vietnamese": "Chúng tôi sẽ cập nhật hệ thống."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"赔\" (péi)",
+     "options": [
+      "lừa gạt",
+      "chạm",
+      "bồi thường tổn thất",
+      "phù hợp"
+     ],
+     "answer": 2,
+     "explain": "\"赔\" = bồi thường tổn thất. Ví dụ: Thế này nhé, tớ đền cậu một cái mới được không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"配合\" (pèi hé)",
+     "options": [
+      "phê duyệt",
+      "đồng hành",
+      "nuôi dưỡng",
+      "phù hợp"
+     ],
+     "answer": 3,
+     "explain": "\"配合\" = phù hợp. Ví dụ: Người nên phối hợp diễn xuất cùng em lại chọn cách giả vờ như không thấy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"碰\" (pèng)",
+     "options": [
+      "chạm",
+      "đường chạy",
+      "đồng hành",
+      "nuôi dưỡng"
+     ],
+     "answer": 0,
+     "explain": "\"碰\" = chạm. Ví dụ: chạm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"培养\"",
+     "options": [
+      "pén",
+      "péi yǎng",
+      "pī zhǔn",
+      "pī"
+     ],
+     "answer": 1,
+     "explain": "\"培养\" đọc là péi yǎng = nuôi dưỡng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"配合\"",
+     "options": [
+      "péi xùn",
+      "péi",
+      "pī zhǔn",
+      "pèi hé"
+     ],
+     "answer": 3,
+     "explain": "\"配合\" đọc là pèi hé = phù hợp."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我同意你的看法。\" nghĩa là gì?",
+     "options": [
+      "Tôi đồng ý với bạn",
+      "Họ bây giờ muốn đặt KPI",
+      "Tôi đã sẵn sàng",
+      "Chúng tôi bây giờ muốn nhận đào tạo"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Tôi đồng ý với bạn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们想改进不足。\" nghĩa là gì?",
+     "options": [
+      "Tôi muốn nhận thưởng",
+      "Tôi đã sẵn sàng",
+      "Bạn bây giờ muốn cải thiện điểm yếu",
+      "Họ muốn cải thiện điểm yếu"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Họ muốn cải thiện điểm yếu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “这样吧，我＿＿你一个新的？” (Thế này nhé, tớ đền cậu một cái mới được không?)",
+     "answer": "赔",
+     "explain": "Câu đúng: 这样吧，我赔你一个新的？ (Zhèyàng ba, wǒ péi nǐ yí ge xīn de?) — “赔” = bồi thường tổn thất."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我会＿＿习惯。” (Tôi sẽ hình thành thói quen.)",
+     "answer": "培养",
+     "explain": "Câu đúng: 我会培养习惯。 (Wǒ huì péiyǎng xíguàn) — “培养” = nuôi dưỡng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你哭着对我说，童话里都是＿＿人的” (Em khóc và nói với anh, trong truyện cổ tích toàn là lừa người)",
+     "answer": "骗",
+     "explain": "Câu đúng: 你哭着对我说，童话里都是骗人的 (Nǐ kū zhe duì wǒ shuō, tónghuà lǐ dōu shì piàn rén de) — “骗” = lừa gạt."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “培训” (nuôi dưỡng): “培训” đọc là “＿＿”",
+     "answer": "péi xùn",
+     "explain": "培训 đọc là péi xùn = nuôi dưỡng."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"特殊句型 — A+形容词+B+数量补语\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 5 (特殊句型): A+形容词+B+数量补语.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"行\" (xíng) và \"醒\" (xǐng) chỉ khác thanh điệu. \"醒\" nghĩa là gì?",
+     "options": [
+      "tình cờ gặp",
+      "phê duyệt",
+      "lừa gạt",
+      "tỉnh dậy"
+     ],
+     "answer": 3,
+     "explain": "\"行\" = hàng · \"醒\" = tỉnh dậy — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"角\" (jiǎo) và \"交\" (jiāo) chỉ khác thanh điệu. \"交\" nghĩa là gì?",
+     "options": [
+      "giao hàng",
+      "phù hợp",
+      "giao nộp",
+      "nuôi dưỡng"
+     ],
+     "answer": 2,
+     "explain": "\"角\" = họ [Jue2] · \"交\" = giao nộp — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 接受＿＿",
+     "options": [
+      "配送",
+      "碰见",
+      "培养",
+      "培训"
+     ],
+     "answer": 3,
+     "explain": "Câu đúng: 接受培训 (jiēshòu péixùn) — nhận đào tạo · \"培训\" = nuôi dưỡng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 物流＿＿效率不断提高。",
+     "options": [
+      "跑道",
+      "培训",
+      "配送",
+      "配合"
+     ],
+     "answer": 2,
+     "explain": "Câu đúng: 物流配送效率不断提高。 (Wùliú pèisòng xiàolǜ búduàn tígāo.) — Hiệu suất giao hàng vận chuyển không ngừng được nâng cao. · \"配送\" = giao hàng."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 了。 / 客户 / 咱们已经接待",
+     "answer": "咱们已经接待客户了。",
+     "explain": "Câu đúng: 咱们已经接待客户了。 (Zánmen yǐjīng jiēdài kèhù le) — Chúng mình đã tiếp khách rồi."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (特殊句型 — A+形容词+B+数量补语). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Xin việc & phỏng vấn đơn giản — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 特殊句型 — A+形容词+B+数量补语.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 7 từ mới, 1 bộ thủ; nắm: 简历 / 经验 / 应聘"
+ ],
+ "summary": "Ngày 279: Xin việc & phỏng vấn đơn giản — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (跑道 陪伴 培训 培养 赔) — ngày mai: Xin việc & phỏng vấn đơn giản — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

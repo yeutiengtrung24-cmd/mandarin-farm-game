@@ -1,0 +1,347 @@
+{
+  "package": "Mandarin Bloom Character Motion Pack 04",
+  "version": "1.0.0",
+  "summary": "Reusable motion system for mascot, character-adjacent UI, feedback, progress, ambient decorations and page transitions.",
+  "css": "css/mandarin-bloom-motion.css",
+  "animation_presets": 45,
+  "standalone_svg_effects": 12,
+  "react_components": [
+    "react/MotionPreset.tsx",
+    "react/MascotReaction.tsx"
+  ],
+  "assets": [
+    {
+      "id": "mb-breathe",
+      "type": "css-animation",
+      "class": "mb-breathe",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-float",
+      "type": "css-animation",
+      "class": "mb-float",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-bob",
+      "type": "css-animation",
+      "class": "mb-bob",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-wave",
+      "type": "css-animation",
+      "class": "mb-wave",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-wiggle",
+      "type": "css-animation",
+      "class": "mb-wiggle",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-bounce",
+      "type": "css-animation",
+      "class": "mb-bounce",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-hop",
+      "type": "css-animation",
+      "class": "mb-hop",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-spin-gentle",
+      "type": "css-animation",
+      "class": "mb-spin-gentle",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-turn",
+      "type": "css-animation",
+      "class": "mb-turn",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-pop-in",
+      "type": "css-animation",
+      "class": "mb-pop-in",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-pop-out",
+      "type": "css-animation",
+      "class": "mb-pop-out",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-slide-up",
+      "type": "css-animation",
+      "class": "mb-slide-up",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-slide-down",
+      "type": "css-animation",
+      "class": "mb-slide-down",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-slide-left",
+      "type": "css-animation",
+      "class": "mb-slide-left",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-slide-right",
+      "type": "css-animation",
+      "class": "mb-slide-right",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-fade-in",
+      "type": "css-animation",
+      "class": "mb-fade-in",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-fade-up",
+      "type": "css-animation",
+      "class": "mb-fade-up",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-zoom-in",
+      "type": "css-animation",
+      "class": "mb-zoom-in",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-shake",
+      "type": "css-animation",
+      "class": "mb-shake",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-heartbeat",
+      "type": "css-animation",
+      "class": "mb-heartbeat",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-tada",
+      "type": "css-animation",
+      "class": "mb-tada",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-sparkle",
+      "type": "css-animation",
+      "class": "mb-sparkle",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-petal-drift",
+      "type": "css-animation",
+      "class": "mb-petal-drift",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-twinkle",
+      "type": "css-animation",
+      "class": "mb-twinkle",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-glow",
+      "type": "css-animation",
+      "class": "mb-glow",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-ring",
+      "type": "css-animation",
+      "class": "mb-ring",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-progress",
+      "type": "css-animation",
+      "class": "mb-progress",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-loader",
+      "type": "css-animation",
+      "class": "mb-loader",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-dots",
+      "type": "css-animation",
+      "class": "mb-dots",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-card-hover",
+      "type": "css-animation",
+      "class": "mb-card-hover",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-button-press",
+      "type": "css-animation",
+      "class": "mb-button-press",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-check",
+      "type": "css-animation",
+      "class": "mb-check",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-confetti",
+      "type": "css-animation",
+      "class": "mb-confetti",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-level-up",
+      "type": "css-animation",
+      "class": "mb-level-up",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-flip-card",
+      "type": "css-animation",
+      "class": "mb-flip-card",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-swing",
+      "type": "css-animation",
+      "class": "mb-swing",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-rubber",
+      "type": "css-animation",
+      "class": "mb-rubber",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-breathe-soft",
+      "type": "css-animation",
+      "class": "mb-breathe-soft",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-attention",
+      "type": "css-animation",
+      "class": "mb-attention",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-reveal",
+      "type": "css-animation",
+      "class": "mb-reveal",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-sweep",
+      "type": "css-animation",
+      "class": "mb-sweep",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-orbit",
+      "type": "css-animation",
+      "class": "mb-orbit",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-bell",
+      "type": "css-animation",
+      "class": "mb-bell",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-mascot-enter",
+      "type": "css-animation",
+      "class": "mb-mascot-enter",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-mascot-exit",
+      "type": "css-animation",
+      "class": "mb-mascot-exit",
+      "file": "css/mandarin-bloom-motion.css"
+    },
+    {
+      "id": "mb-vfx-petal-fall",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-petal-fall.svg"
+    },
+    {
+      "id": "mb-vfx-sparkle-burst",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-sparkle-burst.svg"
+    },
+    {
+      "id": "mb-vfx-success-rays",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-success-rays.svg"
+    },
+    {
+      "id": "mb-vfx-soft-clouds",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-soft-clouds.svg"
+    },
+    {
+      "id": "mb-vfx-heart-sprinkles",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-heart-sprinkles.svg"
+    },
+    {
+      "id": "mb-vfx-golden-dust",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-golden-dust.svg"
+    },
+    {
+      "id": "mb-vfx-leaf-swish",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-leaf-swish.svg"
+    },
+    {
+      "id": "mb-vfx-celebration-confetti",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-celebration-confetti.svg"
+    },
+    {
+      "id": "mb-vfx-moon-stars",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-moon-stars.svg"
+    },
+    {
+      "id": "mb-vfx-rain-drops",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-rain-drops.svg"
+    },
+    {
+      "id": "mb-vfx-warm-glow",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-warm-glow.svg"
+    },
+    {
+      "id": "mb-vfx-magic-orbit",
+      "type": "svg-effect",
+      "file": "svg-effects/mb-vfx-magic-orbit.svg"
+    }
+  ],
+  "accessibility": {
+    "reduced_motion": "CSS disables motion when prefers-reduced-motion is enabled."
+  }
+}

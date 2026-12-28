@@ -1,0 +1,1373 @@
+{
+ "meta": {
+  "day_id": 49,
+  "day_code": "0049",
+  "theme": "Thời gian: ngày tháng năm, giờ giấc — Ghép câu & phản xạ",
+  "target_goals": "Thuộc 9 từ mới, 2 bộ thủ; nắm: trạng ngữ thời gian đứng trước động từ",
+  "week_topic": "Thời gian: ngày tháng năm, giờ giấc",
+  "week_global": 7,
+  "level": "HSK 3.0 · Band 2",
+  "day_type": "new",
+  "phase": 1,
+  "month": 2,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "已经",
+   "pinyin": "yǐ jīng",
+   "hanViet": "dĩ kinh",
+   "vietBoi": "dỉ ching",
+   "vietnamese": "Đã",
+   "strokes": 11,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "副",
+   "band": 2,
+   "example": {
+    "hanzi": "你已经休息了。",
+    "pinyin": "Nǐ yǐjīng xiūxi le",
+    "vietnamese": "Bạn đã nghỉ ngơi rồi."
+   }
+  },
+  {
+   "hanzi": "意思",
+   "pinyin": "yì si",
+   "hanViet": "ý tư",
+   "vietBoi": "di si",
+   "vietnamese": "ý tưởng",
+   "strokes": 22,
+   "tone": [
+    4,
+    5
+   ],
+   "pos": "名",
+   "band": 2,
+   "example": {
+    "hanzi": "意思",
+    "pinyin": "yì si",
+    "vietnamese": "ý tưởng"
+   }
+  },
+  {
+   "hanzi": "因为",
+   "pinyin": "yīn wèi",
+   "hanViet": "nhân vi",
+   "vietBoi": "in uây",
+   "vietnamese": "Bởi vì",
+   "strokes": 10,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "介、连",
+   "band": 2,
+   "example": {
+    "hanzi": "因为下雨，所以我没去。",
+    "pinyin": "Yīnwèi xiàyǔ, suǒyǐ wǒ méi qù.",
+    "vietnamese": "Vì mưa nên tôi không đi."
+   }
+  },
+  {
+   "hanzi": "阴",
+   "pinyin": "Yīn",
+   "hanViet": "âm",
+   "vietBoi": "in",
+   "vietnamese": "Trời âm u",
+   "strokes": 6,
+   "tone": 1,
+   "pos": "形",
+   "band": 2,
+   "example": {
+    "hanzi": "阴",
+    "pinyin": "Yīn",
+    "vietnamese": "Trời âm u"
+   }
+  },
+  {
+   "hanzi": "游",
+   "pinyin": "Yóu",
+   "hanViet": "du",
+   "vietBoi": "dẩu",
+   "vietnamese": "bơi",
+   "strokes": 12,
+   "tone": 2,
+   "pos": "动",
+   "band": 2,
+   "example": {
+    "hanzi": "游",
+    "pinyin": "Yóu",
+    "vietnamese": "bơi"
+   }
+  },
+  {
+   "hanzi": "游泳",
+   "pinyin": "yóu yǒng",
+   "hanViet": "du vịnh",
+   "vietBoi": "dốu dủng",
+   "vietnamese": "Bơi lội",
+   "strokes": 20,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "动",
+   "band": 2,
+   "example": {
+    "hanzi": "你想游泳。",
+    "pinyin": "Nǐ xiǎng yóuyǒng",
+    "vietnamese": "Bạn muốn bơi."
+   }
+  },
+  {
+   "hanzi": "有时",
+   "pinyin": "yǒu shí",
+   "hanViet": "hữu thì",
+   "vietBoi": "dẩu sư",
+   "vietnamese": "đôi khi",
+   "strokes": 13,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "副",
+   "band": 2,
+   "example": {
+    "hanzi": "有时候，有时候",
+    "pinyin": "Yǒu shíhou, yǒu shíhou",
+    "vietnamese": "Đôi khi, đôi khi"
+   }
+  },
+  {
+   "hanzi": "有意思",
+   "pinyin": "yǒu yì si",
+   "hanViet": "hữu ý tư",
+   "vietBoi": "dẩu di si",
+   "vietnamese": "thú vị",
+   "strokes": 28,
+   "tone": [
+    3,
+    4,
+    5
+   ],
+   "pos": "Thành ngữ / Cụm từ cố định",
+   "band": 2,
+   "example": {
+    "hanzi": "有意思",
+    "pinyin": "yǒu yì si",
+    "vietnamese": "thú vị"
+   }
+  },
+  {
+   "hanzi": "右",
+   "pinyin": "yòu",
+   "hanViet": "hữu",
+   "vietBoi": "dẩu",
+   "vietnamese": "phía tay phải",
+   "strokes": 5,
+   "tone": 4,
+   "pos": "名",
+   "band": 2,
+   "example": {
+    "hanzi": "右",
+    "pinyin": "yòu",
+    "vietnamese": "phía tay phải"
+   }
+  },
+  {
+   "hanzi": "右边",
+   "pinyin": "yòu bian",
+   "hanViet": "hữu biên",
+   "vietBoi": "dâu pen",
+   "vietnamese": "Bên phải",
+   "strokes": 10,
+   "tone": [
+    4,
+    5
+   ],
+   "pos": "名",
+   "band": 2,
+   "example": {
+    "hanzi": "右边",
+    "pinyin": "yòu bian",
+    "vietnamese": "Bên phải"
+   }
+  },
+  {
+   "hanzi": "鱼",
+   "pinyin": "Yú",
+   "hanViet": "ngư",
+   "vietBoi": "yu",
+   "vietnamese": "cá",
+   "strokes": 8,
+   "tone": 2,
+   "pos": "名",
+   "band": 2,
+   "example": {
+    "hanzi": "鱼",
+    "pinyin": "Yú",
+    "vietnamese": "cá"
+   }
+  },
+  {
+   "hanzi": "远",
+   "pinyin": "yuǎn",
+   "hanViet": "viễn",
+   "vietBoi": "doan",
+   "vietnamese": "xa",
+   "strokes": 7,
+   "tone": 3,
+   "pos": "形",
+   "band": 2,
+   "example": {
+    "hanzi": "我们会离这里远吗。",
+    "pinyin": "Wǒmen huì lí zhèlǐ yuǎn ma",
+    "vietnamese": "Chúng tôi sẽ có xa ở đây không."
+   }
+  },
+  {
+   "hanzi": "运动",
+   "pinyin": "yùn dòng",
+   "hanViet": "vận động",
+   "vietBoi": "duyn tung",
+   "vietnamese": "Vận động",
+   "strokes": 13,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动、名",
+   "band": 2,
+   "example": {
+    "hanzi": "我爱运动。",
+    "pinyin": "Wǒ ài yùndòng",
+    "vietnamese": "Tôi thích thể thao."
+   }
+  },
+  {
+   "hanzi": "站",
+   "pinyin": "zhàn",
+   "hanViet": "trạm",
+   "vietBoi": "trạn",
+   "vietnamese": "trạm",
+   "strokes": 10,
+   "tone": 4,
+   "pos": "名",
+   "band": 2,
+   "example": {
+    "hanzi": "我想坐几站。",
+    "pinyin": "Wǒ xiǎng zuò jǐ zhàn",
+    "vietnamese": "Tôi muốn đi mấy trạm."
+   }
+  },
+  {
+   "hanzi": "丈夫",
+   "pinyin": "zhàng fu",
+   "hanViet": "trượng phu",
+   "vietBoi": "thranc fu",
+   "vietnamese": "chồng",
+   "strokes": 7,
+   "tone": [
+    4,
+    5
+   ],
+   "pos": "名",
+   "band": 2,
+   "example": {
+    "hanzi": "丈夫",
+    "pinyin": "zhàng fu",
+    "vietnamese": "chồng"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0049_1",
+   "title": "量词 — 借用名量词：包",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 2 (量词): 借用名量词：包.",
+   "example": {
+    "hanzi": "一包衣服、一包书",
+    "pinyin": "yi bao yi fu yi bao shu",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Âm mới + nét viết + bộ thủ + từ vựng",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 2,
+ "grammar_points": [
+  "trạng ngữ thời gian đứng trước động từ"
+ ],
+ "exercises": [
+  {
+   "id": "e_0049_1",
+   "type": "tone_listen",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn thanh điệu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “有时”",
+     "hanzi": "有时",
+     "pinyin": "yǒu shí",
+     "speech": "有时",
+     "options": [
+      "đôi khi",
+      "Bên phải",
+      "giữa",
+      "sinh nhật"
+     ],
+     "answer": "đôi khi",
+     "hint": "有时 — yǒu shí — đôi khi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “有意思”",
+     "hanzi": "有意思",
+     "pinyin": "yǒu yì si",
+     "speech": "有意思",
+     "options": [
+      "thú vị",
+      "Bên phải",
+      "giữa",
+      "sinh nhật"
+     ],
+     "answer": "thú vị",
+     "hint": "有意思 — yǒu yì si — thú vị"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “阴”",
+     "hanzi": "阴",
+     "pinyin": "Yīn",
+     "speech": "阴",
+     "options": [
+      "Trời âm u",
+      "Bên phải",
+      "giữa",
+      "sinh nhật"
+     ],
+     "answer": "Trời âm u",
+     "hint": "阴 — Yīn — Trời âm u"
+    }
+   ]
+  },
+  {
+   "id": "e_0049_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn âm tiết bạn vừa nghe.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “阴”",
+     "hanzi": "阴",
+     "pinyin": "Yīn",
+     "speech": "阴",
+     "options": [
+      "Trời âm u",
+      "giữa",
+      "nhàm chán",
+      "tiến lên"
+     ],
+     "answer": "Trời âm u",
+     "hint": "阴 — Yīn — Trời âm u"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “有时”",
+     "hanzi": "有时",
+     "pinyin": "yǒu shí",
+     "speech": "有时",
+     "options": [
+      "đôi khi",
+      "giữa",
+      "nhàm chán",
+      "tiến lên"
+     ],
+     "answer": "đôi khi",
+     "hint": "有时 — yǒu shí — đôi khi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “已经”",
+     "hanzi": "已经",
+     "pinyin": "yǐ jīng",
+     "speech": "已经",
+     "options": [
+      "Đã",
+      "giữa",
+      "nhàm chán",
+      "tiến lên"
+     ],
+     "answer": "Đã",
+     "hint": "已经 — yǐ jīng — Đã"
+    }
+   ]
+  },
+  {
+   "id": "e_0049_3",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu + thanh điệu thành âm tiết đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “右”",
+     "hanzi": "右",
+     "pinyin": "yòu",
+     "speech": "右",
+     "options": [
+      "phía tay phải",
+      "xa",
+      "ý tưởng",
+      "Trà sữa"
+     ],
+     "answer": "phía tay phải",
+     "hint": "右 — yòu — phía tay phải"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “已经”",
+     "hanzi": "已经",
+     "pinyin": "yǐ jīng",
+     "speech": "已经",
+     "options": [
+      "Đã",
+      "xa",
+      "Bởi vì",
+      "Trà sữa"
+     ],
+     "answer": "Đã",
+     "hint": "已经 — yǐ jīng — Đã"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “意思”",
+     "hanzi": "意思",
+     "pinyin": "yì si",
+     "speech": "意思",
+     "options": [
+      "ý tưởng",
+      "xa",
+      "Bởi vì",
+      "Trà sữa"
+     ],
+     "answer": "ý tưởng",
+     "hint": "意思 — yì si — ý tưởng"
+    }
+   ]
+  },
+  {
+   "id": "e_0049_4",
+   "type": "stroke_trace",
+   "feature_id": 32,
+   "prompt": "Viết theo đúng thứ tự nét.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “因为”",
+     "hanzi": "因为",
+     "pinyin": "yīn wèi",
+     "speech": "因为",
+     "options": [
+      "Bởi vì",
+      "mặt",
+      "lên mạng",
+      "xa"
+     ],
+     "answer": "Bởi vì",
+     "hint": "因为 — yīn wèi — Bởi vì"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “右”",
+     "hanzi": "右",
+     "pinyin": "yòu",
+     "speech": "右",
+     "options": [
+      "phía tay phải",
+      "mặt",
+      "lên mạng",
+      "xa"
+     ],
+     "answer": "phía tay phải",
+     "hint": "右 — yòu — phía tay phải"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “右边”",
+     "hanzi": "右边",
+     "pinyin": "yòu bian",
+     "speech": "右边",
+     "options": [
+      "Bên phải",
+      "mặt",
+      "lên mạng",
+      "xa"
+     ],
+     "answer": "Bên phải",
+     "hint": "右边 — yòu bian — Bên phải"
+    }
+   ]
+  },
+  {
+   "id": "e_0049_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “意思”",
+     "hanzi": "意思",
+     "pinyin": "yì si",
+     "speech": "意思",
+     "options": [
+      "ý tưởng",
+      "cặp sách",
+      "thú vị",
+      "đi vào"
+     ],
+     "answer": "ý tưởng",
+     "hint": "意思 — yì si — ý tưởng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “已经”",
+     "hanzi": "已经",
+     "pinyin": "yǐ jīng",
+     "speech": "已经",
+     "options": [
+      "Đã",
+      "cặp sách",
+      "thú vị",
+      "đi vào"
+     ],
+     "answer": "Đã",
+     "hint": "已经 — yǐ jīng — Đã"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “丈夫”",
+     "hanzi": "丈夫",
+     "pinyin": "zhàng fu",
+     "speech": "丈夫",
+     "options": [
+      "chồng",
+      "cặp sách",
+      "đôi khi",
+      "đi vào"
+     ],
+     "answer": "chồng",
+     "hint": "丈夫 — zhàng fu — chồng"
+    }
+   ]
+  },
+  {
+   "id": "e_0049_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “游泳”",
+     "hanzi": "游泳",
+     "pinyin": "yóu yǒng",
+     "speech": "游泳",
+     "options": [
+      "Bơi lội",
+      "(quốc gia) nước ngoài",
+      "thú vị",
+      "lên mạng"
+     ],
+     "answer": "Bơi lội",
+     "hint": "游泳 — yóu yǒng — Bơi lội"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “有时”",
+     "hanzi": "有时",
+     "pinyin": "yǒu shí",
+     "speech": "有时",
+     "options": [
+      "đôi khi",
+      "(quốc gia) nước ngoài",
+      "thú vị",
+      "lên mạng"
+     ],
+     "answer": "đôi khi",
+     "hint": "有时 — yǒu shí — đôi khi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “意思”",
+     "hanzi": "意思",
+     "pinyin": "yì si",
+     "speech": "意思",
+     "options": [
+      "ý tưởng",
+      "(quốc gia) nước ngoài",
+      "thú vị",
+      "lên mạng"
+     ],
+     "answer": "ý tưởng",
+     "hint": "意思 — yì si — ý tưởng"
+    }
+   ]
+  },
+  {
+   "id": "e_0049_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Ghép chữ với bộ thủ tương ứng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “有时”",
+     "hanzi": "有时",
+     "pinyin": "yǒu shí",
+     "speech": "有时",
+     "options": [
+      "đôi khi",
+      "Bởi vì",
+      "Giới thiệu",
+      "tên đầy đủ"
+     ],
+     "answer": "đôi khi",
+     "hint": "有时 — yǒu shí — đôi khi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “游”",
+     "hanzi": "游",
+     "pinyin": "Yóu",
+     "speech": "游",
+     "options": [
+      "bơi",
+      "Bởi vì",
+      "Giới thiệu",
+      "tên đầy đủ"
+     ],
+     "answer": "bơi",
+     "hint": "游 — Yóu — bơi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “右”",
+     "hanzi": "右",
+     "pinyin": "yòu",
+     "speech": "右",
+     "options": [
+      "phía tay phải",
+      "Bởi vì",
+      "Giới thiệu",
+      "tên đầy đủ"
+     ],
+     "answer": "phía tay phải",
+     "hint": "右 — yòu — phía tay phải"
+    }
+   ]
+  },
+  {
+   "id": "e_0049_8",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "右边",
+     "pinyin": "yòu bian",
+     "speech": "右边",
+     "options": [
+      "Bên phải",
+      "sự bắt đầu của học kỳ mới",
+      "bên trên",
+      "đi (một hướng)"
+     ],
+     "answer": "Bên phải",
+     "hint": "右边 — yòu bian — Bên phải"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "右",
+     "pinyin": "yòu",
+     "speech": "右",
+     "options": [
+      "phía tay phải",
+      "sự bắt đầu của học kỳ mới",
+      "bên trên",
+      "đi (một hướng)"
+     ],
+     "answer": "phía tay phải",
+     "hint": "右 — yòu — phía tay phải"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "运动",
+     "pinyin": "yùn dòng",
+     "speech": "运动",
+     "options": [
+      "Vận động",
+      "sự bắt đầu của học kỳ mới",
+      "bên trên",
+      "đi (một hướng)"
+     ],
+     "answer": "Vận động",
+     "hint": "运动 — yùn dòng — Vận động"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_listen",
+  "minimal_pair",
+  "pinyin_builder",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Thời gian: ngày tháng năm, giờ giấc. Vai trò ngày: Ghép câu & phản xạ. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 间(jiān)、教(Jiào)、教室(jiào shì)、介绍(jiè shào)、进(jìn)、进来(jìn lái)、进去(jìn qù)、近(jìn)、经常(jīng cháng)、酒店(jiǔ diàn)、就(jiù)、咖啡(kā fēi)、开始(kāi shǐ)、开学(kāi xué)、考(kǎo)、考试(kǎo shì)、可能(kě néng)、裤子(kù zi)、快(kuài)、快乐(kuài lè)、快要(kuài yào)、篮球(lán qiú)、累(lěi)、离(chī)、里面(lǐ miàn)、楼(Lóu)、路(Lù)、路上(lù shang)、旅游(lǚ yóu)、绿茶(lǜ chá)、绿色(lǜ sè)、慢(màn)、没意思(méi yì si)、每(měi)、门(Mén)、门口(mén kǒu)、门票(mén piào)、面(miàn)、名(míng)、拿(ná)、那样(nà yàng)、奶茶(nǎi chá)、奶奶(nǎi nai)、男孩儿(nán hái r)、鸟(diǎo)、女孩儿(nǚ hái r)、旁边(páng biān)、跑(páo)、跑步(pǎo bù)、票(piào)、妻子(qī zǐ)、起来(qǐ lai)、前面(qián miàn)、晴(qíng)、球(qiú)、让(ràng)、肉(ròu)、商场(shāng chǎng)、上来(shàng lái)、上面(shàng miàn)、上去(shàng qù)、上网(shàng wǎng)、身体(shēn tǐ)、生日(shēng rì)、时(shí)、事情(shì qing)、手(shǒu)、手表(shǒu biǎo)、书包(shū bāo)、舒服(shū fu)、送(sòng)、虽然(suī rán)、所以(suǒ yǐ)、疼(téng)、踢(tī)、题(Tí)、条(tiáo)、跳舞(tiào wǔ)、头(tóu)、外国(wài guó)、外面(wài miàn)、完(wán)、万(mò)、网上(wǎng shàng)、往(wǎng)、忘(wàng)、位(wèi)、希望(xī wàng)、洗(xǐ)、洗手间(xǐ shǒu jiān)、下来(xià lai)、下面(xià miàn)、下去(xià qù)、小孩儿(xiǎo hái r)、小时候(xiǎo shí hou)、笑(xiào)、姓(xìng)、姓名(xìng míng)、颜色(yán sè)、眼睛(yǎn jing)、药(yào)、药店(yào diàn)、爷爷(yé ye)、一会儿(yī huì r)、一起(yī qǐ)、已经(yǐ jīng)、意思(yì si)、因为(yīn wèi)、阴(Yīn)、游(Yóu)、游泳(yóu yǒng)、有时(yǒu shí)、有意思(yǒu yì si)、右(yòu)、右边(yòu bian)、鱼(Yú)、远(yuǎn)、运动(yùn dòng)、站(zhàn)、丈夫(zhàng fu). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "已经",
+   "pinyin": "yǐ jīng"
+  },
+  {
+   "hanzi": "意思",
+   "pinyin": "yì si"
+  },
+  {
+   "hanzi": "因为",
+   "pinyin": "yīn wèi"
+  },
+  {
+   "hanzi": "阴",
+   "pinyin": "Yīn"
+  },
+  {
+   "hanzi": "游",
+   "pinyin": "Yóu"
+  },
+  {
+   "hanzi": "游泳",
+   "pinyin": "yóu yǒng"
+  },
+  {
+   "hanzi": "有时",
+   "pinyin": "yǒu shí"
+  },
+  {
+   "hanzi": "有意思",
+   "pinyin": "yǒu yì si"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Thời gian: ngày tháng năm, giờ giấc. Vai trò ngày: Ghép câu & phản xạ. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Thời gian: ngày tháng năm, giờ giấc. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 9 từ mới, 2 bộ thủ; nắm: trạng ngữ thời gian đứng trước động từ Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 量词 — 借用名量词：包",
+   "body": "\"量词 — 借用名量词：包\" thuộc nhóm lượng từ (量词). Lượng từ là \"đơn vị đếm\" bắt buộc đứng giữa số từ và danh từ — tiếng Trung KHÔNG nói \"ba sách\" mà phải \"ba quyển sách\" (三本书). Mỗi danh từ thường có lượng từ riêng: 本 cho sách, 个 cho vật chung, 家 cho nhà/hộ, 口 cho người trong nhà, 杯 cho cốc, 条 cho vật dài, 张 cho vật phẳng… Đây là điểm khác biệt lớn nhất với tiếng Việt — phải học cặp \"số + lượng từ + danh từ\" như một cụm. Mẫu câu: Số từ + Lượng từ + Danh từ → \"[số] + [lượng từ] + [danh từ]\" (ví dụ: 三本书 = ba quyển sách). Giải thích: Điểm ngữ pháp HSK 3.0 Band 2 (量词): 借用名量词：包. Ví dụ: 一包衣服、一包书 — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (量词 — 名量词): 借用名量词：包 Câu mẫu chuẩn: 一包衣服、一包书 ⚠️ Lỗi kinh điển: quên lượng từ — nói \"三书\" thay vì \"三本书\". Mỗi danh từ phải học kèm lượng từ của nó. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "一包衣服、一包书",
+     "pinyin": "yi bao yi fu yi bao shu",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "已经",
+     "pinyin": "yǐ jīng",
+     "vietnamese": "Đã",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: dĩ kinh · bộ 己 · bộ 纟 \"Sợi tơ / Dây dệt lụa\" — Chỉ sợi vải, sự gắn kết, dệt may, màu sắc may mặc. · 11 nét · thanh 3,1 · tần suất #85",
+     "example": {
+      "hanzi": "你已经休息了。",
+      "pinyin": "Nǐ yǐjīng xiūxi le",
+      "vietnamese": "Bạn đã nghỉ ngơi rồi."
+     }
+    },
+    {
+     "hanzi": "意思",
+     "pinyin": "yì si",
+     "vietnamese": "ý tưởng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: ý tư · bộ 心 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 22 nét · thanh 4,5 · tần suất #988"
+    },
+    {
+     "hanzi": "因为",
+     "pinyin": "yīn wèi",
+     "vietnamese": "Bởi vì",
+     "pos": "giới từ",
+     "note": "giới từ — Luôn đi với danh từ tạo cụm giới từ, đứng trước động từ. · Hán-Việt: nhân vi · bộ 囗 · bộ 囗 \"Bao vây / Bức tường thành\" — Chỉ ranh giới, quốc gia, khu vườn, bao quanh. · 10 nét · thanh 1,4 · tần suất #91",
+     "example": {
+      "hanzi": "因为下雨，所以我没去。",
+      "pinyin": "Yīnwèi xiàyǔ, suǒyǐ wǒ méi qù.",
+      "vietnamese": "Vì mưa nên tôi không đi."
+     }
+    },
+    {
+     "hanzi": "阴",
+     "pinyin": "Yīn",
+     "vietnamese": "Trời âm u",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: âm · bộ 阝 · bộ 阝 \"Đồi núi (trái) / Vùng đất (phải)\" — Đứng bên trái chỉ đồi núi/bậc thang (院, 阳, 阴); đứng bên phải chỉ địa danh/thành thị (都, 邮, 那). · 6 nét · thanh 1 · tần suất #4058"
+    },
+    {
+     "hanzi": "游",
+     "pinyin": "Yóu",
+     "vietnamese": "bơi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: du · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 12 nét · thanh 2 · tần suất #2164"
+    },
+    {
+     "hanzi": "游泳",
+     "pinyin": "yóu yǒng",
+     "vietnamese": "Bơi lội",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: du vịnh · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 20 nét · thanh 2,3 · tần suất #3695",
+     "example": {
+      "hanzi": "你想游泳。",
+      "pinyin": "Nǐ xiǎng yóuyǒng",
+      "vietnamese": "Bạn muốn bơi."
+     }
+    },
+    {
+     "hanzi": "有时",
+     "pinyin": "yǒu shí",
+     "vietnamese": "đôi khi",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: hữu thì · bộ 月 · bộ 月 \"Mặt trăng / Tháng / Bộ phận cơ thể (Nhục)\" — Chỉ mặt trăng ban đêm, các tháng, và các bộ phận nội tạng trên cơ thể người. · 13 nét · thanh 3,2 · tần suất #1568",
+     "example": {
+      "hanzi": "有时候，有时候",
+      "pinyin": "Yǒu shíhou, yǒu shíhou",
+      "vietnamese": "Đôi khi, đôi khi"
+     }
+    },
+    {
+     "hanzi": "有意思",
+     "pinyin": "yǒu yì si",
+     "vietnamese": "thú vị",
+     "pos": "thành ngữ/cụm cố định",
+     "note": "thành ngữ/cụm cố định — Học nguyên cụm — không tách rời từng chữ. · Hán-Việt: hữu ý tư · bộ 月 · bộ 月 \"Mặt trăng / Tháng / Bộ phận cơ thể (Nhục)\" — Chỉ mặt trăng ban đêm, các tháng, và các bộ phận nội tạng trên cơ thể người. · 28 nét · thanh 3,4,5 · tần suất #2983"
+    },
+    {
+     "hanzi": "右",
+     "pinyin": "yòu",
+     "vietnamese": "phía tay phải",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hữu · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 5 nét · thanh 4 · tần suất #1481"
+    },
+    {
+     "hanzi": "右边",
+     "pinyin": "yòu bian",
+     "vietnamese": "Bên phải",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hữu biên · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 10 nét · thanh 4,5 · tần suất #2906"
+    },
+    {
+     "hanzi": "鱼",
+     "pinyin": "Yú",
+     "vietnamese": "cá",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: ngư · bộ 鱼 · bộ 鱼 \"Con cá / Thủy sản\" — Chỉ các loài cá và hải sản có vây. · 8 nét · thanh 2 · tần suất #1189"
+    },
+    {
+     "hanzi": "远",
+     "pinyin": "yuǎn",
+     "vietnamese": "xa",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: viễn · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 7 nét · thanh 3 · tần suất #635",
+     "example": {
+      "hanzi": "我们会离这里远吗。",
+      "pinyin": "Wǒmen huì lí zhèlǐ yuǎn ma",
+      "vietnamese": "Chúng tôi sẽ có xa ở đây không."
+     }
+    },
+    {
+     "hanzi": "运动",
+     "pinyin": "yùn dòng",
+     "vietnamese": "Vận động",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: vận động · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 13 nét · thanh 4,4 · tần suất #1138",
+     "example": {
+      "hanzi": "我爱运动。",
+      "pinyin": "Wǒ ài yùndòng",
+      "vietnamese": "Tôi thích thể thao."
+     }
+    },
+    {
+     "hanzi": "站",
+     "pinyin": "zhàn",
+     "vietnamese": "trạm",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: trạm · bộ 立 · 10 nét · thanh 4 · tần suất #399",
+     "example": {
+      "hanzi": "我想坐几站。",
+      "pinyin": "Wǒ xiǎng zuò jǐ zhàn",
+      "vietnamese": "Tôi muốn đi mấy trạm."
+     }
+    },
+    {
+     "hanzi": "丈夫",
+     "pinyin": "zhàng fu",
+     "vietnamese": "chồng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: trượng phu · bộ 一 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 7 nét · thanh 4,5 · tần suất #1376"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “有意思” theo âm Hán-Việt “hữu” rồi gắn nghĩa “thú vị” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 有意思 (yǒu yì si) = thú vị [Hán-Việt: hữu]\n• 意思 (yì si) = ý tưởng [Hán-Việt: ý]\n• 游泳 (yóu yǒng) = Bơi lội [Hán-Việt: du]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 纟 — Sợi tơ / Dây dệt lụa Chỉ sợi vải, sự gắn kết, dệt may, màu sắc may mặc. Mẹo nhớ: 纟 cuộn chỉ tơ lụa mềm mại được kéo ra. 2. Bộ 木 — Cây cối / Gỗ Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. Mẹo nhớ: 木 hình cây xanh có thân thẳng, cành lá tỏa ra và rễ cắm sâu. 3. Bộ 囗 — Bao vây / Bức tường thành Chỉ ranh giới, quốc gia, khu vườn, bao quanh. Mẹo nhớ: 囗 khung vuông khép kín bao bọc bên ngoài (viết theo quy tắc: vào trước đóng sau). 4. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) Đứng bên trái chỉ đồi núi/bậc thang (院, 阳, 阴); đứng bên phải chỉ địa danh/thành thị (都, 邮, 那). Mẹo nhớ: 阝 hình lá cờ hoặc dãy bậc thang uốn lượn. 5. Bộ 氵 — Nước / Chất lỏng (bên trái) Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. Mẹo nhớ: 氵 ba giọt nước bắn lên. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 意 (ý)",
+   "seed": {
+    "hanzi": "意",
+    "pinyin": "yì",
+    "meaning": "Ý; tiếng Ý (viết tắt của 意大利[Yi4 da4 li4])",
+    "hanviet": "ý",
+    "defEn": "thought, idea, opinion; think",
+    "radical": "木",
+    "strokes": 13,
+    "level": 2
+   },
+   "items": [
+    {
+     "hanzi": "意思",
+     "pinyin": "yìsi",
+     "vietnamese": "ý tưởng"
+    },
+    {
+     "hanzi": "有意思",
+     "pinyin": "yǒu yìsi",
+     "vietnamese": "thú vị"
+    },
+    {
+     "hanzi": "不好意思",
+     "pinyin": "bù hǎoyìsi",
+     "vietnamese": "cảm thấy xấu hổ"
+    },
+    {
+     "hanzi": "没意思",
+     "pinyin": "méi yìsi",
+     "vietnamese": "nhàm chán"
+    },
+    {
+     "hanzi": "同意",
+     "pinyin": "tóngyì",
+     "vietnamese": "đồng ý"
+    },
+    {
+     "hanzi": "意见",
+     "pinyin": "yìjiàn",
+     "vietnamese": "ý kiến"
+    },
+    {
+     "hanzi": "生意",
+     "pinyin": "shēngyi",
+     "vietnamese": "sinh lực"
+    },
+    {
+     "hanzi": "得意",
+     "pinyin": "déyì",
+     "vietnamese": "tự hào"
+    },
+    {
+     "hanzi": "做生意",
+     "pinyin": "zuò shēng yì",
+     "vietnamese": "làm kinh doanh"
+    },
+    {
+     "hanzi": "意识",
+     "pinyin": "yìshí",
+     "vietnamese": "ý thức"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 已经 (yǐ jīng) — Đã 已 = dĩ \"đã\" + 经 = kinh \"kinh điển\" Âm Hán-Việt ghép: dĩ kinh — gợi nhớ rất gần nghĩa thật. 2. 意思 (yì si) — ý tưởng 意 = ý \"\" + 思 = tư \"suy nghĩ\" Âm Hán-Việt ghép: ý tư — gợi nhớ rất gần nghĩa thật. 3. 因为 (yīn wèi) — Bởi vì 因 = nhân \"nguyên nhân\" + 为 = vi \"xem cái gì như\" Âm Hán-Việt ghép: nhân vi — gợi nhớ rất gần nghĩa thật. 4. 游泳 (yóu yǒng) — Bơi lội 游 = du \"bơi\" + 泳 = vịnh \"Bơi lội\" Âm Hán-Việt ghép: du vịnh — gợi nhớ rất gần nghĩa thật. 5. 有时 (yǒu shí) — đôi khi 有 = hữu \"Có\" + 时 = thì \"giờ\" Âm Hán-Việt ghép: hữu thì — gợi nhớ rất gần nghĩa thật. 6. 右边 (yòu bian) — Bên phải 右 = hữu \"bên phải\" + 边 = biên \"bên\" Âm Hán-Việt ghép: hữu biên — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 辶 — Bước đi / Di chuyển trên đường 边 (bên) · 远 · 运 (di chuyển) 2. Bộ 一 — Nhất 思 (suy nghĩ) · 丈 ((unit of length equal 3.3 meters)) 3. Bộ 氵 — Nước / Chất lỏng (bên trái) 游 (bơi) · 泳 (Bơi lội) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. j/q/x + ü: sau j/q/x luôn đọc \"ü\" KHÔNG phải u — \"jū\" (cư) không phải \"ju\". Viết có 2 chấm nhưng đọc không tròn môi. 2. 儿化 -r: cuối từ đọc lưỡi rung nhẹ — \"yíxiàr\" (một lát). Người Việt bỏ qua hoặc đọc thành âm tiết riêng. 3. Lỗi 是 thừa: tiếng Việt hay nói \"我是学生\" là đúng, nhưng \"我是很高兴\" SAI — sau 是 không dùng 很. Nhớ: 很+adj không cần 是. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Thể thao & trận đấu (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "你们想游泳。",
+     "pinyin": "Nǐmen xiǎng yóuyǒng",
+     "vietnamese": "Các bạn muốn bơi."
+    },
+    {
+     "hanzi": "你现在想打篮球。",
+     "pinyin": "Nǐ xiànzài xiǎng dǎ lánqiú",
+     "vietnamese": "Bạn bây giờ muốn chơi bóng rổ."
+    },
+    {
+     "hanzi": "我现在想游泳。",
+     "pinyin": "Wǒ xiànzài xiǎng yóuyǒng",
+     "vietnamese": "Tôi bây giờ muốn bơi."
+    },
+    {
+     "hanzi": "他们会游泳。",
+     "pinyin": "Tāmen huì yóuyǒng",
+     "vietnamese": "Họ sẽ bơi."
+    },
+    {
+     "hanzi": "他能打篮球。",
+     "pinyin": "Tā néng dǎ lánqiú",
+     "vietnamese": "Anh ấy có thể chơi bóng rổ."
+    },
+    {
+     "hanzi": "你能游泳。",
+     "pinyin": "Nǐ néng yóuyǒng",
+     "vietnamese": "Bạn có thể bơi."
+    },
+    {
+     "hanzi": "你们可以打篮球吗？",
+     "pinyin": "Nǐmen kěyǐ dǎ lánqiú ma",
+     "vietnamese": "Các bạn có thể chơi bóng rổ không?"
+    },
+    {
+     "hanzi": "我们可以游泳吗？",
+     "pinyin": "Wǒmen kěyǐ yóuyǒng ma",
+     "vietnamese": "Chúng tôi có thể bơi không?"
+    },
+    {
+     "hanzi": "我喜欢打篮球。",
+     "pinyin": "Wǒ xǐhuan dǎ lánqiú",
+     "vietnamese": "Tôi thích chơi bóng rổ."
+    },
+    {
+     "hanzi": "她不喜欢打篮球。",
+     "pinyin": "Tā bù xǐhuan dǎ lánqiú",
+     "vietnamese": "Chị ấy không thích chơi bóng rổ."
+    },
+    {
+     "hanzi": "他不喜欢游泳。",
+     "pinyin": "Tā bù xǐhuan yóuyǒng",
+     "vietnamese": "Anh ấy không thích bơi."
+    },
+    {
+     "hanzi": "他们经常打篮球。",
+     "pinyin": "Tāmen jīngcháng dǎ lánqiú",
+     "vietnamese": "Họ thường chơi bóng rổ."
+    },
+    {
+     "hanzi": "你们经常游泳。",
+     "pinyin": "Nǐmen jīngcháng yóuyǒng",
+     "vietnamese": "Các bạn thường bơi."
+    },
+    {
+     "hanzi": "你很少打篮球。",
+     "pinyin": "Nǐ hěn shǎo dǎ lánqiú",
+     "vietnamese": "Bạn ít khi chơi bóng rổ."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại chủ đề: Thể thao & trận đấu",
+   "lines": [
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "你们可以打篮球吗？",
+     "pinyin": "Nǐmen kěyǐ dǎ lánqiú ma",
+     "vietnamese": "Các bạn có thể chơi bóng rổ không?"
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "我现在想游泳。",
+     "pinyin": "Wǒ xiànzài xiǎng yóuyǒng",
+     "vietnamese": "Tôi bây giờ muốn bơi."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "我们可以游泳吗？",
+     "pinyin": "Wǒmen kěyǐ yóuyǒng ma",
+     "vietnamese": "Chúng tôi có thể bơi không?"
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "他们会游泳。",
+     "pinyin": "Tāmen huì yóuyǒng",
+     "vietnamese": "Họ sẽ bơi."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "你能游泳。",
+     "pinyin": "Nǐ néng yóuyǒng",
+     "vietnamese": "Bạn có thể bơi."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "他不喜欢游泳。",
+     "pinyin": "Tā bù xǐhuan yóuyǒng",
+     "vietnamese": "Anh ấy không thích bơi."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "你们经常游泳。",
+     "pinyin": "Nǐmen jīngcháng yóuyǒng",
+     "vietnamese": "Các bạn thường bơi."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"有时\" (yǒu shí)",
+     "options": [
+      "cá",
+      "xa",
+      "Trời âm u",
+      "đôi khi"
+     ],
+     "answer": 3,
+     "explain": "\"有时\" = đôi khi. Ví dụ: Đôi khi, đôi khi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"因为\" (yīn wèi)",
+     "options": [
+      "Bên phải",
+      "Bởi vì",
+      "cá",
+      "phía tay phải"
+     ],
+     "answer": 1,
+     "explain": "\"因为\" = Bởi vì. Ví dụ: Vì mưa nên tôi không đi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"右边\" (yòu bian)",
+     "options": [
+      "Bên phải",
+      "xa",
+      "Bởi vì",
+      "Bơi lội"
+     ],
+     "answer": 0,
+     "explain": "\"右边\" = Bên phải. Ví dụ: Bên phải"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"丈夫\"",
+     "options": [
+      "yīn wèi",
+      "Yóu",
+      "yǐ jīng",
+      "zhàng fu"
+     ],
+     "answer": 3,
+     "explain": "\"丈夫\" đọc là zhàng fu = chồng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"意思\"",
+     "options": [
+      "yòu",
+      "yì si",
+      "zhàn",
+      "yǒu shí"
+     ],
+     "answer": 1,
+     "explain": "\"意思\" đọc là yì si = ý tưởng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我现在想游泳。\" nghĩa là gì?",
+     "options": [
+      "Các bạn có thể chơi bóng rổ không?",
+      "Tôi bây giờ muốn bơi",
+      "Các bạn thường bơi",
+      "Bạn ít khi chơi bóng rổ"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Tôi bây giờ muốn bơi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们可以游泳吗？\" nghĩa là gì?",
+     "options": [
+      "Bạn bây giờ muốn chơi bóng rổ",
+      "Bạn ít khi chơi bóng rổ",
+      "Chúng tôi có thể bơi không?",
+      "Tôi thích chơi bóng rổ"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Chúng tôi có thể bơi không?"
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你想＿＿。” (Bạn muốn bơi.)",
+     "answer": "游泳",
+     "explain": "Câu đúng: 你想游泳。 (Nǐ xiǎng yóuyǒng) — “游泳” = Bơi lội."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “＿＿候，＿＿候” (Đôi khi, đôi khi)",
+     "answer": "有时",
+     "explain": "Câu đúng: 有时候，有时候 (Yǒu shíhou, yǒu shíhou) — “有时” = đôi khi."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你＿＿休息了。” (Bạn đã nghỉ ngơi rồi.)",
+     "answer": "已经",
+     "explain": "Câu đúng: 你已经休息了。 (Nǐ yǐjīng xiūxi le) — “已经” = Đã."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “因为” (Bởi vì): “因为” đọc là “＿＿”",
+     "answer": "yīn wèi",
+     "explain": "因为 đọc là yīn wèi = Bởi vì."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"量词 — 借用名量词：包\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 2 (量词): 借用名量词：包.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"游\" (yóu) và \"右\" (yòu) chỉ khác thanh điệu. \"右\" nghĩa là gì?",
+     "options": [
+      "ý tưởng",
+      "xa",
+      "(hình thức kết hợp) bên phải",
+      "bơi"
+     ],
+     "answer": 2,
+     "explain": "\"游\" = họ [You2] · \"右\" = (hình thức kết hợp) bên phải — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"游\" (yóu) và \"右\" (yòu) chỉ khác thanh điệu. \"右\" nghĩa là gì?",
+     "options": [
+      "đôi khi",
+      "(hình thức kết hợp) bên phải",
+      "thú vị",
+      "Vận động"
+     ],
+     "answer": 1,
+     "explain": "\"游\" = họ [You2] · \"右\" = (hình thức kết hợp) bên phải — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 他爱＿＿吗？",
+     "options": [
+      "游泳",
+      "运动",
+      "意思",
+      "有时"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 他爱运动吗？ (Tā ài yùndòng ma) — Anh ấy thích thể thao không? · \"运动\" = Vận động."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 我＿＿表白了。",
+     "options": [
+      "已经",
+      "右边",
+      "丈夫",
+      "意思"
+     ],
+     "answer": 0,
+     "explain": "Câu đúng: 我已经表白了。 (Wǒ yǐjīng biǎobái le) — Tôi đã tỏ tình rồi. · \"已经\" = Đã."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 舒服 / 这个 / 虽然",
+     "answer": "这个房间虽然不大，可是很舒服。",
+     "explain": "Câu đúng: 这个房间虽然不大，可是很舒服。 (Zhège fángjiān suīrán bú dà, kěshì hěn shūfu.) — Phòng này tuy không lớn nhưng rất dễ chịu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (量词 — 借用名量词：包). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Tổng ôn tuần 7: Thời gian: ngày tháng năm, giờ giấc — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 量词 — 借用名量词：包.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 9 từ mới, 2 bộ thủ; nắm: trạng ngữ thời gian đứng trước động từ"
+ ],
+ "summary": "Ngày 49: Thời gian: ngày tháng năm, giờ giấc — Ghép câu & phản xạ. 15 từ mới + 1 ngữ pháp (已经 意思 因为 阴 游) — ngày mai: Tổng ôn tuần 7: Thời gian: ngày tháng năm, giờ giấc; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   2
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

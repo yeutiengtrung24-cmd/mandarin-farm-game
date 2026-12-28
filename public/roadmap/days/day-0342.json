@@ -1,0 +1,1312 @@
+{
+ "meta": {
+  "day_id": 342,
+  "day_code": "0342",
+  "theme": "Nghe hội thoại tốc độ thường — Tình huống tổng hợp",
+  "target_goals": "Thuộc 7 từ mới, 1 bộ thủ; nắm: chép chính tả câu 10–15 chữ",
+  "week_topic": "Nghe hội thoại tốc độ thường",
+  "week_global": 46,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "new",
+  "phase": 3,
+  "month": 12,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "涨",
+   "pinyin": "zhǎng",
+   "hanViet": "trướng",
+   "vietBoi": "thranc",
+   "vietnamese": "tăng (giá cả, sông ngòi)",
+   "strokes": 10,
+   "tone": 3,
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "涨",
+    "pinyin": "zhǎng",
+    "vietnamese": "tăng (giá cả, sông ngòi)"
+   }
+  },
+  {
+   "hanzi": "涨价",
+   "pinyin": "zhǎng jià",
+   "hanViet": "trướng giới",
+   "vietBoi": "thranc che",
+   "vietnamese": "tăng giá trị",
+   "strokes": 16,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "涨价",
+    "pinyin": "zhǎng jià",
+    "vietnamese": "tăng giá trị"
+   }
+  },
+  {
+   "hanzi": "掌声",
+   "pinyin": "zhǎng shēng",
+   "hanViet": "chưởng thanh",
+   "vietBoi": "thranc sơng",
+   "vietnamese": "tràng vỗ tay",
+   "strokes": 19,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "掌声",
+    "pinyin": "zhǎng shēng",
+    "vietnamese": "tràng vỗ tay"
+   }
+  },
+  {
+   "hanzi": "掌握",
+   "pinyin": "zhǎng wò",
+   "hanViet": "chưởng ác",
+   "vietBoi": "thranc wo",
+   "vietnamese": "nắm bắt (thường là nghĩa bóng)",
+   "strokes": 24,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "对初学者而言，掌握发音至关重要。",
+    "pinyin": "Duì chūxuézhě ér yán, zhǎngwò fāyīn zhìguān zhòngyào.",
+    "vietnamese": "Đối với người mới học mà nói, nắm vững phát âm vô cùng quan trọng."
+   }
+  },
+  {
+   "hanzi": "账号",
+   "pinyin": "zhàng hào",
+   "hanViet": "trướng hiệu",
+   "vietBoi": "thranc hảo",
+   "vietnamese": "số tài khoản",
+   "strokes": 13,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "我想关注账号。",
+    "pinyin": "Wǒ xiǎng guānzhù zhànghào",
+    "vietnamese": "Tôi muốn theo dõi tài khoản."
+   }
+  },
+  {
+   "hanzi": "账户",
+   "pinyin": "zhàng hù",
+   "hanViet": "trướng hộ",
+   "vietBoi": "thranc hu",
+   "vietnamese": "tài khoản ngân hàng",
+   "strokes": 12,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "账户",
+    "pinyin": "zhàng hù",
+    "vietnamese": "tài khoản ngân hàng"
+   }
+  },
+  {
+   "hanzi": "着凉",
+   "pinyin": "zháo liáng",
+   "hanViet": "khán lương",
+   "vietBoi": "thrao lianc",
+   "vietnamese": "bị cảm lạnh",
+   "strokes": 21,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "着凉",
+    "pinyin": "zháo liáng",
+    "vietnamese": "bị cảm lạnh"
+   }
+  },
+  {
+   "hanzi": "召开",
+   "pinyin": "zhào kāi",
+   "hanViet": "triệu khai",
+   "vietBoi": "thrao khai",
+   "vietnamese": "triệu tập (hội nghị hoặc cuộc họp)",
+   "strokes": 9,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "召开",
+    "pinyin": "zhào kāi",
+    "vietnamese": "triệu tập (hội nghị hoặc cuộc họp)"
+   }
+  },
+  {
+   "hanzi": "折扣",
+   "pinyin": "zhé kòu",
+   "hanViet": "chiết khấu",
+   "vietBoi": "thre khou",
+   "vietnamese": "chiết khấu",
+   "strokes": 13,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "折扣",
+    "pinyin": "zhé kòu",
+    "vietnamese": "chiết khấu"
+   }
+  },
+  {
+   "hanzi": "哲学",
+   "pinyin": "zhé xué",
+   "hanViet": "triết học",
+   "vietBoi": "thre xuế",
+   "vietnamese": "triết học",
+   "strokes": 18,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "哲学",
+    "pinyin": "zhé xué",
+    "vietnamese": "triết học"
+   }
+  },
+  {
+   "hanzi": "针对",
+   "pinyin": "zhēn duì",
+   "hanViet": "châm đối",
+   "vietBoi": "thren tuây",
+   "vietnamese": "nhắm vào",
+   "strokes": 12,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "针对",
+    "pinyin": "zhēn duì",
+    "vietnamese": "nhắm vào"
+   }
+  },
+  {
+   "hanzi": "珍贵",
+   "pinyin": "zhēn guì",
+   "hanViet": "trân quý",
+   "vietBoi": "thren cui",
+   "vietnamese": "quý giá",
+   "strokes": 18,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "珍贵",
+    "pinyin": "zhēn guì",
+    "vietnamese": "quý giá"
+   }
+  },
+  {
+   "hanzi": "珍惜",
+   "pinyin": "zhēn xī",
+   "hanViet": "trân tích",
+   "vietBoi": "thren xi",
+   "vietnamese": "trân trọng",
+   "strokes": 20,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "每天都需要你的拥抱，珍惜在一起的每分每秒",
+    "pinyin": "Měitiān dōu xūyào nǐ de yōngbào, zhēnxī zài yìqǐ de měi fēn měi miǎo",
+    "vietnamese": "Mỗi ngày đều cần cái ôm ấm áp của anh, trân quý từng phút từng giây bên nhau"
+   }
+  },
+  {
+   "hanzi": "真诚",
+   "pinyin": "zhēn chéng",
+   "hanViet": "chân thành",
+   "vietBoi": "thren trấng",
+   "vietnamese": "thành thật",
+   "strokes": 18,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "真诚",
+    "pinyin": "zhēn chéng",
+    "vietnamese": "thành thật"
+   }
+  },
+  {
+   "hanzi": "真实",
+   "pinyin": "zhēn shí",
+   "hanViet": "chân thật",
+   "vietBoi": "thren sư",
+   "vietnamese": "thật",
+   "strokes": 18,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "真实",
+    "pinyin": "zhēn shí",
+    "vietnamese": "thật"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0342_1",
+   "title": "复句 — 不……也……",
+   "rule": "Chủ ngữ + 不 + Động từ / Tính từ. 不 phủ định hành động hoặc tính chất ở hiện tại và tương lai.",
+   "example": {
+    "hanzi": "我不喝咖啡。",
+    "pinyin": "Wǒ bù hē kāfēi.",
+    "vietnamese": "Tôi không uống cà phê."
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "chép chính tả câu 10–15 chữ"
+ ],
+ "exercises": [
+  {
+   "id": "e_0342_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “掌声”: Tôi định theo dõi tài khoản. Các bạn sẽ theo dõi tài khoản. Tôi thích theo dõi tài khoản. ",
+     "hanzi": "我打算关注账号。你们会关注账号。我喜欢关注账号。我经常关注账号。",
+     "speech": "我打算关注账号。你们会关注账号。我喜欢关注账号。我经常关注账号。",
+     "options": [
+      "tràng vỗ tay",
+      "cách dùng",
+      "do dự",
+      "có hại"
+     ],
+     "answer": "tràng vỗ tay",
+     "hint": "“掌声” = tràng vỗ tay"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “真实”: Tôi định theo dõi tài khoản. Các bạn sẽ theo dõi tài khoản. Tôi thích theo dõi tài khoản. ",
+     "hanzi": "我打算关注账号。你们会关注账号。我喜欢关注账号。我经常关注账号。",
+     "speech": "我打算关注账号。你们会关注账号。我喜欢关注账号。我经常关注账号。",
+     "options": [
+      "thật",
+      "cách dùng",
+      "do dự",
+      "có hại"
+     ],
+     "answer": "thật",
+     "hint": "“真实” = thật"
+    }
+   ]
+  },
+  {
+   "id": "e_0342_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Thiếu hiệp chưa biết đó thôi, nghe nói Đại hội Anh Hùng Tây Nhạc Hoa Sơn sắp mở rồi!”",
+     "hanzi": "少侠有所不知，听闻西岳华山英雄大会即将____！",
+     "pinyin": "Shàoxiá yǒusuǒ bùzhī, tīngwén Xīyuè Huàshān yīngxióng dàhuì jíjiāng zhàokāi!",
+     "speech": "少侠有所不知，听闻西岳华山英雄大会即将召开！",
+     "options": [
+      "召开",
+      "印刷",
+      "有害",
+      "糟糕"
+     ],
+     "answer": "召开",
+     "hint": "Đáp án: 召开 = triệu tập (hội nghị hoặc cuộc họp)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đối với người mới học mà nói, nắm vững phát âm vô cùng quan trọng.”",
+     "hanzi": "对初学者而言，____发音至关重要。",
+     "pinyin": "Duì chūxuézhě ér yán, zhǎngwò fāyīn zhìguān zhòngyào.",
+     "speech": "对初学者而言，掌握发音至关重要。",
+     "options": [
+      "掌握",
+      "印刷",
+      "有害",
+      "糟糕"
+     ],
+     "answer": "掌握",
+     "hint": "Đáp án: 掌握 = nắm bắt (thường là nghĩa bóng)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Mỗi ngày đều cần cái ôm ấm áp của anh, trân quý từng phút từng giây bên nhau”",
+     "hanzi": "每天都需要你的拥抱，____在一起的每分每秒",
+     "pinyin": "Měitiān dōu xūyào nǐ de yōngbào, zhēnxī zài yìqǐ de měi fēn měi miǎo",
+     "speech": "每天都需要你的拥抱，珍惜在一起的每分每秒",
+     "options": [
+      "珍惜",
+      "印刷",
+      "有害",
+      "糟糕"
+     ],
+     "answer": "珍惜",
+     "hint": "Đáp án: 珍惜 = trân trọng"
+    }
+   ]
+  },
+  {
+   "id": "e_0342_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “账号”",
+     "hanzi": "账号",
+     "pinyin": "zhàng hào",
+     "speech": "账号",
+     "options": [
+      "số tài khoản",
+      "đưa vào sử dụng",
+      "tiết lộ",
+      "ngăn ngừa"
+     ],
+     "answer": "số tài khoản",
+     "hint": "账号 — zhàng hào — số tài khoản"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “真实”",
+     "hanzi": "真实",
+     "pinyin": "zhēn shí",
+     "speech": "真实",
+     "options": [
+      "thật",
+      "đưa vào sử dụng",
+      "tiết lộ",
+      "ngăn ngừa"
+     ],
+     "answer": "thật",
+     "hint": "真实 — zhēn shí — thật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “折扣”",
+     "hanzi": "折扣",
+     "pinyin": "zhé kòu",
+     "speech": "折扣",
+     "options": [
+      "chiết khấu",
+      "đưa vào sử dụng",
+      "tiết lộ",
+      "ngăn ngừa"
+     ],
+     "answer": "chiết khấu",
+     "hint": "折扣 — zhé kòu — chiết khấu"
+    }
+   ]
+  },
+  {
+   "id": "e_0342_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "珍惜",
+     "pinyin": "zhēn xī",
+     "speech": "珍惜",
+     "options": [
+      "trân trọng",
+      "tiết lộ",
+      "giới thiệu",
+      "người dùng"
+     ],
+     "answer": "trân trọng",
+     "hint": "珍惜 — zhēn xī — trân trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "掌声",
+     "pinyin": "zhǎng shēng",
+     "speech": "掌声",
+     "options": [
+      "tràng vỗ tay",
+      "tiết lộ",
+      "giới thiệu",
+      "người dùng"
+     ],
+     "answer": "tràng vỗ tay",
+     "hint": "掌声 — zhǎng shēng — tràng vỗ tay"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "珍贵",
+     "pinyin": "zhēn guì",
+     "speech": "珍贵",
+     "options": [
+      "quý giá",
+      "tiết lộ",
+      "giới thiệu",
+      "người dùng"
+     ],
+     "answer": "quý giá",
+     "hint": "珍贵 — zhēn guì — quý giá"
+    }
+   ]
+  },
+  {
+   "id": "e_0342_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “涨”",
+     "hanzi": "涨",
+     "pinyin": "zhǎng",
+     "speech": "涨",
+     "options": [
+      "tăng (giá cả, sông ngòi)",
+      "giai đoạn đầu",
+      "chào đón",
+      "trực tuyến"
+     ],
+     "answer": "tăng (giá cả, sông ngòi)",
+     "hint": "涨 — zhǎng — tăng (giá cả, sông ngòi)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “针对”",
+     "hanzi": "针对",
+     "pinyin": "zhēn duì",
+     "speech": "针对",
+     "options": [
+      "nhắm vào",
+      "giai đoạn đầu",
+      "chào đón",
+      "trực tuyến"
+     ],
+     "answer": "nhắm vào",
+     "hint": "针对 — zhēn duì — nhắm vào"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “着凉”",
+     "hanzi": "着凉",
+     "pinyin": "zháo liáng",
+     "speech": "着凉",
+     "options": [
+      "bị cảm lạnh",
+      "giai đoạn đầu",
+      "chào đón",
+      "trực tuyến"
+     ],
+     "answer": "bị cảm lạnh",
+     "hint": "着凉 — zháo liáng — bị cảm lạnh"
+    }
+   ]
+  },
+  {
+   "id": "e_0342_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “账号”",
+     "hanzi": "账号",
+     "pinyin": "zhàng hào",
+     "speech": "账号",
+     "options": [
+      "số tài khoản",
+      "yếu tố",
+      "gốc",
+      "gắng sức về thể chất"
+     ],
+     "answer": "số tài khoản",
+     "hint": "账号 — zhàng hào — số tài khoản"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “珍惜”",
+     "hanzi": "珍惜",
+     "pinyin": "zhēn xī",
+     "speech": "珍惜",
+     "options": [
+      "trân trọng",
+      "yếu tố",
+      "gốc",
+      "gắng sức về thể chất"
+     ],
+     "answer": "trân trọng",
+     "hint": "珍惜 — zhēn xī — trân trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “折扣”",
+     "hanzi": "折扣",
+     "pinyin": "zhé kòu",
+     "speech": "折扣",
+     "options": [
+      "chiết khấu",
+      "yếu tố",
+      "gốc",
+      "gắng sức về thể chất"
+     ],
+     "answer": "chiết khấu",
+     "hint": "折扣 — zhé kòu — chiết khấu"
+    }
+   ]
+  },
+  {
+   "id": "e_0342_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "哲学",
+     "pinyin": "zhé xué",
+     "speech": "哲学",
+     "options": [
+      "triết học",
+      "nên",
+      "công dụng",
+      "quan sát"
+     ],
+     "answer": "triết học",
+     "hint": "哲学 — zhé xué — triết học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "针对",
+     "pinyin": "zhēn duì",
+     "speech": "针对",
+     "options": [
+      "nhắm vào",
+      "nên",
+      "công dụng",
+      "quan sát"
+     ],
+     "answer": "nhắm vào",
+     "hint": "针对 — zhēn duì — nhắm vào"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "真诚",
+     "pinyin": "zhēn chéng",
+     "speech": "真诚",
+     "options": [
+      "thành thật",
+      "nên",
+      "công dụng",
+      "quan sát"
+     ],
+     "answer": "thành thật",
+     "hint": "真诚 — zhēn chéng — thành thật"
+    }
+   ]
+  },
+  {
+   "id": "e_0342_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Thấu hiểu điều gì mới là đáng trân quý nhất”",
+     "hanzi": "懂得什么是____",
+     "pinyin": "Dǒngde shénme shì zhēnguì",
+     "speech": "懂得什么是珍贵",
+     "options": [
+      "珍贵",
+      "在乎",
+      "原有",
+      "摘"
+     ],
+     "answer": "珍贵",
+     "hint": "Đáp án: 珍贵 = quý giá"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Mỗi ngày đều cần cái ôm ấm áp của anh, trân quý từng phút từng giây bên nhau”",
+     "hanzi": "每天都需要你的拥抱，____在一起的每分每秒",
+     "pinyin": "Měitiān dōu xūyào nǐ de yōngbào, zhēnxī zài yìqǐ de měi fēn měi miǎo",
+     "speech": "每天都需要你的拥抱，珍惜在一起的每分每秒",
+     "options": [
+      "珍惜",
+      "在乎",
+      "原有",
+      "摘"
+     ],
+     "answer": "珍惜",
+     "hint": "Đáp án: 珍惜 = trân trọng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn theo dõi tài khoản.”",
+     "hanzi": "我想关注____。",
+     "pinyin": "Wǒ xiǎng guānzhù zhànghào",
+     "speech": "我想关注账号。",
+     "options": [
+      "账号",
+      "在乎",
+      "原有",
+      "摘"
+     ],
+     "answer": "账号",
+     "hint": "Đáp án: 账号 = số tài khoản"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Nghe hội thoại tốc độ thường. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 亿(yì)、义务(yì wù)、意识(yì shí)、意外(yì wài)、意味着(yì wèi zhe)、意义(yì yì)、因而(yīn ér)、因素(yīn sù)、音量(yīn liàng)、引进(yǐn jìn)、印刷(yìn shuā)、应当(yīng dāng)、迎(yíng)、迎接(yíng jiē)、营养(yíng yǎng)、营业(yíng yè)、影片(yǐng piàn)、影视(yǐng shì)、应对(yìng duì)、应用(yìng yòng)、硬(yìng)、硬件(yìng jiàn)、拥抱(yōng bào)、拥有(yōng yǒu)、勇气(yǒng qì)、用法(yòng fǎ)、用户(yòng hù)、用力(yòng lì)、用品(yòng pǐn)、用途(yòng tú)、优惠(yōu huì)、优良(yōu liáng)、优美(yōu měi)、优势(yōu shì)、优质(yōu zhì)、悠久(yōu jiǔ)、由此(yóu cǐ)、邮寄(yóu jì)、邮局(yóu jú)、邮票(yóu piào)、犹豫(yóu yù)、油条(yóu tiáo)、游览(yóu lǎn)、有害(yǒu hài)、有力(yǒu lì)、有利(yǒu lì)、有限(yǒu xiàn)、有益(yǒu yì)、有助于(yǒu zhù yú)、幼儿园(yòu ér yuán)、娱乐(yú lè)、雨水(Yǔ shuǐ)、语气(yǔ qì)、语文(yǔ wén)、语音(yǔ yīn)、玉米(yù mǐ)、预报(yù bào)、预测(yù cè)、预订(yù dìng)、预防(yù fáng)、预计(yù jì)、预约(yù yuē)、元旦(Yuán dàn)、员工(yuán gōng)、原(Yuán)、原有(yuán yǒu)、原则(yuán zé)、圆(yuán)、愿(yuàn)、愿望(yuàn wàng)、约定(yuē dìng)、运(yùn)、运费(yùn fèi)、运气(yùn qi)、运输(yùn shū)、运用(yùn yòng)、在场(zài chǎng)、在乎(zài hu)、在内(zài nèi)、在线(zài xiàn)、在于(zài yú)、赞成(zàn chéng)、糟(zāo)、糟糕(zāo gāo)、早期(zǎo qī)、早晚(zǎo wǎn)、早已(zǎo yǐ)、造(zào)、造成(zào chéng)、增(zēng)、增进(zēng jìn)、增强(zēng qiáng)、赠(zèng)、赠送(zèng sòng)、炸(zhá)、摘(zhāi)、窄(zhǎi)、展出(zhǎn chū)、展开(zhǎn kāi)、展览(zhǎn lǎn)、展示(zhǎn shì)、展现(zhǎn xiàn)、占(zhàn)、占线(zhàn xiàn)、站台(zhàn tái)、涨(zhǎng)、涨价(zhǎng jià)、掌声(zhǎng shēng)、掌握(zhǎng wò)、账号(zhàng hào)、账户(zhàng hù)、着凉(zháo liáng)、召开(zhào kāi)、折扣(zhé kòu)、哲学(zhé xué)、针对(zhēn duì)、珍贵(zhēn guì)、珍惜(zhēn xī)、真诚(zhēn chéng)、真实(zhēn shí). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "涨",
+   "pinyin": "zhǎng"
+  },
+  {
+   "hanzi": "涨价",
+   "pinyin": "zhǎng jià"
+  },
+  {
+   "hanzi": "掌声",
+   "pinyin": "zhǎng shēng"
+  },
+  {
+   "hanzi": "掌握",
+   "pinyin": "zhǎng wò"
+  },
+  {
+   "hanzi": "账号",
+   "pinyin": "zhàng hào"
+  },
+  {
+   "hanzi": "账户",
+   "pinyin": "zhàng hù"
+  },
+  {
+   "hanzi": "着凉",
+   "pinyin": "zháo liáng"
+  },
+  {
+   "hanzi": "召开",
+   "pinyin": "zhào kāi"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Nghe hội thoại tốc độ thường. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Nghe hội thoại tốc độ thường. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 7 từ mới, 1 bộ thủ; nắm: chép chính tả câu 10–15 chữ Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 复句 — 不……也……",
+   "body": "\"复句 — 不……也……\" thuộc nhóm điểm ngữ pháp (复句). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 不……也……. Giải thích: Chủ ngữ + 不 + Động từ / Tính từ. 不 phủ định hành động hoặc tính chất ở hiện tại và tương lai. Ví dụ: 我不喝咖啡。 (Wǒ bù hē kāfēi.) — Tôi không uống cà phê. Theo giáo trình HSK 3.0 (复句 — 假设复句): ……，要不然/不然…… Câu mẫu chuẩn: 公司需要敢想敢干的年轻人，要不然就很难有发展。 / 还好我反应快，不然孩子就摔倒了。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我不喝咖啡。",
+     "pinyin": "Wǒ bù hē kāfēi.",
+     "vietnamese": "Tôi không uống cà phê.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "涨",
+     "pinyin": "zhǎng",
+     "vietnamese": "tăng (giá cả, sông ngòi)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: trướng · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 10 nét · thanh 3 · tần suất #4020"
+    },
+    {
+     "hanzi": "涨价",
+     "pinyin": "zhǎng jià",
+     "vietnamese": "tăng giá trị",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: trướng giới · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 16 nét · thanh 3,4 · tần suất #14037"
+    },
+    {
+     "hanzi": "掌声",
+     "pinyin": "zhǎng shēng",
+     "vietnamese": "tràng vỗ tay",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chưởng thanh · bộ 手 · 19 nét · thanh 3,1 · tần suất #5343"
+    },
+    {
+     "hanzi": "掌握",
+     "pinyin": "zhǎng wò",
+     "vietnamese": "nắm bắt (thường là nghĩa bóng)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: chưởng ác · bộ 手 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 24 nét · thanh 3,4 · tần suất #1826",
+     "example": {
+      "hanzi": "对初学者而言，掌握发音至关重要。",
+      "pinyin": "Duì chūxuézhě ér yán, zhǎngwò fāyīn zhìguān zhòngyào.",
+      "vietnamese": "Đối với người mới học mà nói, nắm vững phát âm vô cùng quan trọng."
+     }
+    },
+    {
+     "hanzi": "账号",
+     "pinyin": "zhàng hào",
+     "vietnamese": "số tài khoản",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: trướng hiệu · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 13 nét · thanh 4,4 · tần suất #10644",
+     "example": {
+      "hanzi": "我想关注账号。",
+      "pinyin": "Wǒ xiǎng guānzhù zhànghào",
+      "vietnamese": "Tôi muốn theo dõi tài khoản."
+     }
+    },
+    {
+     "hanzi": "账户",
+     "pinyin": "zhàng hù",
+     "vietnamese": "tài khoản ngân hàng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: trướng hộ · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 12 nét · thanh 4,4 · tần suất #3852"
+    },
+    {
+     "hanzi": "着凉",
+     "pinyin": "zháo liáng",
+     "vietnamese": "bị cảm lạnh",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: khán lương · bộ 目 · bộ 目 \"Đôi mắt / Mục tiêu\" — Chỉ mắt, tầm nhìn, quan sát, giấc ngủ. · 21 nét · thanh 2,2 · tần suất #22241"
+    },
+    {
+     "hanzi": "召开",
+     "pinyin": "zhào kāi",
+     "vietnamese": "triệu tập (hội nghị hoặc cuộc họp)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: triệu khai · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 9 nét · thanh 4,1 · tần suất #4146"
+    },
+    {
+     "hanzi": "折扣",
+     "pinyin": "zhé kòu",
+     "vietnamese": "chiết khấu",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chiết khấu · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 13 nét · thanh 2,4 · tần suất #9396"
+    },
+    {
+     "hanzi": "哲学",
+     "pinyin": "zhé xué",
+     "vietnamese": "triết học",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: triết học · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 18 nét · thanh 2,2 · tần suất #5028"
+    },
+    {
+     "hanzi": "针对",
+     "pinyin": "zhēn duì",
+     "vietnamese": "nhắm vào",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: châm đối · bộ 钅 · bộ 钅 \"Kim loại / Tiền vàng\" — Chỉ tiền tệ, khoáng sản, dụng cụ kim khí sắc bén, chuông đồng. · 12 nét · thanh 1,4 · tần suất #1899"
+    },
+    {
+     "hanzi": "珍贵",
+     "pinyin": "zhēn guì",
+     "vietnamese": "quý giá",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: trân quý · bộ 王 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 18 nét · thanh 1,4 · tần suất #5205"
+    },
+    {
+     "hanzi": "珍惜",
+     "pinyin": "zhēn xī",
+     "vietnamese": "trân trọng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: trân tích · bộ 王 · 20 nét · thanh 1,1 · tần suất #3787",
+     "example": {
+      "hanzi": "每天都需要你的拥抱，珍惜在一起的每分每秒",
+      "pinyin": "Měitiān dōu xūyào nǐ de yōngbào, zhēnxī zài yìqǐ de měi fēn měi miǎo",
+      "vietnamese": "Mỗi ngày đều cần cái ôm ấm áp của anh, trân quý từng phút từng giây bên nhau"
+     }
+    },
+    {
+     "hanzi": "真诚",
+     "pinyin": "zhēn chéng",
+     "vietnamese": "thành thật",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: chân thành · bộ 目 · bộ 目 \"Đôi mắt / Mục tiêu\" — Chỉ mắt, tầm nhìn, quan sát, giấc ngủ. · 18 nét · thanh 1,2 · tần suất #4527"
+    },
+    {
+     "hanzi": "真实",
+     "pinyin": "zhēn shí",
+     "vietnamese": "thật",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: chân thật · bộ 目 · bộ 目 \"Đôi mắt / Mục tiêu\" — Chỉ mắt, tầm nhìn, quan sát, giấc ngủ. · 18 nét · thanh 1,2 · tần suất #1299"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “掌握” theo âm Hán-Việt “chưởng” rồi gắn nghĩa “nắm bắt (thường là nghĩa bóng)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 掌握 (zhǎng wò) = nắm bắt (thường là nghĩa bóng) [Hán-Việt: chưởng]\n• 着凉 (zháo liáng) = bị cảm lạnh [Hán-Việt: khán]\n• 珍惜 (zhēn xī) = trân trọng [Hán-Việt: trân]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 涨 (trướng)",
+   "seed": {
+    "hanzi": "涨",
+    "pinyin": "zhǎng",
+    "meaning": "tăng (giá cả, sông ngòi); sưng; phồng",
+    "hanviet": "trướng",
+    "defEn": "rise in price",
+    "radical": "氵",
+    "strokes": 10,
+    "level": 5
+   },
+   "items": [
+    {
+     "hanzi": "涨价",
+     "pinyin": "zhǎngjià",
+     "vietnamese": "tăng giá trị"
+    },
+    {
+     "hanzi": "上涨",
+     "pinyin": "shàngzhǎng",
+     "vietnamese": "tăng lên"
+    },
+    {
+     "hanzi": "高涨",
+     "pinyin": "gāozhǎng",
+     "vietnamese": "tăng vọt"
+    },
+    {
+     "hanzi": "水涨船高",
+     "pinyin": "shuǐzhǎng-chuángāo",
+     "vietnamese": "nước lên thì thuyền lên (thành ngữ)"
+    },
+    {
+     "hanzi": "涨幅",
+     "pinyin": "zhǎngfú",
+     "vietnamese": "extent of a rise"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 涨价 (zhǎng jià) — tăng giá trị 涨 = trướng \"sưng\" + 价 = giới \"giá trị\" Âm Hán-Việt ghép: trướng giới — gợi nhớ rất gần nghĩa thật. 2. 掌声 (zhǎng shēng) — tràng vỗ tay 掌 = chưởng \"vỗ tay\" + 声 = thanh \"âm thanh\" Âm Hán-Việt ghép: chưởng thanh — gợi nhớ rất gần nghĩa thật. 3. 掌握 (zhǎng wò) — nắm bắt (thường là nghĩa bóng) 掌 = chưởng \"vỗ tay\" + 握 = ác \"cầm\" Âm Hán-Việt ghép: chưởng ác — gợi nhớ rất gần nghĩa thật. 4. 账号 (zhàng hào) — số tài khoản 账 = trướng \"tài khoản\" + 号 = hiệu \"gầm\" Âm Hán-Việt ghép: trướng hiệu — gợi nhớ rất gần nghĩa thật. 5. 账户 (zhàng hù) — tài khoản ngân hàng 账 = trướng \"tài khoản\" + 户 = hộ \"một hộ gia đình\" Âm Hán-Việt ghép: trướng hộ — gợi nhớ rất gần nghĩa thật. 6. 着凉 (zháo liáng) — bị cảm lạnh 着 = khán \"nước đi\" + 凉 = lương \"mát\" Âm Hán-Việt ghép: khán lương — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 扌 — Bàn tay (bên trái) 握 (cầm) · 折 (bẻ) · 扣 (cài) 2. Bộ 口 — Miệng / Khẩu 号 (gầm) · 召 () · 哲 (khôn ngoan) 3. Bộ 贝 — Vỏ sò / Tiền bạc thời cổ 账 (tài khoản) · 贵 (Đắt đỏ) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thành ngữ 成语: đừng học nghĩa đen — \"画蛇添足\" (vẽ rắn thêm chân) nghĩa là \"thừa thãi\". Học kèm 1 ví dụ duy nhất. 2. 被 động văn viết: 被 chỉ dùng khi thật sự bị động tiêu cực — đừng dịch mọi câu \"bị\" sang 被. 3. 一...就...: cấu trúc \"vừa...đã...\" — \"我一到家就睡觉\". Người Việt hay tách thành 2 câu riêng làm mất quan hệ thời gian. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Internet & mạng xã hội (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "咱们不喜欢连WiFi。",
+     "pinyin": "Zánmen bù xǐhuan lián WiFi",
+     "vietnamese": "Chúng mình không thích kết nối WiFi."
+    },
+    {
+     "hanzi": "我们不喜欢搜网址。",
+     "pinyin": "Wǒmen bù xǐhuan sōu wǎngzhǐ",
+     "vietnamese": "Chúng tôi không thích tìm địa chỉ web."
+    },
+    {
+     "hanzi": "他们不喜欢点赞。",
+     "pinyin": "Tāmen bù xǐhuan diǎn zàn",
+     "vietnamese": "Họ không thích thích."
+    },
+    {
+     "hanzi": "她不喜欢关注账号。",
+     "pinyin": "Tā bù xǐhuan guānzhù zhànghào",
+     "vietnamese": "Chị ấy không thích theo dõi tài khoản."
+    },
+    {
+     "hanzi": "我不喜欢发评论。",
+     "pinyin": "Wǒ bù xǐhuan fā pínglùn",
+     "vietnamese": "Tôi không thích bình luận."
+    },
+    {
+     "hanzi": "他经常连WiFi。",
+     "pinyin": "Tā jīngcháng lián WiFi",
+     "vietnamese": "Anh ấy thường kết nối WiFi."
+    },
+    {
+     "hanzi": "咱们经常搜网址。",
+     "pinyin": "Zánmen jīngcháng sōu wǎngzhǐ",
+     "vietnamese": "Chúng mình thường tìm địa chỉ web."
+    },
+    {
+     "hanzi": "你经常点赞。",
+     "pinyin": "Nǐ jīngcháng diǎn zàn",
+     "vietnamese": "Bạn thường thích."
+    },
+    {
+     "hanzi": "他们经常关注账号。",
+     "pinyin": "Tāmen jīngcháng guānzhù zhànghào",
+     "vietnamese": "Họ thường theo dõi tài khoản."
+    },
+    {
+     "hanzi": "她经常发评论。",
+     "pinyin": "Tā jīngcháng fā pínglùn",
+     "vietnamese": "Chị ấy thường bình luận."
+    },
+    {
+     "hanzi": "你们很少连WiFi。",
+     "pinyin": "Nǐmen hěn shǎo lián WiFi",
+     "vietnamese": "Các bạn ít khi kết nối WiFi."
+    },
+    {
+     "hanzi": "他很少搜网址。",
+     "pinyin": "Tā hěn shǎo sōu wǎngzhǐ",
+     "vietnamese": "Anh ấy ít khi tìm địa chỉ web."
+    },
+    {
+     "hanzi": "我们很少点赞。",
+     "pinyin": "Wǒmen hěn shǎo diǎn zàn",
+     "vietnamese": "Chúng tôi ít khi thích."
+    },
+    {
+     "hanzi": "你很少关注账号。",
+     "pinyin": "Nǐ hěn shǎo guānzhù zhànghào",
+     "vietnamese": "Bạn ít khi theo dõi tài khoản."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "我们想量体温。",
+     "pinyin": "Wǒmen xiǎng liáng tǐwēn",
+     "vietnamese": "Chúng tôi muốn đo nhiệt độ."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "你想验血。",
+     "pinyin": "Nǐ xiǎng yàn xuè",
+     "vietnamese": "Bạn muốn xét nghiệm máu."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "他们想开药。",
+     "pinyin": "Tāmen xiǎng kāi yào",
+     "vietnamese": "Họ muốn kê đơn thuốc."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "她想问用法。",
+     "pinyin": "Tā xiǎng wèn yòngfǎ",
+     "vietnamese": "Chị ấy muốn hỏi cách dùng."
+    },
+    {
+     "speaker": "Quỳnh",
+     "side": "a",
+     "hanzi": "我想复诊。",
+     "pinyin": "Wǒ xiǎng fùzhěn",
+     "vietnamese": "Tôi muốn tái khám."
+    },
+    {
+     "speaker": "Sơn",
+     "side": "b",
+     "hanzi": "我现在想看病。",
+     "pinyin": "Wǒ xiànzài xiǎng kàn bìng",
+     "vietnamese": "Tôi bây giờ muốn khám bệnh."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"真诚\" (zhēn chéng)",
+     "options": [
+      "thành thật",
+      "nắm bắt (thường là nghĩa bóng)",
+      "tăng (giá cả",
+      "triệu tập (hội nghị hoặc cuộc họp)"
+     ],
+     "answer": 0,
+     "explain": "\"真诚\" = thành thật. Ví dụ: thành thật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"真实\" (zhēn shí)",
+     "options": [
+      "số tài khoản",
+      "thật",
+      "tăng giá trị",
+      "tăng (giá cả"
+     ],
+     "answer": 1,
+     "explain": "\"真实\" = thật. Ví dụ: thật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"账户\" (zhàng hù)",
+     "options": [
+      "bị cảm lạnh",
+      "nhắm vào",
+      "quý giá",
+      "tài khoản ngân hàng"
+     ],
+     "answer": 3,
+     "explain": "\"账户\" = tài khoản ngân hàng. Ví dụ: tài khoản ngân hàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"掌握\"",
+     "options": [
+      "zhàng hào",
+      "zhǎng wò",
+      "zhēn xī",
+      "zhǎng shēng"
+     ],
+     "answer": 1,
+     "explain": "\"掌握\" đọc là zhǎng wò = nắm bắt (thường là nghĩa bóng)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"账户\"",
+     "options": [
+      "zhǎng",
+      "zhēn xī",
+      "zhàng hù",
+      "zhé xué"
+     ],
+     "answer": 2,
+     "explain": "\"账户\" đọc là zhàng hù = tài khoản ngân hàng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他很少搜网址。\" nghĩa là gì?",
+     "options": [
+      "Bạn ít khi theo dõi tài khoản",
+      "Anh ấy ít khi tìm địa chỉ web",
+      "Chúng mình thường tìm địa chỉ web",
+      "Chúng tôi không thích tìm địa chỉ web"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Anh ấy ít khi tìm địa chỉ web."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你经常点赞。\" nghĩa là gì?",
+     "options": [
+      "Chúng tôi không thích tìm địa chỉ web",
+      "Chị ấy không thích theo dõi tài khoản",
+      "Chúng mình không thích kết nối WiFi",
+      "Bạn thường thích"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Bạn thường thích."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我不喝咖啡。\" (ví dụ 复句 — 不……也……) nghĩa là gì?",
+     "options": [
+      "Chúng mình không thích kết nối WiFi",
+      "Chúng tôi không thích tìm địa chỉ web",
+      "Tôi không uống cà phê",
+      "Họ không thích thích"
+     ],
+     "answer": 2,
+     "explain": "Đây là ví dụ của 复句 — 不……也……: Chủ ngữ + 不 + Động từ / Tính từ. 不 phủ định hành động hoặc tính chất ở hiện tại và tương lai."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我想关注＿＿。” (Tôi muốn theo dõi tài khoản.)",
+     "answer": "账号",
+     "explain": "Câu đúng: 我想关注账号。 (Wǒ xiǎng guānzhù zhànghào) — “账号” = số tài khoản."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “每天都需要你的拥抱，＿＿在一起的每分每秒” (Mỗi ngày đều cần cái ôm ấm áp của anh, trân quý từng phút từng giây bên nhau)",
+     "answer": "珍惜",
+     "explain": "Câu đúng: 每天都需要你的拥抱，珍惜在一起的每分每秒 (Měitiān dōu xūyào nǐ de yōngbào, zhēnxī zài yìqǐ de měi fēn měi miǎo) — “珍惜” = trân trọng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “对初学者而言，＿＿发音至关重要。” (Đối với người mới học mà nói, nắm vững phát âm vô cùng quan trọng.)",
+     "answer": "掌握",
+     "explain": "Câu đúng: 对初学者而言，掌握发音至关重要。 (Duì chūxuézhě ér yán, zhǎngwò fāyīn zhìguān zhòngyào.) — “掌握” = nắm bắt (thường là nghĩa bóng)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “折扣” (chiết khấu): “折扣” đọc là “＿＿”",
+     "answer": "zhé kòu",
+     "explain": "折扣 đọc là zhé kòu = chiết khấu."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"复句 — 不……也……\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Chủ ngữ + 不 + Động từ / Tính từ. 不 phủ định hành động hoặc tính chất ở hiện tại và tương lai.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"糖\" (táng) và \"汤\" (tāng) chỉ khác thanh điệu. \"汤\" nghĩa là gì?",
+     "options": [
+      "trân trọng",
+      "họ [Tang1]",
+      "triết học",
+      "tăng giá trị"
+     ],
+     "answer": 1,
+     "explain": "\"糖\" = đường · \"汤\" = họ [Tang1] — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"胃\" (wèi) và \"喂\" (wéi) chỉ khác thanh điệu. \"喂\" nghĩa là gì?",
+     "options": [
+      "Alo (nghe điện thoại)",
+      "thành thật",
+      "thật",
+      "tăng giá trị"
+     ],
+     "answer": 0,
+     "explain": "\"胃\" = dạ dày · \"喂\" = Alo (nghe điện thoại) — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 如果贵公司的订单量超过五千件，我们可以提供百分之十的批量＿＿。",
+     "options": [
+      "针对",
+      "折扣",
+      "账号",
+      "着凉"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 如果贵公司的订单量超过五千件，我们可以提供百分之十的批量折扣。 (Rúguǒ guì gōngsī de dìngdān liàng chāoguò wǔqiān jiàn, wǒmen kěyǐ tígōng bǎifēnzhī shí de pīliàng zhékòu.) — Nếu đơn hàng của quý công ty vượt 5.000 sản phẩm, chúng tôi có thể chiết khấu 10% theo lô. · \"折扣\" = chiết khấu."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 我不喜欢制定 / 计划。 / 训练",
+     "answer": "我不喜欢制定训练计划。",
+     "explain": "Câu đúng: 我不喜欢制定训练计划。 (Wǒ bù xǐhuan zhìdìng xùnliàn jìhuà) — Tôi không thích lập kế hoạch tập."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (复句 — 不……也……). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Tổng ôn tuần 46: Nghe hội thoại tốc độ thường — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 复句 — 不……也…….",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 7 từ mới, 1 bộ thủ; nắm: chép chính tả câu 10–15 chữ"
+ ],
+ "summary": "Ngày 342: Nghe hội thoại tốc độ thường — Tình huống tổng hợp. 15 từ mới + 1 ngữ pháp (涨 涨价 掌声 掌握 账号) — ngày mai: Tổng ôn tuần 46: Nghe hội thoại tốc độ thường; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

@@ -1,0 +1,1273 @@
+{
+ "meta": {
+  "day_id": 467,
+  "day_code": "0467",
+  "theme": "Lý do, ví dụ, so sánh — Ngữ pháp trọng tâm 2 & nghe–nói",
+  "target_goals": "Thuộc 9 từ mới; nắm: 一方面…另一方面",
+  "week_topic": "Lý do, ví dụ, so sánh",
+  "week_global": 63,
+  "level": "HSK 3.0 · Band 6",
+  "day_type": "new",
+  "phase": 4,
+  "month": 16,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "射击",
+   "pinyin": "shè jī",
+   "hanViet": "xạ kích",
+   "vietBoi": "se chi",
+   "vietnamese": "bắn",
+   "strokes": 15,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "射击",
+    "pinyin": "shè jī",
+    "vietnamese": "bắn"
+   }
+  },
+  {
+   "hanzi": "涉及",
+   "pinyin": "shè jí",
+   "hanViet": "thiệp cập",
+   "vietBoi": "se chi",
+   "vietnamese": "liên quan",
+   "strokes": 13,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "涉及",
+    "pinyin": "shè jí",
+    "vietnamese": "liên quan"
+   }
+  },
+  {
+   "hanzi": "摄像",
+   "pinyin": "shè xiàng",
+   "hanViet": "nhiếp tượng",
+   "vietBoi": "se xianc",
+   "vietnamese": "quay video",
+   "strokes": 26,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "摄像",
+    "pinyin": "shè xiàng",
+    "vietnamese": "quay video"
+   }
+  },
+  {
+   "hanzi": "摄像头",
+   "pinyin": "shè xiàng tóu",
+   "hanViet": "nhiếp tượng đầu",
+   "vietBoi": "nhiếp tượng đầu",
+   "vietnamese": "webcam",
+   "strokes": 31,
+   "tone": [
+    4,
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "摄像头",
+    "pinyin": "shè xiàng tóu",
+    "vietnamese": "webcam"
+   }
+  },
+  {
+   "hanzi": "身心",
+   "pinyin": "shēn xīn",
+   "hanViet": "thân tâm",
+   "vietBoi": "sen xin",
+   "vietnamese": "thể chất và tinh thần",
+   "strokes": 11,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "身心",
+    "pinyin": "shēn xīn",
+    "vietnamese": "thể chất và tinh thần"
+   }
+  },
+  {
+   "hanzi": "深夜",
+   "pinyin": "shēn yè",
+   "hanViet": "thâm dạ",
+   "vietBoi": "sen ye",
+   "vietnamese": "rất khuya",
+   "strokes": 19,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "深夜",
+    "pinyin": "shēn yè",
+    "vietnamese": "rất khuya"
+   }
+  },
+  {
+   "hanzi": "神",
+   "pinyin": "Shén",
+   "hanViet": "thần",
+   "vietBoi": "sen",
+   "vietnamese": "Thần",
+   "strokes": 9,
+   "tone": 2,
+   "pos": "名、形",
+   "band": 6,
+   "example": {
+    "hanzi": "喝咖啡不仅能提神，还能让人心情变好。",
+    "pinyin": "Hē kāfēi bùjǐn néng tíshén, hái néng ràng rén xīnqíng biàn hǎo.",
+    "vietnamese": "Uống cà phê không chỉ giúp tỉnh táo mà còn khiến tâm trạng tốt hơn."
+   }
+  },
+  {
+   "hanzi": "神经",
+   "pinyin": "shén jīng",
+   "hanViet": "thần kinh",
+   "vietBoi": "sen ching",
+   "vietnamese": "dây thần kinh",
+   "strokes": 17,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "神经",
+    "pinyin": "shén jīng",
+    "vietnamese": "dây thần kinh"
+   }
+  },
+  {
+   "hanzi": "神奇",
+   "pinyin": "shén qí",
+   "hanViet": "thần kì",
+   "vietBoi": "sen chi",
+   "vietnamese": "phép màu",
+   "strokes": 17,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "形",
+   "band": 6,
+   "example": {
+    "hanzi": "中国医药太神奇",
+    "pinyin": "Zhōngguó yīyào tài shénqí",
+    "vietnamese": "Y học Trung Quốc quá kỳ diệu"
+   }
+  },
+  {
+   "hanzi": "审美",
+   "pinyin": "shěn měi",
+   "hanViet": "thẩm mỹ",
+   "vietBoi": "sen mấy",
+   "vietnamese": "thẩm mỹ",
+   "strokes": 17,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "审美",
+    "pinyin": "shěn měi",
+    "vietnamese": "thẩm mỹ"
+   }
+  },
+  {
+   "hanzi": "升学",
+   "pinyin": "shēng xué",
+   "hanViet": "thăng học",
+   "vietBoi": "sơng xuế",
+   "vietnamese": "lên lớp hoặc trường cấp trên",
+   "strokes": 12,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "升学",
+    "pinyin": "shēng xué",
+    "vietnamese": "lên lớp hoặc trường cấp trên"
+   }
+  },
+  {
+   "hanzi": "生成",
+   "pinyin": "shēng chéng",
+   "hanViet": "sanh thành",
+   "vietBoi": "sơng trấng",
+   "vietnamese": "tạo ra",
+   "strokes": 11,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "生成",
+    "pinyin": "shēng chéng",
+    "vietnamese": "tạo ra"
+   }
+  },
+  {
+   "hanzi": "生命力",
+   "pinyin": "shēng mìng lì",
+   "hanViet": "sanh mệnh lực",
+   "vietBoi": "sanh mệnh lực",
+   "vietnamese": "sức sống",
+   "strokes": 15,
+   "tone": [
+    1,
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "生命力",
+    "pinyin": "shēng mìng lì",
+    "vietnamese": "sức sống"
+   }
+  },
+  {
+   "hanzi": "生态",
+   "pinyin": "shēng tài",
+   "hanViet": "sanh thái",
+   "vietBoi": "sơng thài",
+   "vietnamese": "sinh thái",
+   "strokes": 13,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "生态",
+    "pinyin": "shēng tài",
+    "vietnamese": "sinh thái"
+   }
+  },
+  {
+   "hanzi": "声调",
+   "pinyin": "shēng diào",
+   "hanViet": "thanh điều",
+   "vietBoi": "sơng thiao",
+   "vietnamese": "thanh điệu",
+   "strokes": 17,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "你会练声调。",
+    "pinyin": "Nǐ huì liàn shēngdiào",
+    "vietnamese": "Bạn sẽ luyện thanh điệu."
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0467_1",
+   "title": "固定短语 — 东A西B",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 7–9 (固定短语): 东A西B.",
+   "example": {
+    "hanzi": "这几个月我不停地东奔西走，几乎参访了集团下面所有的分公司，足以说明我一直关注集团的发展。",
+    "pinyin": "zhe ji ge yue wo bu ting di dong ben xi zou ji hu can fang le ji tuan xia mian suo you de fen gong si zu yi shuo ming wo yi zhi guan zhu ji tuan de fa zhan",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Ngữ pháp phức & từ đồng nghĩa",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "一方面…另一方面"
+ ],
+ "exercises": [
+  {
+   "id": "e_0467_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “神经”: Bạn bây giờ muốn luyện thanh điệu. Họ định luyện thanh điệu. Bạn có thể luyện thanh điệu k",
+     "hanzi": "你现在想练声调。他们打算练声调。你可以练声调吗？他们喜欢练声调。",
+     "speech": "你现在想练声调。他们打算练声调。你可以练声调吗？他们喜欢练声调。",
+     "options": [
+      "dây thần kinh",
+      "vui",
+      "hoàn cảnh",
+      "văn xuôi"
+     ],
+     "answer": "dây thần kinh",
+     "hint": "“神经” = dây thần kinh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “生态”: Bạn bây giờ muốn luyện thanh điệu. Họ định luyện thanh điệu. Bạn có thể luyện thanh điệu k",
+     "hanzi": "你现在想练声调。他们打算练声调。你可以练声调吗？他们喜欢练声调。",
+     "speech": "你现在想练声调。他们打算练声调。你可以练声调吗？他们喜欢练声调。",
+     "options": [
+      "sinh thái",
+      "vui",
+      "hoàn cảnh",
+      "văn xuôi"
+     ],
+     "answer": "sinh thái",
+     "hint": "“生态” = sinh thái"
+    }
+   ]
+  },
+  {
+   "id": "e_0467_2",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "神奇",
+     "pinyin": "shén qí",
+     "speech": "神奇",
+     "options": [
+      "phép màu",
+      "nhãn hiệu",
+      "tìm kiếm",
+      "né"
+     ],
+     "answer": "phép màu",
+     "hint": "神奇 — shén qí — phép màu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "深夜",
+     "pinyin": "shēn yè",
+     "speech": "深夜",
+     "options": [
+      "rất khuya",
+      "nhãn hiệu",
+      "tìm kiếm",
+      "né"
+     ],
+     "answer": "rất khuya",
+     "hint": "深夜 — shēn yè — rất khuya"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "摄像",
+     "pinyin": "shè xiàng",
+     "speech": "摄像",
+     "options": [
+      "quay video",
+      "nhãn hiệu",
+      "tìm kiếm",
+      "né"
+     ],
+     "answer": "quay video",
+     "hint": "摄像 — shè xiàng — quay video"
+    }
+   ]
+  },
+  {
+   "id": "e_0467_3",
+   "type": "synonym_choice",
+   "feature_id": 25,
+   "prompt": "Chọn từ đồng nghĩa.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “射击”",
+     "hanzi": "射击",
+     "pinyin": "shè jī",
+     "speech": "射击",
+     "options": [
+      "bắn",
+      "rõ ràng",
+      "dọn dẹp",
+      "thanh điệu"
+     ],
+     "answer": "bắn",
+     "hint": "射击 — shè jī — bắn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “神奇”",
+     "hanzi": "神奇",
+     "pinyin": "shén qí",
+     "speech": "神奇",
+     "options": [
+      "phép màu",
+      "dọn dẹp",
+      "nhiên liệu",
+      "vẫn (giữ nguyên)"
+     ],
+     "answer": "phép màu",
+     "hint": "神奇 — shén qí — phép màu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “身心”",
+     "hanzi": "身心",
+     "pinyin": "shēn xīn",
+     "speech": "身心",
+     "options": [
+      "thể chất và tinh thần",
+      "dọn dẹp",
+      "nhiên liệu",
+      "vẫn (giữ nguyên)"
+     ],
+     "answer": "thể chất và tinh thần",
+     "hint": "身心 — shēn xīn — thể chất và tinh thần"
+    }
+   ]
+  },
+  {
+   "id": "e_0467_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Uống cà phê không chỉ giúp tỉnh táo mà còn khiến tâm trạng tốt hơn.”",
+     "hanzi": "喝咖啡不仅能提____，还能让人心情变好。",
+     "pinyin": "Hē kāfēi bùjǐn néng tíshén, hái néng ràng rén xīnqíng biàn hǎo.",
+     "speech": "喝咖啡不仅能提神，还能让人心情变好。",
+     "options": [
+      "神",
+      "闪电",
+      "融合",
+      "深夜"
+     ],
+     "answer": "神",
+     "hint": "Đáp án: 神 = Thần"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Y học Trung Quốc quá kỳ diệu”",
+     "hanzi": "中国医药太____",
+     "pinyin": "Zhōngguó yīyào tài shénqí",
+     "speech": "中国医药太神奇",
+     "options": [
+      "神奇",
+      "闪电",
+      "融合",
+      "深夜"
+     ],
+     "answer": "神奇",
+     "hint": "Đáp án: 神奇 = phép màu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ luyện thanh điệu.”",
+     "hanzi": "你会练____。",
+     "pinyin": "Nǐ huì liàn shēngdiào",
+     "speech": "你会练声调。",
+     "options": [
+      "声调",
+      "闪电",
+      "融合",
+      "深夜"
+     ],
+     "answer": "声调",
+     "hint": "Đáp án: 声调 = thanh điệu"
+    }
+   ]
+  },
+  {
+   "id": "e_0467_5",
+   "type": "sentence_order",
+   "feature_id": 25,
+   "prompt": "Sắp xếp các câu thành đoạn mạch lạc.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “审美”",
+     "hanzi": "审美",
+     "pinyin": "shěn měi",
+     "speech": "审美",
+     "options": [
+      "thẩm mỹ",
+      "nhạt (thức ăn, không béo hoặc đậm vị)",
+      "triều đại nhà Thanh của Trung Quốc (1644-1911)",
+      "chịu đựng"
+     ],
+     "answer": "thẩm mỹ",
+     "hint": "审美 — shěn měi — thẩm mỹ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “升学”",
+     "hanzi": "升学",
+     "pinyin": "shēng xué",
+     "speech": "升学",
+     "options": [
+      "lên lớp hoặc trường cấp trên",
+      "nhạt (thức ăn, không béo hoặc đậm vị)",
+      "triều đại nhà Thanh của Trung Quốc (1644-1911)",
+      "chịu đựng"
+     ],
+     "answer": "lên lớp hoặc trường cấp trên",
+     "hint": "升学 — shēng xué — lên lớp hoặc trường cấp trên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “摄像”",
+     "hanzi": "摄像",
+     "pinyin": "shè xiàng",
+     "speech": "摄像",
+     "options": [
+      "quay video",
+      "nhạt (thức ăn, không béo hoặc đậm vị)",
+      "triều đại nhà Thanh của Trung Quốc (1644-1911)",
+      "chịu đựng"
+     ],
+     "answer": "quay video",
+     "hint": "摄像 — shè xiàng — quay video"
+    }
+   ]
+  },
+  {
+   "id": "e_0467_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “神奇”",
+     "hanzi": "神奇",
+     "pinyin": "shén qí",
+     "speech": "神奇",
+     "options": [
+      "phép màu",
+      "thay thế",
+      "rải rác",
+      "đỉnh đồi"
+     ],
+     "answer": "phép màu",
+     "hint": "神奇 — shén qí — phép màu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “声调”",
+     "hanzi": "声调",
+     "pinyin": "shēng diào",
+     "speech": "声调",
+     "options": [
+      "thanh điệu",
+      "thay thế",
+      "rải rác",
+      "đỉnh đồi"
+     ],
+     "answer": "thanh điệu",
+     "hint": "声调 — shēng diào — thanh điệu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “神”",
+     "hanzi": "神",
+     "pinyin": "Shén",
+     "speech": "神",
+     "options": [
+      "Thần",
+      "thay thế",
+      "rải rác",
+      "đỉnh đồi"
+     ],
+     "answer": "Thần",
+     "hint": "神 — Shén — Thần"
+    }
+   ]
+  },
+  {
+   "id": "e_0467_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "神",
+     "pinyin": "Shén",
+     "speech": "神",
+     "options": [
+      "Thần",
+      "nhạt (thức ăn, không béo hoặc đậm vị)",
+      "cong",
+      "nhân sự"
+     ],
+     "answer": "Thần",
+     "hint": "神 — Shén — Thần"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "生态",
+     "pinyin": "shēng tài",
+     "speech": "生态",
+     "options": [
+      "sinh thái",
+      "nhạt (thức ăn, không béo hoặc đậm vị)",
+      "cong",
+      "nhân sự"
+     ],
+     "answer": "sinh thái",
+     "hint": "生态 — shēng tài — sinh thái"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "摄像头",
+     "pinyin": "shè xiàng tóu",
+     "speech": "摄像头",
+     "options": [
+      "webcam",
+      "nhạt (thức ăn, không béo hoặc đậm vị)",
+      "cong",
+      "nhân sự"
+     ],
+     "answer": "webcam",
+     "hint": "摄像头 — shè xiàng tóu — webcam"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "dictation",
+  "synonym_choice",
+  "cloze",
+  "sentence_order",
+  "meaning_choice",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Lý do, ví dụ, so sánh. Vai trò ngày: Ngữ pháp trọng tâm 2 & nghe–nói. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 亲属(qīn shǔ)、勤劳(qín láo)、青春(qīng chūn)、青春期(qīng chūn qī)、倾听(qīng tīng)、倾向(qīng xiàng)、清(Qīng)、清晨(qīng chén)、清淡(qīng dàn)、清洁(qīng jié)、清理(qīng lǐ)、清扫(qīng sǎo)、清晰(qīng xī)、清洗(qīng xǐ)、清醒(qīng xǐng)、情节(qíng jié)、情形(qíng xing)、晴朗(qíng lǎng)、求(qiú)、求婚(qiú hūn)、求救(qiú jiù)、求职(qiú zhí)、求助(qiú zhù)、区分(qū fēn)、渠道(qú dào)、曲(Qū)、取代(qǔ dài)、娶(qǔ)、趣味(qù wèi)、圈(juān)、权力(quán lì)、全程(quán chéng)、券(quàn)、缺陷(quē xiàn)、确立(què lì)、群众(qún zhòng)、燃料(rán liào)、染(rǎn)、热点(rè diǎn)、热度(rè dù)、热门(rè mén)、热水器(rè shuǐ qì)、热线(rè xiàn)、热议(rè yì)、人工智能(rén gōng zhì néng)、人家(rén jiā)、人均(rén jūn)、人士(rén shì)、人事(rén shì)、人为(rén wéi)、人行道(rén xíng dào)、忍受(rěn shòu)、认错(rèn cuò)、认定(rèn dìng)、认可(rèn kě)、认同(rèn tóng)、认知(rèn zhī)、仍旧(réng jiù)、日后(rì hòu)、日前(rì qián)、日夜(rì yè)、日益(rì yì)、荣誉(róng yù)、容量(róng liàng)、融合(róng hé)、融化(róng huà)、融入(róng rù)、柔软(róu ruǎn)、入境(rù jìng)、入门(rù mén)、入选(rù xuǎn)、弱点(ruò diǎn)、撒(sā)、塞(Sāi)、赛事(sài shì)、散(sàn)、散文(sǎn wén)、散发(sàn fā)、嗓子(sǎng zi)、丧失(sàng shī)、扫描(sǎo miáo)、杀(shā)、刹车(shā chē)、鲨鱼(shā yú)、筛选(shāi xuǎn)、山顶(shān dǐng)、山坡(shān pō)、闪(Shǎn)、闪电(shǎn diàn)、伤口(shāng kǒu)、伤亡(shāng wáng)、伤员(shāng yuán)、商标(shāng biāo)、上当(shàng dàng)、上级(shàng jí)、上进(shàng jìn)、上市(shàng shì)、上述(shàng shù)、上台(shàng tái)、上旬(shàng xún)、少儿(shào ér)、舌头(shé tou)、设想(shè xiǎng)、社(shè)、射(shè)、射击(shè jī)、涉及(shè jí)、摄像(shè xiàng)、摄像头(shè xiàng tóu)、身心(shēn xīn)、深夜(shēn yè)、神(Shén)、神经(shén jīng)、神奇(shén qí)、审美(shěn měi)、升学(shēng xué)、生成(shēng chéng)、生命力(shēng mìng lì)、生态(shēng tài)、声调(shēng diào). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "射击",
+   "pinyin": "shè jī"
+  },
+  {
+   "hanzi": "涉及",
+   "pinyin": "shè jí"
+  },
+  {
+   "hanzi": "摄像",
+   "pinyin": "shè xiàng"
+  },
+  {
+   "hanzi": "摄像头",
+   "pinyin": "shè xiàng tóu"
+  },
+  {
+   "hanzi": "身心",
+   "pinyin": "shēn xīn"
+  },
+  {
+   "hanzi": "深夜",
+   "pinyin": "shēn yè"
+  },
+  {
+   "hanzi": "神",
+   "pinyin": "Shén"
+  },
+  {
+   "hanzi": "神经",
+   "pinyin": "shén jīng"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Lý do, ví dụ, so sánh. Vai trò ngày: Ngữ pháp trọng tâm 2 & nghe–nói. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Lý do, ví dụ, so sánh. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 9 từ mới; nắm: 一方面…另一方面 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 固定短语 — 东A西B",
+   "body": "\"固定短语 — 东A西B\" thuộc nhóm điểm ngữ pháp (固定短语). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 东A西B. Giải thích: Điểm ngữ pháp HSK 3.0 Band 7–9 (固定短语): 东A西B. Ví dụ: 这几个月我不停地东奔西走，几乎参访了集团下面所有的分公司，足以说明我一直关注集团的发展。 (zhe ji ge yue wo bu ting di dong ben xi zou ji hu can fang le ji tuan xia mian suo you de fen gong si zu yi shuo ming wo yi zhi guan zhu ji tuan de fa zhan) — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (固定短语 — 四字格): A这A那 Câu mẫu chuẩn: 小孩子总是喜欢拉着父母问这问那。 / 既然决定了就大胆去做吧，不要总是想这想那。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "这几个月我不停地东奔西走，几乎参访了集团下面所有的分公司，足以说明我一直关注集团的发展。",
+     "pinyin": "zhe ji ge yue wo bu ting di dong ben xi zou ji hu can fang le ji tuan xia mian suo you de fen gong si zu yi shuo ming wo yi zhi guan zhu ji tuan de fa zhan",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "射击",
+     "pinyin": "shè jī",
+     "vietnamese": "bắn",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: xạ kích · bộ 寸 · 15 nét · thanh 4,1 · tần suất #5059"
+    },
+    {
+     "hanzi": "涉及",
+     "pinyin": "shè jí",
+     "vietnamese": "liên quan",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thiệp cập · bộ 氵 · 13 nét · thanh 4,2 · tần suất #3062"
+    },
+    {
+     "hanzi": "摄像",
+     "pinyin": "shè xiàng",
+     "vietnamese": "quay video",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: nhiếp tượng · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 26 nét · thanh 4,4 · tần suất #8249"
+    },
+    {
+     "hanzi": "摄像头",
+     "pinyin": "shè xiàng tóu",
+     "vietnamese": "webcam",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nhiếp tượng đầu · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 31 nét · thanh 4,4,2"
+    },
+    {
+     "hanzi": "身心",
+     "pinyin": "shēn xīn",
+     "vietnamese": "thể chất và tinh thần",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thân tâm · bộ 身 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 11 nét · thanh 1,1 · tần suất #8004"
+    },
+    {
+     "hanzi": "深夜",
+     "pinyin": "shēn yè",
+     "vietnamese": "rất khuya",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thâm dạ · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 19 nét · thanh 1,4 · tần suất #6579"
+    },
+    {
+     "hanzi": "神",
+     "pinyin": "Shén",
+     "vietnamese": "Thần",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thần · bộ 礻 · 9 nét · thanh 2 · tần suất #786",
+     "example": {
+      "hanzi": "喝咖啡不仅能提神，还能让人心情变好。",
+      "pinyin": "Hē kāfēi bùjǐn néng tíshén, hái néng ràng rén xīnqíng biàn hǎo.",
+      "vietnamese": "Uống cà phê không chỉ giúp tỉnh táo mà còn khiến tâm trạng tốt hơn."
+     }
+    },
+    {
+     "hanzi": "神经",
+     "pinyin": "shén jīng",
+     "vietnamese": "dây thần kinh",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thần kinh · bộ 礻 · bộ 纟 \"Sợi tơ / Dây dệt lụa\" — Chỉ sợi vải, sự gắn kết, dệt may, màu sắc may mặc. · 17 nét · thanh 2,1 · tần suất #2307"
+    },
+    {
+     "hanzi": "神奇",
+     "pinyin": "shén qí",
+     "vietnamese": "phép màu",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: thần kì · bộ 礻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 17 nét · thanh 2,2 · tần suất #3002",
+     "example": {
+      "hanzi": "中国医药太神奇",
+      "pinyin": "Zhōngguó yīyào tài shénqí",
+      "vietnamese": "Y học Trung Quốc quá kỳ diệu"
+     }
+    },
+    {
+     "hanzi": "审美",
+     "pinyin": "shěn měi",
+     "vietnamese": "thẩm mỹ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thẩm mỹ · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 17 nét · thanh 3,3 · tần suất #19332"
+    },
+    {
+     "hanzi": "升学",
+     "pinyin": "shēng xué",
+     "vietnamese": "lên lớp hoặc trường cấp trên",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: thăng học · bộ 十 · bộ 子 \"Con cái / Hạt giống\" — Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. · 12 nét · thanh 1,2 · tần suất #25711"
+    },
+    {
+     "hanzi": "生成",
+     "pinyin": "shēng chéng",
+     "vietnamese": "tạo ra",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: sanh thành · bộ 生 · 11 nét · thanh 1,2 · tần suất #10729"
+    },
+    {
+     "hanzi": "生命力",
+     "pinyin": "shēng mìng lì",
+     "vietnamese": "sức sống",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: sanh mệnh lực · bộ 生 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 15 nét · thanh 1,4,4"
+    },
+    {
+     "hanzi": "生态",
+     "pinyin": "shēng tài",
+     "vietnamese": "sinh thái",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: sanh thái · bộ 生 · bộ 衣 \"Quần áo / Trang phục\" — Chỉ quần áo, váy áo, may mặc, che phủ (lưu ý: 衤 có 2 chấm, khác 礻 có 1 chấm). · 13 nét · thanh 1,4 · tần suất #7354"
+    },
+    {
+     "hanzi": "声调",
+     "pinyin": "shēng diào",
+     "vietnamese": "thanh điệu",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: thanh điều · bộ 士 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 17 nét · thanh 1,4 · tần suất #23243",
+     "example": {
+      "hanzi": "你会练声调。",
+      "pinyin": "Nǐ huì liàn shēngdiào",
+      "vietnamese": "Bạn sẽ luyện thanh điệu."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “摄像头” theo âm Hán-Việt “nhiếp” rồi gắn nghĩa “webcam” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 摄像头 (shè xiàng tóu) = webcam [Hán-Việt: nhiếp]\n• 摄像 (shè xiàng) = quay video [Hán-Việt: nhiếp]\n• 深夜 (shēn yè) = rất khuya [Hán-Việt: thâm]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 神 (thần)",
+   "seed": {
+    "hanzi": "神",
+    "pinyin": "shén",
+    "meaning": "Thần; thần; thánh; thần bí",
+    "hanviet": "thần",
+    "defEn": "spirit, god, supernatural being",
+    "radical": "礻",
+    "strokes": 10,
+    "level": 5
+   },
+   "items": [
+    {
+     "hanzi": "神经",
+     "pinyin": "shénjīng",
+     "vietnamese": "dây thần kinh"
+    },
+    {
+     "hanzi": "神奇",
+     "pinyin": "shénqí",
+     "vietnamese": "phép màu"
+    },
+    {
+     "hanzi": "精神",
+     "pinyin": "jīngshen",
+     "vietnamese": "tinh thần"
+    },
+    {
+     "hanzi": "神秘",
+     "pinyin": "shénmì",
+     "vietnamese": "huyền bí"
+    },
+    {
+     "hanzi": "神话",
+     "pinyin": "shénhuà",
+     "vietnamese": "truyền thuyết"
+    },
+    {
+     "hanzi": "神色",
+     "pinyin": "shén sè",
+     "vietnamese": "biểu cảm"
+    },
+    {
+     "hanzi": "精神",
+     "pinyin": "jīngshén",
+     "vietnamese": "tinh thần"
+    },
+    {
+     "hanzi": "眼神",
+     "pinyin": "yǎnshén",
+     "vietnamese": "biểu hiện hoặc cảm xúc trong mắt"
+    },
+    {
+     "hanzi": "精神病",
+     "pinyin": "jīngshénbìng",
+     "vietnamese": "rối loạn tâm thần"
+    },
+    {
+     "hanzi": "神情",
+     "pinyin": "shénqíng",
+     "vietnamese": "vẻ"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 射击 (shè jī) — bắn 射 = xạ \"bắn\" + 击 = kích \"tấn công\" Âm Hán-Việt ghép: xạ kích — gợi nhớ rất gần nghĩa thật. 2. 涉及 (shè jí) — liên quan 涉 = thiệp \"can thiệp\" + 及 = cập \"và\" Âm Hán-Việt ghép: thiệp cập — gợi nhớ rất gần nghĩa thật. 3. 摄像 (shè xiàng) — quay video 摄 = nhiếp \"chụp (ảnh)\" + 像 = tượng \"giống\" Âm Hán-Việt ghép: nhiếp tượng — gợi nhớ rất gần nghĩa thật. 4. 身心 (shēn xīn) — thể chất và tinh thần 身 = thân \"bản thân\" + 心 = tâm \"tim\" Âm Hán-Việt ghép: thân tâm — gợi nhớ rất gần nghĩa thật. 5. 深夜 (shēn yè) — rất khuya 深 = thâm \"\" + 夜 = dạ \"đêm\" Âm Hán-Việt ghép: thâm dạ — gợi nhớ rất gần nghĩa thật. 6. 神经 (shén jīng) — dây thần kinh 神 = thần \"Thần\" + 经 = kinh \"kinh điển\" Âm Hán-Việt ghép: thần kinh — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 十 — Thập 涉 (can thiệp) · 升 (thăng lên) 2. Bộ 亻 — Con người (biến thể bên trái) 像 (giống) · 奇 (số lẻ) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi dịch từng chữ (翻译腔): \"我非常喜欢这个颜色\" dịch sát sẽ gượng — tiếng Trung thành ngữ/cụm từ phải học nguyên cụm. 2. Phân biệt 面子/里子, 关系/感情: từ trừu tượng xã hội không có từ Việt tương đương — học qua ngữ cảnh câu, đừng dịch từng chữ. 3. 成语 đọc sai biến thành từ khác: \"一见钟情\" (yī jiàn zhōng qíng) — người Việt đọc \"chung tình\" sai thành \"trung tình\". Học pinyin trước khi học chữ. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Viết & phát âm (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "她喜欢写句子。",
+     "pinyin": "Tā xǐhuan xiě jùzi",
+     "vietnamese": "Chị ấy thích viết câu."
+    },
+    {
+     "hanzi": "我喜欢朗读课文。",
+     "pinyin": "Wǒ xǐhuan lǎngdú kèwén",
+     "vietnamese": "Tôi thích đọc to bài học."
+    },
+    {
+     "hanzi": "你们喜欢纠正发音。",
+     "pinyin": "Nǐmen xǐhuan jiūzhèng fāyīn",
+     "vietnamese": "Các bạn thích sửa phát âm."
+    },
+    {
+     "hanzi": "他喜欢练声调。",
+     "pinyin": "Tā xǐhuan liàn shēngdiào",
+     "vietnamese": "Anh ấy thích luyện thanh điệu."
+    },
+    {
+     "hanzi": "咱们喜欢写日记。",
+     "pinyin": "Zánmen xǐhuan xiě rìjì",
+     "vietnamese": "Chúng mình thích viết nhật ký."
+    },
+    {
+     "hanzi": "我们喜欢改作文。",
+     "pinyin": "Wǒmen xǐhuan gǎi zuòwén",
+     "vietnamese": "Chúng tôi thích sửa bài viết."
+    },
+    {
+     "hanzi": "你喜欢录音练习。",
+     "pinyin": "Nǐ xǐhuan lùyīn liànxí",
+     "vietnamese": "Bạn thích luyện ghi âm."
+    },
+    {
+     "hanzi": "他们喜欢背课文。",
+     "pinyin": "Tāmen xǐhuan bèi kèwén",
+     "vietnamese": "Họ thích học thuộc bài."
+    },
+    {
+     "hanzi": "他们不喜欢写句子。",
+     "pinyin": "Tāmen bù xǐhuan xiě jùzi",
+     "vietnamese": "Họ không thích viết câu."
+    },
+    {
+     "hanzi": "她不喜欢朗读课文。",
+     "pinyin": "Tā bù xǐhuan lǎngdú kèwén",
+     "vietnamese": "Chị ấy không thích đọc to bài học."
+    },
+    {
+     "hanzi": "我不喜欢纠正发音。",
+     "pinyin": "Wǒ bù xǐhuan jiūzhèng fāyīn",
+     "vietnamese": "Tôi không thích sửa phát âm."
+    },
+    {
+     "hanzi": "你们不喜欢练声调。",
+     "pinyin": "Nǐmen bù xǐhuan liàn shēngdiào",
+     "vietnamese": "Các bạn không thích luyện thanh điệu."
+    },
+    {
+     "hanzi": "他不喜欢写日记。",
+     "pinyin": "Tā bù xǐhuan xiě rìjì",
+     "vietnamese": "Anh ấy không thích viết nhật ký."
+    },
+    {
+     "hanzi": "咱们不喜欢改作文。",
+     "pinyin": "Zánmen bù xǐhuan gǎi zuòwén",
+     "vietnamese": "Chúng mình không thích sửa bài viết."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "你准备材料吗？",
+     "pinyin": "Nǐ zhǔnbèi cáiliào ma",
+     "vietnamese": "Bạn chuẩn bị hồ sơ không?"
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "他们经常参加面试。",
+     "pinyin": "Tāmen jīngcháng cānjiā miànshì",
+     "vietnamese": "Họ thường tham gia phỏng vấn."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "她经常写申请信。",
+     "pinyin": "Tā jīngcháng xiě shēnqǐng xìn",
+     "vietnamese": "Chị ấy thường viết thư xin."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "我经常宿舍生活。",
+     "pinyin": "Wǒ jīngcháng sùshè shēnghuó",
+     "vietnamese": "Tôi thường sống ở ký túc xá."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "你们经常毕业典礼。",
+     "pinyin": "Nǐmen jīngcháng bìyè diǎnlǐ",
+     "vietnamese": "Các bạn thường lễ tốt nghiệp."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "你们很少上大学。",
+     "pinyin": "Nǐmen hěn shǎo shàng dàxué",
+     "vietnamese": "Các bạn ít khi vào đại học."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"射击\" (shè jī)",
+     "options": [
+      "tạo ra",
+      "bắn",
+      "quay video",
+      "Thần"
+     ],
+     "answer": 1,
+     "explain": "\"射击\" = bắn. Ví dụ: bắn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"生成\" (shēng chéng)",
+     "options": [
+      "quay video",
+      "rất khuya",
+      "liên quan",
+      "tạo ra"
+     ],
+     "answer": 3,
+     "explain": "\"生成\" = tạo ra. Ví dụ: tạo ra"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"声调\" (shēng diào)",
+     "options": [
+      "thể chất và tinh thần",
+      "dây thần kinh",
+      "thanh điệu",
+      "phép màu"
+     ],
+     "answer": 2,
+     "explain": "\"声调\" = thanh điệu. Ví dụ: Bạn sẽ luyện thanh điệu."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"神经\"",
+     "options": [
+      "shēng chéng",
+      "shēng diào",
+      "shén jīng",
+      "shēn xīn"
+     ],
+     "answer": 2,
+     "explain": "\"神经\" đọc là shén jīng = dây thần kinh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"生成\"",
+     "options": [
+      "shēng chéng",
+      "shēng xué",
+      "shēn xīn",
+      "shén jīng"
+     ],
+     "answer": 0,
+     "explain": "\"生成\" đọc là shēng chéng = tạo ra."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我喜欢朗读课文。\" nghĩa là gì?",
+     "options": [
+      "Tôi thích đọc to bài học",
+      "Tôi không thích sửa phát âm",
+      "Các bạn thích sửa phát âm",
+      "Họ không thích viết câu"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Tôi thích đọc to bài học."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"咱们喜欢写日记。\" nghĩa là gì?",
+     "options": [
+      "Chúng mình thích viết nhật ký",
+      "Họ thích học thuộc bài",
+      "Chị ấy không thích đọc to bài học",
+      "Bạn thích luyện ghi âm"
+     ],
+     "answer": 0,
+     "explain": "Dịch: Chúng mình thích viết nhật ký."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “喝咖啡不仅能提＿＿，还能让人心情变好。” (Uống cà phê không chỉ giúp tỉnh táo mà còn khiến tâm trạng tốt hơn.)",
+     "answer": "神",
+     "explain": "Câu đúng: 喝咖啡不仅能提神，还能让人心情变好。 (Hē kāfēi bùjǐn néng tíshén, hái néng ràng rén xīnqíng biàn hǎo.) — “神” = Thần."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你会练＿＿。” (Bạn sẽ luyện thanh điệu.)",
+     "answer": "声调",
+     "explain": "Câu đúng: 你会练声调。 (Nǐ huì liàn shēngdiào) — “声调” = thanh điệu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “中国医药太＿＿” (Y học Trung Quốc quá kỳ diệu)",
+     "answer": "神奇",
+     "explain": "Câu đúng: 中国医药太神奇 (Zhōngguó yīyào tài shénqí) — “神奇” = phép màu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “深夜” (rất khuya): “深夜” đọc là “＿＿”",
+     "answer": "shēn yè",
+     "explain": "深夜 đọc là shēn yè = rất khuya."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"固定短语 — 东A西B\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 7–9 (固定短语): 东A西B.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"件\" (jiàn) và \"尖\" (jiān) chỉ khác thanh điệu. \"尖\" nghĩa là gì?",
+     "options": [
+      "nhọn",
+      "sức sống",
+      "tạo ra",
+      "lên lớp hoặc trường cấp trên"
+     ],
+     "answer": 0,
+     "explain": "\"件\" = món · \"尖\" = nhọn — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"身心\" (shēnxīn) và \"深信\" (shēn xìn) chỉ khác thanh điệu. \"深信\" nghĩa là gì?",
+     "options": [
+      "rất khuya",
+      "tin tưởng vững chắc",
+      "tạo ra",
+      "thể chất và tinh thần"
+     ],
+     "answer": 1,
+     "explain": "\"身心\" = thể chất và tinh thần · \"深信\" = tin tưởng vững chắc — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 群众 / 人民 / 幸福感增强。",
+     "answer": "人民群众幸福感增强。",
+     "explain": "Câu đúng: 人民群众幸福感增强。 (Rénmín qúnzhòng xìngfúgǎn zēngqiáng.) — Cảm giác hạnh phúc của quần chúng nhân dân được tăng cường."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"生\", tổng 5 nét, âm Hán-Việt \"sanh\", pinyin bắt đầu \"s\" — là chữ gì?",
+     "answer": "生 (shēng) — được sinh",
+     "explain": "Bộ 生 gợi nghĩa, 5 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ghi âm lại giọng mình đọc 3 câu ví dụ bất kỳ, so sánh với audio mẫu — chú ý thanh điệu và bật hơi.",
+     "answer": "Tự đánh giá: thanh điệu đúng ≥ 80% là đạt.",
+     "explain": "Phát âm đúng sớm quan trọng hơn thuộc nhiều từ — sai âm phải sửa lại rất tốn thời gian."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (固定短语 — 东A西B). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Lý do, ví dụ, so sánh — Đọc / viết ứng dụng — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 固定短语 — 东A西B.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 9 từ mới; nắm: 一方面…另一方面"
+ ],
+ "summary": "Ngày 467: Lý do, ví dụ, so sánh — Ngữ pháp trọng tâm 2 & nghe–nói. 15 từ mới + 1 ngữ pháp (射击 涉及 摄像 摄像头 身心) — ngày mai: Lý do, ví dụ, so sánh — Đọc / viết ứng dụng; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   6
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

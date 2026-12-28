@@ -1,0 +1,1322 @@
+{
+ "meta": {
+  "day_id": 716,
+  "day_code": "0716",
+  "theme": "Thi thử HSK 5 — Tình huống tổng hợp",
+  "target_goals": "Thuộc 13 từ mới; nắm: ôn lại toàn bộ thành ngữ bằng SRS",
+  "week_topic": "Thi thử HSK 5",
+  "week_global": 96,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 5,
+  "month": 24,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "拣",
+   "pinyin": "jiǎn",
+   "hanViet": "giản",
+   "vietBoi": "chen",
+   "vietnamese": "chọn",
+   "strokes": 8,
+   "tone": 3,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "拣",
+    "pinyin": "jiǎn",
+    "vietnamese": "chọn"
+   }
+  },
+  {
+   "hanzi": "检察",
+   "pinyin": "jiǎn chá",
+   "hanViet": "kiểm sát",
+   "vietBoi": "chen tra",
+   "vietnamese": "kiểm sát",
+   "strokes": 25,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "检察",
+    "pinyin": "jiǎn chá",
+    "vietnamese": "kiểm sát"
+   }
+  },
+  {
+   "hanzi": "检讨",
+   "pinyin": "jiǎn tǎo",
+   "hanViet": "kiểm thảo",
+   "vietBoi": "chen thao",
+   "vietnamese": "kiểm điểm hoặc kiểm tra",
+   "strokes": 16,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "动、名",
+   "band": 7,
+   "example": {
+    "hanzi": "检讨",
+    "pinyin": "jiǎn tǎo",
+    "vietnamese": "kiểm điểm hoặc kiểm tra"
+   }
+  },
+  {
+   "hanzi": "减负",
+   "pinyin": "jiǎn fù",
+   "hanViet": "giảm phụ",
+   "vietBoi": "giảm phụ",
+   "vietnamese": "giảm bớt gánh nặng cho ai đó",
+   "strokes": 17,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "减负",
+    "pinyin": "jiǎn fù",
+    "vietnamese": "giảm bớt gánh nặng cho ai đó"
+   }
+  },
+  {
+   "hanzi": "减免",
+   "pinyin": "jiǎn miǎn",
+   "hanViet": "giảm miễn",
+   "vietBoi": "chen mian",
+   "vietnamese": "giảm hoặc miễn (thuế, hình phạt, tiền thuê, học phí, v.v.)",
+   "strokes": 18,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "减免",
+    "pinyin": "jiǎn miǎn",
+    "vietnamese": "giảm hoặc miễn (thuế, hình phạt, tiền thuê, học phí, v.v.)"
+   }
+  },
+  {
+   "hanzi": "减退",
+   "pinyin": "jiǎn tuì",
+   "hanViet": "giảm thối",
+   "vietBoi": "giảm thối",
+   "vietnamese": "rút xuống",
+   "strokes": 20,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "减退",
+    "pinyin": "jiǎn tuì",
+    "vietnamese": "rút xuống"
+   }
+  },
+  {
+   "hanzi": "剪彩",
+   "pinyin": "jiǎn cǎi",
+   "hanViet": "tiễn thải",
+   "vietBoi": "chen xai",
+   "vietnamese": "cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)",
+   "strokes": 22,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "剪彩",
+    "pinyin": "jiǎn cǎi",
+    "vietnamese": "cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)"
+   }
+  },
+  {
+   "hanzi": "剪辑",
+   "pinyin": "jiǎn jí",
+   "hanViet": "tiễn tập",
+   "vietBoi": "tiễn tập",
+   "vietnamese": "chỉnh sửa (hình ảnh video, phim)",
+   "strokes": 24,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "剪辑",
+    "pinyin": "jiǎn jí",
+    "vietnamese": "chỉnh sửa (hình ảnh video, phim)"
+   }
+  },
+  {
+   "hanzi": "简称",
+   "pinyin": "jiǎn chēng",
+   "hanViet": "giản xưng",
+   "vietBoi": "chen trấng",
+   "vietnamese": "được viết tắt thành",
+   "strokes": 23,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "名、动",
+   "band": 7,
+   "example": {
+    "hanzi": "简称",
+    "pinyin": "jiǎn chēng",
+    "vietnamese": "được viết tắt thành"
+   }
+  },
+  {
+   "hanzi": "简短",
+   "pinyin": "jiǎn duǎn",
+   "hanViet": "giản đoản",
+   "vietBoi": "chen thuan",
+   "vietnamese": "ngắn gọn (lời phát biểu, tóm tắt, v.v.)",
+   "strokes": 25,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "简短",
+    "pinyin": "jiǎn duǎn",
+    "vietnamese": "ngắn gọn (lời phát biểu, tóm tắt, v.v.)"
+   }
+  },
+  {
+   "hanzi": "简洁",
+   "pinyin": "jiǎn jié",
+   "hanViet": "giản khiết",
+   "vietBoi": "chen xhie",
+   "vietnamese": "ngắn gọn",
+   "strokes": 22,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "简洁",
+    "pinyin": "jiǎn jié",
+    "vietnamese": "ngắn gọn"
+   }
+  },
+  {
+   "hanzi": "简练",
+   "pinyin": "jiǎn liàn",
+   "hanViet": "giản luyện",
+   "vietBoi": "giản luyện",
+   "vietnamese": "ngắn gọn",
+   "strokes": 21,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "简练",
+    "pinyin": "jiǎn liàn",
+    "vietnamese": "ngắn gọn"
+   }
+  },
+  {
+   "hanzi": "简陋",
+   "pinyin": "jiǎn lòu",
+   "hanViet": "giản lậu",
+   "vietBoi": "chen lou",
+   "vietnamese": "đơn giản và thô sơ",
+   "strokes": 21,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "简陋",
+    "pinyin": "jiǎn lòu",
+    "vietnamese": "đơn giản và thô sơ"
+   }
+  },
+  {
+   "hanzi": "简体字",
+   "pinyin": "jiǎn tǐ zì",
+   "hanViet": "giản thể tự",
+   "vietBoi": "chen thi chừ",
+   "vietnamese": "chữ Hán giản thể, trái với chữ Hán phồn thể 繁體字|繁体字",
+   "strokes": 26,
+   "tone": [
+    3,
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "简体字",
+    "pinyin": "jiǎn tǐ zì",
+    "vietnamese": "chữ Hán giản thể, trái với chữ Hán phồn thể 繁體字|繁体字"
+   }
+  },
+  {
+   "hanzi": "简要",
+   "pinyin": "jiǎn yào",
+   "hanViet": "giản yếu",
+   "vietBoi": "chen yao",
+   "vietnamese": "ngắn gọn",
+   "strokes": 22,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "简要",
+    "pinyin": "jiǎn yào",
+    "vietnamese": "ngắn gọn"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0716_1",
+   "title": "特殊句型 — A跟B一样",
+   "rule": "A + 跟 + B + 一样 + Tính từ. Diễn tả hai đối tượng giống nhau về một tính chất.",
+   "example": {
+    "hanzi": "我跟他一样高。",
+    "pinyin": "Wǒ gēn tā yíyàng gāo.",
+    "vietnamese": "Tôi cao bằng anh ấy."
+   }
+  }
+ ],
+ "focus": "Đọc bài báo/truyện ngắn (~500 chữ) + từ mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "ôn lại toàn bộ thành ngữ bằng SRS"
+ ],
+ "exercises": [
+  {
+   "id": "e_0716_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “简要”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。",
+     "options": [
+      "ngắn gọn",
+      "điều cấm kỵ",
+      "của hồi môn",
+      "thúc ngựa"
+     ],
+     "answer": "ngắn gọn",
+     "hint": "“简要” = ngắn gọn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “剪辑”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？只有坚持不懈地努力，才能在激烈的职场竞争中脱颖而出。",
+     "options": [
+      "chỉnh sửa (hình ảnh video, phim)",
+      "tương đương với 就可以",
+      "quản lý gia đình",
+      "giảm bớt gánh nặng cho ai đó"
+     ],
+     "answer": "chỉnh sửa (hình ảnh video, phim)",
+     "hint": "“剪辑” = chỉnh sửa (hình ảnh video, phim)"
+    }
+   ]
+  },
+  {
+   "id": "e_0716_2",
+   "type": "chengyu_fill",
+   "feature_id": 25,
+   "prompt": "Điền thành ngữ vào câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “简体字”",
+     "hanzi": "简体字",
+     "pinyin": "jiǎn tǐ zì",
+     "speech": "简体字",
+     "options": [
+      "chữ Hán giản thể, trái với chữ Hán phồn thể 繁體字|繁体字",
+      "trở thành thành viên của liên minh hoặc hiệp hội",
+      "cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)",
+      "giả vờ"
+     ],
+     "answer": "chữ Hán giản thể, trái với chữ Hán phồn thể 繁體字|繁体字",
+     "hint": "简体字 — jiǎn tǐ zì — chữ Hán giản thể, trái với chữ Hán phồn thể 繁體字|繁体字"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “简陋”",
+     "hanzi": "简陋",
+     "pinyin": "jiǎn lòu",
+     "speech": "简陋",
+     "options": [
+      "đơn giản và thô sơ",
+      "trở thành thành viên của liên minh hoặc hiệp hội",
+      "cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)",
+      "giả vờ"
+     ],
+     "answer": "đơn giản và thô sơ",
+     "hint": "简陋 — jiǎn lòu — đơn giản và thô sơ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “减免”",
+     "hanzi": "减免",
+     "pinyin": "jiǎn miǎn",
+     "speech": "减免",
+     "options": [
+      "giảm hoặc miễn (thuế, hình phạt, tiền thuê, học phí, v.v.)",
+      "trở thành thành viên của liên minh hoặc hiệp hội",
+      "chỉnh sửa (hình ảnh video, phim)",
+      "giả vờ"
+     ],
+     "answer": "giảm hoặc miễn (thuế, hình phạt, tiền thuê, học phí, v.v.)",
+     "hint": "减免 — jiǎn miǎn — giảm hoặc miễn (thuế, hình phạt, tiền thuê, học phí, v.v.)"
+    }
+   ]
+  },
+  {
+   "id": "e_0716_3",
+   "type": "word_analysis",
+   "feature_id": 25,
+   "prompt": "Phân tích cấu tạo từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “简洁”",
+     "hanzi": "简洁",
+     "pinyin": "jiǎn jié",
+     "speech": "简洁",
+     "options": [
+      "ngắn gọn",
+      "giảm hoặc miễn (thuế, hình phạt, tiền thuê, học phí, v.v.)",
+      "khẩn cấp",
+      "hơn nữa; ngoài ra"
+     ],
+     "answer": "ngắn gọn",
+     "hint": "简洁 — jiǎn jié — ngắn gọn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “拣”",
+     "hanzi": "拣",
+     "pinyin": "jiǎn",
+     "speech": "拣",
+     "options": [
+      "chọn",
+      "cúng tế (thần linh hoặc tổ tiên)",
+      "món ăn ngon",
+      "chợ; hội chợ"
+     ],
+     "answer": "chọn",
+     "hint": "拣 — jiǎn — chọn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “简短”",
+     "hanzi": "简短",
+     "pinyin": "jiǎn duǎn",
+     "speech": "简短",
+     "options": [
+      "ngắn gọn (lời phát biểu, tóm tắt, v.v.)",
+      "cúng tế (thần linh hoặc tổ tiên)",
+      "món ăn ngon",
+      "chợ; hội chợ"
+     ],
+     "answer": "ngắn gọn (lời phát biểu, tóm tắt, v.v.)",
+     "hint": "简短 — jiǎn duǎn — ngắn gọn (lời phát biểu, tóm tắt, v.v.)"
+    }
+   ]
+  },
+  {
+   "id": "e_0716_4",
+   "type": "error_correction",
+   "feature_id": 25,
+   "prompt": "Tìm và sửa lỗi sai trong câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “简洁”",
+     "hanzi": "简洁",
+     "pinyin": "jiǎn jié",
+     "speech": "简洁",
+     "options": [
+      "ngắn gọn",
+      "đài tưởng niệm",
+      "hạt",
+      "khó khăn gian khổ"
+     ],
+     "answer": "ngắn gọn",
+     "hint": "简洁 — jiǎn jié — ngắn gọn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “简要”",
+     "hanzi": "简要",
+     "pinyin": "jiǎn yào",
+     "speech": "简要",
+     "options": [
+      "ngắn gọn",
+      "đài tưởng niệm",
+      "hạt",
+      "khó khăn gian khổ"
+     ],
+     "answer": "ngắn gọn",
+     "hint": "简要 — jiǎn yào — ngắn gọn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “简称”",
+     "hanzi": "简称",
+     "pinyin": "jiǎn chēng",
+     "speech": "简称",
+     "options": [
+      "được viết tắt thành",
+      "ghi chép sự kiện thực",
+      "tương thích",
+      "được mọi người hiểu rõ (thành ngữ)"
+     ],
+     "answer": "được viết tắt thành",
+     "hint": "简称 — jiǎn chēng — được viết tắt thành"
+    }
+   ]
+  },
+  {
+   "id": "e_0716_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “简要”",
+     "hanzi": "简要",
+     "pinyin": "jiǎn yào",
+     "speech": "简要",
+     "options": [
+      "ngắn gọn",
+      "hạt",
+      "món ăn, dụng cụ hoặc nội thất trong nhà",
+      "container (vận chuyển)"
+     ],
+     "answer": "ngắn gọn",
+     "hint": "简要 — jiǎn yào — ngắn gọn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “剪彩”",
+     "hanzi": "剪彩",
+     "pinyin": "jiǎn cǎi",
+     "speech": "剪彩",
+     "options": [
+      "cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)",
+      "cấp tính",
+      "chọn",
+      "ngay lập tức"
+     ],
+     "answer": "cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)",
+     "hint": "剪彩 — jiǎn cǎi — cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “简练”",
+     "hanzi": "简练",
+     "pinyin": "jiǎn liàn",
+     "speech": "简练",
+     "options": [
+      "ngắn gọn",
+      "hạt",
+      "món ăn, dụng cụ hoặc nội thất trong nhà",
+      "container (vận chuyển)"
+     ],
+     "answer": "ngắn gọn",
+     "hint": "简练 — jiǎn liàn — ngắn gọn"
+    }
+   ]
+  },
+  {
+   "id": "e_0716_6",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "简练",
+     "pinyin": "jiǎn liàn",
+     "speech": "简练",
+     "options": [
+      "ngắn gọn",
+      "khó khăn và nguy hiểm",
+      "kiêng ăn món nào đó (như khi ốm)",
+      "container (vận chuyển)"
+     ],
+     "answer": "ngắn gọn",
+     "hint": "简练 — jiǎn liàn — ngắn gọn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "检讨",
+     "pinyin": "jiǎn tǎo",
+     "speech": "检讨",
+     "options": [
+      "kiểm điểm hoặc kiểm tra",
+      "ghen tị với",
+      "chỉnh sửa (hình ảnh video, phim)",
+      "gây quỹ"
+     ],
+     "answer": "kiểm điểm hoặc kiểm tra",
+     "hint": "检讨 — jiǎn tǎo — kiểm điểm hoặc kiểm tra"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "简短",
+     "pinyin": "jiǎn duǎn",
+     "speech": "简短",
+     "options": [
+      "ngắn gọn (lời phát biểu, tóm tắt, v.v.)",
+      "ghen tị với",
+      "cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)",
+      "gây quỹ"
+     ],
+     "answer": "ngắn gọn (lời phát biểu, tóm tắt, v.v.)",
+     "hint": "简短 — jiǎn duǎn — ngắn gọn (lời phát biểu, tóm tắt, v.v.)"
+    }
+   ]
+  },
+  {
+   "id": "e_0716_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "剪彩",
+     "pinyin": "jiǎn cǎi",
+     "speech": "剪彩",
+     "options": [
+      "cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)",
+      "nhà tù",
+      "ghen tị",
+      "tương đương với 就可以"
+     ],
+     "answer": "cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)",
+     "hint": "剪彩 — jiǎn cǎi — cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "简陋",
+     "pinyin": "jiǎn lòu",
+     "speech": "简陋",
+     "options": [
+      "đơn giản và thô sơ",
+      "nhà tù",
+      "ghen tị",
+      "tương đương với 就可以"
+     ],
+     "answer": "đơn giản và thô sơ",
+     "hint": "简陋 — jiǎn lòu — đơn giản và thô sơ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "减负",
+     "pinyin": "jiǎn fù",
+     "speech": "减负",
+     "options": [
+      "giảm bớt gánh nặng cho ai đó",
+      "nhà tù",
+      "ghen tị",
+      "tương đương với 就可以"
+     ],
+     "answer": "giảm bớt gánh nặng cho ai đó",
+     "hint": "减负 — jiǎn fù — giảm bớt gánh nặng cho ai đó"
+    }
+   ]
+  },
+  {
+   "id": "e_0716_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “减退”",
+     "hanzi": "减退",
+     "pinyin": "jiǎn tuì",
+     "speech": "减退",
+     "options": [
+      "rút xuống",
+      "đánh xe",
+      "làm người giám hộ",
+      "nóng vội đạt kết quả (thành ngữ)"
+     ],
+     "answer": "rút xuống",
+     "hint": "减退 — jiǎn tuì — rút xuống"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “拣”",
+     "hanzi": "拣",
+     "pinyin": "jiǎn",
+     "speech": "拣",
+     "options": [
+      "chọn",
+      "đánh xe",
+      "làm người giám hộ",
+      "nóng vội đạt kết quả (thành ngữ)"
+     ],
+     "answer": "chọn",
+     "hint": "拣 — jiǎn — chọn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “简陋”",
+     "hanzi": "简陋",
+     "pinyin": "jiǎn lòu",
+     "speech": "简陋",
+     "options": [
+      "đơn giản và thô sơ",
+      "đánh xe",
+      "làm người giám hộ",
+      "nóng vội đạt kết quả (thành ngữ)"
+     ],
+     "answer": "đơn giản và thô sơ",
+     "hint": "简陋 — jiǎn lòu — đơn giản và thô sơ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "chengyu_fill",
+  "word_analysis",
+  "error_correction",
+  "meaning_choice",
+  "listen_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Thi thử HSK 5. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 及早(jí zǎo)、吉利(Jí lì)、吉他(jí tā)、吉祥物(jí xiáng wù)、汲取(jí qǔ)、级别(jí bié)、极度(jí dù)、极力(jí lì)、极限(jí xiàn)、即(jí)、即可(jí kě)、即日(jí rì)、即时(jí shí)、急促(jí cù)、急功近利(jí gōng jìn lì)、急剧(jí jù)、急迫(jí pò)、急性(jí xìng)、急于(jí yú)、急于求成(jí yú qiú chéng)、急躁(jí zào)、棘手(jí shǒu)、集会(jí huì)、集市(jí shì)、集装箱(jí zhuāng xiāng)、集资(jí zī)、嫉妒(jí dù)、籍贯(jí guàn)、挤压(jǐ yā)、脊梁(jǐ liáng)、计(Jì)、计策(jì cè)、计较(jì jiào)、记号(jì hao)、记性(jì xing)、记忆犹新(jì yì yóu xīn)、纪念碑(jì niàn bēi)、纪实(jì shí)、纪要(jì yào)、忌(jì)、忌妒(jì du)、忌讳(jì huì)、忌口(jì kǒu)、剂(jì)、剂量(jì liàng)、迹象(jì xiàng)、继(jì)、继而(jì ér)、继父(jì fù)、继母(jì mǔ)、祭(Zhài)、祭奠(jì diàn)、祭祀(jì sì)、寄托(jì tuō)、寂静(jì jìng)、绩效(jì xiào)、加紧(jiā jǐn)、加盟(jiā méng)、加之(jiā zhī)、夹杂(jiā zá)、夹子(jiā zi)、佳节(jiā jié)、佳肴(jiā yáo)、家伙(jiā huo)、家教(jiā jiào)、家境(jiā jìng)、家禽(jiā qín)、家世(jiā shì)、家用(jiā yòng)、家喻户晓(jiā yù hù xiǎo)、家政(jiā zhèng)、家族(jiā zú)、嘉年华(jiā nián huá)、假定(jiǎ dìng)、假冒(jiǎ mào)、假使(jiǎ shǐ)、假装(jiǎ zhuāng)、价位(jià wèi)、驾(Jià)、驾驭(jià yù)、架势(jià shi)、架子(jià zi)、嫁妆(jià zhuang)、尖端(jiān duān)、奸诈(jiān zhà)、歼灭(jiān miè)、坚果(jiāng u ǒ)、坚韧(jiān rèn)、坚实(jiān shí)、坚守(jiān shǒu)、坚信(jiān xìn)、肩负(jiān fù)、艰巨(jiān jù)、艰险(jiān xiǎn)、监察(jiān chá)、监管(jiān guǎn)、监护(jiān hù)、监控(jiān kòng)、监视(jiān shì)、监狱(jiān yù)、兼(jiān)、兼顾(jiān gù)、兼任(jiān rèn)、兼容(jiān róng)、煎(jiān)、拣(jiǎn)、检察(jiǎn chá)、检讨(jiǎn tǎo)、减负(jiǎn fù)、减免(jiǎn miǎn)、减退(jiǎn tuì)、剪彩(jiǎn cǎi)、剪辑(jiǎn jí)、简称(jiǎn chēng)、简短(jiǎn duǎn)、简洁(jiǎn jié)、简练(jiǎn liàn)、简陋(jiǎn lòu)、简体字(jiǎn tǐ zì)、简要(jiǎn yào). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "拣",
+   "pinyin": "jiǎn"
+  },
+  {
+   "hanzi": "检察",
+   "pinyin": "jiǎn chá"
+  },
+  {
+   "hanzi": "检讨",
+   "pinyin": "jiǎn tǎo"
+  },
+  {
+   "hanzi": "减负",
+   "pinyin": "jiǎn fù"
+  },
+  {
+   "hanzi": "减免",
+   "pinyin": "jiǎn miǎn"
+  },
+  {
+   "hanzi": "减退",
+   "pinyin": "jiǎn tuì"
+  },
+  {
+   "hanzi": "剪彩",
+   "pinyin": "jiǎn cǎi"
+  },
+  {
+   "hanzi": "剪辑",
+   "pinyin": "jiǎn jí"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Thi thử HSK 5. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Thi thử HSK 5. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 13 từ mới; nắm: ôn lại toàn bộ thành ngữ bằng SRS Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 特殊句型 — A跟B一样",
+   "body": "\"特殊句型 — A跟B一样\" thuộc nhóm điểm ngữ pháp (特殊句型). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: A跟B一样. Giải thích: A + 跟 + B + 一样 + Tính từ. Diễn tả hai đối tượng giống nhau về một tính chất. Ví dụ: 我跟他一样高。 (Wǒ gēn tā yíyàng gāo.) — Tôi cao bằng anh ấy. Theo giáo trình HSK 3.0 (特殊句型 — 比较句5): A+形容词+于/过+B Câu mẫu chuẩn: 新型钛合金门窗不仅美观大方，而且在使用寿命方面也远远优于铁窗和铝合金门窗。 / 对她这种锦衣玉食的富家小姐而言，面子往往胜于一切。 / 我可不相信这世界上还有厨艺高过您的人。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我跟他一样高。",
+     "pinyin": "Wǒ gēn tā yíyàng gāo.",
+     "vietnamese": "Tôi cao bằng anh ấy.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 学而时习之 (Học và ôn tập đúng lúc) (《论语·学而》 (Luận Ngữ)):\n子曰：“学而时习之，不亦说乎？有朋自远方来，不亦乐乎？温故而知新，可以为师矣。”\nZǐ yuē: \"Xué ér shí xí zhī, bú yì yuè hū? Yǒu péng zì yuǎnfāng lái, bú yì lè hū? Wēn gù ér zhī xīn, kěyǐ wéi shī yǐ.\"\nKhổng Tử nói: \"Học rồi thường xuyên ôn tập lại, chẳng phải rất vui sao? Có bạn bè từ phương xa tới, chẳng phải rất hoan hỉ sao? Ôn lại cái cũ mà hiểu ra cái mới, đã có thể làm thầy được rồi.\" Thành ngữ hôm nay — 三生有幸 (sān shēng yǒu xìng): phúc lành ba kiếp (thành ngữ) Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "拣",
+     "pinyin": "jiǎn",
+     "vietnamese": "chọn",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: giản · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 8 nét · thanh 3 · tần suất #11089"
+    },
+    {
+     "hanzi": "检察",
+     "pinyin": "jiǎn chá",
+     "vietnamese": "kiểm sát",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: kiểm sát · bộ 木 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 25 nét · thanh 3,2 · tần suất #13539"
+    },
+    {
+     "hanzi": "检讨",
+     "pinyin": "jiǎn tǎo",
+     "vietnamese": "kiểm điểm hoặc kiểm tra",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: kiểm thảo · bộ 木 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 16 nét · thanh 3,3 · tần suất #19301"
+    },
+    {
+     "hanzi": "减负",
+     "pinyin": "jiǎn fù",
+     "vietnamese": "giảm bớt gánh nặng cho ai đó",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: giảm phụ · bộ 冫 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 17 nét · thanh 3,4"
+    },
+    {
+     "hanzi": "减免",
+     "pinyin": "jiǎn miǎn",
+     "vietnamese": "giảm hoặc miễn (thuế, hình phạt, tiền thuê, học phí, v.v.)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: giảm miễn · bộ 冫 · 18 nét · thanh 3,3 · tần suất #20109"
+    },
+    {
+     "hanzi": "减退",
+     "pinyin": "jiǎn tuì",
+     "vietnamese": "rút xuống",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: giảm thối · bộ 冫 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 20 nét · thanh 3,4"
+    },
+    {
+     "hanzi": "剪彩",
+     "pinyin": "jiǎn cǎi",
+     "vietnamese": "cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tiễn thải · bộ 刀 · bộ 刀 \"Con dao / Lưỡi kiếm\" — Chỉ cắt, gọt, phân chia, hình phạt, sắc bén. · 22 nét · thanh 3,3 · tần suất #27750"
+    },
+    {
+     "hanzi": "剪辑",
+     "pinyin": "jiǎn jí",
+     "vietnamese": "chỉnh sửa (hình ảnh video, phim)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tiễn tập · bộ 刀 · bộ 刀 \"Con dao / Lưỡi kiếm\" — Chỉ cắt, gọt, phân chia, hình phạt, sắc bén. · 24 nét · thanh 3,2"
+    },
+    {
+     "hanzi": "简称",
+     "pinyin": "jiǎn chēng",
+     "vietnamese": "được viết tắt thành",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: giản xưng · bộ ⺮ · bộ 禾 \"Cây lúa / Mùa màng\" — Chỉ cây lúa, mùa vụ, thời tiết nông nghiệp, sự hài hòa. · 23 nét · thanh 3,1 · tần suất #7065"
+    },
+    {
+     "hanzi": "简短",
+     "pinyin": "jiǎn duǎn",
+     "vietnamese": "ngắn gọn (lời phát biểu, tóm tắt, v.v.)",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: giản đoản · bộ ⺮ · 25 nét · thanh 3,3 · tần suất #10248"
+    },
+    {
+     "hanzi": "简洁",
+     "pinyin": "jiǎn jié",
+     "vietnamese": "ngắn gọn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: giản khiết · bộ ⺮ · bộ 纟 \"Sợi tơ / Dây dệt lụa\" — Chỉ sợi vải, sự gắn kết, dệt may, màu sắc may mặc. · 22 nét · thanh 3,2 · tần suất #11301"
+    },
+    {
+     "hanzi": "简练",
+     "pinyin": "jiǎn liàn",
+     "vietnamese": "ngắn gọn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: giản luyện · bộ ⺮ · bộ 纟 \"Sợi tơ / Dây dệt lụa\" — Chỉ sợi vải, sự gắn kết, dệt may, màu sắc may mặc. · 21 nét · thanh 3,4"
+    },
+    {
+     "hanzi": "简陋",
+     "pinyin": "jiǎn lòu",
+     "vietnamese": "đơn giản và thô sơ",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: giản lậu · bộ ⺮ · 21 nét · thanh 3,4 · tần suất #15698"
+    },
+    {
+     "hanzi": "简体字",
+     "pinyin": "jiǎn tǐ zì",
+     "vietnamese": "chữ Hán giản thể, trái với chữ Hán phồn thể 繁體字|繁体字",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: giản thể tự · bộ ⺮ · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 26 nét · thanh 3,3,4 · tần suất #57431"
+    },
+    {
+     "hanzi": "简要",
+     "pinyin": "jiǎn yào",
+     "vietnamese": "ngắn gọn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: giản yếu · bộ ⺮ · 22 nét · thanh 3,4 · tần suất #17452"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “简体字” theo âm Hán-Việt “giản” rồi gắn nghĩa “chữ Hán giản thể” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 简体字 (jiǎn tǐ zì) = chữ Hán giản thể [Hán-Việt: giản]\n• 检察 (jiǎn chá) = kiểm sát [Hán-Việt: kiểm]\n• 简短 (jiǎn duǎn) = ngắn gọn (lời phát biểu [Hán-Việt: giản]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 简 (giản)",
+   "seed": {
+    "hanzi": "简",
+    "pinyin": "jiǎn",
+    "meaning": "được viết tắt thành; chữ viết tắt; dạng ngắn gọn",
+    "hanviet": "giản",
+    "defEn": "simple, terse, succinct, a letter",
+    "radical": "⺮",
+    "strokes": 13,
+    "level": 3
+   },
+   "items": [
+    {
+     "hanzi": "简称",
+     "pinyin": "jiǎnchēng",
+     "vietnamese": "được viết tắt thành"
+    },
+    {
+     "hanzi": "简短",
+     "pinyin": "jiǎnduǎn",
+     "vietnamese": "ngắn gọn (lời phát biểu, tóm tắt, v.v.)"
+    },
+    {
+     "hanzi": "简洁",
+     "pinyin": "jiǎnjié",
+     "vietnamese": "ngắn gọn"
+    },
+    {
+     "hanzi": "简陋",
+     "pinyin": "jiǎnlòu",
+     "vietnamese": "đơn giản và thô sơ"
+    },
+    {
+     "hanzi": "简要",
+     "pinyin": "jiǎnyào",
+     "vietnamese": "ngắn gọn"
+    },
+    {
+     "hanzi": "简体字",
+     "pinyin": "jiǎntǐzì",
+     "vietnamese": "chữ Hán giản thể, trái với chữ Hán phồn thể 繁體字|繁体字[fan2 ti3 zi4]"
+    },
+    {
+     "hanzi": "简练",
+     "pinyin": "jiǎnliàn",
+     "vietnamese": "terse"
+    },
+    {
+     "hanzi": "简单",
+     "pinyin": "jiǎndān",
+     "vietnamese": "Đơn giản"
+    },
+    {
+     "hanzi": "简直",
+     "pinyin": "jiǎnzhí",
+     "vietnamese": "thực sự"
+    },
+    {
+     "hanzi": "简历",
+     "pinyin": "jiǎnlì",
+     "vietnamese": "sơ yếu lý lịch"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 检察 (jiǎn chá) — kiểm sát 检 = kiểm \"\" + 察 = sát \"\" Âm Hán-Việt ghép: kiểm sát — gợi nhớ rất gần nghĩa thật. 2. 检讨 (jiǎn tǎo) — kiểm điểm hoặc kiểm tra 检 = kiểm \"\" + 讨 = thảo \"mời\" Âm Hán-Việt ghép: kiểm thảo — gợi nhớ rất gần nghĩa thật. 3. 减负 (jiǎn fù) — giảm bớt gánh nặng cho ai đó 减 = giảm \"hạ\" + 负 = phụ \"mang\" Âm Hán-Việt ghép: giảm phụ — gợi nhớ rất gần nghĩa thật. 4. 减免 (jiǎn miǎn) — giảm hoặc miễn (thuế, hình phạt, tiền thuê, học phí, v.v.) 减 = giảm \"hạ\" + 免 = miễn \"miễn cho ai\" Âm Hán-Việt ghép: giảm miễn — gợi nhớ rất gần nghĩa thật. 5. 减退 (jiǎn tuì) — rút xuống 减 = giảm \"hạ\" + 退 = thối \"rút lui\" Âm Hán-Việt ghép: giảm thối — gợi nhớ rất gần nghĩa thật. 6. 剪彩 (jiǎn cǎi) — cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành) 剪 = tiễn \"kéo\" + 彩 = thải \"\" Âm Hán-Việt ghép: tiễn thải — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 纟 — Sợi tơ / Dây dệt lụa 辑 (chỉnh sửa) · 洁 (thuần khiết) · 练 (luyện tập) 2. Bộ 宀 — Mái nhà che chở 检 () · 察 () Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 2. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 3. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Giày dép & phụ kiện (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "你们很少戴帽子。",
+     "pinyin": "Nǐmen hěn shǎo dài màozi",
+     "vietnamese": "Các bạn ít khi đội mũ."
+    },
+    {
+     "hanzi": "他很少选围巾。",
+     "pinyin": "Tā hěn shǎo xuǎn wéijīn",
+     "vietnamese": "Anh ấy ít khi chọn khăn quàng."
+    },
+    {
+     "hanzi": "咱们很少配腰带。",
+     "pinyin": "Zánmen hěn shǎo pèi yāodài",
+     "vietnamese": "Chúng mình ít khi phối thắt lưng."
+    },
+    {
+     "hanzi": "咱们正在买鞋。",
+     "pinyin": "Zánmen zhèngzài mǎi xié",
+     "vietnamese": "Chúng mình đang mua giày."
+    },
+    {
+     "hanzi": "我们正在试鞋。",
+     "pinyin": "Wǒmen zhèngzài shì xié",
+     "vietnamese": "Chúng tôi đang thử giày."
+    },
+    {
+     "hanzi": "你正在系鞋带。",
+     "pinyin": "Nǐ zhèngzài jì xiédài",
+     "vietnamese": "Bạn đang buộc dây giày."
+    },
+    {
+     "hanzi": "他们正在擦鞋。",
+     "pinyin": "Tāmen zhèngzài cā xié",
+     "vietnamese": "Họ đang đánh giày."
+    },
+    {
+     "hanzi": "她正在买包。",
+     "pinyin": "Tā zhèngzài mǎi bāo",
+     "vietnamese": "Chị ấy đang mua túi."
+    },
+    {
+     "hanzi": "我正在戴帽子。",
+     "pinyin": "Wǒ zhèngzài dài màozi",
+     "vietnamese": "Tôi đang đội mũ."
+    },
+    {
+     "hanzi": "你们正在选围巾。",
+     "pinyin": "Nǐmen zhèngzài xuǎn wéijīn",
+     "vietnamese": "Các bạn đang chọn khăn quàng."
+    },
+    {
+     "hanzi": "他正在配腰带。",
+     "pinyin": "Tā zhèngzài pèi yāodài",
+     "vietnamese": "Anh ấy đang phối thắt lưng."
+    },
+    {
+     "hanzi": "他已经买鞋了。",
+     "pinyin": "Tā yǐjīng mǎi xié le",
+     "vietnamese": "Anh ấy đã mua giày rồi."
+    },
+    {
+     "hanzi": "咱们已经试鞋了。",
+     "pinyin": "Zánmen yǐjīng shì xié le",
+     "vietnamese": "Chúng mình đã thử giày rồi."
+    },
+    {
+     "hanzi": "我们已经系鞋带了。",
+     "pinyin": "Wǒmen yǐjīng jì xiédài le",
+     "vietnamese": "Chúng tôi đã buộc dây giày rồi."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我现在想订座位。",
+     "pinyin": "Wǒ xiànzài xiǎng dìng zuòwèi",
+     "vietnamese": "Tôi bây giờ muốn đặt bàn."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你们现在想看菜单。",
+     "pinyin": "Nǐmen xiànzài xiǎng kàn càidān",
+     "vietnamese": "Các bạn bây giờ muốn xem thực đơn."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "他现在想点菜。",
+     "pinyin": "Tā xiànzài xiǎng diǎn cài",
+     "vietnamese": "Anh ấy bây giờ muốn gọi món."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "咱们现在想推荐招牌菜。",
+     "pinyin": "Zánmen xiànzài xiǎng tuījiàn zhāopái cài",
+     "vietnamese": "Chúng mình bây giờ muốn giới thiệu món nổi tiếng."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "我们现在想不要辣。",
+     "pinyin": "Wǒmen xiànzài xiǎng bú yào là",
+     "vietnamese": "Chúng tôi bây giờ muốn không cay."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你现在想少放盐。",
+     "pinyin": "Nǐ xiànzài xiǎng shǎo fàng yán",
+     "vietnamese": "Bạn bây giờ muốn ít muối."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"减免\" (jiǎn miǎn)",
+     "options": [
+      "giảm hoặc miễn (thuế",
+      "giảm bớt gánh nặng cho ai đó",
+      "rút xuống",
+      "kiểm điểm hoặc kiểm tra"
+     ],
+     "answer": 0,
+     "explain": "\"减免\" = giảm hoặc miễn (thuế. Ví dụ: giảm hoặc miễn (thuế, hình phạt, tiền thuê, học phí, v.v.)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"剪辑\" (jiǎn jí)",
+     "options": [
+      "chỉnh sửa (hình ảnh video",
+      "cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)",
+      "kiểm điểm hoặc kiểm tra",
+      "rút xuống"
+     ],
+     "answer": 0,
+     "explain": "\"剪辑\" = chỉnh sửa (hình ảnh video. Ví dụ: chỉnh sửa (hình ảnh video, phim)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"简体字\" (jiǎn tǐ zì)",
+     "options": [
+      "giảm hoặc miễn (thuế",
+      "chữ Hán giản thể",
+      "ngắn gọn",
+      "chỉnh sửa (hình ảnh video"
+     ],
+     "answer": 1,
+     "explain": "\"简体字\" = chữ Hán giản thể. Ví dụ: chữ Hán giản thể, trái với chữ Hán phồn thể 繁體字|繁体字"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"剪辑\"",
+     "options": [
+      "jiǎn chēng",
+      "jiǎn yào",
+      "jiǎn liàn",
+      "jiǎn jí"
+     ],
+     "answer": 3,
+     "explain": "\"剪辑\" đọc là jiǎn jí = chỉnh sửa (hình ảnh video."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"简要\"",
+     "options": [
+      "jiǎn chá",
+      "jiǎn tǎo",
+      "jiǎn yào",
+      "jiǎn lòu"
+     ],
+     "answer": 2,
+     "explain": "\"简要\" đọc là jiǎn yào = ngắn gọn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你们正在选围巾。\" nghĩa là gì?",
+     "options": [
+      "Anh ấy ít khi chọn khăn quàng",
+      "Chúng mình đã thử giày rồi",
+      "Các bạn đang chọn khăn quàng",
+      "Chúng tôi đang thử giày"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Các bạn đang chọn khăn quàng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们正在试鞋。\" nghĩa là gì?",
+     "options": [
+      "Chị ấy đang mua túi",
+      "Chúng tôi đang thử giày",
+      "Các bạn đang chọn khăn quàng",
+      "Bạn đang buộc dây giày"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Chúng tôi đang thử giày."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我跟他一样高。\" (ví dụ 特殊句型 — A跟B一样) nghĩa là gì?",
+     "options": [
+      "Tôi cao bằng anh ấy",
+      "Chúng mình ít khi phối thắt lưng",
+      "Các bạn ít khi đội mũ",
+      "Anh ấy ít khi chọn khăn quàng"
+     ],
+     "answer": 0,
+     "explain": "Đây là ví dụ của 特殊句型 — A跟B一样: A + 跟 + B + 一样 + Tính từ. Diễn tả hai đối tượng giống nhau về một tính chất."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: chỉnh sửa (hình ảnh video",
+     "answer": "剪辑",
+     "explain": "Đáp án: 剪辑 (jiǎn jí) = chỉnh sửa (hình ảnh video."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)",
+     "answer": "剪彩",
+     "explain": "Đáp án: 剪彩 (jiǎn cǎi) = cắt băng khánh thành (tại buổi lễ khai trương hoặc khánh thành)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: ngắn gọn (lời phát biểu",
+     "answer": "简短",
+     "explain": "Đáp án: 简短 (jiǎn duǎn) = ngắn gọn (lời phát biểu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “检察” (kiểm sát): “检察” đọc là “＿＿”",
+     "answer": "jiǎn chá",
+     "explain": "检察 đọc là jiǎn chá = kiểm sát."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"特殊句型 — A跟B一样\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: A + 跟 + B + 一样 + Tính từ. Diễn tả hai đối tượng giống nhau về một tính chất.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"活\" (huó) và \"伙\" (huǒ) chỉ khác thanh điệu. \"伙\" nghĩa là gì?",
+     "options": [
+      "ngắn gọn",
+      "giảm bớt gánh nặng cho ai đó",
+      "bữa ăn (viết tắt của 伙食[huo3 shi2])",
+      "kiểm sát"
+     ],
+     "answer": 2,
+     "explain": "\"活\" = sống · \"伙\" = bữa ăn (viết tắt của 伙食[huo3 shi2]) — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"只\" (zhǐ) và \"置\" (zhì) chỉ khác thanh điệu. \"置\" nghĩa là gì?",
+     "options": [
+      "kiểm sát",
+      "lắp đặt",
+      "ngắn gọn (lời phát biểu",
+      "ngắn gọn"
+     ],
+     "answer": 1,
+     "explain": "\"只\" = chỉ · \"置\" = lắp đặt — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 考核。 / 咱们不喜欢 / 绩效",
+     "answer": "咱们不喜欢绩效考核。",
+     "explain": "Câu đúng: 咱们不喜欢绩效考核。 (Zánmen bù xǐhuan jīxiào kǎohé) — Chúng mình không thích đánh giá hiệu suất."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"纟\" (Sợi tơ / Dây dệt lụa), tổng 13 nét, âm Hán-Việt \"tập\", pinyin bắt đầu \"j\" — là chữ gì?",
+     "answer": "辑 (jí) — chỉnh sửa",
+     "explain": "Bộ 纟 (Sợi tơ / Dây dệt lụa) gợi nghĩa, 13 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (特殊句型 — A跟B一样). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Tổng ôn tuần 96: Thi thử HSK 5 — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 特殊句型 — A跟B一样.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 13 từ mới; nắm: ôn lại toàn bộ thành ngữ bằng SRS"
+ ],
+ "summary": "Ngày 716: Thi thử HSK 5 — Tình huống tổng hợp. 15 từ mới + 1 ngữ pháp (拣 检察 检讨 减负 减免) — ngày mai: Tổng ôn tuần 96: Thi thử HSK 5; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

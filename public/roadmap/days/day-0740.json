@@ -1,0 +1,883 @@
+{
+ "meta": {
+  "day_id": 740,
+  "day_code": "0740",
+  "theme": "Tổng ôn tuần 99: Nghe tin tức 1–2 phút tốc độ chuẩn",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Nghe tin tức 1–2 phút tốc độ chuẩn",
+  "week_global": 99,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 6,
+  "month": 25,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0740_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “洁净”: Họ thường nói tạm biệt. Bạn đã nói tạm biệt rồi. Chúng tôi thường hỏi tên. Chúng tôi thườn",
+     "hanzi": "他们经常说再见。你已经说再见了。我们经常问名字。我们经常说谢谢。",
+     "speech": "他们经常说再见。你已经说再见了。我们经常问名字。我们经常说谢谢。",
+     "options": [
+      "sạch",
+      "cơ",
+      "chấm dứt thỏa thuận",
+      "đường tắt"
+     ],
+     "answer": "sạch",
+     "hint": "“洁净” = sạch"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “警犬”: Họ thường nói tạm biệt. Bạn đã nói tạm biệt rồi. Chúng tôi thường hỏi tên. Chúng tôi thườn",
+     "hanzi": "他们经常说再见。你已经说再见了。我们经常问名字。我们经常说谢谢。",
+     "speech": "他们经常说再见。你已经说再见了。我们经常问名字。我们经常说谢谢。",
+     "options": [
+      "chó cảnh sát",
+      "với sự quan tâm đặc biệt (thành ngữ)",
+      "phân tích",
+      "thanh toán"
+     ],
+     "answer": "chó cảnh sát",
+     "hint": "“警犬” = chó cảnh sát"
+    }
+   ]
+  },
+  {
+   "id": "e_0740_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他们经常说再见。",
+     "options": [
+      "Họ thường nói tạm biệt.",
+      "kinh điển",
+      "làm hết sức mình",
+      "kinh tế và thương mại"
+     ],
+     "answer": "Họ thường nói tạm biệt.",
+     "hint": "他们经常说再见。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我们经常问名字。",
+     "options": [
+      "Chúng tôi thường hỏi tên.",
+      "kinh điển",
+      "làm hết sức mình",
+      "kinh tế và thương mại"
+     ],
+     "answer": "Chúng tôi thường hỏi tên.",
+     "hint": "我们经常问名字。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你已经说再见了。",
+     "options": [
+      "Bạn đã nói tạm biệt rồi.",
+      "kinh điển",
+      "làm hết sức mình",
+      "kinh tế và thương mại"
+     ],
+     "answer": "Bạn đã nói tạm biệt rồi.",
+     "hint": "你已经说再见了。"
+    }
+   ]
+  },
+  {
+   "id": "e_0740_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Chúng tôi thường nói cảm ơn.”",
+     "options": [
+      "我们经常说谢谢。",
+      "你已经说再见了。",
+      "我们经常问名字。",
+      "他们经常说再见。"
+     ],
+     "answer": "我们经常说谢谢。",
+     "hint": "我们经常说谢谢。 — Wǒmen jīngcháng shuō xièxie"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Bạn đã nói tạm biệt rồi.”",
+     "options": [
+      "你已经说再见了。",
+      "我们经常问名字。",
+      "我们经常说谢谢。",
+      "他们经常说再见。"
+     ],
+     "answer": "你已经说再见了。",
+     "hint": "你已经说再见了。 — Nǐ yǐjīng shuō zàijiàn le"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Họ thường nói tạm biệt.”",
+     "options": [
+      "他们经常说再见。",
+      "我们经常问名字。",
+      "我们经常说谢谢。",
+      "你已经说再见了。"
+     ],
+     "answer": "他们经常说再见。",
+     "hint": "他们经常说再见。 — Tāmen jīngcháng shuō zàijiàn"
+    }
+   ]
+  },
+  {
+   "id": "e_0740_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Nhưng cũng không mất công vô ích, cây lúa ngay lập tức cao lên một đoạn lớn.”",
+     "hanzi": "不过总算没白忙，禾苗一下子都长高了一大____。",
+     "pinyin": "Búguò zǒngsuàn méi bái máng, hémiáo yíxiàzi dōu zhǎng gāo le yí dà jié.",
+     "speech": "不过总算没白忙，禾苗一下子都长高了一大截。",
+     "options": [
+      "截",
+      "借用",
+      "紧缺",
+      "解除"
+     ],
+     "answer": "截",
+     "hint": "Đáp án: 截 = cắt đứt (một đoạn)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Quá trình đô thị hóa Trung Quốc không ngừng tăng tốc.”",
+     "hanzi": "中国城市化____不断加快。",
+     "pinyin": "Zhōngguó chéngshìhuà jìnchéng búduàn jiākuài.",
+     "speech": "中国城市化进程不断加快。",
+     "options": [
+      "进程",
+      "借条",
+      "紧迫",
+      "竭力"
+     ],
+     "answer": "进程",
+     "hint": "Đáp án: 进程 = quá trình"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng tôi muốn xin thăng chức.”",
+     "hanzi": "我们想申请____。",
+     "pinyin": "Wǒmen xiǎng shēnqǐng jìnshēng",
+     "speech": "我们想申请晋升。",
+     "options": [
+      "晋升",
+      "借条",
+      "紧迫",
+      "竭力"
+     ],
+     "answer": "晋升",
+     "hint": "Đáp án: 晋升 = thăng chức lên vị trí cao hơn"
+    }
+   ]
+  },
+  {
+   "id": "e_0740_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “竞技”",
+     "hanzi": "竞技",
+     "pinyin": "jìng jì",
+     "speech": "竞技",
+     "options": [
+      "thi đấu kỹ năng (ví dụ: thể thao)",
+      "đặc điểm tốt nhất",
+      "phân tích",
+      "loại bỏ"
+     ],
+     "answer": "thi đấu kỹ năng (ví dụ: thể thao)",
+     "hint": "竞技 — jìng jì — thi đấu kỹ năng (ví dụ: thể thao)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “届时”",
+     "hanzi": "届时",
+     "pinyin": "jiè shí",
+     "speech": "届时",
+     "options": [
+      "khi đến thời điểm",
+      "đơn giản hóa",
+      "phân tích",
+      "loại bỏ"
+     ],
+     "answer": "khi đến thời điểm",
+     "hint": "届时 — jiè shí — khi đến thời điểm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “竭力”",
+     "hanzi": "竭力",
+     "pinyin": "jié lì",
+     "speech": "竭力",
+     "options": [
+      "làm hết sức mình",
+      "đơn giản hóa",
+      "chấm dứt thỏa thuận",
+      "sa thải"
+     ],
+     "answer": "làm hết sức mình",
+     "hint": "竭力 — jié lì — làm hết sức mình"
+    }
+   ]
+  },
+  {
+   "id": "e_0740_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “界定”",
+     "hanzi": "界定",
+     "pinyin": "jiè dìng",
+     "speech": "界定",
+     "options": [
+      "định nghĩa",
+      "thoả thích",
+      "ngâm",
+      "không chịu được"
+     ],
+     "answer": "định nghĩa",
+     "hint": "界定 — jiè dìng — định nghĩa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “解除”",
+     "hanzi": "解除",
+     "pinyin": "jiě chú",
+     "speech": "解除",
+     "options": [
+      "loại bỏ",
+      "thoả thích",
+      "ngâm",
+      "không chịu được"
+     ],
+     "answer": "loại bỏ",
+     "hint": "解除 — jiě chú — loại bỏ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “经”",
+     "hanzi": "经",
+     "pinyin": "Jīng",
+     "speech": "经",
+     "options": [
+      "kinh điển",
+      "biểu ngữ lụa (như một phần thưởng hoặc quà tặng)",
+      "thăng chức lên vị trí cao hơn",
+      "cơ"
+     ],
+     "answer": "kinh điển",
+     "hint": "经 — Jīng — kinh điển"
+    }
+   ]
+  },
+  {
+   "id": "e_0740_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "借口",
+     "pinyin": "jiè kǒu",
+     "speech": "借口",
+     "options": [
+      "viện cớ",
+      "rùng rợn",
+      "quỹ",
+      "một cách bất ngờ"
+     ],
+     "answer": "viện cớ",
+     "hint": "借口 — jiè kǒu — viện cớ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "警示",
+     "pinyin": "jǐng shì",
+     "speech": "警示",
+     "options": [
+      "cảnh báo",
+      "kinh điển",
+      "cắt đứt (một đoạn)",
+      "để ý đến"
+     ],
+     "answer": "cảnh báo",
+     "hint": "警示 — jǐng shì — cảnh báo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "警惕",
+     "pinyin": "jǐng tì",
+     "speech": "警惕",
+     "options": [
+      "cảnh giác",
+      "nguy hiểm",
+      "kinh độ",
+      "một cách bất ngờ"
+     ],
+     "answer": "cảnh giác",
+     "hint": "警惕 — jǐng tì — cảnh giác"
+    }
+   ]
+  },
+  {
+   "id": "e_0740_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "警示",
+     "pinyin": "jǐng shì",
+     "speech": "警示",
+     "options": [
+      "cảnh báo",
+      "ở giữa",
+      "sạch",
+      "đặc điểm tốt nhất"
+     ],
+     "answer": "cảnh báo",
+     "hint": "警示 — jǐng shì — cảnh báo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "精华",
+     "pinyin": "jīng huá",
+     "speech": "精华",
+     "options": [
+      "đặc điểm tốt nhất",
+      "sạch",
+      "tôn trọng",
+      "cảnh báo"
+     ],
+     "answer": "đặc điểm tốt nhất",
+     "hint": "精华 — jīng huá — đặc điểm tốt nhất"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "届时",
+     "pinyin": "jiè shí",
+     "speech": "届时",
+     "options": [
+      "khi đến thời điểm",
+      "sạch",
+      "tôn trọng",
+      "cảnh báo"
+     ],
+     "answer": "khi đến thời điểm",
+     "hint": "届时 — jiè shí — khi đến thời điểm"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Nghe tin tức 1–2 phút tốc độ chuẩn. CHỈ dùng các từ trong danh sách được phép: 洁白(jié bái)、洁净(jié jìng)、结晶(jié jīng)、结局(jié jú)、结识(jié shí)、结算(jié suàn)、捷径(jié jìng)、截(jié)、截然不同(jié rán bù tóng)、竭尽全力(jié jìn quán lì)、竭力(jié lì)、解除(jiě chú)、解雇(jiě gù)、解救(jiě jiù)、解渴(jiě kě)、解剖(jiě pōu)、解散(jiě sàn)、解体(jiě tǐ)、解脱(jiě tuō)、解围(jiě wéi)、解析(jiě xī)、解约(jiě yuē)、介入(jiè rù)、介意(jiè yì)、介于(jiè yú)、戒(jiè)、戒备(jiè bèi)、届时(jiè shí)、界(jiè)、界定(jiè dìng)、界限(jiè xiàn)、界线(jiè xiàn)、借口(jiè kǒu)、借条(jiè tiáo)、借用(jiè yòng)、津津有味(jīn jīn yǒu wèi)、筋(jīn)、禁不住(jīn bu zhù)、尽早(jǐn zǎo)、紧凑(jǐn còu)、紧迫(jǐn pò)、紧缺(jǐn quē)、紧缩(jǐn suō)、锦旗(jǐn qí)、尽情(jìn qíng)、尽头(jìn tóu)、进程(jìn chéng)、进攻(jìn gōng)、进军(jìn jūn)、进取(jìn qǔ)、进修(jìn xiū)、劲(jìn)、劲头(jìn tóu)、晋级(jìn jí)、晋升(jìn shēng)、浸泡(jìn pào)、禁忌(jìn jì)、禁区(jìn qū)、茎(jīng)、经(Jīng)、经度(jīng dù)、经费(jīng fèi)、经久不息(jīng jiǔ bù xī)、经贸(jīng mào)、经受(jīng shòu)、荆棘(jīng jí)、惊动(jīng dòng)、惊慌(jīng huāng)、惊慌失措(jīng huāng shī cuò)、惊奇(jīng qí)、惊叹(jīng tàn)、惊天动地(jīng tiān dòng dì)、惊吓(jīng xià)、惊险(jīng xiǎn)、惊心动魄(jīng xīn dòng pò)、晶莹(jīng yíng)、兢兢业业(jīng jīng yè yè)、精(jīng)、精打细算(jīng dǎ xì suàn)、精度(jīng dù)、精华(jīng huá)、精简(jīng jiǎn)、精练(jīng liàn)、精密(jīng mì)、精妙(jīng miào)、精明(jīng míng)、精疲力竭(jīng pí lì jié)、精品(jīng pǐn)、精巧(jīng qiǎo)、精神病(jīng shén bìng)、精髓(jīng suǐ)、精细(jīng xì)、精益求精(jīng yì qiú jīng)、精英(jīng yīng)、精湛(jīng zhàn)、鲸(jīng)、井底之蛙(jǐng dǐ zhī wā)、警报(jǐng bào)、警戒(jǐng jiè)、警犬(jǐng quǎn)、警示(jǐng shì)、警惕(jǐng tì)、警钟(jǐng zhōng)、径直(jìng zhí)、净化(jìng huà)、竞技(jìng jì)、竞相(jìng xiāng)、竞选(jìng xuǎn)、竟(jìng)、敬(jìng)、敬爱(jìng ài)、敬而远之(jìng ér yuǎn zhī)、敬礼(jìng lǐ)、敬佩(jìng pèi)、敬请(jìng qǐng)、敬畏(jìng wèi)、敬业(jìng yè)、敬意(jìng yì)、敬重(jìng zhòng)、静止(jìng zhǐ). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "洁白",
+   "pinyin": "jié bái"
+  },
+  {
+   "hanzi": "洁净",
+   "pinyin": "jié jìng"
+  },
+  {
+   "hanzi": "结晶",
+   "pinyin": "jié jīng"
+  },
+  {
+   "hanzi": "结局",
+   "pinyin": "jié jú"
+  },
+  {
+   "hanzi": "结识",
+   "pinyin": "jié shí"
+  },
+  {
+   "hanzi": "结算",
+   "pinyin": "jié suàn"
+  },
+  {
+   "hanzi": "捷径",
+   "pinyin": "jié jìng"
+  },
+  {
+   "hanzi": "截",
+   "pinyin": "jié"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Nghe tin tức 1–2 phút tốc độ chuẩn.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 73 từ của 5 ngày trước (ngày 735, 736, 737, 738, 739). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "经",
+     "pinyin": "Jīng",
+     "vietnamese": "kinh điển",
+     "note": "Hán-Việt: kinh"
+    },
+    {
+     "hanzi": "经贸",
+     "pinyin": "jīng mào",
+     "vietnamese": "kinh tế và thương mại",
+     "note": "Hán-Việt: kinh mậu"
+    },
+    {
+     "hanzi": "精明",
+     "pinyin": "jīng míng",
+     "vietnamese": "tinh tường",
+     "note": "Hán-Việt: tinh minh"
+    },
+    {
+     "hanzi": "净化",
+     "pinyin": "jìng huà",
+     "vietnamese": "lọc sạch",
+     "note": "Hán-Việt: tịnh hóa"
+    },
+    {
+     "hanzi": "精髓",
+     "pinyin": "jīng suǐ",
+     "vietnamese": "tinh hoa",
+     "note": "Hán-Việt: tinh tủy"
+    },
+    {
+     "hanzi": "惊天动地",
+     "pinyin": "jīng tiān dòng dì",
+     "vietnamese": "kinh thiên động địa (thành ngữ)",
+     "note": "Hán-Việt: kinh thiên động địa"
+    },
+    {
+     "hanzi": "惊险",
+     "pinyin": "jīng xiǎn",
+     "vietnamese": "nguy hiểm",
+     "note": "Hán-Việt: kinh hiểm"
+    },
+    {
+     "hanzi": "进攻",
+     "pinyin": "jìn gōng",
+     "vietnamese": "tấn công",
+     "note": "Hán-Việt: tiến công"
+    },
+    {
+     "hanzi": "竞技",
+     "pinyin": "jìng jì",
+     "vietnamese": "thi đấu kỹ năng (ví dụ: thể thao)",
+     "note": "Hán-Việt: cạnh kĩ"
+    },
+    {
+     "hanzi": "茎",
+     "pinyin": "jīng",
+     "vietnamese": "cuống",
+     "note": "Hán-Việt: hành"
+    },
+    {
+     "hanzi": "浸泡",
+     "pinyin": "jìn pào",
+     "vietnamese": "ngâm",
+     "note": "Hán-Việt: tẩm phao"
+    },
+    {
+     "hanzi": "精品",
+     "pinyin": "jīng pǐn",
+     "vietnamese": "hàng chất lượng",
+     "note": "Hán-Việt: tinh phẩm"
+    },
+    {
+     "hanzi": "敬请",
+     "pinyin": "jìng qǐng",
+     "vietnamese": "kính mời (làm gì đó) (cách nói kính trọng)",
+     "note": "Hán-Việt: kính thỉnh"
+    },
+    {
+     "hanzi": "精密",
+     "pinyin": "jīng mì",
+     "vietnamese": "chính xác",
+     "note": "Hán-Việt: tinh mật"
+    },
+    {
+     "hanzi": "惊吓",
+     "pinyin": "jīng xià",
+     "vietnamese": "làm kinh hãi",
+     "note": "Hán-Việt: kinh hách"
+    },
+    {
+     "hanzi": "精",
+     "pinyin": "jīng",
+     "vietnamese": "tinh chất",
+     "note": "Hán-Việt: tinh",
+     "example": {
+      "hanzi": "精卫痛恨大海夺去了自己年轻的生命。",
+      "pinyin": "Jīngwèi tònghèn dàhǎi duóqù le zìjǐ niánqīng de shēngmìng.",
+      "vietnamese": "Tinh Vệ căm hận biển lớn đã cướp đi sinh mạng trẻ trung của mình."
+     }
+    },
+    {
+     "hanzi": "惊慌",
+     "pinyin": "jīng huāng",
+     "vietnamese": "hoảng hốt",
+     "note": "Hán-Việt: kinh hoảng"
+    },
+    {
+     "hanzi": "精神病",
+     "pinyin": "jīng shén bìng",
+     "vietnamese": "rối loạn tâm thần",
+     "note": "Hán-Việt: tinh thần bệnh"
+    },
+    {
+     "hanzi": "进取",
+     "pinyin": "jìn qǔ",
+     "vietnamese": "thể hiện sáng kiến",
+     "note": "Hán-Việt: tiến thủ"
+    },
+    {
+     "hanzi": "精巧",
+     "pinyin": "jīng qiǎo",
+     "vietnamese": "công phu",
+     "note": "Hán-Việt: tinh xảo"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “精神病” theo âm Hán-Việt “tinh” rồi gắn nghĩa “rối loạn tâm thần” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 精神病 (jīng shén bìng) = rối loạn tâm thần [Hán-Việt: tinh]\n• 精髓 (jīng suǐ) = tinh hoa [Hán-Việt: tinh]\n• 惊天动地 (jīng tiān dòng dì) = kinh thiên động địa (thành ngữ) [Hán-Việt: kinh]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 复句 — 又……，又……\n2. 复句 — 一边……，一边……\n3. 复句 — 不但……，而且……\n4. 复句 — 虽然……，可是……\n5. 复句 — 如果……，就…… Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Thăng chức & đánh giá",
+   "sentences": [
+    {
+     "hanzi": "你们已经申请晋升了。",
+     "pinyin": "Nǐmen yǐjīng shēnqǐng jìnshēng le",
+     "vietnamese": "Các bạn đã xin thăng chức rồi."
+    },
+    {
+     "hanzi": "他已经接受培训了。",
+     "pinyin": "Tā yǐjīng jiēshòu péixùn le",
+     "vietnamese": "Anh ấy đã nhận đào tạo rồi."
+    },
+    {
+     "hanzi": "咱们已经改进不足了。",
+     "pinyin": "Zánmen yǐjīng gǎijìn bùzú le",
+     "vietnamese": "Chúng mình đã cải thiện điểm yếu rồi."
+    },
+    {
+     "hanzi": "我们已经设定KPI了。",
+     "pinyin": "Wǒmen yǐjīng shèdìng KPI le",
+     "vietnamese": "Chúng tôi đã đặt KPI rồi."
+    },
+    {
+     "hanzi": "你已经得到奖励了。",
+     "pinyin": "Nǐ yǐjīng dédào jiǎnglì le",
+     "vietnamese": "Bạn đã nhận thưởng rồi."
+    },
+    {
+     "hanzi": "他们已经规划职业了。",
+     "pinyin": "Tāmen yǐjīng guīhuà zhíyè le",
+     "vietnamese": "Họ đã hoạch định nghề nghiệp rồi."
+    },
+    {
+     "hanzi": "他们昨天绩效考核了。",
+     "pinyin": "Tāmen zuótiān jīxiào kǎohé le",
+     "vietnamese": "Họ hôm qua đã đánh giá hiệu suất."
+    },
+    {
+     "hanzi": "她昨天得到好评了。",
+     "pinyin": "Tā zuótiān dédào hǎopíng le",
+     "vietnamese": "Chị ấy hôm qua đã nhận đánh giá tốt."
+    },
+    {
+     "hanzi": "我昨天申请晋升了。",
+     "pinyin": "Wǒ zuótiān shēnqǐng jìnshēng le",
+     "vietnamese": "Tôi hôm qua đã xin thăng chức."
+    },
+    {
+     "hanzi": "你们昨天接受培训了。",
+     "pinyin": "Nǐmen zuótiān jiēshòu péixùn le",
+     "vietnamese": "Các bạn hôm qua đã nhận đào tạo."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Linh",
+     "side": "a",
+     "hanzi": "我一直保持乐观。",
+     "pinyin": "Wǒ yìzhí bǎochí lèguān",
+     "vietnamese": "Tôi luôn giữ lạc quan."
+    },
+    {
+     "speaker": "Phúc",
+     "side": "b",
+     "hanzi": "你们可以接受自己吗？",
+     "pinyin": "Nǐmen kěyǐ jiēshòu zìjǐ ma",
+     "vietnamese": "Các bạn có thể chấp nhận bản thân không?"
+    },
+    {
+     "speaker": "Linh",
+     "side": "a",
+     "hanzi": "他可以看心理咨询吗？",
+     "pinyin": "Tā kěyǐ kàn xīnlǐ zīxún ma",
+     "vietnamese": "Anh ấy có thể tham vấn tâm lý không?"
+    },
+    {
+     "speaker": "Phúc",
+     "side": "b",
+     "hanzi": "咱们可以给自己放空吗？",
+     "pinyin": "Zánmen kěyǐ gěi zìjǐ fàngkōng ma",
+     "vietnamese": "Chúng mình có thể cho mình thời gian nghỉ không?"
+    },
+    {
+     "speaker": "Linh",
+     "side": "a",
+     "hanzi": "咱们最近压力大了。",
+     "pinyin": "Zánmen zuìjìn yālì dà le",
+     "vietnamese": "Chúng mình gần đây đã áp lực lớn."
+    },
+    {
+     "speaker": "Phúc",
+     "side": "b",
+     "hanzi": "我们喜欢找人倾诉。",
+     "pinyin": "Wǒmen xǐhuan zhǎo rén qīngsù",
+     "vietnamese": "Chúng tôi thích tìm người chia sẻ."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 进攻 (jìn gōng) — tấn công 进 = tiến \"tiến lên\" + 攻 = công \"tấn công\" Âm Hán-Việt ghép: tiến công — gợi nhớ rất gần nghĩa thật. 2. 进军 (jìn jūn) — hành quân 进 = tiến \"tiến lên\" + 军 = quân \"nhập ngũ\" Âm Hán-Việt ghép: tiến quân — gợi nhớ rất gần nghĩa thật. 3. 进取 (jìn qǔ) — thể hiện sáng kiến 进 = tiến \"tiến lên\" + 取 = thủ \"lấy\" Âm Hán-Việt ghép: tiến thủ — gợi nhớ rất gần nghĩa thật. 4. 进修 (jìn xiū) — theo học nâng cao 进 = tiến \"tiến lên\" + 修 = tu \"trang trí\" Âm Hán-Việt ghép: tiến tu — gợi nhớ rất gần nghĩa thật. 5. 劲头 (jìn tóu) — nhiệt huyết 劲 = kính \"sức mạnh\" + 头 = đầu \"đầu\" Âm Hán-Việt ghép: kính đầu — gợi nhớ rất gần nghĩa thật. 6. 晋级 (jìn jí) — thăng cấp 晋 = tấn \"\" + 级 = cấp \"cấp\" Âm Hán-Việt ghép: tấn cấp — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 纟 — Sợi tơ / Dây dệt lụa 级 (cấp) · 经 (kinh điển) · 贸 () · 晶 (kết tinh) 2. Bộ 一 — Nhất 禁 (không kiềm được) · 不 (Không (phủ định)) · 业 (ngành kinh doanh) · 相 (ngang sức) 3. Bộ 米 — Gạo / Ngũ cốc 精 (tinh chất) · 疲 (kiệt quệ) · 髓 · 英 Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 2. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 3. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"惊吓\"?",
+     "options": [
+      "đơn giản hóa",
+      "hoảng hốt",
+      "điều cấm kỵ",
+      "làm kinh hãi"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: làm kinh hãi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"惊天动地\"?",
+     "options": [
+      "kính trọng và yêu quý",
+      "kinh thiên động địa (thành ngữ)",
+      "tuyệt vời",
+      "kinh điển"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: kinh thiên động địa (thành ngữ)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"净化\"?",
+     "options": [
+      "tôn kính",
+      "kinh thiên động địa (thành ngữ)",
+      "lọc sạch",
+      "thể hiện sáng kiến"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: lọc sạch."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"进攻\"?",
+     "options": [
+      "tôn trọng",
+      "đơn giản hóa",
+      "tấn công",
+      "mất bình tĩnh vì sợ hãi (thành ngữ)"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: tấn công."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"精明\"?",
+     "options": [
+      "jīng míng",
+      "jìng ài",
+      "jǐng quǎn",
+      "jìng zhòng"
+     ],
+     "answer": 0,
+     "explain": "精明 = jīng míng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"茎\"?",
+     "options": [
+      "jīng dù",
+      "jīng",
+      "jīng miào",
+      "jīng mào"
+     ],
+     "answer": 1,
+     "explain": "茎 = jīng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"精\"?",
+     "options": [
+      "jīng xì",
+      "jīng tiān dòng dì",
+      "jīng",
+      "jìng"
+     ],
+     "answer": 2,
+     "explain": "精 = jīng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 博大＿＿深的中华文化不仅滋养了华夏儿女，也为人类文明作出了不可磨灭的贡献。",
+     "options": [
+      "精",
+      "敬",
+      "鲸",
+      "经"
+     ],
+     "answer": 0,
+     "explain": "Câu đúng: 博大精深的中华文化不仅滋养了华夏儿女，也为人类文明作出了不可磨灭的贡献。 (Bódà-jīngshēn de Zhōnghuá wénhuà bùjǐn zīyǎng le Huáxià érnǚ, yě wèi rénlèi wénmíng zuòchū le bùkě mómì de gòngxiàn.) — Văn hóa Trung Hoa uyên bác thâm sâu không chỉ nuôi dưỡng con dân Hoa Hạ mà còn đóng góp to lớn không thể phai mờ cho văn minh nhân loại. · \"精\" = tinh chất."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"忄\" (Tâm trạng / Cảm xúc (bên trái)), tổng 12 nét, âm Hán-Việt \"hoảng\", pinyin bắt đầu \"h\" — là chữ gì?",
+     "answer": "慌 (huāng) — hoảng loạn",
+     "explain": "Bộ 忄 (Tâm trạng / Cảm xúc (bên trái)) gợi nghĩa, 12 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: rối loạn tâm thần",
+     "answer": "精神病",
+     "explain": "Đáp án: 精神病 (jīng shén bìng) = rối loạn tâm thần."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 警报 / 装置。 / 我在检查这里有没有激光",
+     "answer": "我在检查这里有没有激光警报装置。",
+     "explain": "Câu đúng: 我在检查这里有没有激光警报装置。 (wǒ zài jiǎn chá zhè lǐ yǒu méi yǒu jī guāng jǐng bào zhuāng zhì 。) — Tôi đang kiểm tra xem ở đây có thiết bị báo động laser hay không."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 735, 736, 737, 738, 739. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 735, 736, 737, 738, 739.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 740: ôn 5 ngày trước, 20 từ mẫu. 5 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   6,
+   "7-9"
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

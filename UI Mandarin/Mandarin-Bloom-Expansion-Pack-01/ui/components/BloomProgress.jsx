@@ -1,0 +1,1 @@
+export function BloomProgress({value=0,label="Progress"}){const safe=Math.max(0,Math.min(100,value));return <div aria-label={`${label}: ${safe}%`} role="progressbar" aria-valuenow={safe} aria-valuemin="0" aria-valuemax="100" className="mb-progress"><span style={{width:`${safe}%`}}/></div>}

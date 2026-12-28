@@ -1,0 +1,798 @@
+{
+ "meta": {
+  "day_id": 217,
+  "day_code": "0217",
+  "theme": "Xả hơi: văn hóa & game nhẹ — Chợ & siêu thị, trả giá",
+  "target_goals": "Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm",
+  "week_topic": "Chợ & siêu thị, trả giá",
+  "week_global": 29,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "relax",
+  "phase": 3,
+  "month": 8,
+  "week": 1,
+  "total_minutes": 25,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 5,
+  "items_count": 8,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Đọc/nghe văn hóa, truyện cười, podcast ngắn (không kiểm tra)",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0217_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “场所”: Tôi phải đi siêu thị mua đồ. Chủ nhật, tôi và mẹ đi siêu thị. Hôm qua tôi và mẹ cùng nhau ",
+     "hanzi": "我要去超市买东西。星期天，我和妈妈去超市。昨天我和妈妈一起去超市买菜。",
+     "speech": "我要去超市买东西。星期天，我和妈妈去超市。昨天我和妈妈一起去超市买菜。",
+     "options": [
+      "địa điểm",
+      "thiết lập",
+      "họ",
+      "thước kẻ (dụng cụ đo lường)"
+     ],
+     "answer": "địa điểm",
+     "hint": "“场所” = địa điểm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “出售”: Tôi phải đi siêu thị mua đồ. Chủ nhật, tôi và mẹ đi siêu thị. Hôm qua tôi và mẹ cùng nhau ",
+     "hanzi": "我要去超市买东西。星期天，我和妈妈去超市。昨天我和妈妈一起去超市买菜。",
+     "speech": "我要去超市买东西。星期天，我和妈妈去超市。昨天我和妈妈一起去超市买菜。",
+     "options": [
+      "bán",
+      "thành tựu",
+      "quả cam",
+      "tiếp tục"
+     ],
+     "answer": "bán",
+     "hint": "“出售” = bán"
+    }
+   ]
+  },
+  {
+   "id": "e_0217_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Vì em rất thích ngành này, em muốn phát triển lâu dài.”",
+     "hanzi": "因为我特别喜欢这个行业，我想____地发展下去。",
+     "pinyin": "Yīnwèi wǒ tèbié xǐhuan zhège hángyè, wǒ xiǎng chángjiǔ de fāzhǎn xiàqù.",
+     "speech": "因为我特别喜欢这个行业，我想长久地发展下去。",
+     "options": [
+      "长久",
+      "处",
+      "常识",
+      "叉子"
+     ],
+     "answer": "长久",
+     "hint": "Đáp án: 长久 = (trong một) thời gian dài"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ tham quan bảo tàng.”",
+     "hanzi": "你会参观____。",
+     "pinyin": "Nǐ huì cānguān bówùguǎn",
+     "speech": "你会参观博物馆。",
+     "options": [
+      "博物馆",
+      "处",
+      "常识",
+      "差别"
+     ],
+     "answer": "博物馆",
+     "hint": "Đáp án: 博物馆 = bảo tàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Lúa trong đồng đã chín.”",
+     "hanzi": "田里的稻子已经____了。",
+     "pinyin": "Tián lǐ de dàozǐ yǐjīng chéngshú le.",
+     "speech": "田里的稻子已经成熟了。",
+     "options": [
+      "成熟",
+      "处",
+      "尝试",
+      "叉子"
+     ],
+     "answer": "成熟",
+     "hint": "Đáp án: 成熟 = Trưởng thành"
+    }
+   ]
+  },
+  {
+   "id": "e_0217_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “丑”",
+     "hanzi": "丑",
+     "pinyin": "Chǒu",
+     "speech": "丑",
+     "options": [
+      "chú hề",
+      "tình trạng bệnh",
+      "đáng chú ý",
+      "bổ sung"
+     ],
+     "answer": "chú hề",
+     "hint": "丑 — Chǒu — chú hề"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “乘务员”",
+     "hanzi": "乘务员",
+     "pinyin": "chéng wù yuán",
+     "speech": "乘务员",
+     "options": [
+      "nhân viên phục vụ trên máy bay, tàu hỏa, thuyền, v.v.",
+      "tình trạng bệnh",
+      "đáng chú ý",
+      "bổ sung"
+     ],
+     "answer": "nhân viên phục vụ trên máy bay, tàu hỏa, thuyền, v.v.",
+     "hint": "乘务员 — chéng wù yuán — nhân viên phục vụ trên máy bay, tàu hỏa, thuyền, v.v."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “采用”",
+     "hanzi": "采用",
+     "pinyin": "cǎi yòng",
+     "speech": "采用",
+     "options": [
+      "áp dụng",
+      "tình trạng bệnh",
+      "đáng chú ý",
+      "bổ sung"
+     ],
+     "answer": "áp dụng",
+     "hint": "采用 — cǎi yòng — áp dụng"
+    }
+   ]
+  },
+  {
+   "id": "e_0217_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "差距",
+     "pinyin": "chā jù",
+     "speech": "差距",
+     "options": [
+      "chênh lệch",
+      "không đủ",
+      "thước kẻ (dụng cụ đo lường)",
+      "truyền đạt"
+     ],
+     "answer": "chênh lệch",
+     "hint": "差距 — chā jù — chênh lệch"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "尺子",
+     "pinyin": "chǐ zi",
+     "speech": "尺子",
+     "options": [
+      "thước kẻ (dụng cụ đo lường)",
+      "không đủ",
+      "tiếp tục",
+      "truyền đạt"
+     ],
+     "answer": "thước kẻ (dụng cụ đo lường)",
+     "hint": "尺子 — chǐ zi — thước kẻ (dụng cụ đo lường)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "处",
+     "pinyin": "chǔ",
+     "speech": "处",
+     "options": [
+      "cư trú",
+      "không đủ",
+      "tiếp tục",
+      "truyền đạt"
+     ],
+     "answer": "cư trú",
+     "hint": "处 — chǔ — cư trú"
+    }
+   ]
+  },
+  {
+   "id": "e_0217_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “博物馆”",
+     "hanzi": "博物馆",
+     "pinyin": "bó wù guǎn",
+     "speech": "博物馆",
+     "options": [
+      "bảo tàng",
+      "đầy đủ",
+      "thành viên",
+      "được gọi là"
+     ],
+     "answer": "bảo tàng",
+     "hint": "博物馆 — bó wù guǎn — bảo tàng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “差别”",
+     "hanzi": "差别",
+     "pinyin": "chā bié",
+     "speech": "差别",
+     "options": [
+      "khác biệt",
+      "đầy đủ",
+      "thành viên",
+      "được gọi là"
+     ],
+     "answer": "khác biệt",
+     "hint": "差别 — chā bié — khác biệt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “称”",
+     "hanzi": "称",
+     "pinyin": "chèn",
+     "speech": "称",
+     "options": [
+      "vừa",
+      "đầy đủ",
+      "thành viên",
+      "được gọi là"
+     ],
+     "answer": "vừa",
+     "hint": "称 — chèn — vừa"
+    }
+   ]
+  },
+  {
+   "id": "e_0217_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “车厢”",
+     "hanzi": "车厢",
+     "pinyin": "chē xiāng",
+     "speech": "车厢",
+     "options": [
+      "toa hành khách",
+      "xào",
+      "đã",
+      "một lần"
+     ],
+     "answer": "toa hành khách",
+     "hint": "车厢 — chē xiāng — toa hành khách"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “承受”",
+     "hanzi": "承受",
+     "pinyin": "chéng shòu",
+     "speech": "承受",
+     "options": [
+      "chịu đựng",
+      "xào",
+      "đã",
+      "một lần"
+     ],
+     "answer": "chịu đựng",
+     "hint": "承受 — chéng shòu — chịu đựng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “标志”",
+     "hanzi": "标志",
+     "pinyin": "biāo zhì",
+     "speech": "标志",
+     "options": [
+      "dấu hiệu",
+      "tai nạn giao thông",
+      "một lần",
+      "nĩa"
+     ],
+     "answer": "dấu hiệu",
+     "hint": "标志 — biāo zhì — dấu hiệu"
+    }
+   ]
+  },
+  {
+   "id": "e_0217_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "成立",
+     "pinyin": "chéng lì",
+     "speech": "成立",
+     "options": [
+      "thiết lập",
+      "chủ sở hữu xe",
+      "bổ sung",
+      "vượt quá tốc độ"
+     ],
+     "answer": "thiết lập",
+     "hint": "成立 — chéng lì — thiết lập"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "不幸",
+     "pinyin": "bù xìng",
+     "speech": "不幸",
+     "options": [
+      "bất hạnh",
+      "triệt để",
+      "bổ sung",
+      "triều đình hoặc hoàng gia"
+     ],
+     "answer": "bất hạnh",
+     "hint": "不幸 — bù xìng — bất hạnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "不然",
+     "pinyin": "bù rán",
+     "speech": "不然",
+     "options": [
+      "không phải vậy",
+      "triệt để",
+      "bổ sung",
+      "triều đình hoặc hoàng gia"
+     ],
+     "answer": "không phải vậy",
+     "hint": "不然 — bù rán — không phải vậy"
+    }
+   ]
+  },
+  {
+   "id": "e_0217_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ngành công nghiệp điện ảnh Trung Quốc phát triển nhanh chóng.”",
+     "hanzi": "中国电影____发展迅速。",
+     "pinyin": "Zhōngguó diànyǐng chǎnyè fāzhǎn xùnsù.",
+     "speech": "中国电影产业发展迅速。",
+     "options": [
+      "产业",
+      "车库",
+      "初",
+      "场所"
+     ],
+     "answer": "产业",
+     "hint": "Đáp án: 产业 = công nghiệp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Hương vị của tình đầu”",
+     "hanzi": "____恋的香味",
+     "pinyin": "Chūliàn de xiāngwèi",
+     "speech": "初恋的香味",
+     "options": [
+      "初",
+      "车祸",
+      "出自",
+      "常识"
+     ],
+     "answer": "初",
+     "hint": "Đáp án: 初 = lúc đầu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Em từng là phong cảnh đẹp nhất trong trái tim anh”",
+     "hanzi": "你____是我心中最美的风景",
+     "pinyin": "Nǐ céng shì wǒ xīnzhōng zuì měi de fēngjǐng",
+     "speech": "你曾是我心中最美的风景",
+     "options": [
+      "曾",
+      "车库",
+      "初",
+      "场所"
+     ],
+     "answer": "曾",
+     "hint": "Đáp án: 曾 = đã"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Trò chuyện thoải mái, không sửa lỗi, kết thúc bằng lời hẹn ngày mai. CHỈ dùng các từ trong danh sách được phép: 标题(biāo tí)、标志(biāo zhì)、表达(biǎo dá)、表面(biǎo miàn)、表明(biǎo míng)、表情(biǎo qíng)、饼(bǐng)、病房(bìng fáng)、病情(bìng qíng)、拨打(bō dǎ)、玻璃(bō li)、博物馆(bó wù guǎn)、补充(bǔ chōng)、不得了(bù dé liǎo)、不符(bù fú)、不利(bù lì)、不良(bù liáng)、不然(bù rán)、不幸(bù xìng)、不要紧(bù yào jǐn)、不足(bù zú)、步行(bù xíng)、裁判(cái pàn)、采访(cǎi fǎng)、采取(cǎi qǔ)、采用(cǎi yòng)、彩色(cǎi sè)、参考(cān kǎo)、参与(cān yù)、藏(Zàng)、操作(cāo zuò)、册(cè)、测(cè)、测试(cè shì)、曾(Zēng)、曾经(céng jīng)、叉子(chā zi)、差别(chā bié)、差距(chā jù)、插(chā)、拆(chāi)、产(chǎn)、产量(chǎn liàng)、产品(chǎn pǐn)、产业(chǎn yè)、长处(cháng chù)、长度(cháng dù)、长久(cháng jiǔ)、长期(cháng qī)、长途(cháng tú)、长远(cháng yuǎn)、尝试(cháng shì)、常识(cháng shí)、场所(chǎng suǒ)、超(chāo)、超出(chāo chū)、超级(chāo jí)、超速(chāo sù)、朝(Cháo)、吵(chǎo)、炒(chǎo)、车祸(chē huò)、车库(chē kù)、车辆(chē liàng)、车厢(chē xiāng)、车主(chē zhǔ)、彻底(chè dǐ)、沉(chén)、沉默(chén mò)、称(chèn)、称为(chēng wéi)、称赞(chēng zàn)、成本(chéng běn)、成分(chéng fèn)、成果(chéng guǒ)、成就(chéng jiù)、成立(chéng lì)、成年(chéng nián)、成人(chéng rén)、成熟(chéng shú)、成员(chéng yuán)、成长(chéng zhǎng)、承担(chéng dān)、承认(chéng rèn)、承受(chéng shòu)、城区(chéng qū)、乘务员(chéng wù yuán)、程度(chéng dù)、程序(chéng xù)、橙子(chéng zi)、池(chí)、持续(chí xù)、尺子(chǐ zi)、翅膀(chì bǎng)、冲(chōng)、充电(chōng diàn)、充分(chōng fèn)、充满(chōng mǎn)、充足(chōng zú)、虫子(chóng zi)、重复(chóng fù)、宠物(chǒng wù)、抽(chōu)、丑(Chǒu)、臭(chòu)、出版(chū bǎn)、出色(chū sè)、出售(chū shòu)、出席(chū xí)、出自(chū zì)、初(chū)、初级(chū jí)、初期(chū qī)、除夕(Chú xī)、处(chǔ)、处理(chǔ lǐ)、处于(chǔ yú)、传(chuán)、传播(chuán bō)、传递(chuán dì). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "标题",
+   "pinyin": "biāo tí"
+  },
+  {
+   "hanzi": "标志",
+   "pinyin": "biāo zhì"
+  },
+  {
+   "hanzi": "表达",
+   "pinyin": "biǎo dá"
+  },
+  {
+   "hanzi": "表面",
+   "pinyin": "biǎo miàn"
+  },
+  {
+   "hanzi": "表明",
+   "pinyin": "biǎo míng"
+  },
+  {
+   "hanzi": "表情",
+   "pinyin": "biǎo qíng"
+  },
+  {
+   "hanzi": "饼",
+   "pinyin": "bǐng"
+  },
+  {
+   "hanzi": "病房",
+   "pinyin": "bìng fáng"
+  }
+ ],
+ "prompt_brief": "Trò chuyện thoải mái, không sửa lỗi, kết thúc bằng lời hẹn ngày mai.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày thư giãn — hấp thụ không áp lực",
+   "body": "Hôm nay là ngày relax (25 phút): không từ mới bắt buộc, không bài kiểm tra nặng. Mục tiêu: giữ thói quen học đều, nghe lại âm đã học, và làm quen văn hóa Trung Quốc. Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm"
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ghi chú văn hóa",
+   "body": "Văn hoá bàn ăn Trung Quốc 八大菜系 — tám hệ ẩm thực lớn (Tứ Xuyên cay, Quảng Đông thanh…). Bữa cơm là sum họp: gắp thức ăn cho người lớn tuổi trước, không cắm đũa dựng lên cơm (giống thắp hương cúng), khi uống rượu cụng ly nói 干杯 (cạn ly). Trả giá (砍价) ở chợ là nghệ thuật được khuyến khích. 吃 (chī) ăn · 干杯 (gānbēi) cạn ly · 菜 (cài) món ăn"
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc nhẹ nhàng",
+   "sentences": [
+    {
+     "hanzi": "咱们可以练声调吗？",
+     "pinyin": "Zánmen kěyǐ liàn shēngdiào ma",
+     "vietnamese": "Chúng mình có thể luyện thanh điệu không?",
+     "lvl": 3,
+     "src": "conv",
+     "chars": [
+      "咱",
+      "们",
+      "可",
+      "以",
+      "练",
+      "声",
+      "调",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "我可以看牙医吗？",
+     "pinyin": "Wǒ kěyǐ kàn yáyī ma",
+     "vietnamese": "Tôi có thể khám nha sĩ không?",
+     "lvl": 3,
+     "src": "conv",
+     "chars": [
+      "我",
+      "可",
+      "以",
+      "看",
+      "牙",
+      "医",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "咱们可以坐公交吗？",
+     "pinyin": "Zánmen kěyǐ zuò gōngjiāo ma",
+     "vietnamese": "Chúng mình có thể đi xe buýt không?",
+     "lvl": 3,
+     "src": "conv",
+     "chars": [
+      "咱",
+      "们",
+      "可",
+      "以",
+      "坐",
+      "公",
+      "交",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "咱们可以发语音吗？",
+     "pinyin": "Zánmen kěyǐ fā yǔyīn ma",
+     "vietnamese": "Chúng mình có thể gửi tin nhắn thoại không?",
+     "lvl": 3,
+     "src": "conv",
+     "chars": [
+      "咱",
+      "们",
+      "可",
+      "以",
+      "发",
+      "语",
+      "音",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "咱们可以做饭吗？",
+     "pinyin": "Zánmen kěyǐ zuò fàn ma",
+     "vietnamese": "Chúng mình có thể nấu cơm không?",
+     "lvl": 3,
+     "src": "conv",
+     "chars": [
+      "咱",
+      "们",
+      "可",
+      "以",
+      "做",
+      "饭",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "我们可以过海关吗？",
+     "pinyin": "Wǒmen kěyǐ guò hǎiguān ma",
+     "vietnamese": "Chúng tôi có thể qua hải quan không?",
+     "lvl": 3,
+     "src": "conv",
+     "chars": [
+      "我",
+      "们",
+      "可",
+      "以",
+      "过",
+      "海",
+      "关",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "咱们可以吃晚饭吗？",
+     "pinyin": "Zánmen kěyǐ chī wǎnfàn ma",
+     "vietnamese": "Chúng mình có thể ăn tối không?",
+     "lvl": 3,
+     "src": "conv",
+     "chars": [
+      "咱",
+      "们",
+      "可",
+      "以",
+      "吃",
+      "晚",
+      "饭",
+      "吗"
+     ]
+    },
+    {
+     "hanzi": "我可以拍照吗？",
+     "pinyin": "Wǒ kěyǐ pāi zhào ma",
+     "vietnamese": "Tôi có thể chụp ảnh không?",
+     "lvl": 3,
+     "src": "conv",
+     "chars": [
+      "我",
+      "可",
+      "以",
+      "拍",
+      "照",
+      "吗"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "title": "Lời bài hát: Bạch Nương Tử Truyền Kỳ — 高胜美 (Cao Thắng Mỹ) (nghe & đọc theo)",
+   "sentences": [
+    {
+     "hanzi": "千年等一回",
+     "pinyin": "Qiānnián děng yì huí",
+     "vietnamese": "Ngàn năm đợi một lần"
+    },
+    {
+     "hanzi": "等一回啊",
+     "pinyin": "Děng yì huí a",
+     "vietnamese": "Đợi một lần nha"
+    },
+    {
+     "hanzi": "千年等一回",
+     "pinyin": "Qiānnián děng yì huí",
+     "vietnamese": "Ngàn năm đợi một lần"
+    },
+    {
+     "hanzi": "我无悔啊",
+     "pinyin": "Wǒ wúhuǐ a",
+     "vietnamese": "Tôi không hối tiếc nha"
+    },
+    {
+     "hanzi": "是谁在耳边",
+     "pinyin": "Shì shuí zài ěrbiān",
+     "vietnamese": "Ai đang bên tai"
+    },
+    {
+     "hanzi": "说爱我永不变",
+     "pinyin": "Shuō ài wǒ yǒng bú biàn",
+     "vietnamese": "Nói yêu tôi mãi không đổi"
+    },
+    {
+     "hanzi": "只为这一句",
+     "pinyin": "Zhǐ wèi zhè yí jù",
+     "vietnamese": "Chỉ vì câu này"
+    },
+    {
+     "hanzi": "还是没变",
+     "pinyin": "Háishì méi biàn",
+     "vietnamese": "Vẫn chưa thay đổi"
+    },
+    {
+     "hanzi": "千年等一回",
+     "pinyin": "Qiānnián děng yì huí",
+     "vietnamese": "Ngàn năm đợi một lần"
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại nghe nhẹ: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "咱们可以做饭吗？",
+     "pinyin": "Zánmen kěyǐ zuò fàn ma",
+     "vietnamese": "Chúng mình có thể nấu cơm không?"
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "我们可以洗菜吗？",
+     "pinyin": "Wǒmen kěyǐ xǐ cài ma",
+     "vietnamese": "Chúng tôi có thể rửa rau không?"
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "你可以切水果吗？",
+     "pinyin": "Nǐ kěyǐ qiē shuǐguǒ ma",
+     "vietnamese": "Bạn có thể cắt trái cây không?"
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "他们可以炒菜吗？",
+     "pinyin": "Tāmen kěyǐ chǎo cài ma",
+     "vietnamese": "Họ có thể xào món không?"
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "我可以尝味道吗？",
+     "pinyin": "Wǒ kěyǐ cháng wèidào ma",
+     "vietnamese": "Tôi có thể nếm vị không?"
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "他可以收拾厨房吗？",
+     "pinyin": "Tā kěyǐ shōushi chúfáng ma",
+     "vietnamese": "Anh ấy có thể dọn bếp không?"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Thành ngữ hay gặp — học chơi mà nhớ lâu",
+   "body": "一蹴可几 (yī cù kě jī) — thành công ngay từ lần đầu (thành ngữ) 不敢苟同 (bù gǎn gǒu tóng) — xin phép có ý kiến khác (thành ngữ) 一成不变 (yī chéng bù biàn) — (thành ngữ) bất biến; không thay đổi; như chạm khắc vào đá 1. 开夜车 (kāi yèchē) — Thức khuya cày việc / ôn thi xuyên đêm Nghĩa đen: Lái xe ban đêm Ví dụ: 明天要交论文，我今晚得开夜车了。 — Mai phải nộp tiểu luận rồi, tối nay tôi phải thức đêm cày thôi. 2. 走后门 (zǒu hòumén) — Chạy chọt, dùng quan hệ riêng để đạt mục đích Nghĩa đen: Đi cửa sau Ví dụ: 他凭真本事考上的，绝对没有走后门。 — Anh ấy thi đỗ bằng thực lực, tuyệt đối không đi cửa sau. 3. 碰钉子 (pèng dīngzi) — Bị từ chối phũ phàng hoặc gặp trở ngại bất ngờ Nghĩa đen: Đụng phải cái đinh Ví dụ: 没有提前预约就去拜访，结果碰了个钉子。 — Không hẹn trước mà tới thăm, kết quả bị từ chối thẳng thừng. 4. 泥菩萨过江——自身难保 (Ní púsà guò jiāng — zìshēn nán bǎo) — Thân mình còn lo chưa xong, không giúp được người khác Nghĩa đen: Bồ tát bằng đất qua sông — tự thân khó bảo toàn Ví dụ: 我现在也欠了一堆任务，真是泥菩萨过江——自身难保啊。 — Giờ tôi cũng ngập đầu công việc, đúng là ốc chẳng mang nổi mình ốc."
+  },
+  {
+   "kind": "theory",
+   "title": "Lỗi người Việt hay mắc — tự sửa trước khi sai thành thói quen",
+   "body": "1. 被 động văn viết: 被 chỉ dùng khi thật sự bị động tiêu cực — đừng dịch mọi câu \"bị\" sang 被. 2. 一...就...: cấu trúc \"vừa...đã...\" — \"我一到家就睡觉\". Người Việt hay tách thành 2 câu riêng làm mất quan hệ thời gian. 3. Vần -iong/-uang/-uai: \"jiǒng\" (hướng) vs \"jiàng\" (tướng) — âm cuối -ng vs -ng khác khẩu hình. Tập đọc to cả 2. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Hoạt động nhẹ",
+   "items": [
+    {
+     "kind": "self",
+     "prompt": "Đọc to ghi chú văn hóa 2 lần, ghi lại 1 điều thú vị bạn học được về Trung Quốc.",
+     "answer": "Không có đáp án đúng — tự ghi nhận.",
+     "explain": "Văn hóa giúp ghi nhớ từ vựng lâu hơn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn nhẹ: \"朝\" nghĩa là gì?",
+     "options": [
+      "truyền đạt",
+      "trộn với nước",
+      "triều đình hoặc hoàng gia",
+      "vừa"
+     ],
+     "answer": 2,
+     "explain": "Ôn lại từ ngày trước: 朝 = triều đình hoặc hoàng gia."
+    },
+    {
+     "kind": "self",
+     "prompt": "Nghe lại 3 từ đã học hôm trước, đánh dấu từ nào sắp quên để ôn lại ngày mai.",
+     "answer": "Tự đánh giá.",
+     "explain": "Ôn đều đặn quan trọng hơn học nhiều."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ngày relax hoàn thành — nghỉ ngơi và sạc lại năng lượng. Mai quay lại bài học chính."
+  }
+ ],
+ "objectives": [
+  "Nghỉ ngơi, giữ streak học tập.",
+  "Làm quen văn hóa và từ thưởng.",
+  "Giữ streak không áp lực; làm quen nội dung văn hóa liên quan chủ đề tuần; không chấm điểm"
+ ],
+ "summary": "Ngày relax 217: văn hóa + 0 từ thưởng. Nghỉ ngơi hợp lý cũng là một phần của việc học.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   3
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

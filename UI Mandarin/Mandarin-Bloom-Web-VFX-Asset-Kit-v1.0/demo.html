@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mandarin Bloom — Web VFX &amp; Asset Kit Demo</title>
+    <link rel="stylesheet" href="./css/bloom-vfx.css" />
+    <style>
+      :root {
+        --paper: #fff4e4;
+        --paper-2: #fffaf2;
+        --ink: #49352d;
+        --ink-soft: #7b655c;
+        --coral: #f17863;
+        --orange: #ff7a1a;
+        --gold: #f2c35d;
+        --leaf: #8ead72;
+        --violet: #7c6cf0;
+        --line: rgba(73, 53, 45, 0.16);
+        --shadow: 0 6px 0 rgba(73, 53, 45, 0.12);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at 12% 8%, rgba(242, 195, 93, 0.24), transparent 32%),
+          radial-gradient(circle at 88% 12%, rgba(241, 120, 99, 0.16), transparent 30%),
+          var(--paper);
+        font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+        line-height: 1.6;
+      }
+      .wrap {
+        width: min(1120px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 36px 0 64px;
+      }
+      header.hero {
+        position: relative;
+        overflow: hidden;
+        border: 2px solid var(--ink);
+        border-radius: 26px;
+        background: var(--paper-2);
+        padding: 28px;
+        box-shadow: var(--shadow);
+      }
+      .hero-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 24px;
+        align-items: center;
+      }
+      .eyebrow {
+        display: inline-block;
+        margin: 0 0 10px;
+        padding: 4px 12px;
+        border-radius: 999px;
+        border: 1.5px dashed rgba(73, 53, 45, 0.4);
+        background: #fff;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-family: 'Baloo 2', 'Nunito', system-ui, sans-serif;
+        font-size: clamp(28px, 4vw, 42px);
+        line-height: 1.15;
+      }
+      .hero p {
+        margin: 0;
+        max-width: 62ch;
+        color: var(--ink-soft);
+      }
+      .hero-art {
+        position: relative;
+        display: flex;
+        align-items: flex-end;
+        gap: 8px;
+      }
+      .hero-art img {
+        display: block;
+        width: 132px;
+        height: auto;
+        filter: drop-shadow(0 6px 0 rgba(73, 53, 45, 0.12));
+      }
+      section {
+        margin-top: 34px;
+      }
+      .sec-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+      h2 {
+        margin: 0;
+        font-family: 'Baloo 2', 'Nunito', system-ui, sans-serif;
+        font-size: 24px;
+      }
+      .sec-head span {
+        font-size: 13px;
+        color: var(--ink-soft);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+        gap: 14px;
+      }
+      .tile {
+        display: flex;
+        flex-direction: column;
+        border: 1.5px solid rgba(73, 53, 45, 0.25);
+        border-radius: 18px;
+        background: var(--paper-2);
+        overflow: hidden;
+        box-shadow: 0 4px 0 rgba(73, 53, 45, 0.08);
+      }
+      .tile .stage {
+        position: relative;
+        display: grid;
+        place-items: center;
+        min-height: 134px;
+        padding: 12px;
+        background-color: #f3eee6;
+        background-image:
+          linear-gradient(45deg, #e1d9cc 25%, transparent 25%),
+          linear-gradient(-45deg, #e1d9cc 25%, transparent 25%),
+          linear-gradient(45deg, transparent 75%, #e1d9cc 75%),
+          linear-gradient(-45deg, transparent 75%, #e1d9cc 75%);
+        background-size: 18px 18px;
+        background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+      }
+      .tile .stage img {
+        display: block;
+        max-width: 100%;
+        max-height: 112px;
+        width: auto;
+        height: auto;
+        filter: drop-shadow(0 4px 0 rgba(73, 53, 45, 0.1));
+      }
+      .tile .stage.is-anim img {
+        max-height: 136px;
+      }
+      .tile .meta {
+        padding: 8px 10px 10px;
+        border-top: 1px solid var(--line);
+        font-size: 12px;
+        font-weight: 700;
+        text-align: center;
+        word-break: break-word;
+      }
+      .tile .meta code {
+        display: block;
+        margin-top: 2px;
+        font-size: 10px;
+        font-weight: 500;
+        color: var(--ink-soft);
+      }
+      .stage-playground {
+        position: relative;
+        display: grid;
+        gap: 16px;
+        justify-items: center;
+        border: 2px solid var(--ink);
+        border-radius: 24px;
+        background: var(--paper-2);
+        padding: 28px 18px;
+        box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+      .stage-playground .mascot {
+        position: relative;
+        width: 150px;
+        cursor: pointer;
+        user-select: none;
+      }
+      .stage-playground .mascot img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .vfx-controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+        position: relative;
+        z-index: 2;
+      }
+      button.btn {
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        background: #fff;
+        color: var(--ink);
+        padding: 8px 16px;
+        font: inherit;
+        font-weight: 800;
+        font-size: 13px;
+        cursor: pointer;
+        box-shadow: 0 3px 0 rgba(73, 53, 45, 0.2);
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+      button.btn:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 4px 0 rgba(73, 53, 45, 0.2);
+      }
+      button.btn:active {
+        transform: translateY(2px);
+        box-shadow: 0 1px 0 rgba(73, 53, 45, 0.2);
+      }
+      button.btn.primary {
+        background: var(--orange);
+        color: #fff;
+      }
+      .feedback-target {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 220px;
+        padding: 10px 16px;
+        border: 2px dashed rgba(73, 53, 45, 0.4);
+        border-radius: 16px;
+        background: #fff;
+        font-weight: 800;
+        font-size: 13px;
+      }
+      pre {
+        margin: 0;
+        padding: 18px;
+        border-radius: 18px;
+        border: 1.5px solid rgba(73, 53, 45, 0.28);
+        background: #2f2521;
+        color: #ffe9c9;
+        overflow-x: auto;
+        font-size: 12.5px;
+        line-height: 1.65;
+      }
+      footer {
+        margin-top: 40px;
+        font-size: 12px;
+        color: var(--ink-soft);
+        text-align: center;
+      }
+      @media (max-width: 720px) {
+        .hero-row {
+          grid-template-columns: 1fr;
+        }
+        .hero-art {
+          justify-content: flex-start;
+        }
+        .hero-art img {
+          width: 110px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="hero">
+        <div class="hero-row">
+          <div>
+            <p class="eyebrow">MANDARIN BLOOM · WEB VFX KIT v1.0</p>
+            <h1>Bộ trang trí, hiệu ứng &amp; VFX cho web app</h1>
+            <p>
+              Cutout PNG trong suốt, animated WebP, animated SVG và VFX CSS/JS thuần.
+              Mọi file đều nằm trong gói, không cần CDN hay thư viện ngoài.
+            </p>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <img src="./png/characters/character_head_1.png" alt="" class="mb-bob" />
+            <img src="./png/mascot/mascot_01_reading.png" alt="" class="mb-float" />
+          </div>
+        </div>
+      </header>
+
+      <section>
+        <div class="sec-head">
+          <h2>1. Cutout trong suốt</h2>
+          <span>Nền caro = vùng alpha trong suốt</span>
+        </div>
+        <div class="grid">
+          <div class="tile"><div class="stage"><img src="./png/characters/character_group.png" alt="" /></div><div class="meta">Nhóm nhân vật<code>png/characters/character_group.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/characters/character_head_1.png" alt="" /></div><div class="meta">Cô Mai cười<code>character_head_1.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/characters/character_head_3.png" alt="" /></div><div class="meta">Cô Mai ngạc nhiên<code>character_head_3.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/characters/girl_studying.png" alt="" /></div><div class="meta">Cô Mai học bài<code>girl_studying.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/mascot/mascot_01_reading.png" alt="" /></div><div class="meta">Mầm Mây đọc sách<code>mascot_01_reading.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/mascot/mascot_02_smile.png" alt="" /></div><div class="meta">Mầm Mây cười<code>mascot_02_smile.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/mascot/mascot_05_heart.png" alt="" /></div><div class="meta">Mầm Mây ôm tim<code>mascot_05_heart.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/mascot/mascot_sticker_01.png" alt="" /></div><div class="meta">Sticker 01<code>mascot_sticker_01.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/mascot/mascot_sticker_speech_bubble.png" alt="" /></div><div class="meta">Bong bóng 加油!<code>mascot_sticker_speech_bubble.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/badges/badge_star_medal.png" alt="" /></div><div class="meta">Huy hiệu sao<code>badge_star_medal.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/badges/badge_lantern.png" alt="" /></div><div class="meta">Đèn lồng<code>badge_lantern.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/badges/badge_pagoda.png" alt="" /></div><div class="meta">Chùa cổ<code>badge_pagoda.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/badges/reward_crown.png" alt="" /></div><div class="meta">Vương miện<code>reward_crown.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/decor/decor_flower_sprig.png" alt="" /></div><div class="meta">Cành hoa<code>decor_flower_sprig.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/mascot/mascot_pose_03.png" alt="" /></div><div class="meta">Pose 03<code>mascot_pose_03.png</code></div></div>
+          <div class="tile"><div class="stage"><img src="./png/badges/reward_day_1095.png" alt="" /></div><div class="meta">Mốc 1095 ngày<code>reward_day_1095.png</code></div></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-head">
+          <h2>2. Asset có chuyển động</h2>
+          <span>Animated WebP + animated SVG, đều trong suốt</span>
+        </div>
+        <div class="grid">
+          <div class="tile"><div class="stage is-anim"><img src="./anim/mascot-idle.webp" alt="" /></div><div class="meta">Mầm Mây đung đưa<code>anim/mascot-idle.webp</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./anim/mascot-cheer.webp" alt="" /></div><div class="meta">Mầm Mây nhảy vui<code>anim/mascot-cheer.webp</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./anim/mascot-heart.webp" alt="" /></div><div class="meta">Mầm Mây thả tim<code>anim/mascot-heart.webp</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./anim/girl-bob.webp" alt="" /></div><div class="meta">Cô Mai gật nhẹ<code>anim/girl-bob.webp</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./anim/mascot-pose-sequence.webp" alt="" /></div><div class="meta">Chuỗi pose Mầm Mây<code>anim/mascot-pose-sequence.webp</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./vfx/sparkle-burst.svg" alt="" /></div><div class="meta">Sparkle burst<code>vfx/sparkle-burst.svg</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./vfx/petal-drift.svg" alt="" /></div><div class="meta">Cánh hoa rơi<code>vfx/petal-drift.svg</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./vfx/heart-float.svg" alt="" /></div><div class="meta">Tim bay lên<code>vfx/heart-float.svg</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./vfx/lantern-sway.svg" alt="" /></div><div class="meta">Đèn lồng đung đưa<code>vfx/lantern-sway.svg</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./vfx/star-twinkle.svg" alt="" /></div><div class="meta">Sao lấp lánh<code>vfx/star-twinkle.svg</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./vfx/leaf-swirl.svg" alt="" /></div><div class="meta">Lá xoay<code>vfx/leaf-swirl.svg</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./vfx/cloud-drift.svg" alt="" /></div><div class="meta">Mây trôi<code>vfx/cloud-drift.svg</code></div></div>
+          <div class="tile"><div class="stage is-anim"><img src="./vfx/confetti-pop.svg" alt="" /></div><div class="meta">Confetti pop<code>vfx/confetti-pop.svg</code></div></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-head">
+          <h2>3. VFX tương tác (CSS + JS)</h2>
+          <span>Bấm thử các nút bên dưới</span>
+        </div>
+        <div class="stage-playground" id="playground">
+          <div class="mascot mb-bob" id="mascotPlay" title="Bấm vào Mầm Mây">
+            <img src="./png/mascot/mascot_03_happy.png" alt="Mầm Mây" />
+          </div>
+          <div class="vfx-controls">
+            <button class="btn primary" data-burst="sparkle">Sparkle burst</button>
+            <button class="btn" data-burst="petal">Petal burst</button>
+            <button class="btn" data-burst="heart">Heart burst</button>
+            <button class="btn" data-burst="star">Star burst</button>
+            <button class="btn" data-burst="confetti">Confetti</button>
+          </div>
+          <div class="vfx-controls">
+            <button class="btn" id="btnXp">+20 XP</button>
+            <button class="btn" id="btnCorrect">Đúng rồi!</button>
+            <button class="btn" id="btnWrong">Thử lại nhé</button>
+            <button class="btn" id="btnAmbient">Bật / tắt cánh hoa</button>
+          </div>
+          <div class="feedback-target" id="feedbackTarget">Vùng phản hồi đúng / sai</div>
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-head">
+          <h2>4. Dùng nhanh</h2>
+          <span>Xem README.md để có đầy đủ API</span>
+        </div>
+        <pre><code>&lt;link rel="stylesheet" href="css/bloom-vfx.css" /&gt;
+
+&lt;div class="card" style="position: relative"&gt;
+  &lt;img src="png/mascot/mascot_01_reading.png" class="mb-float" alt="" /&gt;
+  &lt;img src="anim/mascot-idle.webp" alt="" /&gt;
+&lt;/div&gt;
+
+&lt;script type="module"&gt;
+  import { burst, ambient, popText, feedback } from './js/bloom-vfx.js';
+
+  const card = document.querySelector('.card');
+  card.addEventListener('click', () =&gt; {
+    burst(card, 'sparkle', { count: 16 });
+    popText(card, '+20 XP');
+    feedback(card, 'correct');
+  });
+
+  const stop = ambient(card, 'petal', { count: 18 });
+&lt;/script&gt;</code></pre>
+      </section>
+
+      <footer>
+        Mandarin Bloom · Web VFX &amp; Decoration Asset Kit v1.0 · Yêu Tiếng Trung
+      </footer>
+    </div>
+
+    <script type="module">
+      import { burst, ambient, popText, feedback } from './js/bloom-vfx.js';
+
+      const playground = document.getElementById('playground');
+      const mascot = document.getElementById('mascotPlay');
+      const feedbackTarget = document.getElementById('feedbackTarget');
+      let stopAmbient = null;
+
+      document.querySelectorAll('[data-burst]').forEach((button) => {
+        button.addEventListener('click', () => {
+          const type = button.getAttribute('data-burst') || 'sparkle';
+          burst(playground, type, { count: type === 'confetti' ? 28 : 16, spread: 150 });
+        });
+      });
+
+      mascot.addEventListener('click', () => {
+        burst(mascot, 'heart', { count: 9, spread: 84 });
+        popText(mascot, '加油!');
+      });
+
+      document.getElementById('btnXp').addEventListener('click', () => {
+        popText(mascot, '+20 XP');
+      });
+
+      document.getElementById('btnCorrect').addEventListener('click', () => {
+        feedback(feedbackTarget, 'correct');
+        popText(feedbackTarget, 'Chính xác!');
+        burst(feedbackTarget, 'sparkle', { count: 14 });
+      });
+
+      document.getElementById('btnWrong').addEventListener('click', () => {
+        feedback(feedbackTarget, 'wrong');
+        popText(feedbackTarget, 'Thử lại nhé', { color: '#f7b7ad' });
+      });
+
+      document.getElementById('btnAmbient').addEventListener('click', () => {
+        if (stopAmbient) {
+          stopAmbient();
+          stopAmbient = null;
+        } else {
+          stopAmbient = ambient(playground, 'petal', {
+            count: 42,
+            interval: 260,
+            duration: 5200,
+            opacity: 0.8,
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

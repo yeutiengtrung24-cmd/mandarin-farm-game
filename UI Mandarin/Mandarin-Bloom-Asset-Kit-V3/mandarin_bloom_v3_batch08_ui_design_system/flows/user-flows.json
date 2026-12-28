@@ -1,0 +1,52 @@
+{
+  "onboarding": [
+    "Welcome",
+    "Choose learning goal",
+    "Choose daily study time",
+    "Placement/self-level choice",
+    "Create account",
+    "Dashboard"
+  ],
+  "lesson_completion": [
+    "Open lesson",
+    "Learn vocabulary",
+    "Practice",
+    "Quiz",
+    "Pass/fail feedback",
+    "Award XP",
+    "Update roadmap",
+    "Next lesson"
+  ],
+  "quiz_states": [
+    "idle",
+    "answer_selected",
+    "correct_feedback",
+    "incorrect_feedback",
+    "retry",
+    "completed"
+  ],
+  "navigation_map": {
+    "dashboard": [
+      "learning",
+      "roadmap",
+      "course-library",
+      "achievements"
+    ],
+    "learning": [
+      "quiz",
+      "dictionary",
+      "flashcards",
+      "writing",
+      "listening",
+      "speaking"
+    ],
+    "achievements": [
+      "vip"
+    ],
+    "global": [
+      "profile",
+      "settings",
+      "notifications"
+    ]
+  }
+}

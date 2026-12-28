@@ -1,0 +1,1336 @@
+{
+ "meta": {
+  "day_id": 348,
+  "day_code": "0348",
+  "theme": "Viết 80–100 chữ — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 7 từ mới, 1 bộ thủ; nắm: sắp xếp câu",
+  "week_topic": "Viết 80–100 chữ",
+  "week_global": 47,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "new",
+  "phase": 3,
+  "month": 12,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "众多",
+   "pinyin": "zhòng duō",
+   "hanViet": "chúng đa",
+   "vietBoi": "trung tua",
+   "vietnamese": "đông đảo",
+   "strokes": 12,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "马拉松比赛吸引众多参与者。",
+    "pinyin": "Mǎlāsōng bǐsài xīyǐn zhòngduō cānyùzhě.",
+    "vietnamese": "Cuộc thi marathon thu hút nhiều người tham gia."
+   }
+  },
+  {
+   "hanzi": "种植",
+   "pinyin": "zhòng zhí",
+   "hanViet": "chủng thực",
+   "vietBoi": "trung thri",
+   "vietnamese": "trồng",
+   "strokes": 21,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "种植",
+    "pinyin": "zhòng zhí",
+    "vietnamese": "trồng"
+   }
+  },
+  {
+   "hanzi": "重大",
+   "pinyin": "zhòng dà",
+   "hanViet": "trọng đại",
+   "vietBoi": "trung ta",
+   "vietnamese": "lớn",
+   "strokes": 12,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "重大",
+    "pinyin": "zhòng dà",
+    "vietnamese": "lớn"
+   }
+  },
+  {
+   "hanzi": "重量",
+   "pinyin": "zhòng liàng",
+   "hanViet": "trọng lượng",
+   "vietBoi": "trung lianc",
+   "vietnamese": "trọng lượng",
+   "strokes": 21,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "重量",
+    "pinyin": "zhòng liàng",
+    "vietnamese": "trọng lượng"
+   }
+  },
+  {
+   "hanzi": "周年",
+   "pinyin": "zhōu nián",
+   "hanViet": "chu niên",
+   "vietBoi": "throu nian",
+   "vietnamese": "kỷ niệm",
+   "strokes": 14,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "周年",
+    "pinyin": "zhōu nián",
+    "vietnamese": "kỷ niệm"
+   }
+  },
+  {
+   "hanzi": "猪",
+   "pinyin": "zhū",
+   "hanViet": "trư",
+   "vietBoi": "chu",
+   "vietnamese": "lợn",
+   "strokes": 11,
+   "tone": 1,
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "猪",
+    "pinyin": "zhū",
+    "vietnamese": "lợn"
+   }
+  },
+  {
+   "hanzi": "竹子",
+   "pinyin": "zhú zi",
+   "hanViet": "trúc tử",
+   "vietBoi": "chu chừ",
+   "vietnamese": "cây tre",
+   "strokes": 9,
+   "tone": [
+    2,
+    5
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "竹子生长速度非常快。",
+    "pinyin": "Zhúzi shēngzhǎng sùdù fēicháng kuài.",
+    "vietnamese": "Tre mọc rất nhanh."
+   }
+  },
+  {
+   "hanzi": "逐步",
+   "pinyin": "zhú bù",
+   "hanViet": "trục bộ",
+   "vietBoi": "chu bú",
+   "vietnamese": "một cách tiến triển",
+   "strokes": 17,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "副",
+   "band": 5,
+   "example": {
+    "hanzi": "城乡差距逐步缩小。",
+    "pinyin": "Chéngxiāng chājù zhúbù suōxiǎo.",
+    "vietnamese": "Khoảng cách thành nông dần được thu hẹp."
+   }
+  },
+  {
+   "hanzi": "逐渐",
+   "pinyin": "zhú jiàn",
+   "hanViet": "trục tiệm",
+   "vietBoi": "chu chen",
+   "vietnamese": "dần dần",
+   "strokes": 21,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "副",
+   "band": 5,
+   "example": {
+    "hanzi": "逐渐",
+    "pinyin": "zhú jiàn",
+    "vietnamese": "dần dần"
+   }
+  },
+  {
+   "hanzi": "主持",
+   "pinyin": "zhǔ chí",
+   "hanViet": "chủ trì",
+   "vietBoi": "chu chư",
+   "vietnamese": "phụ trách",
+   "strokes": 14,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "主持",
+    "pinyin": "zhǔ chí",
+    "vietnamese": "phụ trách"
+   }
+  },
+  {
+   "hanzi": "主动",
+   "pinyin": "zhǔ dòng",
+   "hanViet": "chủ động",
+   "vietBoi": "chu thonc",
+   "vietnamese": "chủ động",
+   "strokes": 11,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "咱们想主动帮忙。",
+    "pinyin": "Zánmen xiǎng zhǔdòng bāngmáng",
+    "vietnamese": "Chúng mình muốn chủ động giúp đỡ."
+   }
+  },
+  {
+   "hanzi": "主观",
+   "pinyin": "zhǔ guān",
+   "hanViet": "chủ quan",
+   "vietBoi": "chu quan",
+   "vietnamese": "chủ quan",
+   "strokes": 11,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "主观",
+    "pinyin": "zhǔ guān",
+    "vietnamese": "chủ quan"
+   }
+  },
+  {
+   "hanzi": "主人",
+   "pinyin": "zhǔ rén",
+   "hanViet": "chủ nhân",
+   "vietBoi": "chu ren",
+   "vietnamese": "chủ",
+   "strokes": 7,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "主人",
+    "pinyin": "zhǔ rén",
+    "vietnamese": "chủ"
+   }
+  },
+  {
+   "hanzi": "主任",
+   "pinyin": "zhǔ rèn",
+   "hanViet": "chủ nhâm",
+   "vietBoi": "chu ren",
+   "vietnamese": "giám đốc",
+   "strokes": 11,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "主任",
+    "pinyin": "zhǔ rèn",
+    "vietnamese": "giám đốc"
+   }
+  },
+  {
+   "hanzi": "主食",
+   "pinyin": "zhǔ shí",
+   "hanViet": "chủ thực",
+   "vietBoi": "chu sư",
+   "vietnamese": "lương thực chính",
+   "strokes": 14,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "主食",
+    "pinyin": "zhǔ shí",
+    "vietnamese": "lương thực chính"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0348_1",
+   "title": "类前缀 — 超—、多—、反—、无—、亚—、准—",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 6 (类前缀): 超—、多—、反—、无—、亚—、准—.",
+   "example": {
+    "hanzi": "没想到他竟然超水平发挥，最终赢得了这场比赛。",
+    "pinyin": "mei xiang dao ta jing ran chao shui ping fa hui zui zhong ying de le zhe chang bi sai",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "sắp xếp câu"
+ ],
+ "exercises": [
+  {
+   "id": "e_0348_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “主动”: Chúng mình muốn chủ động giúp đỡ. Chúng tôi sẽ chủ động giúp đỡ. Chúng mình có thể chủ độn",
+     "hanzi": "咱们想主动帮忙。我们会主动帮忙。咱们能主动帮忙。咱们想主动道歉。",
+     "speech": "咱们想主动帮忙。我们会主动帮忙。咱们能主动帮忙。咱们想主动道歉。",
+     "options": [
+      "chủ động",
+      "giữa (một khoảng thời gian)",
+      "thực thể toàn bộ",
+      "chính phủ"
+     ],
+     "answer": "chủ động",
+     "hint": "“主动” = chủ động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “主人”: Chúng mình muốn chủ động giúp đỡ. Chúng tôi sẽ chủ động giúp đỡ. Chúng mình có thể chủ độn",
+     "hanzi": "咱们想主动帮忙。我们会主动帮忙。咱们能主动帮忙。咱们想主动道歉。",
+     "speech": "咱们想主动帮忙。我们会主动帮忙。咱们能主动帮忙。咱们想主动道歉。",
+     "options": [
+      "chủ",
+      "giữa (một khoảng thời gian)",
+      "thực thể toàn bộ",
+      "chính phủ"
+     ],
+     "answer": "chủ",
+     "hint": "“主人” = chủ"
+    }
+   ]
+  },
+  {
+   "id": "e_0348_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Cuộc thi marathon thu hút nhiều người tham gia.”",
+     "hanzi": "马拉松比赛吸引____参与者。",
+     "pinyin": "Mǎlāsōng bǐsài xīyǐn zhòngduō cānyùzhě.",
+     "speech": "马拉松比赛吸引众多参与者。",
+     "options": [
+      "众多",
+      "重量",
+      "至",
+      "止"
+     ],
+     "answer": "众多",
+     "hint": "Đáp án: 众多 = đông đảo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Trung Quốc đạt được thành tựu lớn trong lĩnh vực khám phá không gian.”",
+     "hanzi": "中国在太空探索方面取得____成就。",
+     "pinyin": "Zhōngguó zài tàikōng tànsuǒ fāngmiàn qǔdé zhòngdà chéngjiù.",
+     "speech": "中国在太空探索方面取得重大成就。",
+     "options": [
+      "重大",
+      "重量",
+      "至",
+      "止"
+     ],
+     "answer": "重大",
+     "hint": "Đáp án: 重大 = lớn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Khoảng cách thành nông dần được thu hẹp.”",
+     "hanzi": "城乡差距____缩小。",
+     "pinyin": "Chéngxiāng chājù zhúbù suōxiǎo.",
+     "speech": "城乡差距逐步缩小。",
+     "options": [
+      "逐步",
+      "重大",
+      "至",
+      "止"
+     ],
+     "answer": "逐步",
+     "hint": "Đáp án: 逐步 = một cách tiến triển"
+    }
+   ]
+  },
+  {
+   "id": "e_0348_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “主动”",
+     "hanzi": "主动",
+     "pinyin": "zhǔ dòng",
+     "speech": "主动",
+     "options": [
+      "chủ động",
+      "tài khoản ngân hàng",
+      "thực thể toàn bộ",
+      "hệ thống (ví dụ: chính trị, hành chính, v.v.)"
+     ],
+     "answer": "chủ động",
+     "hint": "主动 — zhǔ dòng — chủ động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “逐渐”",
+     "hanzi": "逐渐",
+     "pinyin": "zhú jiàn",
+     "speech": "逐渐",
+     "options": [
+      "dần dần",
+      "tài khoản ngân hàng",
+      "thực thể toàn bộ",
+      "hệ thống (ví dụ: chính trị, hành chính, v.v.)"
+     ],
+     "answer": "dần dần",
+     "hint": "逐渐 — zhú jiàn — dần dần"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “种植”",
+     "hanzi": "种植",
+     "pinyin": "zhòng zhí",
+     "speech": "种植",
+     "options": [
+      "trồng",
+      "tài khoản ngân hàng",
+      "thực thể toàn bộ",
+      "hệ thống (ví dụ: chính trị, hành chính, v.v.)"
+     ],
+     "answer": "trồng",
+     "hint": "种植 — zhòng zhí — trồng"
+    }
+   ]
+  },
+  {
+   "id": "e_0348_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "主人",
+     "pinyin": "zhǔ rén",
+     "speech": "主人",
+     "options": [
+      "chủ",
+      "soạn thảo",
+      "trung tâm",
+      "dừng"
+     ],
+     "answer": "chủ",
+     "hint": "主人 — zhǔ rén — chủ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "竹子",
+     "pinyin": "zhú zi",
+     "speech": "竹子",
+     "options": [
+      "cây tre",
+      "soạn thảo",
+      "trung tâm",
+      "dừng"
+     ],
+     "answer": "cây tre",
+     "hint": "竹子 — zhú zi — cây tre"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "主观",
+     "pinyin": "zhǔ guān",
+     "speech": "主观",
+     "options": [
+      "chủ quan",
+      "soạn thảo",
+      "trung tâm",
+      "dừng"
+     ],
+     "answer": "chủ quan",
+     "hint": "主观 — zhǔ guān — chủ quan"
+    }
+   ]
+  },
+  {
+   "id": "e_0348_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “重量”",
+     "hanzi": "重量",
+     "pinyin": "zhòng liàng",
+     "speech": "重量",
+     "options": [
+      "trọng lượng",
+      "tài khoản ngân hàng",
+      "làm",
+      "trồng"
+     ],
+     "answer": "trọng lượng",
+     "hint": "重量 — zhòng liàng — trọng lượng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “主动”",
+     "hanzi": "主动",
+     "pinyin": "zhǔ dòng",
+     "speech": "主动",
+     "options": [
+      "chủ động",
+      "tài khoản ngân hàng",
+      "làm",
+      "trồng"
+     ],
+     "answer": "chủ động",
+     "hint": "主动 — zhǔ dòng — chủ động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “猪”",
+     "hanzi": "猪",
+     "pinyin": "zhū",
+     "speech": "猪",
+     "options": [
+      "lợn",
+      "tài khoản ngân hàng",
+      "làm",
+      "trồng"
+     ],
+     "answer": "lợn",
+     "hint": "猪 — zhū — lợn"
+    }
+   ]
+  },
+  {
+   "id": "e_0348_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “周年”",
+     "hanzi": "周年",
+     "pinyin": "zhōu nián",
+     "speech": "周年",
+     "options": [
+      "kỷ niệm",
+      "hình tròn",
+      "hái (hoa, quả,...)",
+      "di chuyển"
+     ],
+     "answer": "kỷ niệm",
+     "hint": "周年 — zhōu nián — kỷ niệm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “主持”",
+     "hanzi": "主持",
+     "pinyin": "zhǔ chí",
+     "speech": "主持",
+     "options": [
+      "phụ trách",
+      "hình tròn",
+      "hái (hoa, quả,...)",
+      "di chuyển"
+     ],
+     "answer": "phụ trách",
+     "hint": "主持 — zhǔ chí — phụ trách"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “主任”",
+     "hanzi": "主任",
+     "pinyin": "zhǔ rèn",
+     "speech": "主任",
+     "options": [
+      "giám đốc",
+      "hình tròn",
+      "hái (hoa, quả,...)",
+      "di chuyển"
+     ],
+     "answer": "giám đốc",
+     "hint": "主任 — zhǔ rèn — giám đốc"
+    }
+   ]
+  },
+  {
+   "id": "e_0348_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "逐步",
+     "pinyin": "zhú bù",
+     "speech": "逐步",
+     "options": [
+      "một cách tiến triển",
+      "triết học",
+      "nơi làm việc",
+      "làm trung gian"
+     ],
+     "answer": "một cách tiến triển",
+     "hint": "逐步 — zhú bù — một cách tiến triển"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "重量",
+     "pinyin": "zhòng liàng",
+     "speech": "重量",
+     "options": [
+      "trọng lượng",
+      "triết học",
+      "nơi làm việc",
+      "làm trung gian"
+     ],
+     "answer": "trọng lượng",
+     "hint": "重量 — zhòng liàng — trọng lượng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "种植",
+     "pinyin": "zhòng zhí",
+     "speech": "种植",
+     "options": [
+      "trồng",
+      "triết học",
+      "nơi làm việc",
+      "làm trung gian"
+     ],
+     "answer": "trồng",
+     "hint": "种植 — zhòng zhí — trồng"
+    }
+   ]
+  },
+  {
+   "id": "e_0348_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tre mọc rất nhanh.”",
+     "hanzi": "____生长速度非常快。",
+     "pinyin": "Zhúzi shēngzhǎng sùdù fēicháng kuài.",
+     "speech": "竹子生长速度非常快。",
+     "options": [
+      "竹子",
+      "正如",
+      "诊断",
+      "周年"
+     ],
+     "answer": "竹子",
+     "hint": "Đáp án: 竹子 = cây tre"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chúng mình muốn chủ động giúp đỡ.”",
+     "hanzi": "咱们想____帮忙。",
+     "pinyin": "Zánmen xiǎng zhǔdòng bāngmáng",
+     "speech": "咱们想主动帮忙。",
+     "options": [
+      "主动",
+      "正如",
+      "诊断",
+      "周年"
+     ],
+     "answer": "主动",
+     "hint": "Đáp án: 主动 = chủ động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Trung Quốc đạt được thành tựu lớn trong lĩnh vực khám phá không gian.”",
+     "hanzi": "中国在太空探索方面取得____成就。",
+     "pinyin": "Zhōngguó zài tàikōng tànsuǒ fāngmiàn qǔdé zhòngdà chéngjiù.",
+     "speech": "中国在太空探索方面取得重大成就。",
+     "options": [
+      "重大",
+      "正如",
+      "诊断",
+      "猪"
+     ],
+     "answer": "重大",
+     "hint": "Đáp án: 重大 = lớn"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Viết 80–100 chữ. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 预计(yù jì)、预约(yù yuē)、元旦(Yuán dàn)、员工(yuán gōng)、原(Yuán)、原有(yuán yǒu)、原则(yuán zé)、圆(yuán)、愿(yuàn)、愿望(yuàn wàng)、约定(yuē dìng)、运(yùn)、运费(yùn fèi)、运气(yùn qi)、运输(yùn shū)、运用(yùn yòng)、在场(zài chǎng)、在乎(zài hu)、在内(zài nèi)、在线(zài xiàn)、在于(zài yú)、赞成(zàn chéng)、糟(zāo)、糟糕(zāo gāo)、早期(zǎo qī)、早晚(zǎo wǎn)、早已(zǎo yǐ)、造(zào)、造成(zào chéng)、增(zēng)、增进(zēng jìn)、增强(zēng qiáng)、赠(zèng)、赠送(zèng sòng)、炸(zhá)、摘(zhāi)、窄(zhǎi)、展出(zhǎn chū)、展开(zhǎn kāi)、展览(zhǎn lǎn)、展示(zhǎn shì)、展现(zhǎn xiàn)、占(zhàn)、占线(zhàn xiàn)、站台(zhàn tái)、涨(zhǎng)、涨价(zhǎng jià)、掌声(zhǎng shēng)、掌握(zhǎng wò)、账号(zhàng hào)、账户(zhàng hù)、着凉(zháo liáng)、召开(zhào kāi)、折扣(zhé kòu)、哲学(zhé xué)、针对(zhēn duì)、珍贵(zhēn guì)、珍惜(zhēn xī)、真诚(zhēn chéng)、真实(zhēn shí)、诊断(zhěn duàn)、阵(zhèn)、争(zhēng)、争取(zhēng qǔ)、整齐(zhěng qí)、整体(zhěng tǐ)、整整(zhěng zhěng)、正如(zhèng rú)、证据(zhèng jù)、证书(zhèng shū)、政府(zhèng fǔ)、政治(zhèng zhì)、挣(zhēng)、支(Zhī)、知名(zhī míng)、执行(zhí xíng)、直(Zhí)、直播(zhí bō)、职场(zhí chǎng)、职工(zhí gōng)、止(zhǐ)、指导(zhǐ dǎo)、至(zhì)、至今(zhì jīn)、志愿者(zhì yuàn zhě)、制订(zhì dìng)、制定(zhì dìng)、制度(zhì dù)、制造(zhì zào)、制作(zhì zuò)、治(zhì)、治疗(zhì liáo)、智慧(zhì huì)、智能(zhì néng)、中华(Zhōng huá)、中华民族(Zhōng huá mín zú)、中级(zhōng jí)、中介(zhōng jiè)、中期(zhōng qī)、中外(zhōng wài)、中心(zhōng xīn)、中药(zhōng yào)、中医(Zhōng yī)、种类(zhǒng lèi)、种子(zhǒng zi)、众多(zhòng duō)、种植(zhòng zhí)、重大(zhòng dà)、重量(zhòng liàng)、周年(zhōu nián)、猪(zhū)、竹子(zhú zi)、逐步(zhú bù)、逐渐(zhú jiàn)、主持(zhǔ chí)、主动(zhǔ dòng)、主观(zhǔ guān)、主人(zhǔ rén)、主任(zhǔ rèn)、主食(zhǔ shí). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "众多",
+   "pinyin": "zhòng duō"
+  },
+  {
+   "hanzi": "种植",
+   "pinyin": "zhòng zhí"
+  },
+  {
+   "hanzi": "重大",
+   "pinyin": "zhòng dà"
+  },
+  {
+   "hanzi": "重量",
+   "pinyin": "zhòng liàng"
+  },
+  {
+   "hanzi": "周年",
+   "pinyin": "zhōu nián"
+  },
+  {
+   "hanzi": "猪",
+   "pinyin": "zhū"
+  },
+  {
+   "hanzi": "竹子",
+   "pinyin": "zhú zi"
+  },
+  {
+   "hanzi": "逐步",
+   "pinyin": "zhú bù"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Viết 80–100 chữ. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Viết 80–100 chữ. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 7 từ mới, 1 bộ thủ; nắm: sắp xếp câu Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 类前缀 — 超—、多—、反—、无—、亚—、准—",
+   "body": "\"类前缀 — 超—、多—、反—、无—、亚—、准—\" thuộc nhóm điểm ngữ pháp (类前缀). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: 超—、多—、反—、无—、亚—、准—. Giải thích: Điểm ngữ pháp HSK 3.0 Band 6 (类前缀): 超—、多—、反—、无—、亚—、准—. Ví dụ: 没想到他竟然超水平发挥，最终赢得了这场比赛。 (mei xiang dao ta jing ran chao shui ping fa hui zui zhong ying de le zhe chang bi sai) — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (类前缀): 超—、多—、反—、无—、亚—、准— Câu mẫu chuẩn: 没想到他竟然超水平发挥，最终赢得了这场比赛。 / 这位演员的表演总能展现出多层次的人物心理。 / 父母过分关注孩子的一举一动，会对孩子的成长起到反作用。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "没想到他竟然超水平发挥，最终赢得了这场比赛。",
+     "pinyin": "mei xiang dao ta jing ran chao shui ping fa hui zui zhong ying de le zhe chang bi sai",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "众多",
+     "pinyin": "zhòng duō",
+     "vietnamese": "đông đảo",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: chúng đa · bộ 人 · 12 nét · thanh 4,1 · tần suất #4607",
+     "example": {
+      "hanzi": "马拉松比赛吸引众多参与者。",
+      "pinyin": "Mǎlāsōng bǐsài xīyǐn zhòngduō cānyùzhě.",
+      "vietnamese": "Cuộc thi marathon thu hút nhiều người tham gia."
+     }
+    },
+    {
+     "hanzi": "种植",
+     "pinyin": "zhòng zhí",
+     "vietnamese": "trồng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: chủng thực · bộ 禾 · bộ 禾 \"Cây lúa / Mùa màng\" — Chỉ cây lúa, mùa vụ, thời tiết nông nghiệp, sự hài hòa. · 21 nét · thanh 4,2 · tần suất #7377"
+    },
+    {
+     "hanzi": "重大",
+     "pinyin": "zhòng dà",
+     "vietnamese": "lớn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: trọng đại · bộ 里 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 12 nét · thanh 4,4 · tần suất #1734"
+    },
+    {
+     "hanzi": "重量",
+     "pinyin": "zhòng liàng",
+     "vietnamese": "trọng lượng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: trọng lượng · bộ 里 · 21 nét · thanh 4,4 · tần suất #5720"
+    },
+    {
+     "hanzi": "周年",
+     "pinyin": "zhōu nián",
+     "vietnamese": "kỷ niệm",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chu niên · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 14 nét · thanh 1,2 · tần suất #3466"
+    },
+    {
+     "hanzi": "猪",
+     "pinyin": "zhū",
+     "vietnamese": "lợn",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: trư · bộ 犭 · 11 nét · thanh 1 · tần suất #1583"
+    },
+    {
+     "hanzi": "竹子",
+     "pinyin": "zhú zi",
+     "vietnamese": "cây tre",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: trúc tử · bộ 竹 · bộ 火 \"Lửa / Nhiệt (biến thể 灬 bốn chấm hỏa)\" — Chỉ sức nóng, nấu nướng, lửa cháy, nhiệt độ cao. · 9 nét · thanh 2,5 · tần suất #15281",
+     "example": {
+      "hanzi": "竹子生长速度非常快。",
+      "pinyin": "Zhúzi shēngzhǎng sùdù fēicháng kuài.",
+      "vietnamese": "Tre mọc rất nhanh."
+     }
+    },
+    {
+     "hanzi": "逐步",
+     "pinyin": "zhú bù",
+     "vietnamese": "một cách tiến triển",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: trục bộ · bộ 辶 · 17 nét · thanh 2,4 · tần suất #8734",
+     "example": {
+      "hanzi": "城乡差距逐步缩小。",
+      "pinyin": "Chéngxiāng chājù zhúbù suōxiǎo.",
+      "vietnamese": "Khoảng cách thành nông dần được thu hẹp."
+     }
+    },
+    {
+     "hanzi": "逐渐",
+     "pinyin": "zhú jiàn",
+     "vietnamese": "dần dần",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: trục tiệm · bộ 辶 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 21 nét · thanh 2,4 · tần suất #3347"
+    },
+    {
+     "hanzi": "主持",
+     "pinyin": "zhǔ chí",
+     "vietnamese": "phụ trách",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: chủ trì · bộ 丶 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 14 nét · thanh 3,2 · tần suất #3176"
+    },
+    {
+     "hanzi": "主动",
+     "pinyin": "zhǔ dòng",
+     "vietnamese": "chủ động",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: chủ động · bộ 丶 · bộ 力 \"Sức lực / Nỗ lực\" — Chỉ sức mạnh, cố gắng, lao động, giúp đỡ. · 11 nét · thanh 3,4 · tần suất #2470",
+     "example": {
+      "hanzi": "咱们想主动帮忙。",
+      "pinyin": "Zánmen xiǎng zhǔdòng bāngmáng",
+      "vietnamese": "Chúng mình muốn chủ động giúp đỡ."
+     }
+    },
+    {
+     "hanzi": "主观",
+     "pinyin": "zhǔ guān",
+     "vietnamese": "chủ quan",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: chủ quan · bộ 丶 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 11 nét · thanh 3,1 · tần suất #9403"
+    },
+    {
+     "hanzi": "主人",
+     "pinyin": "zhǔ rén",
+     "vietnamese": "chủ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chủ nhân · bộ 丶 · bộ 人 \"Người\" — Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). · 7 nét · thanh 3,2 · tần suất #2399"
+    },
+    {
+     "hanzi": "主任",
+     "pinyin": "zhǔ rèn",
+     "vietnamese": "giám đốc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chủ nhâm · bộ 丶 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 11 nét · thanh 3,4 · tần suất #2133"
+    },
+    {
+     "hanzi": "主食",
+     "pinyin": "zhǔ shí",
+     "vietnamese": "lương thực chính",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chủ thực · bộ 丶 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 14 nét · thanh 3,2 · tần suất #29792"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “种植” theo âm Hán-Việt “chủng” rồi gắn nghĩa “trồng” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 种植 (zhòng zhí) = trồng [Hán-Việt: chủng]\n• 重量 (zhòng liàng) = trọng lượng [Hán-Việt: trọng]\n• 逐渐 (zhú jiàn) = dần dần [Hán-Việt: trục]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 主 (chủ)",
+   "seed": {
+    "hanzi": "主",
+    "pinyin": "zhǔ",
+    "meaning": "chủ; người chủ; chủ nhà; cá nhân hoặc bên liên quan",
+    "hanviet": "chủ",
+    "defEn": "master, chief owner; host; lord",
+    "radical": "丶",
+    "strokes": 5,
+    "level": 3
+   },
+   "items": [
+    {
+     "hanzi": "主任",
+     "pinyin": "zhǔrèn",
+     "vietnamese": "giám đốc"
+    },
+    {
+     "hanzi": "主人",
+     "pinyin": "zhǔrén",
+     "vietnamese": "chủ"
+    },
+    {
+     "hanzi": "主动",
+     "pinyin": "zhǔdòng",
+     "vietnamese": "chủ động"
+    },
+    {
+     "hanzi": "主持",
+     "pinyin": "zhǔchí",
+     "vietnamese": "phụ trách"
+    },
+    {
+     "hanzi": "主观",
+     "pinyin": "zhǔguān",
+     "vietnamese": "chủ quan"
+    },
+    {
+     "hanzi": "主食",
+     "pinyin": "zhǔshí",
+     "vietnamese": "lương thực chính"
+    },
+    {
+     "hanzi": "主要",
+     "pinyin": "zhǔyào",
+     "vietnamese": "Chủ yếu"
+    },
+    {
+     "hanzi": "主意",
+     "pinyin": "zhǔyi",
+     "vietnamese": "kế hoạch"
+    },
+    {
+     "hanzi": "主题",
+     "pinyin": "zhǔtí",
+     "vietnamese": "chủ đề"
+    },
+    {
+     "hanzi": "主席",
+     "pinyin": "zhǔxí",
+     "vietnamese": "chủ tịch"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 众多 (zhòng duō) — đông đảo 众 = chúng \"nổi bật\" + 多 = đa \"Nhiều\" Âm Hán-Việt ghép: chúng đa — gợi nhớ rất gần nghĩa thật. 2. 种植 (zhòng zhí) — trồng 种 = chủng \"hạt\" + 植 = thực \"cấy ghép\" Âm Hán-Việt ghép: chủng thực — gợi nhớ rất gần nghĩa thật. 3. 重大 (zhòng dà) — lớn 重 = trọng \"lặp lại\" + 大 = đại \"To\" Âm Hán-Việt ghép: trọng đại — gợi nhớ rất gần nghĩa thật. 4. 重量 (zhòng liàng) — trọng lượng 重 = trọng \"lặp lại\" + 量 = lượng \"đo lường\" Âm Hán-Việt ghép: trọng lượng — gợi nhớ rất gần nghĩa thật. 5. 周年 (zhōu nián) — kỷ niệm 周 = chu \"đi một vòng\" + 年 = niên \"Năm\" Âm Hán-Việt ghép: chu niên — gợi nhớ rất gần nghĩa thật. 6. 竹子 (zhú zi) — cây tre 竹 = trúc \"pháo\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: trúc tử — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 禾 — Cây lúa / Mùa màng 种 (hạt) · 植 (cấy ghép) 2. Bộ 里 — Lý 重 (lặp lại) · 量 (đo lường) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thành ngữ 成语: đừng học nghĩa đen — \"画蛇添足\" (vẽ rắn thêm chân) nghĩa là \"thừa thãi\". Học kèm 1 ví dụ duy nhất. 2. 被 động văn viết: 被 chỉ dùng khi thật sự bị động tiêu cực — đừng dịch mọi câu \"bị\" sang 被. 3. 一...就...: cấu trúc \"vừa...đã...\" — \"我一到家就睡觉\". Người Việt hay tách thành 2 câu riêng làm mất quan hệ thời gian. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Mâu thuẫn & hòa giải (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "你很少解释误会。",
+     "pinyin": "Nǐ hěn shǎo jiěshì wùhuì",
+     "vietnamese": "Bạn ít khi giải thích hiểu lầm."
+    },
+    {
+     "hanzi": "他们很少主动道歉。",
+     "pinyin": "Tāmen hěn shǎo zhǔdòng dàoqiàn",
+     "vietnamese": "Họ ít khi chủ động xin lỗi."
+    },
+    {
+     "hanzi": "她很少换位思考。",
+     "pinyin": "Tā hěn shǎo huànwèi sīkǎo",
+     "vietnamese": "Chị ấy ít khi đặt mình vào vị trí người khác."
+    },
+    {
+     "hanzi": "我很少找人调解。",
+     "pinyin": "Wǒ hěn shǎo zhǎo rén tiáojiě",
+     "vietnamese": "Tôi ít khi nhờ người hòa giải."
+    },
+    {
+     "hanzi": "你们很少接受道歉。",
+     "pinyin": "Nǐmen hěn shǎo jiēshòu dàoqiàn",
+     "vietnamese": "Các bạn ít khi chấp nhận lời xin lỗi."
+    },
+    {
+     "hanzi": "他很少重新和好。",
+     "pinyin": "Tā hěn shǎo chóngxīn hé hǎo",
+     "vietnamese": "Anh ấy ít khi làm lành trở lại."
+    },
+    {
+     "hanzi": "他正在发生争执。",
+     "pinyin": "Tā zhèngzài fāshēng zhēngzhí",
+     "vietnamese": "Anh ấy đang xảy ra tranh cãi."
+    },
+    {
+     "hanzi": "咱们正在冷静下来。",
+     "pinyin": "Zánmen zhèngzài lěngjìng xiàlái",
+     "vietnamese": "Chúng mình đang bình tĩnh lại."
+    },
+    {
+     "hanzi": "我们正在解释误会。",
+     "pinyin": "Wǒmen zhèngzài jiěshì wùhuì",
+     "vietnamese": "Chúng tôi đang giải thích hiểu lầm."
+    },
+    {
+     "hanzi": "你正在主动道歉。",
+     "pinyin": "Nǐ zhèngzài zhǔdòng dàoqiàn",
+     "vietnamese": "Bạn đang chủ động xin lỗi."
+    },
+    {
+     "hanzi": "他们正在换位思考。",
+     "pinyin": "Tāmen zhèngzài huànwèi sīkǎo",
+     "vietnamese": "Họ đang đặt mình vào vị trí người khác."
+    },
+    {
+     "hanzi": "她正在找人调解。",
+     "pinyin": "Tā zhèngzài zhǎo rén tiáojiě",
+     "vietnamese": "Chị ấy đang nhờ người hòa giải."
+    },
+    {
+     "hanzi": "我正在接受道歉。",
+     "pinyin": "Wǒ zhèngzài jiēshòu dàoqiàn",
+     "vietnamese": "Tôi đang chấp nhận lời xin lỗi."
+    },
+    {
+     "hanzi": "你们正在重新和好。",
+     "pinyin": "Nǐmen zhèngzài chóngxīn hé hǎo",
+     "vietnamese": "Các bạn đang làm lành trở lại."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "你已经退烧药了。",
+     "pinyin": "Nǐ yǐjīng tuìshāo yào le",
+     "vietnamese": "Bạn đã thuốc hạ sốt rồi."
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "他们已经止痛药了。",
+     "pinyin": "Tāmen yǐjīng zhǐtòng yào le",
+     "vietnamese": "Họ đã thuốc giảm đau rồi."
+    },
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "她已经按说明吃了。",
+     "pinyin": "Tā yǐjīng àn shuōmíng chī le",
+     "vietnamese": "Chị ấy đã uống theo hướng dẫn rồi."
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "我已经饭后服用了。",
+     "pinyin": "Wǒ yǐjīng fàn hòu fúyòng le",
+     "vietnamese": "Tôi đã uống sau bữa ăn rồi."
+    },
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "你们已经问副作用了。",
+     "pinyin": "Nǐmen yǐjīng wèn fùzuòyòng le",
+     "vietnamese": "Các bạn đã hỏi tác dụng phụ rồi."
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "他已经买创可贴了。",
+     "pinyin": "Tā yǐjīng mǎi chuāngkětiē le",
+     "vietnamese": "Anh ấy đã mua băng gạc rồi."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"主任\" (zhǔ rèn)",
+     "options": [
+      "chủ động",
+      "cây tre",
+      "đông đảo",
+      "giám đốc"
+     ],
+     "answer": 3,
+     "explain": "\"主任\" = giám đốc. Ví dụ: giám đốc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"主食\" (zhǔ shí)",
+     "options": [
+      "lương thực chính",
+      "phụ trách",
+      "chủ động",
+      "dần dần"
+     ],
+     "answer": 0,
+     "explain": "\"主食\" = lương thực chính. Ví dụ: lương thực chính"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"猪\" (zhū)",
+     "options": [
+      "lợn",
+      "trọng lượng",
+      "lớn",
+      "kỷ niệm"
+     ],
+     "answer": 0,
+     "explain": "\"猪\" = lợn. Ví dụ: lợn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"众多\"",
+     "options": [
+      "zhǔ guān",
+      "zhǔ rén",
+      "zhòng liàng",
+      "zhòng duō"
+     ],
+     "answer": 3,
+     "explain": "\"众多\" đọc là zhòng duō = đông đảo."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"主人\"",
+     "options": [
+      "zhòng zhí",
+      "zhǔ rén",
+      "zhǔ rèn",
+      "zhū"
+     ],
+     "answer": 1,
+     "explain": "\"主人\" đọc là zhǔ rén = chủ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"她正在找人调解。\" nghĩa là gì?",
+     "options": [
+      "Họ ít khi chủ động xin lỗi",
+      "Chị ấy đang nhờ người hòa giải",
+      "Các bạn đang làm lành trở lại",
+      "Bạn đang chủ động xin lỗi"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Chị ấy đang nhờ người hòa giải."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你们正在重新和好。\" nghĩa là gì?",
+     "options": [
+      "Bạn đang chủ động xin lỗi",
+      "Tôi ít khi nhờ người hòa giải",
+      "Các bạn đang làm lành trở lại",
+      "Chúng mình đang bình tĩnh lại"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Các bạn đang làm lành trở lại."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “城乡差距＿＿缩小。” (Khoảng cách thành nông dần được thu hẹp.)",
+     "answer": "逐步",
+     "explain": "Câu đúng: 城乡差距逐步缩小。 (Chéngxiāng chājù zhúbù suōxiǎo.) — “逐步” = một cách tiến triển."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “马拉松比赛吸引＿＿参与者。” (Cuộc thi marathon thu hút nhiều người tham gia.)",
+     "answer": "众多",
+     "explain": "Câu đúng: 马拉松比赛吸引众多参与者。 (Mǎlāsōng bǐsài xīyǐn zhòngduō cānyùzhě.) — “众多” = đông đảo."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “＿＿生长速度非常快。” (Tre mọc rất nhanh.)",
+     "answer": "竹子",
+     "explain": "Câu đúng: 竹子生长速度非常快。 (Zhúzi shēngzhǎng sùdù fēicháng kuài.) — “竹子” = cây tre."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “众多” (đông đảo): “众多” đọc là “＿＿”",
+     "answer": "zhòng duō",
+     "explain": "众多 đọc là zhòng duō = đông đảo."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"类前缀 — 超—、多—、反—、无—、亚—、准—\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 6 (类前缀): 超—、多—、反—、无—、亚—、准—.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"一\" (yī) và \"已\" (yǐ) chỉ khác thanh điệu. \"已\" nghĩa là gì?",
+     "options": [
+      "cây tre",
+      "trọng lượng",
+      "lương thực chính",
+      "đã"
+     ],
+     "answer": 3,
+     "explain": "\"一\" = Một (1) · \"已\" = đã — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"树\" (shù) và \"鼠\" (shǔ) chỉ khác thanh điệu. \"鼠\" nghĩa là gì?",
+     "options": [
+      "trồng",
+      "(hình thức kết hợp) chuột",
+      "lợn",
+      "lớn"
+     ],
+     "answer": 1,
+     "explain": "\"树\" = cây · \"鼠\" = (hình thức kết hợp) chuột — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 我取得了＿＿可观的成就。",
+     "options": [
+      "主人",
+      "逐步",
+      "众多",
+      "主动"
+     ],
+     "answer": 2,
+     "explain": "Câu đúng: 我取得了众多可观的成就。 (wǒ qǔ dé le zhòng duō kě guān de chéng jiù 。) — Tôi đã đạt được rất nhiều thành tựu đáng kể. · \"众多\" = đông đảo."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 制造 / 造成 / 智能",
+     "answer": "智能制造成为发展方向。",
+     "explain": "Câu đúng: 智能制造成为发展方向。 (Zhìnéng zhìzào chéngwéi fāzhǎn fāngxiàng.) — Sản xuất thông minh trở thành hướng phát triển."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"人\" (Người), tổng 2 nét, âm Hán-Việt \"nhân\", pinyin bắt đầu \"r\" — là chữ gì?",
+     "answer": "人 (rén) — Người",
+     "explain": "Bộ 人 (Người) gợi nghĩa, 2 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (类前缀 — 超—、多—、反—、无—、亚—、准—). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Viết 80–100 chữ — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 类前缀 — 超—、多—、反—、无—、亚—、准—.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 7 từ mới, 1 bộ thủ; nắm: sắp xếp câu"
+ ],
+ "summary": "Ngày 348: Viết 80–100 chữ — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (众多 种植 重大 重量 周年) — ngày mai: Viết 80–100 chữ — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

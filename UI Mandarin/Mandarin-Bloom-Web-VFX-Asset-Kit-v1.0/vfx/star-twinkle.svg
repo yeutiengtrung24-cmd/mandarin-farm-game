@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Star twinkle">
+<title>Star twinkle</title>
+<defs>
+  <path id="star" d="M0 -15 L4.5 -4.6 L15.6 -3.6 L7.2 4 L9.7 15 L0 9.3 L-9.7 15 L-7.2 4 L-15.6 -3.6 L-4.5 -4.6 Z"/>
+</defs>
+<g transform="translate(120 120)">
+  <g transform="translate(0 0)"><g><animateTransform attributeName="transform" type="scale" values="0.55;1.15;0.55" keyTimes="0;0.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="2.2s" repeatCount="indefinite"/><use href="#star" fill="#F2C35D" transform="scale(1.5)"/></g></g>
+  <g transform="translate(-68 -48)"><g><animateTransform attributeName="transform" type="scale" values="0.5;1.05;0.5" keyTimes="0;0.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="2.2s" begin="0.35s" repeatCount="indefinite"/><use href="#star" fill="#FFD98A"/></g><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="0.35s" repeatCount="indefinite"/></g>
+  <g transform="translate(74 -38)"><g><animateTransform attributeName="transform" type="scale" values="0.5;1.0;0.5" keyTimes="0;0.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="2.6s" begin="0.7s" repeatCount="indefinite"/><use href="#star" fill="#F17863" transform="scale(0.9)"/></g><animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" begin="0.7s" repeatCount="indefinite"/></g>
+  <g transform="translate(-72 50)"><g><animateTransform attributeName="transform" type="scale" values="0.45;0.95;0.45" keyTimes="0;0.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="2.4s" begin="1.05s" repeatCount="indefinite"/><use href="#star" fill="#A9D4EF" transform="scale(0.8)"/></g><animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" begin="1.05s" repeatCount="indefinite"/></g>
+  <g transform="translate(62 58)"><g><animateTransform attributeName="transform" type="scale" values="0.5;1.0;0.5" keyTimes="0;0.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="2.8s" begin="1.4s" repeatCount="indefinite"/><use href="#star" fill="#8EAD72" transform="scale(0.75)"/></g><animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" begin="1.4s" repeatCount="indefinite"/></g>
+  <g transform="translate(-4 -86)"><g><animateTransform attributeName="transform" type="scale" values="0.5;1.1;0.5" keyTimes="0;0.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="3s" begin="0.2s" repeatCount="indefinite"/><use href="#star" fill="#7C6CF0" transform="scale(0.65)"/></g><animate attributeName="opacity" values="0.4;1;0.4" dur="3s" begin="0.2s" repeatCount="indefinite"/></g>
+  <g transform="translate(2 90)"><g><animateTransform attributeName="transform" type="scale" values="0.5;1;0.5" keyTimes="0;0.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="2.5s" begin="0.9s" repeatCount="indefinite"/><use href="#star" fill="#F2C35D" transform="scale(0.55)"/></g><animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" begin="0.9s" repeatCount="indefinite"/></g>
+  <circle cx="0" cy="0" r="44" fill="#FFF4E4" opacity="0.35"><animate attributeName="r" values="34;50;34" dur="3s" repeatCount="indefinite"/></circle>
+</g>
+</svg>

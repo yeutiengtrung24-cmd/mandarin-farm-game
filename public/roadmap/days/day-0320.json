@@ -1,0 +1,922 @@
+{
+ "meta": {
+  "day_id": 320,
+  "day_code": "0320",
+  "theme": "Tổng ôn tuần 43: Công nghệ, mạng xã hội, app",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Công nghệ, mạng xã hội, app",
+  "week_global": 43,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "review",
+  "phase": 3,
+  "month": 11,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0320_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “土豆”: Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp. Cô giáo dạy tiếng Trung của bạn vô cù",
+     "hanzi": "他是我的好朋友，也是我的同学。你的汉语老师非常漂亮。我早上八点去上班。请给我一杯热水，谢谢！",
+     "speech": "他是我的好朋友，也是我的同学。你的汉语老师非常漂亮。我早上八点去上班。请给我一杯热水，谢谢！",
+     "options": [
+      "khoai tây",
+      "bắt tay",
+      "phòng ngủ",
+      "dạ dày"
+     ],
+     "answer": "khoai tây",
+     "hint": "“土豆” = khoai tây"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “图书”: Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp. Cô giáo dạy tiếng Trung của bạn vô cù",
+     "hanzi": "他是我的好朋友，也是我的同学。你的汉语老师非常漂亮。我早上八点去上班。请给我一杯热水，谢谢！",
+     "speech": "他是我的好朋友，也是我的同学。你的汉语老师非常漂亮。我早上八点去上班。请给我一杯热水，谢谢！",
+     "options": [
+      "sách (trong thư viện hoặc hiệu sách)",
+      "bắt tay",
+      "phòng ngủ",
+      "dạ dày"
+     ],
+     "answer": "sách (trong thư viện hoặc hiệu sách)",
+     "hint": "“图书” = sách (trong thư viện hoặc hiệu sách)"
+    }
+   ]
+  },
+  {
+   "id": "e_0320_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ gọi thợ sửa.”",
+     "hanzi": "我会叫____工。",
+     "pinyin": "Wǒ huì jiào wéixiū gōng",
+     "speech": "我会叫维修工。",
+     "options": [
+      "维修",
+      "土豆",
+      "围",
+      "享受"
+     ],
+     "answer": "维修",
+     "hint": "Đáp án: 维修 = bảo trì (thiết bị)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Gương mặt mỉm cười của em”",
+     "hanzi": "你____的脸",
+     "pinyin": "Nǐ wēixiào de liǎn",
+     "speech": "你微笑的脸",
+     "options": [
+      "微笑",
+      "土豆",
+      "围巾",
+      "享受"
+     ],
+     "answer": "微笑",
+     "hint": "Đáp án: 微笑 = cười"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ chọn khăn quàng.”",
+     "hanzi": "我会选____巾。",
+     "pinyin": "Wǒ huì xuǎn wéijīn",
+     "speech": "我会选围巾。",
+     "options": [
+      "围",
+      "土豆",
+      "围巾",
+      "享受"
+     ],
+     "answer": "围",
+     "hint": "Đáp án: 围 = bao quanh"
+    }
+   ]
+  },
+  {
+   "id": "e_0320_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “铁路”",
+     "hanzi": "铁路",
+     "pinyin": "tiě lù",
+     "speech": "铁路",
+     "options": [
+      "đường sắt",
+      "nông thôn",
+      "bao quanh",
+      "sách (trong thư viện hoặc hiệu sách)"
+     ],
+     "answer": "đường sắt",
+     "hint": "铁路 — tiě lù — đường sắt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “统一”",
+     "hanzi": "统一",
+     "pinyin": "tǒng yī",
+     "speech": "统一",
+     "options": [
+      "7-Eleven (chuỗi cửa hàng tiện lợi)",
+      "nông thôn",
+      "bao quanh",
+      "sách (trong thư viện hoặc hiệu sách)"
+     ],
+     "answer": "7-Eleven (chuỗi cửa hàng tiện lợi)",
+     "hint": "统一 — tǒng yī — 7-Eleven (chuỗi cửa hàng tiện lợi)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “闲”",
+     "hanzi": "闲",
+     "pinyin": "xián",
+     "speech": "闲",
+     "options": [
+      "đóng kín",
+      "nông thôn",
+      "vi phạm (pháp luật)",
+      "tranh"
+     ],
+     "answer": "đóng kín",
+     "hint": "闲 — xián — đóng kín"
+    }
+   ]
+  },
+  {
+   "id": "e_0320_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "无关",
+     "pinyin": "wú guān",
+     "speech": "无关",
+     "options": [
+      "không liên quan",
+      "đấu trường",
+      "múa (nghệ thuật biểu diễn)",
+      "dép lê"
+     ],
+     "answer": "không liên quan",
+     "hint": "无关 — wú guān — không liên quan"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "团队",
+     "pinyin": "tuán duì",
+     "speech": "团队",
+     "options": [
+      "đội nhóm",
+      "đấu trường",
+      "múa (nghệ thuật biểu diễn)",
+      "bên ngoài"
+     ],
+     "answer": "đội nhóm",
+     "hint": "团队 — tuán duì — đội nhóm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "现状",
+     "pinyin": "xiàn zhuàng",
+     "speech": "现状",
+     "options": [
+      "tình hình hiện tại",
+      "múa (nghệ thuật biểu diễn)",
+      "kỹ năng hoặc kỹ thuật quân sự (thời xưa)",
+      "dép lê"
+     ],
+     "answer": "tình hình hiện tại",
+     "hint": "现状 — xiàn zhuàng — tình hình hiện tại"
+    }
+   ]
+  },
+  {
+   "id": "e_0320_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “西装”",
+     "hanzi": "西装",
+     "pinyin": "xī zhuāng",
+     "speech": "西装",
+     "options": [
+      "bộ vest",
+      "đuôi",
+      "hiện trường (của vụ án, tai nạn, v.v.)",
+      "giống hệt"
+     ],
+     "answer": "bộ vest",
+     "hint": "西装 — xī zhuāng — bộ vest"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “舞台”",
+     "hanzi": "舞台",
+     "pinyin": "wǔ tái",
+     "speech": "舞台",
+     "options": [
+      "đấu trường",
+      "đuôi",
+      "hiện trường (của vụ án, tai nạn, v.v.)",
+      "giống hệt"
+     ],
+     "answer": "đấu trường",
+     "hint": "舞台 — wǔ tái — đấu trường"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “土地”",
+     "hanzi": "土地",
+     "pinyin": "tǔ dì",
+     "speech": "土地",
+     "options": [
+      "đất",
+      "tương lai",
+      "hiện trường (của vụ án, tai nạn, v.v.)",
+      "giống hệt"
+     ],
+     "answer": "đất",
+     "hint": "土地 — tǔ dì — đất"
+    }
+   ]
+  },
+  {
+   "id": "e_0320_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “物理”",
+     "hanzi": "物理",
+     "pinyin": "wù lǐ",
+     "speech": "物理",
+     "options": [
+      "vật lý",
+      "giống",
+      "đồ chơi",
+      "vật chất"
+     ],
+     "answer": "vật lý",
+     "hint": "物理 — wù lǐ — vật lý"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “投入”",
+     "hanzi": "投入",
+     "pinyin": "tóu rù",
+     "speech": "投入",
+     "options": [
+      "ném vào",
+      "giống",
+      "phòng khi",
+      "vật chất"
+     ],
+     "answer": "ném vào",
+     "hint": "投入 — tóu rù — ném vào"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “响声”",
+     "hanzi": "响声",
+     "pinyin": "xiǎng shēng",
+     "speech": "响声",
+     "options": [
+      "tiếng ồn",
+      "giống",
+      "đồ chơi",
+      "tài sản"
+     ],
+     "answer": "tiếng ồn",
+     "hint": "响声 — xiǎng shēng — tiếng ồn"
+    }
+   ]
+  },
+  {
+   "id": "e_0320_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "同",
+     "pinyin": "tóng",
+     "speech": "同",
+     "options": [
+      "giống",
+      "khoai tây",
+      "phòng ngủ",
+      "vô số"
+     ],
+     "answer": "giống",
+     "hint": "同 — tóng — giống"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "相关",
+     "pinyin": "xiāng guān",
+     "speech": "相关",
+     "options": [
+      "liên quan",
+      "đất",
+      "bảng câu hỏi",
+      "không có lựa chọn nào khác"
+     ],
+     "answer": "liên quan",
+     "hint": "相关 — xiāng guān — liên quan"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "跳远",
+     "pinyin": "tiào yuǎn",
+     "speech": "跳远",
+     "options": [
+      "nhảy xa (điền kinh)",
+      "khoai tây",
+      "phòng ngủ",
+      "vô số"
+     ],
+     "answer": "nhảy xa (điền kinh)",
+     "hint": "跳远 — tiào yuǎn — nhảy xa (điền kinh)"
+    }
+   ]
+  },
+  {
+   "id": "e_0320_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ chấp nhận thực tế.”",
+     "hanzi": "你会接受____。",
+     "pinyin": "Nǐ huì jiēshòu xiànshí",
+     "speech": "你会接受现实。",
+     "options": [
+      "现实",
+      "土地",
+      "投",
+      "握"
+     ],
+     "answer": "现实",
+     "hint": "Đáp án: 现实 = thực tế"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn dán câu đối Tết.”",
+     "hanzi": "我想____春联。",
+     "pinyin": "Wǒ xiǎng tiē chūnlián",
+     "speech": "我想贴春联。",
+     "options": [
+      "贴",
+      "土豆",
+      "投入",
+      "握手"
+     ],
+     "answer": "贴",
+     "hint": "Đáp án: 贴 = dán"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn cập nhật hệ thống.”",
+     "hanzi": "你想更新____。",
+     "pinyin": "Nǐ xiǎng gēngxīn xìtǒng",
+     "speech": "你想更新系统。",
+     "options": [
+      "系统",
+      "土地",
+      "投",
+      "握"
+     ],
+     "answer": "系统",
+     "hint": "Đáp án: 系统 = hệ thống"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Công nghệ, mạng xã hội, app. CHỈ dùng các từ trong danh sách được phép: 跳高(tiào gāo)、跳远(tiào yuǎn)、贴(tiē)、铁路(tiě lù)、停留(tíng liú)、通常(tōng cháng)、通行(tōng xíng)、同(tóng)、同情(tóng qíng)、同一(tóng yī)、统计(tǒng jì)、统一(tǒng yī)、痛苦(tòng kǔ)、投(tóu)、投入(tóu rù)、突出(tū chū)、图画(tú huà)、图书(tú shū)、土地(tǔ dì)、土豆(tǔ dòu)、兔子(tù zi)、团(tuán)、团队(tuán duì)、推动(tuī dòng)、推广(tuī guǎng)、推荐(tuī jiàn)、推进(tuī jìn)、退(tuì)、退出(tuì chū)、退还(tuì huán)、退休(tuì xiū)、拖鞋(tuō xié)、外部(wài bù)、外公(wài gōng)、外观(wài guān)、外婆(wài pó)、外形(wài xíng)、完美(wán měi)、完善(wán shàn)、完整(wán zhěng)、玩具(wán jù)、万一(wàn yī)、网络(Wǎng luò)、往返(wǎng fǎn)、危害(wēi hài)、威胁(wēi xié)、微笑(wēi xiào)、违法(wéi fǎ)、违反(wéi fǎn)、围(Wéi)、围巾(wéi jīn)、围绕(wéi rào)、唯一(wéi yī)、维持(wéi chí)、维修(wéi xiū)、伟大(wěi dà)、尾巴(wěi ba)、未来(wèi lái)、位于(wèi yú)、位置(wèi zhi)、胃(wèi)、温暖(wēn nuǎn)、文学(wén xué)、稳定(wěn dìng)、问卷(wèn juàn)、卧室(wò shì)、握(wò)、握手(wò shǒu)、无关(wú guān)、无奈(wú nài)、无数(wú shù)、无限(wú xiàn)、无效(wú xiào)、五颜六色(wǔ yán liù sè)、武术(wǔ shù)、舞蹈(wǔ dǎo)、舞台(wǔ tái)、物价(wù jià)、物理(wù lǐ)、物品(wù pǐn)、物业(wù yè)、物质(wù zhì)、雾(wù)、西餐(xī cān)、西装(xī zhuāng)、吸管(xī guǎn)、吸收(xī shōu)、戏(xì)、戏剧(xì jù)、系统(xì tǒng)、细节(xì jié)、下载(xià zǎi)、先后(xiān hòu)、先进(xiān jìn)、闲(xián)、显得(xiǎn de)、显然(xiǎn rán)、显示(xiǎn shì)、县(xiàn)、现场(xiàn chǎng)、现代(Xiàn dài)、现代化(xiàn dài huà)、现实(xiàn shí)、现象(xiàn xiàng)、现状(xiàn zhuàng)、限制(xiàn zhì)、线路(xiàn lù)、乡(xiāng)、乡村(xiāng cūn)、相处(xiāng chǔ)、相当(xiāng dāng)、相对(xiāng duì)、相关(xiāng guān)、相似(xiāng sì)、享受(xiǎng shòu)、响声(xiǎng shēng)、想念(xiǎng niàn)、想象(xiǎng xiàng)、向上(xiàng shàng)、项目(xiàng mù). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "跳高",
+   "pinyin": "tiào gāo"
+  },
+  {
+   "hanzi": "跳远",
+   "pinyin": "tiào yuǎn"
+  },
+  {
+   "hanzi": "贴",
+   "pinyin": "tiē"
+  },
+  {
+   "hanzi": "铁路",
+   "pinyin": "tiě lù"
+  },
+  {
+   "hanzi": "停留",
+   "pinyin": "tíng liú"
+  },
+  {
+   "hanzi": "通常",
+   "pinyin": "tōng cháng"
+  },
+  {
+   "hanzi": "通行",
+   "pinyin": "tōng xíng"
+  },
+  {
+   "hanzi": "同",
+   "pinyin": "tóng"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Công nghệ, mạng xã hội, app.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 315, 316, 317, 318, 319). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "物品",
+     "pinyin": "wù pǐn",
+     "vietnamese": "hàng hóa",
+     "note": "Hán-Việt: vật phẩm",
+     "example": {
+      "hanzi": "我会申报物品。",
+      "pinyin": "Wǒ huì shēnbào wùpǐn",
+      "vietnamese": "Tôi sẽ khai báo đồ."
+     }
+    },
+    {
+     "hanzi": "现状",
+     "pinyin": "xiàn zhuàng",
+     "vietnamese": "tình hình hiện tại",
+     "note": "Hán-Việt: hiện trạng"
+    },
+    {
+     "hanzi": "现实",
+     "pinyin": "xiàn shí",
+     "vietnamese": "thực tế",
+     "note": "Hán-Việt: hiện thật",
+     "example": {
+      "hanzi": "你会接受现实。",
+      "pinyin": "Nǐ huì jiēshòu xiànshí",
+      "vietnamese": "Bạn sẽ chấp nhận thực tế."
+     }
+    },
+    {
+     "hanzi": "响声",
+     "pinyin": "xiǎng shēng",
+     "vietnamese": "tiếng ồn",
+     "note": "Hán-Việt: hưởng thanh"
+    },
+    {
+     "hanzi": "相处",
+     "pinyin": "xiāng chǔ",
+     "vietnamese": "tiếp xúc (với ai)",
+     "note": "Hán-Việt: tương xứ"
+    },
+    {
+     "hanzi": "向上",
+     "pinyin": "xiàng shàng",
+     "vietnamese": "lên",
+     "note": "Hán-Việt: hướng thượng"
+    },
+    {
+     "hanzi": "系统",
+     "pinyin": "xì tǒng",
+     "vietnamese": "hệ thống",
+     "note": "Hán-Việt: hệ thống",
+     "example": {
+      "hanzi": "你想更新系统。",
+      "pinyin": "Nǐ xiǎng gēngxīn xìtǒng",
+      "vietnamese": "Bạn muốn cập nhật hệ thống."
+     }
+    },
+    {
+     "hanzi": "卧室",
+     "pinyin": "wò shì",
+     "vietnamese": "phòng ngủ",
+     "note": "Hán-Việt: ngọa thất"
+    },
+    {
+     "hanzi": "舞蹈",
+     "pinyin": "wǔ dǎo",
+     "vietnamese": "múa (nghệ thuật biểu diễn)",
+     "note": "Hán-Việt: vũ đạo"
+    },
+    {
+     "hanzi": "相似",
+     "pinyin": "xiāng sì",
+     "vietnamese": "tương tự",
+     "note": "Hán-Việt: tương tự"
+    },
+    {
+     "hanzi": "西装",
+     "pinyin": "xī zhuāng",
+     "vietnamese": "bộ vest",
+     "note": "Hán-Việt: tây trang"
+    },
+    {
+     "hanzi": "想念",
+     "pinyin": "xiǎng niàn",
+     "vietnamese": "nhớ",
+     "note": "Hán-Việt: tưởng niệm",
+     "example": {
+      "hanzi": "你想念家人。",
+      "pinyin": "Nǐ xiǎngniàn jiārén",
+      "vietnamese": "Bạn nhớ người nhà."
+     }
+    },
+    {
+     "hanzi": "现代化",
+     "pinyin": "xiàn dài huà",
+     "vietnamese": "hiện đại hóa",
+     "note": "Hán-Việt: hiện đại (5 n) hóa",
+     "example": {
+      "hanzi": "农业现代化水平提高。",
+      "pinyin": "Nóngyè xiàndàihuà shuǐpíng tígāo.",
+      "vietnamese": "Mức độ hiện đại hóa nông nghiệp được nâng cao."
+     }
+    },
+    {
+     "hanzi": "县",
+     "pinyin": "xiàn",
+     "vietnamese": "huyện",
+     "note": "Hán-Việt: huyền"
+    },
+    {
+     "hanzi": "唯一",
+     "pinyin": "wéi yī",
+     "vietnamese": "chỉ",
+     "note": "Hán-Việt: duy nhất"
+    },
+    {
+     "hanzi": "相对",
+     "pinyin": "xiāng duì",
+     "vietnamese": "tương đối",
+     "note": "Hán-Việt: tương đối"
+    },
+    {
+     "hanzi": "尾巴",
+     "pinyin": "wěi ba",
+     "vietnamese": "đuôi",
+     "note": "Hán-Việt: vĩ ba",
+     "example": {
+      "hanzi": "龙的尾巴又长又粗，一直拖到了客厅里面。",
+      "pinyin": "Lóng de wěiba yòu cháng yòu cū, yìzhí tuō dào le kètīng lǐmiàn.",
+      "vietnamese": "Đuôi rồng lại dài lại to, kéo thẳng vào tận giữa nhà."
+     }
+    },
+    {
+     "hanzi": "无数",
+     "pinyin": "wú shù",
+     "vietnamese": "vô số",
+     "note": "Hán-Việt: vô sổ"
+    },
+    {
+     "hanzi": "乡",
+     "pinyin": "xiāng",
+     "vietnamese": "nông thôn",
+     "note": "Hán-Việt: hương"
+    },
+    {
+     "hanzi": "武术",
+     "pinyin": "wǔ shù",
+     "vietnamese": "kỹ năng hoặc kỹ thuật quân sự (thời xưa)",
+     "note": "Hán-Việt: vũ thuật"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “舞蹈” theo âm Hán-Việt “vũ” rồi gắn nghĩa “múa (nghệ thuật biểu diễn)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 舞蹈 (wǔ dǎo) = múa (nghệ thuật biểu diễn) [Hán-Việt: vũ]\n• 想念 (xiǎng niàn) = nhớ [Hán-Việt: tưởng]\n• 现代化 (xiàn dài huà) = hiện đại hóa [Hán-Việt: hiện]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 复句 — 不仅/不光……，还/而且……\n2. 复句 — ……，并且……\n3. 复句 — 连……也/都……，……更……\n4. 复句 — 不是……，就是……\n5. 复句 — 尽管……，但是/可是…… Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Điện thoại & ứng dụng",
+   "sentences": [
+    {
+     "hanzi": "咱们打算下载应用。",
+     "pinyin": "Zánmen dǎsuàn xiàzài yìngyòng",
+     "vietnamese": "Chúng mình định tải ứng dụng."
+    },
+    {
+     "hanzi": "我们打算安装软件。",
+     "pinyin": "Wǒmen dǎsuàn ānzhuāng ruǎnjiàn",
+     "vietnamese": "Chúng tôi định cài đặt phần mềm."
+    },
+    {
+     "hanzi": "你打算更新系统。",
+     "pinyin": "Nǐ dǎsuàn gēngxīn xìtǒng",
+     "vietnamese": "Bạn định cập nhật hệ thống."
+    },
+    {
+     "hanzi": "他们打算清理内存。",
+     "pinyin": "Tāmen dǎsuàn qīnglǐ nèicún",
+     "vietnamese": "Họ định dọn bộ nhớ."
+    },
+    {
+     "hanzi": "我打算设闹钟。",
+     "pinyin": "Wǒ dǎsuàn shè nàozhōng",
+     "vietnamese": "Tôi định đặt báo thức."
+    },
+    {
+     "hanzi": "你们打算开热点。",
+     "pinyin": "Nǐmen dǎsuàn kāi rèdiǎn",
+     "vietnamese": "Các bạn định bật phát wifi."
+    },
+    {
+     "hanzi": "他打算备份照片。",
+     "pinyin": "Tā dǎsuàn bèifèn zhàopiàn",
+     "vietnamese": "Anh ấy định sao lưu ảnh."
+    },
+    {
+     "hanzi": "他会下载应用。",
+     "pinyin": "Tā huì xiàzài yìngyòng",
+     "vietnamese": "Anh ấy sẽ tải ứng dụng."
+    },
+    {
+     "hanzi": "咱们会安装软件。",
+     "pinyin": "Zánmen huì ānzhuāng ruǎnjiàn",
+     "vietnamese": "Chúng mình sẽ cài đặt phần mềm."
+    },
+    {
+     "hanzi": "我们会更新系统。",
+     "pinyin": "Wǒmen huì gēngxīn xìtǒng",
+     "vietnamese": "Chúng tôi sẽ cập nhật hệ thống."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại chủ đề: Giày dép & phụ kiện",
+   "lines": [
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "他们可以选围巾吗？",
+     "pinyin": "Tāmen kěyǐ xuǎn wéijīn ma",
+     "vietnamese": "Họ có thể chọn khăn quàng không?"
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "我喜欢试鞋。",
+     "pinyin": "Wǒ xǐhuan shì xié",
+     "vietnamese": "Tôi thích thử giày."
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "你们喜欢系鞋带。",
+     "pinyin": "Nǐmen xǐhuan jì xiédài",
+     "vietnamese": "Các bạn thích buộc dây giày."
+    },
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "他喜欢擦鞋。",
+     "pinyin": "Tā xǐhuan cā xié",
+     "vietnamese": "Anh ấy thích đánh giày."
+    },
+    {
+     "speaker": "Khoa",
+     "side": "b",
+     "hanzi": "咱们喜欢买包。",
+     "pinyin": "Zánmen xǐhuan mǎi bāo",
+     "vietnamese": "Chúng mình thích mua túi."
+    },
+    {
+     "speaker": "Hà",
+     "side": "a",
+     "hanzi": "我们喜欢戴帽子。",
+     "pinyin": "Wǒmen xǐhuan dài màozi",
+     "vietnamese": "Chúng tôi thích đội mũ."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 威胁 (wēi xié) — đe dọa 威 = uy \"quyền lực\" + 胁 = hiếp \"đe dọa\" Âm Hán-Việt ghép: uy hiếp — gợi nhớ rất gần nghĩa thật. 2. 微笑 (wēi xiào) — cười 微 = vi \"\" + 笑 = tiếu \"Cười\" Âm Hán-Việt ghép: vi tiếu — gợi nhớ rất gần nghĩa thật. 3. 违法 (wéi fǎ) — bất hợp pháp 违 = vi \"đã lâu\" + 法 = pháp \"Pháp\" Âm Hán-Việt ghép: vi pháp — gợi nhớ rất gần nghĩa thật. 4. 违反 (wéi fǎn) — vi phạm (pháp luật) 违 = vi \"đã lâu\" + 反 = phản \"ngược\" Âm Hán-Việt ghép: vi phản — gợi nhớ rất gần nghĩa thật. 5. 围巾 (wéi jīn) — khăn quàng 围 = vi \"bao quanh\" + 巾 = cân \"khăn\" Âm Hán-Việt ghép: vi cân — gợi nhớ rất gần nghĩa thật. 6. 围绕 (wéi rào) — xoay quanh 围 = vi \"bao quanh\" + 绕 = nhiễu \"quấn\" Âm Hán-Việt ghép: vi nhiễu — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 木 — Cây cối / Gỗ 威 (quyền lực) · 未 (chưa) · 来 (Đến) · 武 (vũ khí hạt nhân) 2. Bộ 纟 — Sợi tơ / Dây dệt lụa 绕 (quấn) · 尾 (đuôi) · 细 (mỏng hoặc thon) · 线 (chỉ) 3. Bộ 口 — Miệng / Khẩu 唯 (chỉ) · 台 () · 品 (hàng hóa) · 吸 (thở) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 一...就...: cấu trúc \"vừa...đã...\" — \"我一到家就睡觉\". Người Việt hay tách thành 2 câu riêng làm mất quan hệ thời gian. 2. Vần -iong/-uang/-uai: \"jiǒng\" (hướng) vs \"jiàng\" (tướng) — âm cuối -ng vs -ng khác khẩu hình. Tập đọc to cả 2. 3. 量词 nâng cao: 次(lần), 顿(bữa), 场(buổi), 件(kiện/món) — mỗi danh từ có lượng từ riêng, học theo cụm từ chứ đừng học lẻ. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"现实\"?",
+     "options": [
+      "không có lựa chọn nào khác",
+      "thực tế",
+      "chi tiết",
+      "xoay quanh"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: thực tế."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"无数\"?",
+     "options": [
+      "vô số",
+      "liên quan",
+      "hấp thụ",
+      "đe dọa"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: vô số."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"西装\"?",
+     "options": [
+      "Hyundai",
+      "nằm ở",
+      "xoay quanh",
+      "bộ vest"
+     ],
+     "answer": 3,
+     "explain": "Đáp án: bộ vest."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"县\"?",
+     "options": [
+      "nhiều màu sắc",
+      "huyện",
+      "vi phạm (pháp luật)",
+      "chỉ"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: huyện."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"乡\"?",
+     "options": [
+      "wèi lái",
+      "xī guǎn",
+      "wú shù",
+      "xiāng"
+     ],
+     "answer": 3,
+     "explain": "乡 = xiāng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"相似\"?",
+     "options": [
+      "xiāng sì",
+      "xiān jìn",
+      "xiǎng niàn",
+      "wèi zhi"
+     ],
+     "answer": 0,
+     "explain": "相似 = xiāng sì."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"卧室\"?",
+     "options": [
+      "xiāng",
+      "wěn dìng",
+      "xià zǎi",
+      "wò shì"
+     ],
+     "answer": 3,
+     "explain": "卧室 = wò shì."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 他们想接受＿＿。",
+     "options": [
+      "围巾",
+      "唯一",
+      "现实",
+      "微笑"
+     ],
+     "answer": 2,
+     "explain": "Câu đúng: 他们想接受现实。 (Tāmen xiǎng jiēshòu xiànshí) — Họ muốn chấp nhận thực tế. · \"现实\" = thực tế."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"厶\" (Khư), tổng 7 nét, âm Hán-Việt \"huyền\", pinyin bắt đầu \"x\" — là chữ gì?",
+     "answer": "县 (xiàn) — huyện",
+     "explain": "Bộ 厶 (Khư) gợi nghĩa, 7 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: bộ vest",
+     "answer": "西装",
+     "explain": "Đáp án: 西装 (xī zhuāng) = bộ vest."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 看手机。 / 限制 / 她不喜欢",
+     "answer": "她不喜欢限制看手机。",
+     "explain": "Câu đúng: 她不喜欢限制看手机。 (Tā bù xǐhuan xiànzhì kàn shǒujī) — Chị ấy không thích hạn chế dùng điện thoại."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 315, 316, 317, 318, 319. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 315, 316, 317, 318, 319.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 320: ôn 5 ngày trước, 20 từ mẫu. 5 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   3
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

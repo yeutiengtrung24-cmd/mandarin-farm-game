@@ -1,0 +1,942 @@
+{
+ "meta": {
+  "day_id": 43,
+  "day_code": "0043",
+  "theme": "Tổng ôn tuần 6: Gia đình & số đếm lớn",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Gia đình & số đếm lớn",
+  "week_global": 6,
+  "level": "HSK 3.0 · Band 1–Band 3",
+  "day_type": "review",
+  "phase": 1,
+  "month": 2,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 30,
+  "focus": "Ôn thẻ Pinyin & từ đã học (SRS)",
+  "items": [],
+  "feature_ids": [
+   86,
+   9
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0043_1",
+   "type": "tone_listen",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn thanh điệu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “介绍”",
+     "hanzi": "介绍",
+     "pinyin": "jiè shào",
+     "speech": "介绍",
+     "options": [
+      "Giới thiệu",
+      "Sai",
+      "Sống",
+      "từ"
+     ],
+     "answer": "Giới thiệu",
+     "hint": "介绍 — jiè shào — Giới thiệu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “高中”",
+     "hanzi": "高中",
+     "pinyin": "gāo zhōng",
+     "speech": "高中",
+     "options": [
+      "trường trung học phổ thông",
+      "Sai",
+      "Sống",
+      "từ"
+     ],
+     "answer": "trường trung học phổ thông",
+     "hint": "高中 — gāo zhōng — trường trung học phổ thông"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “红茶”",
+     "hanzi": "红茶",
+     "pinyin": "hóng chá",
+     "speech": "红茶",
+     "options": [
+      "trà đen",
+      "Sai",
+      "Sống",
+      "từ"
+     ],
+     "answer": "trà đen",
+     "hint": "红茶 — hóng chá — trà đen"
+    }
+   ]
+  },
+  {
+   "id": "e_0043_2",
+   "type": "minimal_pair",
+   "feature_id": 7,
+   "prompt": "Nghe và chọn âm tiết bạn vừa nghe.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “做”",
+     "hanzi": "做",
+     "pinyin": "zuò",
+     "speech": "做",
+     "options": [
+      "Làm",
+      "tiếp theo",
+      "mở",
+      "che phủ"
+     ],
+     "answer": "Làm",
+     "hint": "做 — zuò — Làm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “楼”",
+     "hanzi": "楼",
+     "pinyin": "Lóu",
+     "speech": "楼",
+     "options": [
+      "nhà có hơn 1 tầng",
+      "từ",
+      "bắt taxi (trong thành phố)",
+      "giúp"
+     ],
+     "answer": "nhà có hơn 1 tầng",
+     "hint": "楼 — Lóu — nhà có hơn 1 tầng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “快要”",
+     "hanzi": "快要",
+     "pinyin": "kuài yào",
+     "speech": "快要",
+     "options": [
+      "gần như sắp (làm gì đó)",
+      "từ",
+      "bắt taxi (trong thành phố)",
+      "giúp"
+     ],
+     "answer": "gần như sắp (làm gì đó)",
+     "hint": "快要 — kuài yào — gần như sắp (làm gì đó)"
+    }
+   ]
+  },
+  {
+   "id": "e_0043_3",
+   "type": "pinyin_builder",
+   "feature_id": 8,
+   "prompt": "Ghép thanh mẫu + vận mẫu + thanh điệu thành âm tiết đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “打车”",
+     "hanzi": "打车",
+     "pinyin": "dǎ chē",
+     "speech": "打车",
+     "options": [
+      "bắt taxi (trong thành phố)",
+      "Hiểu",
+      "Con đường",
+      "tá (từ mượn)"
+     ],
+     "answer": "bắt taxi (trong thành phố)",
+     "hint": "打车 — dǎ chē — bắt taxi (trong thành phố)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “快要”",
+     "hanzi": "快要",
+     "pinyin": "kuài yào",
+     "speech": "快要",
+     "options": [
+      "gần như sắp (làm gì đó)",
+      "Tàu điện ngầm",
+      "Con đường",
+      "tá (từ mượn)"
+     ],
+     "answer": "gần như sắp (làm gì đó)",
+     "hint": "快要 — kuài yào — gần như sắp (làm gì đó)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “错”",
+     "hanzi": "错",
+     "pinyin": "Cuò",
+     "speech": "错",
+     "options": [
+      "Sai",
+      "Hiểu",
+      "Con đường",
+      "bắt taxi (trong thành phố)"
+     ],
+     "answer": "Sai",
+     "hint": "错 — Cuò — Sai"
+    }
+   ]
+  },
+  {
+   "id": "e_0043_4",
+   "type": "stroke_trace",
+   "feature_id": 32,
+   "prompt": "Viết theo đúng thứ tự nét.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “花”",
+     "hanzi": "花",
+     "pinyin": "Huā",
+     "speech": "花",
+     "options": [
+      "hoa",
+      "thường xuyên",
+      "Vé máy bay",
+      "Trà sữa"
+     ],
+     "answer": "hoa",
+     "hint": "花 — Huā — hoa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “打”",
+     "hanzi": "打",
+     "pinyin": "dá",
+     "speech": "打",
+     "options": [
+      "tá (từ mượn)",
+      "thường xuyên",
+      "Vé máy bay",
+      "Trà sữa"
+     ],
+     "answer": "tá (từ mượn)",
+     "hint": "打 — dá — tá (từ mượn)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “考”",
+     "hanzi": "考",
+     "pinyin": "kǎo",
+     "speech": "考",
+     "options": [
+      "đánh",
+      "gần",
+      "sân bay",
+      "Trà sữa"
+     ],
+     "answer": "đánh",
+     "hint": "考 — kǎo — đánh"
+    }
+   ]
+  },
+  {
+   "id": "e_0043_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “出门”",
+     "hanzi": "出门",
+     "pinyin": "chū mén",
+     "speech": "出门",
+     "options": [
+      "ra ngoài",
+      "đi ra ngoài",
+      "màu đen",
+      "sách"
+     ],
+     "answer": "ra ngoài",
+     "hint": "出门 — chū mén — ra ngoài"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “离”",
+     "hanzi": "离",
+     "pinyin": "chī",
+     "speech": "离",
+     "options": [
+      "Cách (khoảng cách)",
+      "ra ngoài",
+      "vẫn (như trước)",
+      "sách"
+     ],
+     "answer": "Cách (khoảng cách)",
+     "hint": "离 — chī — Cách (khoảng cách)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “中文”",
+     "hanzi": "中文",
+     "pinyin": "Zhōng wén",
+     "speech": "中文",
+     "options": [
+      "ngôn ngữ Trung Quốc",
+      "đi ra ngoài",
+      "màu đen",
+      "Bỉ"
+     ],
+     "answer": "ngôn ngữ Trung Quốc",
+     "hint": "中文 — Zhōng wén — ngôn ngữ Trung Quốc"
+    }
+   ]
+  },
+  {
+   "id": "e_0043_6",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “出门”",
+     "hanzi": "出门",
+     "pinyin": "chū mén",
+     "speech": "出门",
+     "options": [
+      "ra ngoài",
+      "ngôn ngữ Trung Quốc",
+      "Cà phê",
+      "giường"
+     ],
+     "answer": "ra ngoài",
+     "hint": "出门 — chū mén — ra ngoài"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “酒店”",
+     "hanzi": "酒店",
+     "pinyin": "jiǔ diàn",
+     "speech": "酒店",
+     "options": [
+      "quán rượu",
+      "ngôn ngữ Trung Quốc",
+      "Cà phê",
+      "đi ra ngoài"
+     ],
+     "answer": "quán rượu",
+     "hint": "酒店 — jiǔ diàn — quán rượu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “后面”",
+     "hanzi": "后面",
+     "pinyin": "hòu mian",
+     "speech": "后面",
+     "options": [
+      "Phía sau",
+      "ngôn ngữ Trung Quốc",
+      "Cà phê",
+      "đi ra ngoài"
+     ],
+     "answer": "Phía sau",
+     "hint": "后面 — hòu mian — Phía sau"
+    }
+   ]
+  },
+  {
+   "id": "e_0043_7",
+   "type": "radical_match",
+   "feature_id": 38,
+   "prompt": "Ghép chữ với bộ thủ tương ứng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “黑色”",
+     "hanzi": "黑色",
+     "pinyin": "hēi sè",
+     "speech": "黑色",
+     "options": [
+      "màu đen",
+      "phương tiện giao thông công cộng",
+      "Ngồi",
+      "tiến lên"
+     ],
+     "answer": "màu đen",
+     "hint": "黑色 — hēi sè — màu đen"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “奶茶”",
+     "hanzi": "奶茶",
+     "pinyin": "nǎi chá",
+     "speech": "奶茶",
+     "options": [
+      "Trà sữa",
+      "phương tiện giao thông công cộng",
+      "Ngồi",
+      "Giới thiệu"
+     ],
+     "answer": "Trà sữa",
+     "hint": "奶茶 — nǎi chá — Trà sữa"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “快”",
+     "hanzi": "快",
+     "pinyin": "kuài",
+     "speech": "快",
+     "options": [
+      "Nhanh chóng",
+      "phương tiện giao thông công cộng",
+      "Ngồi",
+      "Giới thiệu"
+     ],
+     "answer": "Nhanh chóng",
+     "hint": "快 — kuài — Nhanh chóng"
+    }
+   ]
+  },
+  {
+   "id": "e_0043_8",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "回来",
+     "pinyin": "huí lai",
+     "speech": "回来",
+     "options": [
+      "trở về",
+      "trường trung học phổ thông",
+      "giúp",
+      "đón Tết Nguyên Đán"
+     ],
+     "answer": "trở về",
+     "hint": "回来 — huí lai — trở về"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "出去",
+     "pinyin": "chū qù",
+     "speech": "出去",
+     "options": [
+      "đi ra ngoài",
+      "vé (xem kịch, rạp chiếu phim, v.v.)",
+      "gót chân",
+      "Nhà hàng"
+     ],
+     "answer": "đi ra ngoài",
+     "hint": "出去 — chū qù — đi ra ngoài"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "出",
+     "pinyin": "chū",
+     "speech": "出",
+     "options": [
+      "đi ra",
+      "gót chân",
+      "giúp",
+      "vẫn (như trước)"
+     ],
+     "answer": "đi ra",
+     "hint": "出 — chū — đi ra"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "tone_listen",
+  "minimal_pair",
+  "pinyin_builder",
+  "stroke_trace",
+  "meaning_choice",
+  "sentence_builder",
+  "radical_match",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Gia đình & số đếm lớn. CHỈ dùng các từ trong danh sách được phép: 真(zhēn)、正在(zhèng zài)、只(zhǐ)、知道(zhī dào)、中文(Zhōng wén)、中午(zhōng wǔ)、中学(zhōng xué)、中学生(zhōng xué shēng)、住(zhù)、桌子(zhuō zi)、字(zì)、昨天(zuó tiān)、坐(Zuò)、做(zuò)、做饭(zuò fàn)、啊(ā)、爱好(ài hào)、白色(bái sè)、班(Bān)、帮(bāng)、帮忙(bāng máng)、包(Bāo)、本子(běn zi)、比(Bǐ)、笔(bǐ)、别(Bié)、不错(bù cuò)、不好意思(bù hǎo yì si)、长(cháng)、车站(chē zhàn)、出(chū)、出国(chū guó)、出来(chū lái)、出门(chū mén)、出去(chū qù)、床(chuáng)、词(cí)、次(cì)、从(cóng)、从小(cóng xiǎo)、错(Cuò)、打(dá)、打车(dǎ chē)、打开(dǎ kāi)、但(dàn)、但是(dàn shì)、地(de)、得(dé)、等(děng)、地铁(dì tiě)、懂(dǒng)、动(dòng)、饭馆(fàn guǎn)、飞(fēi)、高中(gāo zhōng)、个子(gè zi)、跟(gēn)、公交车(gōng jiāo chē)、过(Guō)、过来(guò lái)、过年(guò nián)、过去(guò qù)、还是(hái shi)、黑色(hēi sè)、红茶(hóng chá)、红色(hóng sè)、后面(hòu mian)、花(Huā)、画(huà)、坏(huài)、回来(huí lai)、回去(huí qu)、机场(jī chǎng)、机票(jī piào)、记得(jì de)、间(jiān)、教(Jiào)、教室(jiào shì)、介绍(jiè shào)、进(jìn)、进来(jìn lái)、进去(jìn qù)、近(jìn)、经常(jīng cháng)、酒店(jiǔ diàn)、就(jiù)、咖啡(kā fēi)、开始(kāi shǐ)、开学(kāi xué)、考(kǎo)、考试(kǎo shì)、可能(kě néng)、裤子(kù zi)、快(kuài)、快乐(kuài lè)、快要(kuài yào)、篮球(lán qiú)、累(lěi)、离(chī)、里面(lǐ miàn)、楼(Lóu)、路(Lù)、路上(lù shang)、旅游(lǚ yóu)、绿茶(lǜ chá)、绿色(lǜ sè)、慢(màn)、没意思(méi yì si)、每(měi)、门(Mén)、门口(mén kǒu)、门票(mén piào)、面(miàn)、名(míng)、拿(ná)、那样(nà yàng)、奶茶(nǎi chá)、奶奶(nǎi nai)、男孩儿(nán hái r)、鸟(diǎo). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "真",
+   "pinyin": "zhēn"
+  },
+  {
+   "hanzi": "正在",
+   "pinyin": "zhèng zài"
+  },
+  {
+   "hanzi": "只",
+   "pinyin": "zhǐ"
+  },
+  {
+   "hanzi": "知道",
+   "pinyin": "zhī dào"
+  },
+  {
+   "hanzi": "中文",
+   "pinyin": "Zhōng wén"
+  },
+  {
+   "hanzi": "中午",
+   "pinyin": "zhōng wǔ"
+  },
+  {
+   "hanzi": "中学",
+   "pinyin": "zhōng xué"
+  },
+  {
+   "hanzi": "中学生",
+   "pinyin": "zhōng xué shēng"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Gia đình & số đếm lớn.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 75 từ của 5 ngày trước (ngày 38, 39, 40, 41, 42). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "奶茶",
+     "pinyin": "nǎi chá",
+     "vietnamese": "Trà sữa",
+     "note": "Hán-Việt: nãi trà",
+     "example": {
+      "hanzi": "我们会买奶茶。",
+      "pinyin": "Wǒmen huì mǎi nǎichá",
+      "vietnamese": "Chúng tôi sẽ mua trà sữa."
+     }
+    },
+    {
+     "hanzi": "后面",
+     "pinyin": "hòu mian",
+     "vietnamese": "Phía sau",
+     "note": "Hán-Việt: hậu diện"
+    },
+    {
+     "hanzi": "飞",
+     "pinyin": "fēi",
+     "vietnamese": "bay",
+     "note": "Hán-Việt: phi"
+    },
+    {
+     "hanzi": "等",
+     "pinyin": "děng",
+     "vietnamese": "Chờ đợi",
+     "note": "Hán-Việt: đẳng",
+     "example": {
+      "hanzi": "等一回啊",
+      "pinyin": "Děng yì huí a",
+      "vietnamese": "Đợi một lần nha"
+     }
+    },
+    {
+     "hanzi": "间",
+     "pinyin": "jiān",
+     "vietnamese": "giữa",
+     "note": "Hán-Việt: gian"
+    },
+    {
+     "hanzi": "经常",
+     "pinyin": "jīng cháng",
+     "vietnamese": "thường xuyên",
+     "note": "Hán-Việt: kinh thường"
+    },
+    {
+     "hanzi": "过年",
+     "pinyin": "guò nián",
+     "vietnamese": "đón Tết Nguyên Đán",
+     "note": "Hán-Việt: quá niên"
+    },
+    {
+     "hanzi": "公交车",
+     "pinyin": "gōng jiāo chē",
+     "vietnamese": "phương tiện giao thông công cộng",
+     "note": "Hán-Việt: công giao xa"
+    },
+    {
+     "hanzi": "过去",
+     "pinyin": "guò qù",
+     "vietnamese": "trước đây",
+     "note": "Hán-Việt: quá khứ"
+    },
+    {
+     "hanzi": "门票",
+     "pinyin": "mén piào",
+     "vietnamese": "vé (xem kịch",
+     "note": "Hán-Việt: môn phiếu",
+     "example": {
+      "hanzi": "我想买门票。",
+      "pinyin": "Wǒ xiǎng mǎi ménpiào",
+      "vietnamese": "Tôi muốn mua vé vào cổng."
+     }
+    },
+    {
+     "hanzi": "介绍",
+     "pinyin": "jiè shào",
+     "vietnamese": "Giới thiệu",
+     "note": "Hán-Việt: giới thiệu"
+    },
+    {
+     "hanzi": "快要",
+     "pinyin": "kuài yào",
+     "vietnamese": "gần như sắp (làm gì đó)",
+     "note": "Hán-Việt: khoái yếu"
+    },
+    {
+     "hanzi": "但是",
+     "pinyin": "dàn shì",
+     "vietnamese": "Nhưng",
+     "note": "Hán-Việt: đãn thị"
+    },
+    {
+     "hanzi": "地铁",
+     "pinyin": "dì tiě",
+     "vietnamese": "Tàu điện ngầm",
+     "note": "Hán-Việt: địa thiết",
+     "example": {
+      "hanzi": "我们会坐地铁。",
+      "pinyin": "Wǒmen huì zuò dìtiě",
+      "vietnamese": "Chúng tôi sẽ đi tàu điện ngầm."
+     }
+    },
+    {
+     "hanzi": "快乐",
+     "pinyin": "kuài lè",
+     "vietnamese": "vui vẻ",
+     "note": "Hán-Việt: khoái nhạc"
+    },
+    {
+     "hanzi": "路",
+     "pinyin": "Lù",
+     "vietnamese": "Con đường",
+     "note": "Hán-Việt: lộ",
+     "example": {
+      "hanzi": "我们会问路。",
+      "pinyin": "Wǒmen huì wèn lù",
+      "vietnamese": "Chúng tôi sẽ hỏi đường."
+     }
+    },
+    {
+     "hanzi": "离",
+     "pinyin": "chī",
+     "vietnamese": "Cách (khoảng cách)",
+     "note": "Hán-Việt: ly"
+    },
+    {
+     "hanzi": "绿色",
+     "pinyin": "lǜ sè",
+     "vietnamese": "màu xanh lá",
+     "note": "Hán-Việt: lục sắc"
+    },
+    {
+     "hanzi": "进来",
+     "pinyin": "jìn lái",
+     "vietnamese": "đến",
+     "note": "Hán-Việt: tiến lai"
+    },
+    {
+     "hanzi": "裤子",
+     "pinyin": "kù zi",
+     "vietnamese": "quần tây",
+     "note": "Hán-Việt: khố tử"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “经常” theo âm Hán-Việt “kinh” rồi gắn nghĩa “thường xuyên” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 经常 (jīng cháng) = thường xuyên [Hán-Việt: kinh]\n• 公交车 (gōng jiāo chē) = phương tiện giao thông công cộng [Hán-Việt: công]\n• 绿色 (lǜ sè) = màu xanh lá [Hán-Việt: lục]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 动词 — AA、A一A、A了A、ABAB\n2. 动词 — 可能\n3. 动词 — 帮忙、游泳、跳舞、跑步 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Tham quan & danh lam",
+   "sentences": [
+    {
+     "hanzi": "我想买门票。",
+     "pinyin": "Wǒ xiǎng mǎi ménpiào",
+     "vietnamese": "Tôi muốn mua vé vào cổng."
+    },
+    {
+     "hanzi": "她现在想买门票。",
+     "pinyin": "Tā xiànzài xiǎng mǎi ménpiào",
+     "vietnamese": "Chị ấy bây giờ muốn mua vé vào cổng."
+    },
+    {
+     "hanzi": "你会买门票。",
+     "pinyin": "Nǐ huì mǎi ménpiào",
+     "vietnamese": "Bạn sẽ mua vé vào cổng."
+    },
+    {
+     "hanzi": "我们能买门票。",
+     "pinyin": "Wǒmen néng mǎi ménpiào",
+     "vietnamese": "Chúng tôi có thể mua vé vào cổng."
+    },
+    {
+     "hanzi": "他喜欢买门票。",
+     "pinyin": "Tā xǐhuan mǎi ménpiào",
+     "vietnamese": "Anh ấy thích mua vé vào cổng."
+    },
+    {
+     "hanzi": "你们不喜欢买门票。",
+     "pinyin": "Nǐmen bù xǐhuan mǎi ménpiào",
+     "vietnamese": "Các bạn không thích mua vé vào cổng."
+    },
+    {
+     "hanzi": "我经常买门票。",
+     "pinyin": "Wǒ jīngcháng mǎi ménpiào",
+     "vietnamese": "Tôi thường mua vé vào cổng."
+    },
+    {
+     "hanzi": "她很少买门票。",
+     "pinyin": "Tā hěn shǎo mǎi ménpiào",
+     "vietnamese": "Chị ấy ít khi mua vé vào cổng."
+    },
+    {
+     "hanzi": "他们正在买门票。",
+     "pinyin": "Tāmen zhèngzài mǎi ménpiào",
+     "vietnamese": "Họ đang mua vé vào cổng."
+    },
+    {
+     "hanzi": "我们昨天买门票了。",
+     "pinyin": "Wǒmen zuótiān mǎi ménpiào le",
+     "vietnamese": "Chúng tôi hôm qua đã mua vé vào cổng."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại chủ đề: Bài tập & kiểm tra",
+   "lines": [
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "他们可以考得不错吗？",
+     "pinyin": "Tāmen kěyǐ kǎo de búcuò ma",
+     "vietnamese": "Họ có thể thi khá tốt không?"
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "他现在想考得不错。",
+     "pinyin": "Tā xiànzài xiǎng kǎo de búcuò",
+     "vietnamese": "Anh ấy bây giờ muốn thi khá tốt."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "她可以没考好吗？",
+     "pinyin": "Tā kěyǐ méi kǎo hǎo ma",
+     "vietnamese": "Chị ấy có thể thi không tốt không?"
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "我会考得不错。",
+     "pinyin": "Wǒ huì kǎo de búcuò",
+     "vietnamese": "Tôi sẽ thi khá tốt."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "你们会没考好。",
+     "pinyin": "Nǐmen huì méi kǎo hǎo",
+     "vietnamese": "Các bạn sẽ thi không tốt."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "她能考得不错。",
+     "pinyin": "Tā néng kǎo de búcuò",
+     "vietnamese": "Chị ấy có thể thi khá tốt."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "我能没考好。",
+     "pinyin": "Wǒ néng méi kǎo hǎo",
+     "vietnamese": "Tôi có thể thi không tốt."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 但是 (dàn shì) — Nhưng 但 = đãn \"nhưng\" + 是 = thị \"Là\" Âm Hán-Việt ghép: đãn thị — gợi nhớ rất gần nghĩa thật. 2. 地铁 (dì tiě) — Tàu điện ngầm 地 = địa \"đất\" + 铁 = thiết \"sắt (kim loại)\" Âm Hán-Việt ghép: địa thiết — gợi nhớ rất gần nghĩa thật. 3. 饭馆 (fàn guǎn) — Nhà hàng 饭 = phạn \"cơm đã nấu\" + 馆 = quán \"Khách sạn\" Âm Hán-Việt ghép: phạn quán — gợi nhớ rất gần nghĩa thật. 4. 高中 (gāo zhōng) — trường trung học phổ thông 高 = cao \"cao\" + 中 = trung \"Trung Quốc\" Âm Hán-Việt ghép: cao trung — gợi nhớ rất gần nghĩa thật. 5. 个子 (gè zi) — chiều cao 个 = cá \"Cái\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: cá tử — gợi nhớ rất gần nghĩa thật. 6. 过来 (guò lái) — đến 过 = quá \"băng qua\" + 来 = lai \"Đến\" Âm Hán-Việt ghép: quá lai — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 辶 — Bước đi / Di chuyển trên đường 过 (băng qua) · 还 (vẫn) · 进 (tiến lên) · 近 (gần) 2. Bộ 木 — Cây cối / Gỗ 来 (Đến) · 楼 (tầng) · 意 () · 样 (cách) 3. Bộ 口 — Miệng / Khẩu 后 (hoàng hậu) · 咖 () · 啡 () · 可 (có thể) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Phụ âm x: tiếng Trung x = /ɕ/ gần \"xi\" nhưng nhọn hơn — đừng đọc thành s. Phân biệt xī(西) vs sī(思). 2. Vần -n/-ng cuối: \"tian\" vs \"tiang\" khác nhau hoàn toàn — người Việt hay nuốt âm ng. Đọc chậm, chạm ngạc mềm cho -ng. 3. Thanh 2 (hỏi đi lên): tiếng Việt hỏi đi xuống — thanh 2 tiếng Trung NGƯỢC LẠI, giọng đi lên. Hỏi 你好 với thanh 2 phải nghe như \"lên giọng\". Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"公交车\"?",
+     "options": [
+      "phương tiện giao thông công cộng",
+      "Cách (khoảng cách)",
+      "được",
+      "Thì"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: phương tiện giao thông công cộng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"裤子\"?",
+     "options": [
+      "quần tây",
+      "sân bay",
+      "gần",
+      "tiến lên"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: quần tây."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"等\"?",
+     "options": [
+      "phương tiện giao thông công cộng",
+      "Chờ đợi",
+      "hoa",
+      "phòng học"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: Chờ đợi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"奶茶\"?",
+     "options": [
+      "Du lịch",
+      "vẫn (như trước)",
+      "Trà sữa",
+      "đánh"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: Trà sữa."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"门票\"?",
+     "options": [
+      "lǚ yóu",
+      "nà yàng",
+      "mén piào",
+      "Mén"
+     ],
+     "answer": 2,
+     "explain": "门票 = mén piào."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"快要\"?",
+     "options": [
+      "kāi xué",
+      "gēn",
+      "dàn shì",
+      "kuài yào"
+     ],
+     "answer": 3,
+     "explain": "快要 = kuài yào."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"地铁\"?",
+     "options": [
+      "lù shang",
+      "jiù",
+      "dì tiě",
+      "kù zi"
+     ],
+     "answer": 2,
+     "explain": "地铁 = dì tiě."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 买＿＿",
+     "options": [
+      "高中",
+      "但是",
+      "门票",
+      "饭馆"
+     ],
+     "answer": 2,
+     "explain": "Câu đúng: 买门票 (mǎi ménpiào) — mua vé vào cổng · \"门票\" = vé (xem kịch."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"木\" (Cây cối / Gỗ), tổng 7 nét, âm Hán-Việt \"lai\", pinyin bắt đầu \"l\" — là chữ gì?",
+     "answer": "来 (lái) — Đến",
+     "explain": "Bộ 木 (Cây cối / Gỗ) gợi nghĩa, 7 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我们会问＿＿。” (Chúng tôi sẽ hỏi đường.)",
+     "answer": "路",
+     "explain": "Câu đúng: 我们会问路。 (Wǒmen huì wèn lù) — “路” = Con đường."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 他们可以 / 新工作吗？ / 开始",
+     "answer": "他们可以开始新工作吗？",
+     "explain": "Câu đúng: 他们可以开始新工作吗？ (Tāmen kěyǐ kāishǐ xīn gōngzuò ma) — Họ có thể bắt đầu việc mới không?"
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 38, 39, 40, 41, 42. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 38, 39, 40, 41, 42.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 43: ôn 5 ngày trước, 20 từ mẫu. 3 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   1
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

@@ -1,0 +1,1316 @@
+{
+ "meta": {
+  "day_id": 1069,
+  "day_code": "1069",
+  "theme": "Viết luận 400 chữ & dịch — Tình huống tổng hợp",
+  "target_goals": "Thuộc 12 từ mới; nắm: dịch Việt ↔ Trung đoạn 200 chữ",
+  "week_topic": "Viết luận 400 chữ & dịch",
+  "week_global": 143,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 36,
+  "week": 3,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "自称",
+   "pinyin": "zì chēng",
+   "hanViet": "tự xưng",
+   "vietBoi": "chừ trấng",
+   "vietnamese": "tự xưng",
+   "strokes": 16,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动、名",
+   "band": 7,
+   "example": {
+    "hanzi": "自称",
+    "pinyin": "zì chēng",
+    "vietnamese": "tự xưng"
+   }
+  },
+  {
+   "hanzi": "自发",
+   "pinyin": "zì fā",
+   "hanViet": "tự phát",
+   "vietBoi": "chừ fa",
+   "vietnamese": "tự phát",
+   "strokes": 11,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "自发",
+    "pinyin": "zì fā",
+    "vietnamese": "tự phát"
+   }
+  },
+  {
+   "hanzi": "自费",
+   "pinyin": "zì fèi",
+   "hanViet": "tự phí",
+   "vietBoi": "chừ phây",
+   "vietnamese": "tự trả chi phí",
+   "strokes": 15,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "自费",
+    "pinyin": "zì fèi",
+    "vietnamese": "tự trả chi phí"
+   }
+  },
+  {
+   "hanzi": "自负",
+   "pinyin": "zì fù",
+   "hanViet": "tự phụ",
+   "vietBoi": "chừ fu",
+   "vietnamese": "tự phụ",
+   "strokes": 12,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "自负",
+    "pinyin": "zì fù",
+    "vietnamese": "tự phụ"
+   }
+  },
+  {
+   "hanzi": "自理",
+   "pinyin": "zì lǐ",
+   "hanViet": "tự lý",
+   "vietBoi": "chừ li",
+   "vietnamese": "tự chăm sóc bản thân",
+   "strokes": 17,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "自理",
+    "pinyin": "zì lǐ",
+    "vietnamese": "tự chăm sóc bản thân"
+   }
+  },
+  {
+   "hanzi": "自力更生",
+   "pinyin": "zì lì gēng shēng",
+   "hanViet": "tự lực canh sanh",
+   "vietBoi": "chừ li cenc sơng",
+   "vietnamese": "tái sinh nhờ nỗ lực của chính mình (thành ngữ)",
+   "strokes": 20,
+   "tone": [
+    4,
+    4,
+    1,
+    1
+   ],
+   "pos": "Động từ",
+   "band": 7,
+   "example": {
+    "hanzi": "自力更生",
+    "pinyin": "zì lì gēng shēng",
+    "vietnamese": "tái sinh nhờ nỗ lực của chính mình (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "自立",
+   "pinyin": "zì lì",
+   "hanViet": "tự lập",
+   "vietBoi": "chừ li",
+   "vietnamese": "độc lập",
+   "strokes": 11,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "自立",
+    "pinyin": "zì lì",
+    "vietnamese": "độc lập"
+   }
+  },
+  {
+   "hanzi": "自满",
+   "pinyin": "zì mǎn",
+   "hanViet": "tự mãn",
+   "vietBoi": "chừ mản",
+   "vietnamese": "tự mãn",
+   "strokes": 19,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "自满",
+    "pinyin": "zì mǎn",
+    "vietnamese": "tự mãn"
+   }
+  },
+  {
+   "hanzi": "自强不息",
+   "pinyin": "zì qiáng bù xī",
+   "hanViet": "tự cường bất tức",
+   "vietBoi": "chừ xhianc bú xi",
+   "vietnamese": "không ngừng phấn đấu",
+   "strokes": 32,
+   "tone": [
+    4,
+    2,
+    4,
+    1
+   ],
+   "pos": "Động từ",
+   "band": 7,
+   "example": {
+    "hanzi": "自强不息",
+    "pinyin": "zì qiáng bù xī",
+    "vietnamese": "không ngừng phấn đấu"
+   }
+  },
+  {
+   "hanzi": "自然而然",
+   "pinyin": "zì rán ér rán",
+   "hanViet": "tự nhiên nhi nhiên",
+   "vietBoi": "chừ ran ở ran",
+   "vietnamese": "một cách không chủ ý",
+   "strokes": 36,
+   "tone": [
+    4,
+    2,
+    2,
+    2
+   ],
+   "pos": "Thành ngữ / Cụm từ cố định",
+   "band": 7,
+   "example": {
+    "hanzi": "自然而然",
+    "pinyin": "zì rán ér rán",
+    "vietnamese": "một cách không chủ ý"
+   }
+  },
+  {
+   "hanzi": "自然界",
+   "pinyin": "zì rán jiè",
+   "hanViet": "tự nhiên giới",
+   "vietBoi": "chừ ran xhie",
+   "vietnamese": "thiên nhiên",
+   "strokes": 27,
+   "tone": [
+    4,
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "自然界",
+    "pinyin": "zì rán jiè",
+    "vietnamese": "thiên nhiên"
+   }
+  },
+  {
+   "hanzi": "自如",
+   "pinyin": "zì rú",
+   "hanViet": "tự như",
+   "vietBoi": "chừ ru",
+   "vietnamese": "không bị cản trở",
+   "strokes": 12,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "自如",
+    "pinyin": "zì rú",
+    "vietnamese": "không bị cản trở"
+   }
+  },
+  {
+   "hanzi": "自始至终",
+   "pinyin": "zì shǐ zhì zhōng",
+   "hanViet": "tự thủy chí chung",
+   "vietBoi": "chừ sư thri trung",
+   "vietnamese": "từ đầu đến cuối (thành ngữ)",
+   "strokes": 28,
+   "tone": [
+    4,
+    3,
+    4,
+    1
+   ],
+   "pos": "Thành ngữ / Cụm từ cố định",
+   "band": 7,
+   "example": {
+    "hanzi": "自始至终",
+    "pinyin": "zì shǐ zhì zhōng",
+    "vietnamese": "từ đầu đến cuối (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "自首",
+   "pinyin": "zì shǒu",
+   "hanViet": "tự thủ",
+   "vietBoi": "tự thủ",
+   "vietnamese": "tự thú",
+   "strokes": 15,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "自首",
+    "pinyin": "zì shǒu",
+    "vietnamese": "tự thú"
+   }
+  },
+  {
+   "hanzi": "自私",
+   "pinyin": "zì sī",
+   "hanViet": "tự tư",
+   "vietBoi": "chừ si",
+   "vietnamese": "ích kỷ",
+   "strokes": 13,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "自私",
+    "pinyin": "zì sī",
+    "vietnamese": "ích kỷ"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_1069_1",
+   "title": "时间表示法 — 钟点表示法",
+   "rule": "Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+   "example": {
+    "hanzi": "我学了三年中文。",
+    "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+    "vietnamese": "Tôi học tiếng Trung ba năm."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "dịch Việt ↔ Trung đoạn 200 chữ"
+ ],
+ "exercises": [
+  {
+   "id": "e_1069_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “自费”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "options": [
+      "tự trả chi phí",
+      "lăn lộn",
+      "tự ti",
+      "Quý ông và Quý bà"
+     ],
+     "answer": "tự trả chi phí",
+     "hint": "“自费” = tự trả chi phí"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “自然界”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Tối mai tôi sẽ đến rạp chiếu ph",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？今天下雪了，外面的世界白茫茫的一片。",
+     "options": [
+      "thiên nhiên",
+      "lăn lộn",
+      "tự ti",
+      "Quý ông và Quý bà"
+     ],
+     "answer": "thiên nhiên",
+     "hint": "“自然界” = thiên nhiên"
+    }
+   ]
+  },
+  {
+   "id": "e_1069_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "今天下雪了，外面的世界白茫茫的一片。",
+     "options": [
+      "Hôm nay tuyết rơi rồi, khung cảnh bên ngoài một màu trắng xóa ngút ngàn.",
+      "chủ nghĩa",
+      "chủ nghĩa tư bản",
+      "lắp đặt"
+     ],
+     "answer": "Hôm nay tuyết rơi rồi, khung cảnh bên ngoài một màu trắng xóa ngút ngàn.",
+     "hint": "今天下雪了，外面的世界白茫茫的一片。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "明天晚上我要去电影院看新上映的电影。",
+     "options": [
+      "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+      "chủ nghĩa",
+      "chủ nghĩa tư bản",
+      "lắp đặt"
+     ],
+     "answer": "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+     "hint": "明天晚上我要去电影院看新上映的电影。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+      "chủ nghĩa",
+      "chủ nghĩa tư bản",
+      "lắp đặt"
+     ],
+     "answer": "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+     "hint": "服务员，买单！请问可以微信或者支付宝支付吗？"
+    }
+   ]
+  },
+  {
+   "id": "e_1069_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.”",
+     "options": [
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "明天晚上我要去电影院看新上映的电影。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "今天下雪了，外面的世界白茫茫的一片。"
+     ],
+     "answer": "离这里不远有一家非常正宗的中国饭馆。",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。 — Lí zhèlǐ bù yuǎn yǒu yì jiā fēicháng zhèngzhōng de Zhōngguó fànguǎn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.”",
+     "options": [
+      "明天晚上我要去电影院看新上映的电影。",
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "今天下雪了，外面的世界白茫茫的一片。"
+     ],
+     "answer": "明天晚上我要去电影院看新上映的电影。",
+     "hint": "明天晚上我要去电影院看新上映的电影。 — Míngtiān wǎnshang wǒ yào qù diànyǐngyuàn kàn xīn shàngyìng de diànyǐng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?”",
+     "options": [
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "明天晚上我要去电影院看新上映的电影。",
+      "今天下雪了，外面的世界白茫茫的一片。"
+     ],
+     "answer": "服务员，买单！请问可以微信或者支付宝支付吗？",
+     "hint": "服务员，买单！请问可以微信或者支付宝支付吗？ — Fúwùyuán, mǎidān! Qǐngwèn kěyǐ Wēixìn huòzhě Zhīfùbǎo zhīfù ma?"
+    }
+   ]
+  },
+  {
+   "id": "e_1069_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自负”",
+     "hanzi": "自负",
+     "pinyin": "zì fù",
+     "speech": "自负",
+     "options": [
+      "tự phụ",
+      "mở rộng",
+      "đúc (rót kim loại vào khuôn)",
+      "dặn dò"
+     ],
+     "answer": "tự phụ",
+     "hint": "自负 — zì fù — tự phụ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自称”",
+     "hanzi": "自称",
+     "pinyin": "zì chēng",
+     "speech": "自称",
+     "options": [
+      "tự xưng",
+      "mở rộng",
+      "đúc (rót kim loại vào khuôn)",
+      "dặn dò"
+     ],
+     "answer": "tự xưng",
+     "hint": "自称 — zì chēng — tự xưng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自立”",
+     "hanzi": "自立",
+     "pinyin": "zì lì",
+     "speech": "自立",
+     "options": [
+      "độc lập",
+      "mở rộng",
+      "đúc (rót kim loại vào khuôn)",
+      "dặn dò"
+     ],
+     "answer": "độc lập",
+     "hint": "自立 — zì lì — độc lập"
+    }
+   ]
+  },
+  {
+   "id": "e_1069_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自始至终”",
+     "hanzi": "自始至终",
+     "pinyin": "zì shǐ zhì zhōng",
+     "speech": "自始至终",
+     "options": [
+      "từ đầu đến cuối (thành ngữ)",
+      "sử dụng sự thận trọng",
+      "chuyển biến trong xu hướng sự việc",
+      "tiêm"
+     ],
+     "answer": "từ đầu đến cuối (thành ngữ)",
+     "hint": "自始至终 — zì shǐ zhì zhōng — từ đầu đến cuối (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自然而然”",
+     "hanzi": "自然而然",
+     "pinyin": "zì rán ér rán",
+     "speech": "自然而然",
+     "options": [
+      "một cách không chủ ý",
+      "sử dụng sự thận trọng",
+      "chuyển biến trong xu hướng sự việc",
+      "tiêm"
+     ],
+     "answer": "một cách không chủ ý",
+     "hint": "自然而然 — zì rán ér rán — một cách không chủ ý"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自发”",
+     "hanzi": "自发",
+     "pinyin": "zì fā",
+     "speech": "自发",
+     "options": [
+      "tự phát",
+      "sử dụng sự thận trọng",
+      "chuyển biến trong xu hướng sự việc",
+      "tiêm"
+     ],
+     "answer": "tự phát",
+     "hint": "自发 — zì fā — tự phát"
+    }
+   ]
+  },
+  {
+   "id": "e_1069_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自私”",
+     "hanzi": "自私",
+     "pinyin": "zì sī",
+     "speech": "自私",
+     "options": [
+      "ích kỷ",
+      "lá cờ",
+      "được biết đến rộng rãi là",
+      "rơi"
+     ],
+     "answer": "ích kỷ",
+     "hint": "自私 — zì sī — ích kỷ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自发”",
+     "hanzi": "自发",
+     "pinyin": "zì fā",
+     "speech": "自发",
+     "options": [
+      "tự phát",
+      "lá cờ",
+      "được biết đến rộng rãi là",
+      "rơi"
+     ],
+     "answer": "tự phát",
+     "hint": "自发 — zì fā — tự phát"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “自称”",
+     "hanzi": "自称",
+     "pinyin": "zì chēng",
+     "speech": "自称",
+     "options": [
+      "tự xưng",
+      "lá cờ",
+      "được biết đến rộng rãi là",
+      "rơi"
+     ],
+     "answer": "tự xưng",
+     "hint": "自称 — zì chēng — tự xưng"
+    }
+   ]
+  },
+  {
+   "id": "e_1069_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "自力更生",
+     "pinyin": "zì lì gēng shēng",
+     "speech": "自力更生",
+     "options": [
+      "tái sinh nhờ nỗ lực của chính mình (thành ngữ)",
+      "truyền đạt",
+      "nơi cư trú",
+      "móng vuốt (của động vật)"
+     ],
+     "answer": "tái sinh nhờ nỗ lực của chính mình (thành ngữ)",
+     "hint": "自力更生 — zì lì gēng shēng — tái sinh nhờ nỗ lực của chính mình (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "自满",
+     "pinyin": "zì mǎn",
+     "speech": "自满",
+     "options": [
+      "tự mãn",
+      "truyền đạt",
+      "nơi cư trú",
+      "móng vuốt (của động vật)"
+     ],
+     "answer": "tự mãn",
+     "hint": "自满 — zì mǎn — tự mãn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "自发",
+     "pinyin": "zì fā",
+     "speech": "自发",
+     "options": [
+      "tự phát",
+      "truyền đạt",
+      "nơi cư trú",
+      "móng vuốt (của động vật)"
+     ],
+     "answer": "tự phát",
+     "hint": "自发 — zì fā — tự phát"
+    }
+   ]
+  },
+  {
+   "id": "e_1069_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "自费",
+     "pinyin": "zì fèi",
+     "speech": "自费",
+     "options": [
+      "tự trả chi phí",
+      "ẩm ướt",
+      "điểm chuyển ngoặt",
+      "dừng"
+     ],
+     "answer": "tự trả chi phí",
+     "hint": "自费 — zì fèi — tự trả chi phí"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "自首",
+     "pinyin": "zì shǒu",
+     "speech": "自首",
+     "options": [
+      "tự thú",
+      "ẩm ướt",
+      "điểm chuyển ngoặt",
+      "dừng"
+     ],
+     "answer": "tự thú",
+     "hint": "自首 — zì shǒu — tự thú"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "自理",
+     "pinyin": "zì lǐ",
+     "speech": "自理",
+     "options": [
+      "tự chăm sóc bản thân",
+      "ẩm ướt",
+      "điểm chuyển ngoặt",
+      "dừng"
+     ],
+     "answer": "tự chăm sóc bản thân",
+     "hint": "自理 — zì lǐ — tự chăm sóc bản thân"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Viết luận 400 chữ & dịch. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 诸位(zhū wèi)、竹竿(zhú gān)、逐年(zhú nián)、逐一(zhú yī)、主编(zhǔ biān)、主打(zhǔ dǎ)、主力(zhǔ lì)、主权(zhǔ quán)、主人公(zhǔ rén gōng)、主题曲(zhǔ tí qǔ)、主体(zhǔ tǐ)、主页(zhǔ yè)、主义(zhǔ yì)、主宰(zhǔ zǎi)、拄(zhǔ)、嘱咐(zhǔ fù)、嘱托(zhǔ tuō)、助力(zhù lì)、助威(zhù wēi)、住处(zhù chù)、住户(zhù hù)、贮藏(zhù cáng)、注(zhù)、注定(zhù dìng)、注射(zhù shè)、注视(zhù shì)、注释(zhù shì)、注销(zhù xiāo)、驻(zhù)、驻扎(zhù zhā)、驻足(zhù zú)、柱子(zhù zi)、著称(zhù chēng)、蛀牙(zhù yá)、铸造(zhù zào)、筑(Zhù)、爪子(zhuǎ zi)、拽(yè)、转播(zhuǎn bō)、转达(zhuǎn dá)、转化(zhuǎn huà)、转型(zhuǎn xíng)、转眼(zhuǎn yǎn)、转载(zhuǎn zǎi)、转折(zhuǎn zhé)、转折点(zhuǎn zhé diǎn)、传记(zhuàn jì)、转悠(zhuàn you)、撰写(zhuàn xiě)、庄严(zhuāng yán)、庄园(zhuāng yuán)、庄重(zhuāng zhòng)、桩(zhuāng)、装扮(zhuāng bàn)、装置(zhuāng zhì)、壮(Zhuàng)、壮大(zhuàng dà)、壮观(zhuàng guān)、壮丽(zhuàng lì)、壮烈(zhuàng liè)、状元(zhuàng yuán)、撞击(zhuàng jī)、幢(chuáng)、追悼(zhuī dào)、追赶(zhuī gǎn)、追捧(zhuī pěng)、追溯(zhuī sù)、追随(zhuī suí)、追尾(zhuī wěi)、追问(zhuī wèn)、追逐(zhuī zhú)、追踪(zhuī zōng)、坠(zhuì)、坠落(zhuì luò)、准许(zhǔn xǔ)、准则(zhǔn zé)、拙劣(zhuō liè)、捉迷藏(zhuō mí cáng)、灼热(zhuó rè)、茁壮(zhuó zhuàng)、卓越(zhuó yuè)、酌情(zhuó qíng)、着力(zhuó lì)、着落(zhuó luò)、着实(zhuó shí)、着手(zhuó shǒu)、着想(zhuó xiǎng)、着眼(zhuó yǎn)、着重(zhuó zhòng)、姿态(zī tài)、兹(zī)、资本主义(zī běn zhǔ yì)、资历(zī lì)、资深(zī shēn)、资讯(zī xùn)、资质(zī zhì)、资助(zī zhù)、滋润(zī rùn)、滋生(zī shēng)、滋味(zī wèi)、子弹(zǐ dàn)、子弟(zǐ dì)、子孙(zǐ sūn)、籽(zǐ)、自卑(zì bēi)、自称(zì chēng)、自发(zì fā)、自费(zì fèi)、自负(zì fù)、自理(zì lǐ)、自力更生(zì lì gēng shēng)、自立(zì lì)、自满(zì mǎn)、自强不息(zì qiáng bù xī)、自然而然(zì rán ér rán)、自然界(zì rán jiè)、自如(zì rú)、自始至终(zì shǐ zhì zhōng)、自首(zì shǒu)、自私(zì sī). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "自称",
+   "pinyin": "zì chēng"
+  },
+  {
+   "hanzi": "自发",
+   "pinyin": "zì fā"
+  },
+  {
+   "hanzi": "自费",
+   "pinyin": "zì fèi"
+  },
+  {
+   "hanzi": "自负",
+   "pinyin": "zì fù"
+  },
+  {
+   "hanzi": "自理",
+   "pinyin": "zì lǐ"
+  },
+  {
+   "hanzi": "自力更生",
+   "pinyin": "zì lì gēng shēng"
+  },
+  {
+   "hanzi": "自立",
+   "pinyin": "zì lì"
+  },
+  {
+   "hanzi": "自满",
+   "pinyin": "zì mǎn"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Viết luận 400 chữ & dịch. Vai trò ngày: Tình huống tổng hợp. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Viết luận 400 chữ & dịch. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: dịch Việt ↔ Trung đoạn 200 chữ Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 时间表示法 — 钟点表示法",
+   "body": "\"时间表示法 — 钟点表示法\" thuộc nhóm cách diễn đạt thời gian (时间表示法). Tiếng Trung diễn đạt thời gian rất trực quan: 点 chỉ giờ, 分 chỉ phút, 半 chỉ nửa, 刻 chỉ 15 phút. Thứ tự thời gian luôn là LỚN → NHỎ: 年→月→日→点→分, giống \"2025年3月5日下午3点\" — đọc từ năm xuống phút. Ngày trong tuần: 星期一 đến 星期日; lễ: 春节, 中秋节. Mẫu câu: Thời gian lớn → nhỏ: 年 → 月 → 日 → 点 → 分. Giải thích: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu. Ví dụ: 我学了三年中文。 (Wǒ xué le sān nián Zhōngwén.) — Tôi học tiếng Trung ba năm. ⚠️ Lỗi kinh điển: đọc thời gian sai thứ tự — phải lớn → nhỏ (3月5日 chứ không 5日3月). Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我学了三年中文。",
+     "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+     "vietnamese": "Tôi học tiếng Trung ba năm.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 静夜思 (Tĩnh Dạ Tứ — Cảm nghĩ đêm thanh tĩnh) (《静夜思》 — Lý Bạch (李白)):\n床前明月光，疑是地上霜。举头望明月，低头思故乡。\nChuáng qián míngyuè guāng, yí shì dìshàng shuāng. Jǔ tóu wàng míngyuè, dī tóu sī gùxiāng.\nÁnh trăng sáng rọi đầu giường, ngỡ là sương muối phủ mặt đất. Ngẩng đầu ngắm vầng trăng sáng, cúi đầu nhớ quê hương. Thành ngữ hôm nay — 不痛不痒 (bù tòng bù yǎng): nghĩa đen: không đau, không ngứa (thành ngữ); có gì đó không ổn, nhưng không rõ... Tục ngữ: 碰钉子 (pèng dīngzi) — Bị từ chối phũ phàng hoặc gặp trở ngại bất ngờ\nNghĩa đen: Đụng phải cái đinh\nVí dụ: 没有提前预约就去拜访，结果碰了个钉子。 Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "自称",
+     "pinyin": "zì chēng",
+     "vietnamese": "tự xưng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tự xưng · bộ 自 · bộ 禾 \"Cây lúa / Mùa màng\" — Chỉ cây lúa, mùa vụ, thời tiết nông nghiệp, sự hài hòa. · 16 nét · thanh 4,1 · tần suất #6216"
+    },
+    {
+     "hanzi": "自发",
+     "pinyin": "zì fā",
+     "vietnamese": "tự phát",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tự phát · bộ 自 · 11 nét · thanh 4,1 · tần suất #14028"
+    },
+    {
+     "hanzi": "自费",
+     "pinyin": "zì fèi",
+     "vietnamese": "tự trả chi phí",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tự phí · bộ 自 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 15 nét · thanh 4,4 · tần suất #30053"
+    },
+    {
+     "hanzi": "自负",
+     "pinyin": "zì fù",
+     "vietnamese": "tự phụ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tự phụ · bộ 自 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 12 nét · thanh 4,4 · tần suất #12486"
+    },
+    {
+     "hanzi": "自理",
+     "pinyin": "zì lǐ",
+     "vietnamese": "tự chăm sóc bản thân",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tự lý · bộ 自 · bộ 王 \"Vua chúa / Đá ngọc quý\" — Chỉ ngọc quý, trang sức, sự hoàn mỹ (gốc từ chữ 玉 bỏ chấm). · 17 nét · thanh 4,3 · tần suất #21709"
+    },
+    {
+     "hanzi": "自力更生",
+     "pinyin": "zì lì gēng shēng",
+     "vietnamese": "tái sinh nhờ nỗ lực của chính mình (thành ngữ)",
+     "note": "Hán-Việt: tự lực canh sanh · bộ 自 · bộ 力 \"Sức lực / Nỗ lực\" — Chỉ sức mạnh, cố gắng, lao động, giúp đỡ. · 20 nét · thanh 4,4,1,1 · tần suất #17454"
+    },
+    {
+     "hanzi": "自立",
+     "pinyin": "zì lì",
+     "vietnamese": "độc lập",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tự lập · bộ 自 · 11 nét · thanh 4,4 · tần suất #14329"
+    },
+    {
+     "hanzi": "自满",
+     "pinyin": "zì mǎn",
+     "vietnamese": "tự mãn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tự mãn · bộ 自 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 19 nét · thanh 4,3 · tần suất #28624"
+    },
+    {
+     "hanzi": "自强不息",
+     "pinyin": "zì qiáng bù xī",
+     "vietnamese": "không ngừng phấn đấu",
+     "note": "Hán-Việt: tự cường bất tức · bộ 自 · 32 nét · thanh 4,2,4,1 · tần suất #36274"
+    },
+    {
+     "hanzi": "自然而然",
+     "pinyin": "zì rán ér rán",
+     "vietnamese": "một cách không chủ ý",
+     "pos": "thành ngữ/cụm cố định",
+     "note": "thành ngữ/cụm cố định — Học nguyên cụm — không tách rời từng chữ. · Hán-Việt: tự nhiên nhi nhiên · bộ 自 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 36 nét · thanh 4,2,2,2 · tần suất #13203"
+    },
+    {
+     "hanzi": "自然界",
+     "pinyin": "zì rán jiè",
+     "vietnamese": "thiên nhiên",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tự nhiên giới · bộ 自 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 27 nét · thanh 4,2,4 · tần suất #14883"
+    },
+    {
+     "hanzi": "自如",
+     "pinyin": "zì rú",
+     "vietnamese": "không bị cản trở",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tự như · bộ 自 · bộ 女 \"Nữ giới\" — Chỉ phụ nữ, họ hàng bên ngoại/nữ, tính cách dịu dàng. · 12 nét · thanh 4,2 · tần suất #10772"
+    },
+    {
+     "hanzi": "自始至终",
+     "pinyin": "zì shǐ zhì zhōng",
+     "vietnamese": "từ đầu đến cuối (thành ngữ)",
+     "pos": "thành ngữ/cụm cố định",
+     "note": "thành ngữ/cụm cố định — Học nguyên cụm — không tách rời từng chữ. · Hán-Việt: tự thủy chí chung · bộ 自 · 28 nét · thanh 4,3,4,1 · tần suất #17560"
+    },
+    {
+     "hanzi": "自首",
+     "pinyin": "zì shǒu",
+     "vietnamese": "tự thú",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tự thủ · bộ 自 · 15 nét · thanh 4,3"
+    },
+    {
+     "hanzi": "自私",
+     "pinyin": "zì sī",
+     "vietnamese": "ích kỷ",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tự tư · bộ 自 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 13 nét · thanh 4,1 · tần suất #5778"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “自然而然” theo âm Hán-Việt “tự” rồi gắn nghĩa “một cách không chủ ý” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 自然而然 (zì rán ér rán) = một cách không chủ ý [Hán-Việt: tự]\n• 自强不息 (zì qiáng bù xī) = không ngừng phấn đấu [Hán-Việt: tự]\n• 自始至终 (zì shǐ zhì zhōng) = từ đầu đến cuối (thành ngữ) [Hán-Việt: tự]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 自 (tự)",
+   "seed": {
+    "hanzi": "自",
+    "pinyin": "zì",
+    "meaning": "(dạng kết hợp) tự; bản thân; từ; tự nhiên",
+    "hanviet": "tự",
+    "defEn": "self, private, personal; from; Kangxi radical 132",
+    "radical": "自",
+    "strokes": 6,
+    "level": 2
+   },
+   "items": [
+    {
+     "hanzi": "自负",
+     "pinyin": "zì fù",
+     "vietnamese": "tự phụ"
+    },
+    {
+     "hanzi": "自私",
+     "pinyin": "zìsī",
+     "vietnamese": "ích kỷ"
+    },
+    {
+     "hanzi": "自称",
+     "pinyin": "zìchēng",
+     "vietnamese": "tự xưng"
+    },
+    {
+     "hanzi": "自如",
+     "pinyin": "zìrú",
+     "vietnamese": "không bị cản trở"
+    },
+    {
+     "hanzi": "自然而然",
+     "pinyin": "zìrán’érrán",
+     "vietnamese": "một cách không chủ ý"
+    },
+    {
+     "hanzi": "自发",
+     "pinyin": "zìfā",
+     "vietnamese": "tự phát"
+    },
+    {
+     "hanzi": "自立",
+     "pinyin": "zìlì",
+     "vietnamese": "độc lập"
+    },
+    {
+     "hanzi": "自然界",
+     "pinyin": "zìránjiè",
+     "vietnamese": "thiên nhiên"
+    },
+    {
+     "hanzi": "自力更生",
+     "pinyin": "zìlì-gēngshēng",
+     "vietnamese": "tái sinh nhờ nỗ lực của chính mình (thành ngữ)"
+    },
+    {
+     "hanzi": "自始至终",
+     "pinyin": "zìshǐ-zhìzhōng",
+     "vietnamese": "từ đầu đến cuối (thành ngữ)"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 自称 (zì chēng) — tự xưng 自 = tự \"tự\" + 称 = xưng \"vừa\" Âm Hán-Việt ghép: tự xưng — gợi nhớ rất gần nghĩa thật. 2. 自发 (zì fā) — tự phát 自 = tự \"tự\" + 发 = phát \"gửi đi\" Âm Hán-Việt ghép: tự phát — gợi nhớ rất gần nghĩa thật. 3. 自费 (zì fèi) — tự trả chi phí 自 = tự \"tự\" + 费 = phí \"tốn\" Âm Hán-Việt ghép: tự phí — gợi nhớ rất gần nghĩa thật. 4. 自负 (zì fù) — tự phụ 自 = tự \"tự\" + 负 = phụ \"mang\" Âm Hán-Việt ghép: tự phụ — gợi nhớ rất gần nghĩa thật. 5. 自理 (zì lǐ) — tự chăm sóc bản thân 自 = tự \"tự\" + 理 = lý \"kết cấu\" Âm Hán-Việt ghép: tự lý — gợi nhớ rất gần nghĩa thật. 6. 自立 (zì lì) — độc lập 自 = tự \"tự\" + 立 = lập \"đứng\" Âm Hán-Việt ghép: tự lập — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 贝 — Vỏ sò / Tiền bạc thời cổ 费 (tốn) · 负 Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 2. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 3. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Ngân hàng & thủ tục (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "他打算取钱。",
+     "pinyin": "Tā dǎsuàn qǔ qián",
+     "vietnamese": "Anh ấy định rút tiền."
+    },
+    {
+     "hanzi": "咱们打算转账。",
+     "pinyin": "Zánmen dǎsuàn zhuǎnzhàng",
+     "vietnamese": "Chúng mình định chuyển khoản."
+    },
+    {
+     "hanzi": "我们打算问手续费。",
+     "pinyin": "Wǒmen dǎsuàn wèn shǒuxù fèi",
+     "vietnamese": "Chúng tôi định hỏi phí giao dịch."
+    },
+    {
+     "hanzi": "你打算填单子。",
+     "pinyin": "Nǐ dǎsuàn tián dānzi",
+     "vietnamese": "Bạn định điền biểu mẫu."
+    },
+    {
+     "hanzi": "他们打算排队办理。",
+     "pinyin": "Tāmen dǎsuàn páiduì bànlǐ",
+     "vietnamese": "Họ định xếp hàng làm thủ tục."
+    },
+    {
+     "hanzi": "他们会去银行。",
+     "pinyin": "Tāmen huì qù yínháng",
+     "vietnamese": "Họ sẽ đi ngân hàng."
+    },
+    {
+     "hanzi": "她会开户。",
+     "pinyin": "Tā huì kāi hù",
+     "vietnamese": "Chị ấy sẽ mở tài khoản."
+    },
+    {
+     "hanzi": "我会存钱。",
+     "pinyin": "Wǒ huì cún qián",
+     "vietnamese": "Tôi sẽ gửi tiền."
+    },
+    {
+     "hanzi": "你们会取钱。",
+     "pinyin": "Nǐmen huì qǔ qián",
+     "vietnamese": "Các bạn sẽ rút tiền."
+    },
+    {
+     "hanzi": "他会转账。",
+     "pinyin": "Tā huì zhuǎnzhàng",
+     "vietnamese": "Anh ấy sẽ chuyển khoản."
+    },
+    {
+     "hanzi": "咱们会问手续费。",
+     "pinyin": "Zánmen huì wèn shǒuxù fèi",
+     "vietnamese": "Chúng mình sẽ hỏi phí giao dịch."
+    },
+    {
+     "hanzi": "我们会填单子。",
+     "pinyin": "Wǒmen huì tián dānzi",
+     "vietnamese": "Chúng tôi sẽ điền biểu mẫu."
+    },
+    {
+     "hanzi": "你会排队办理。",
+     "pinyin": "Nǐ huì páiduì bànlǐ",
+     "vietnamese": "Bạn sẽ xếp hàng làm thủ tục."
+    },
+    {
+     "hanzi": "你能去银行。",
+     "pinyin": "Nǐ néng qù yínháng",
+     "vietnamese": "Bạn có thể đi ngân hàng."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "我喜欢玩游戏。",
+     "pinyin": "Wǒ xǐhuan wán yóuxì",
+     "vietnamese": "Tôi thích chơi game."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "你们喜欢下载游戏。",
+     "pinyin": "Nǐmen xǐhuan xiàzài yóuxì",
+     "vietnamese": "Các bạn thích tải game."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "他喜欢组队。",
+     "pinyin": "Tā xǐhuan zǔ duì",
+     "vietnamese": "Anh ấy thích tạo đội."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "咱们喜欢通关。",
+     "pinyin": "Zánmen xǐhuan tōngguān",
+     "vietnamese": "Chúng mình thích hoàn thành màn chơi."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "我们喜欢看直播。",
+     "pinyin": "Wǒmen xǐhuan kàn zhíbō",
+     "vietnamese": "Chúng tôi thích xem livestream."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "你喜欢送礼物。",
+     "pinyin": "Nǐ xǐhuan sòng lǐwù",
+     "vietnamese": "Bạn thích tặng quà."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"自如\" (zì rú)",
+     "options": [
+      "tự mãn",
+      "tự xưng",
+      "không bị cản trở",
+      "ích kỷ"
+     ],
+     "answer": 2,
+     "explain": "\"自如\" = không bị cản trở. Ví dụ: không bị cản trở"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"自力更生\" (zì lì gēng shēng)",
+     "options": [
+      "ích kỷ",
+      "một cách không chủ ý",
+      "tự phát",
+      "tái sinh nhờ nỗ lực của chính mình (thành ngữ)"
+     ],
+     "answer": 3,
+     "explain": "\"自力更生\" = tái sinh nhờ nỗ lực của chính mình (thành ngữ). Ví dụ: tái sinh nhờ nỗ lực của chính mình (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"自立\" (zì lì)",
+     "options": [
+      "tự thú",
+      "độc lập",
+      "một cách không chủ ý",
+      "tự mãn"
+     ],
+     "answer": 1,
+     "explain": "\"自立\" = độc lập. Ví dụ: độc lập"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"自然而然\"",
+     "options": [
+      "zì lì",
+      "zì qiáng bù xī",
+      "zì rán ér rán",
+      "zì shǒu"
+     ],
+     "answer": 2,
+     "explain": "\"自然而然\" đọc là zì rán ér rán = một cách không chủ ý."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"自力更生\"",
+     "options": [
+      "zì chēng",
+      "zì lì gēng shēng",
+      "zì shǐ zhì zhōng",
+      "zì lì"
+     ],
+     "answer": 1,
+     "explain": "\"自力更生\" đọc là zì lì gēng shēng = tái sinh nhờ nỗ lực của chính mình (thành ngữ)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们打算问手续费。\" nghĩa là gì?",
+     "options": [
+      "Chúng mình sẽ hỏi phí giao dịch",
+      "Tôi sẽ gửi tiền",
+      "Họ sẽ đi ngân hàng",
+      "Chúng tôi định hỏi phí giao dịch"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Chúng tôi định hỏi phí giao dịch."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你打算填单子。\" nghĩa là gì?",
+     "options": [
+      "Họ sẽ đi ngân hàng",
+      "Bạn sẽ xếp hàng làm thủ tục",
+      "Chúng tôi định hỏi phí giao dịch",
+      "Bạn định điền biểu mẫu"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Bạn định điền biểu mẫu."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我学了三年中文。\" (ví dụ 时间表示法 — 钟点表示法) nghĩa là gì?",
+     "options": [
+      "Chúng tôi định hỏi phí giao dịch",
+      "Anh ấy định rút tiền",
+      "Tôi học tiếng Trung ba năm",
+      "Chúng mình định chuyển khoản"
+     ],
+     "answer": 2,
+     "explain": "Đây là ví dụ của 时间表示法 — 钟点表示法: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: không ngừng phấn đấu",
+     "answer": "自强不息",
+     "explain": "Đáp án: 自强不息 (zì qiáng bù xī) = không ngừng phấn đấu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: tự mãn",
+     "answer": "自满",
+     "explain": "Đáp án: 自满 (zì mǎn) = tự mãn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: không bị cản trở",
+     "answer": "自如",
+     "explain": "Đáp án: 自如 (zì rú) = không bị cản trở."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “自如” (không bị cản trở): “自如” đọc là “＿＿”",
+     "answer": "zì rú",
+     "explain": "自如 đọc là zì rú = không bị cản trở."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"时间表示法 — 钟点表示法\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"老\" (lǎo) và \"牢\" (láo) chỉ khác thanh điệu. \"牢\" nghĩa là gì?",
+     "options": [
+      "tái sinh nhờ nỗ lực của chính mình (thành ngữ)",
+      "thiên nhiên",
+      "chắc chắn",
+      "độc lập"
+     ],
+     "answer": 2,
+     "explain": "\"老\" = tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặc quen thuộc · \"牢\" = chắc chắn — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"茶\" (chá) và \"叉\" (chā) chỉ khác thanh điệu. \"叉\" nghĩa là gì?",
+     "options": [
+      "không ngừng phấn đấu",
+      "thiên nhiên",
+      "tự thú",
+      "cái nĩa"
+     ],
+     "answer": 3,
+     "explain": "\"茶\" = Trà · \"叉\" = cái nĩa — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 他家的墙壁上画满了龙， / 柱子 / 上刻满了龙。",
+     "answer": "他家的墙壁上画满了龙，柱子上刻满了龙。",
+     "explain": "Câu đúng: 他家的墙壁上画满了龙，柱子上刻满了龙。 (Tā jiā de qiángbì shàng huàmǎn le lóng, zhùzi shàng kèmǎn le lóng.) — Tường nhà chàng vẽ kín rồng, cột nhà khắc kín rồng."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"干\", tổng 8 nét, âm Hán-Việt \"chung\", pinyin bắt đầu \"z\" — là chữ gì?",
+     "answer": "终 (zhōng) — cuối năm",
+     "explain": "Bộ 干 gợi nghĩa, 8 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (时间表示法 — 钟点表示法). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Tổng ôn tuần 143: Viết luận 400 chữ & dịch — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 时间表示法 — 钟点表示法.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: dịch Việt ↔ Trung đoạn 200 chữ"
+ ],
+ "summary": "Ngày 1069: Viết luận 400 chữ & dịch — Tình huống tổng hợp. 15 từ mới + 1 ngữ pháp (自称 自发 自费 自负 自理) — ngày mai: Tổng ôn tuần 143: Viết luận 400 chữ & dịch; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

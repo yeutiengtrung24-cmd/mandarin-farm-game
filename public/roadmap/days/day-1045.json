@@ -1,0 +1,1290 @@
+{
+ "meta": {
+  "day_id": 1045,
+  "day_code": "1045",
+  "theme": "Dự án mini chuyên ngành — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 12 từ mới; nắm: Soạn tài liệu hoặc thuyết trình 5 phút",
+  "week_topic": "Dự án mini chuyên ngành",
+  "week_global": 140,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 35,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "整治",
+   "pinyin": "zhěng zhì",
+   "hanViet": "chỉnh trì",
+   "vietBoi": "threnc thri",
+   "vietnamese": "đưa vào kiểm soát",
+   "strokes": 24,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "整治",
+    "pinyin": "zhěng zhì",
+    "vietnamese": "đưa vào kiểm soát"
+   }
+  },
+  {
+   "hanzi": "正版",
+   "pinyin": "zhèng bǎn",
+   "hanViet": "chánh bản",
+   "vietBoi": "threnc phan",
+   "vietnamese": "chính hãng",
+   "strokes": 13,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "正版",
+    "pinyin": "zhèng bǎn",
+    "vietnamese": "chính hãng"
+   }
+  },
+  {
+   "hanzi": "正当",
+   "pinyin": "zhèng dāng",
+   "hanViet": "chánh đương",
+   "vietBoi": "threnc thanc",
+   "vietnamese": "kịp thời",
+   "strokes": 11,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "正当",
+    "pinyin": "zhèng dāng",
+    "vietnamese": "kịp thời"
+   }
+  },
+  {
+   "hanzi": "正经",
+   "pinyin": "zhèng jīng",
+   "hanViet": "chánh kinh",
+   "vietBoi": "threnc ching",
+   "vietnamese": "đoan trang",
+   "strokes": 13,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "正经",
+    "pinyin": "zhèng jīng",
+    "vietnamese": "đoan trang"
+   }
+  },
+  {
+   "hanzi": "正能量",
+   "pinyin": "zhèng néng liàng",
+   "hanViet": "chánh năng lượng",
+   "vietBoi": "threnc nenc lianc",
+   "vietnamese": "năng lượng tích cực",
+   "strokes": 27,
+   "tone": [
+    4,
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "正能量",
+    "pinyin": "zhèng néng liàng",
+    "vietnamese": "năng lượng tích cực"
+   }
+  },
+  {
+   "hanzi": "正气",
+   "pinyin": "zhèng qì",
+   "hanViet": "chánh khí",
+   "vietBoi": "threnc chi",
+   "vietnamese": "bầu không khí lành mạnh",
+   "strokes": 9,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "正气",
+    "pinyin": "zhèng qì",
+    "vietnamese": "bầu không khí lành mạnh"
+   }
+  },
+  {
+   "hanzi": "正视",
+   "pinyin": "zhèng shì",
+   "hanViet": "chánh thị",
+   "vietBoi": "threnc sư",
+   "vietnamese": "đối mặt",
+   "strokes": 13,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "正视",
+    "pinyin": "zhèng shì",
+    "vietnamese": "đối mặt"
+   }
+  },
+  {
+   "hanzi": "正直",
+   "pinyin": "zhèng zhí",
+   "hanViet": "chánh trực",
+   "vietBoi": "threnc thri",
+   "vietnamese": "ngay thẳng",
+   "strokes": 13,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "从前有个县官，名叫张乖崖，为官非常正直。",
+    "pinyin": "Cóngqián yǒu gè xiànguān, míng jiào Zhāng Guāiyá, wéi guān fēicháng zhèngzhí.",
+    "vietnamese": "Ngày xưa có một vị quan huyện, tên gọi Trương Quai Nhai, làm quan rất ngay thẳng."
+   }
+  },
+  {
+   "hanzi": "正宗",
+   "pinyin": "zhèng zōng",
+   "hanViet": "chánh tông",
+   "vietBoi": "threnc xhonc",
+   "vietnamese": "trường phái chính thống",
+   "strokes": 13,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "名、形",
+   "band": 7,
+   "example": {
+    "hanzi": "离这里不远有一家非常正宗的中国饭馆。",
+    "pinyin": "Lí zhèlǐ bù yuǎn yǒu yì jiā fēicháng zhèngzhōng de Zhōngguó fànguǎn.",
+    "vietnamese": "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị."
+   }
+  },
+  {
+   "hanzi": "证券",
+   "pinyin": "zhèng quàn",
+   "hanViet": "chứng khoán",
+   "vietBoi": "chứng khoán",
+   "vietnamese": "chứng khoán có thể giao dịch",
+   "strokes": 15,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "证券",
+    "pinyin": "zhèng quàn",
+    "vietnamese": "chứng khoán có thể giao dịch"
+   }
+  },
+  {
+   "hanzi": "证人",
+   "pinyin": "zhèng rén",
+   "hanViet": "chứng nhân",
+   "vietBoi": "threnc ren",
+   "vietnamese": "nhân chứng",
+   "strokes": 9,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "证人",
+    "pinyin": "zhèng rén",
+    "vietnamese": "nhân chứng"
+   }
+  },
+  {
+   "hanzi": "郑重",
+   "pinyin": "zhèng zhòng",
+   "hanViet": "trịnh trọng",
+   "vietBoi": "threnc trung",
+   "vietnamese": "nghiêm túc",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "形",
+   "band": 7,
+   "example": {
+    "hanzi": "郑重",
+    "pinyin": "zhèng zhòng",
+    "vietnamese": "nghiêm túc"
+   }
+  },
+  {
+   "hanzi": "政党",
+   "pinyin": "zhèng dǎng",
+   "hanViet": "chánh đảng",
+   "vietBoi": "threnc thanc",
+   "vietnamese": "đảng chính trị",
+   "strokes": 19,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "政党",
+    "pinyin": "zhèng dǎng",
+    "vietnamese": "đảng chính trị"
+   }
+  },
+  {
+   "hanzi": "政权",
+   "pinyin": "zhèng quán",
+   "hanViet": "chánh quyền",
+   "vietBoi": "threnc xhuan",
+   "vietnamese": "chế độ",
+   "strokes": 15,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "政权",
+    "pinyin": "zhèng quán",
+    "vietnamese": "chế độ"
+   }
+  },
+  {
+   "hanzi": "之际",
+   "pinyin": "zhī jì",
+   "hanViet": "chi tế",
+   "vietBoi": "chi tế",
+   "vietnamese": "trong lúc",
+   "strokes": 10,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "之际",
+    "pinyin": "zhī jì",
+    "vietnamese": "trong lúc"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_1045_1",
+   "title": "时间表示法 — 钟点表示法",
+   "rule": "Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+   "example": {
+    "hanzi": "我学了三年中文。",
+    "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+    "vietnamese": "Tôi học tiếng Trung ba năm."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "Soạn tài liệu hoặc thuyết trình 5 phút"
+ ],
+ "exercises": [
+  {
+   "id": "e_1045_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “证人”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Ngày xưa có một vị quan huyện, ",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。从前有个县官，名叫张乖崖，为官非常正直。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。从前有个县官，名叫张乖崖，为官非常正直。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "nhân chứng",
+      "kịp thời",
+      "đứng",
+      "lái tàu (một con thuyền)"
+     ],
+     "answer": "nhân chứng",
+     "hint": "“证人” = nhân chứng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “正宗”: Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị. Ngày xưa có một vị quan huyện, ",
+     "hanzi": "离这里不远有一家非常正宗的中国饭馆。从前有个县官，名叫张乖崖，为官非常正直。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。从前有个县官，名叫张乖崖，为官非常正直。明天晚上我要去电影院看新上映的电影。服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "trường phái chính thống",
+      "kịp thời",
+      "đứng",
+      "lái tàu (một con thuyền)"
+     ],
+     "answer": "trường phái chính thống",
+     "hint": "“正宗” = trường phái chính thống"
+    }
+   ]
+  },
+  {
+   "id": "e_1045_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。",
+     "options": [
+      "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+      "nghĩa đen: buổi sáng nói ba nhưng buổi tối nói bốn (thành ngữ)",
+      "ngay thẳng",
+      "rung động"
+     ],
+     "answer": "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "服务员，买单！请问可以微信或者支付宝支付吗？",
+     "options": [
+      "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+      "nghĩa đen: buổi sáng nói ba nhưng buổi tối nói bốn (thành ngữ)",
+      "ngay thẳng",
+      "rung động"
+     ],
+     "answer": "Phục vụ ơi, thanh toán! Xin hỏi có thể trả bằng WeChat hoặc Alipay không?",
+     "hint": "服务员，买单！请问可以微信或者支付宝支付吗？"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "从前有个县官，名叫张乖崖，为官非常正直。",
+     "options": [
+      "Ngày xưa có một vị quan huyện, tên gọi Trương Quai Nhai, làm quan rất ngay thẳng.",
+      "nghĩa đen: buổi sáng nói ba nhưng buổi tối nói bốn (thành ngữ)",
+      "ngay thẳng",
+      "rung động"
+     ],
+     "answer": "Ngày xưa có một vị quan huyện, tên gọi Trương Quai Nhai, làm quan rất ngay thẳng.",
+     "hint": "从前有个县官，名叫张乖崖，为官非常正直。"
+    }
+   ]
+  },
+  {
+   "id": "e_1045_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.”",
+     "options": [
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "明天晚上我要去电影院看新上映的电影。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "从前有个县官，名叫张乖崖，为官非常正直。"
+     ],
+     "answer": "离这里不远有一家非常正宗的中国饭馆。",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。 — Lí zhèlǐ bù yuǎn yǒu yì jiā fēicháng zhèngzhōng de Zhōngguó fànguǎn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Ngày xưa có một vị quan huyện, tên gọi Trương Quai Nhai, làm quan rất ngay thẳng.”",
+     "options": [
+      "从前有个县官，名叫张乖崖，为官非常正直。",
+      "明天晚上我要去电影院看新上映的电影。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "离这里不远有一家非常正宗的中国饭馆。"
+     ],
+     "answer": "从前有个县官，名叫张乖崖，为官非常正直。",
+     "hint": "从前有个县官，名叫张乖崖，为官非常正直。 — Cóngqián yǒu gè xiànguān, míng jiào Zhāng Guāiyá, wéi guān fēicháng zhèngzhí."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.”",
+     "options": [
+      "明天晚上我要去电影院看新上映的电影。",
+      "从前有个县官，名叫张乖崖，为官非常正直。",
+      "服务员，买单！请问可以微信或者支付宝支付吗？",
+      "离这里不远有一家非常正宗的中国饭馆。"
+     ],
+     "answer": "明天晚上我要去电影院看新上映的电影。",
+     "hint": "明天晚上我要去电影院看新上映的电影。 — Míngtiān wǎnshang wǒ yào qù diànyǐngyuàn kàn xīn shàngyìng de diànyǐng."
+    }
+   ]
+  },
+  {
+   "id": "e_1045_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ngày xưa có một vị quan huyện, tên gọi Trương Quai Nhai, làm quan rất ngay thẳng.”",
+     "hanzi": "从前有个县官，名叫张乖崖，为官非常____。",
+     "pinyin": "Cóngqián yǒu gè xiànguān, míng jiào Zhāng Guāiyá, wéi guān fēicháng zhèngzhí.",
+     "speech": "从前有个县官，名叫张乖崖，为官非常正直。",
+     "options": [
+      "正直",
+      "征集",
+      "阵容",
+      "张贴"
+     ],
+     "answer": "正直",
+     "hint": "Đáp án: 正直 = ngay thẳng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.”",
+     "hanzi": "离这里不远有一家非常____的中国饭馆。",
+     "pinyin": "Lí zhèlǐ bù yuǎn yǒu yì jiā fēicháng zhèngzhōng de Zhōngguó fànguǎn.",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。",
+     "options": [
+      "正宗",
+      "征集",
+      "阵容",
+      "张贴"
+     ],
+     "answer": "正宗",
+     "hint": "Đáp án: 正宗 = trường phái chính thống"
+    }
+   ]
+  },
+  {
+   "id": "e_1045_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “正气”",
+     "hanzi": "正气",
+     "pinyin": "zhèng qì",
+     "speech": "正气",
+     "options": [
+      "bầu không khí lành mạnh",
+      "nhúng vào (mực, nước sốt, v.v.)",
+      "ở bên nhau mọi lúc (thành ngữ)",
+      "theo lệ"
+     ],
+     "answer": "bầu không khí lành mạnh",
+     "hint": "正气 — zhèng qì — bầu không khí lành mạnh"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “郑重”",
+     "hanzi": "郑重",
+     "pinyin": "zhèng zhòng",
+     "speech": "郑重",
+     "options": [
+      "nghiêm túc",
+      "nhúng vào (mực, nước sốt, v.v.)",
+      "ở bên nhau mọi lúc (thành ngữ)",
+      "theo lệ"
+     ],
+     "answer": "nghiêm túc",
+     "hint": "郑重 — zhèng zhòng — nghiêm túc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “证人”",
+     "hanzi": "证人",
+     "pinyin": "zhèng rén",
+     "speech": "证人",
+     "options": [
+      "nhân chứng",
+      "nhúng vào (mực, nước sốt, v.v.)",
+      "ở bên nhau mọi lúc (thành ngữ)",
+      "theo lệ"
+     ],
+     "answer": "nhân chứng",
+     "hint": "证人 — zhèng rén — nhân chứng"
+    }
+   ]
+  },
+  {
+   "id": "e_1045_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “正版”",
+     "hanzi": "正版",
+     "pinyin": "zhèng bǎn",
+     "speech": "正版",
+     "options": [
+      "chính hãng",
+      "chăm sóc",
+      "chứng khoán có thể giao dịch",
+      "tranh chấp"
+     ],
+     "answer": "chính hãng",
+     "hint": "正版 — zhèng bǎn — chính hãng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “证券”",
+     "hanzi": "证券",
+     "pinyin": "zhèng quàn",
+     "speech": "证券",
+     "options": [
+      "chứng khoán có thể giao dịch",
+      "chăm sóc",
+      "trường phái chính thống",
+      "tranh chấp"
+     ],
+     "answer": "chứng khoán có thể giao dịch",
+     "hint": "证券 — zhèng quàn — chứng khoán có thể giao dịch"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “正直”",
+     "hanzi": "正直",
+     "pinyin": "zhèng zhí",
+     "speech": "正直",
+     "options": [
+      "ngay thẳng",
+      "chăm sóc",
+      "chứng khoán có thể giao dịch",
+      "tranh chấp"
+     ],
+     "answer": "ngay thẳng",
+     "hint": "正直 — zhèng zhí — ngay thẳng"
+    }
+   ]
+  },
+  {
+   "id": "e_1045_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "正视",
+     "pinyin": "zhèng shì",
+     "speech": "正视",
+     "options": [
+      "đối mặt",
+      "tranh chấp",
+      "trang trí đèn lồng và băng rôn màu sắc (thành ngữ)",
+      "mời thầu"
+     ],
+     "answer": "đối mặt",
+     "hint": "正视 — zhèng shì — đối mặt"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "整治",
+     "pinyin": "zhěng zhì",
+     "speech": "整治",
+     "options": [
+      "đưa vào kiểm soát",
+      "tranh chấp",
+      "trang trí đèn lồng và băng rôn màu sắc (thành ngữ)",
+      "mời thầu"
+     ],
+     "answer": "đưa vào kiểm soát",
+     "hint": "整治 — zhěng zhì — đưa vào kiểm soát"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "正当",
+     "pinyin": "zhèng dāng",
+     "speech": "正当",
+     "options": [
+      "kịp thời",
+      "tranh chấp",
+      "trang trí đèn lồng và băng rôn màu sắc (thành ngữ)",
+      "mời thầu"
+     ],
+     "answer": "kịp thời",
+     "hint": "正当 — zhèng dāng — kịp thời"
+    }
+   ]
+  },
+  {
+   "id": "e_1045_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "正能量",
+     "pinyin": "zhèng néng liàng",
+     "speech": "正能量",
+     "options": [
+      "năng lượng tích cực",
+      "chân lý",
+      "che",
+      "tuyển dụng"
+     ],
+     "answer": "năng lượng tích cực",
+     "hint": "正能量 — zhèng néng liàng — năng lượng tích cực"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "证券",
+     "pinyin": "zhèng quàn",
+     "speech": "证券",
+     "options": [
+      "chứng khoán có thể giao dịch",
+      "chân lý",
+      "che",
+      "tuyển dụng"
+     ],
+     "answer": "chứng khoán có thể giao dịch",
+     "hint": "证券 — zhèng quàn — chứng khoán có thể giao dịch"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "整治",
+     "pinyin": "zhěng zhì",
+     "speech": "整治",
+     "options": [
+      "đưa vào kiểm soát",
+      "chân lý",
+      "che",
+      "tuyển dụng"
+     ],
+     "answer": "đưa vào kiểm soát",
+     "hint": "整治 — zhěng zhì — đưa vào kiểm soát"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Dự án mini chuyên ngành. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 盏(zhǎn)、展望(zhǎn wàng)、辗转(zhǎn zhuǎn)、占领(zhàn lǐng)、占用(zhàn yòng)、战场(zhàn chǎng)、战略(zhàn lüè)、战士(zhàn shì)、战术(zhàn shù)、战役(zhàn yì)、战友(zhàn yǒu)、站立(zhàn lì)、绽放(zhàn fàng)、蘸(zhàn)、张灯结彩(zhāng dēng jié cǎi)、张贴(zhāng tiē)、张扬(Zhāng Yáng)、章程(zhāng chéng)、长相(zhǎng xiàng)、涨幅(zhǎng fú)、掌舵(zhǎng duò)、掌管(zhǎng guǎn)、帐篷(zhàng peng)、胀(zhàng)、招标(zhāo biāo)、招揽(zhāo lǎn)、招募(zhāo mù)、招牌(zhāo pai)、招商(zhāo shāng)、招数(zhāo shù)、朝气蓬勃(zhāo qì péng bó)、朝三暮四(zhāo sān mù sì)、朝夕相处(zhāo xī xiāng chǔ)、着迷(zháo mí)、沼泽(zhǎo zé)、召集(zhào jí)、兆头(zhào tou)、照办(zhào bàn)、照常(zhào cháng)、照例(zhào lì)、照料(zhào liào)、照射(zhào shè)、照样(zhào yàng)、照耀(zhào yào)、罩(zhào)、肇事(zhào shì)、折腾(zhē teng)、遮(zhē)、遮盖(zhē gài)、折叠(zhé dié)、折合(zhé hé)、折磨(zhé mó)、折射(zhé shè)、哲理(zhé lǐ)、针锋相对(zhēn fēng xiāng duì)、针灸(zhēn jiǔ)、侦查(zhēn chá)、侦探(zhēn tàn)、珍藏(zhēn cáng)、珍视(zhēn shì)、珍稀(zhēn xī)、珍重(zhēn zhòng)、真空(zhēn kōng)、真理(zhēn lǐ)、真情(zhēn qíng)、真是(zhēn shi)、真心(zhēn xīn)、真挚(zhēn zhì)、斟酌(zhēn zhuó)、诊所(zhěn suǒ)、枕(zhěn)、阵地(zhèn dì)、阵容(zhèn róng)、阵营(zhèn yíng)、振动(zhèn dòng)、振奋(zhèn fèn)、振兴(Zhèn xīng)、振作(zhèn zuò)、震(zhèn)、震荡(zhèn dàng)、震动(zhèn dòng)、震撼(zhèn hàn)、震惊(zhèn jīng)、正月(Zhēng yuè)、争辩(zhēng biàn)、争端(zhēng duān)、争分夺秒(zhēng fēn duó miǎo)、争光(zhēng guāng)、争气(zhēng qì)、争先恐后(zhēng xiān kǒng hòu)、争相(zhēng xiāng)、争执(zhēng zhí)、征(zhēng)、征服(zhēng fú)、征集(zhēng jí)、征收(zhēng shōu)、挣扎(zhēng zhá)、症结(zhēng jié)、蒸(zhēng)、蒸发(zhēng fā)、拯救(zhěng jiù)、整顿(zhěng dùn)、整合(zhěng hé)、整洁(zhěng jié)、整数(zhěng shù)、整治(zhěng zhì)、正版(zhèng bǎn)、正当(zhèng dāng)、正经(zhèng jīng)、正能量(zhèng néng liàng)、正气(zhèng qì)、正视(zhèng shì)、正直(zhèng zhí)、正宗(zhèng zōng)、证券(zhèng quàn)、证人(zhèng rén)、郑重(zhèng zhòng)、政党(zhèng dǎng)、政权(zhèng quán)、之际(zhī jì). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "整治",
+   "pinyin": "zhěng zhì"
+  },
+  {
+   "hanzi": "正版",
+   "pinyin": "zhèng bǎn"
+  },
+  {
+   "hanzi": "正当",
+   "pinyin": "zhèng dāng"
+  },
+  {
+   "hanzi": "正经",
+   "pinyin": "zhèng jīng"
+  },
+  {
+   "hanzi": "正能量",
+   "pinyin": "zhèng néng liàng"
+  },
+  {
+   "hanzi": "正气",
+   "pinyin": "zhèng qì"
+  },
+  {
+   "hanzi": "正视",
+   "pinyin": "zhèng shì"
+  },
+  {
+   "hanzi": "正直",
+   "pinyin": "zhèng zhí"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Dự án mini chuyên ngành. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Dự án mini chuyên ngành. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: Soạn tài liệu hoặc thuyết trình 5 phút Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 时间表示法 — 钟点表示法",
+   "body": "\"时间表示法 — 钟点表示法\" thuộc nhóm cách diễn đạt thời gian (时间表示法). Tiếng Trung diễn đạt thời gian rất trực quan: 点 chỉ giờ, 分 chỉ phút, 半 chỉ nửa, 刻 chỉ 15 phút. Thứ tự thời gian luôn là LỚN → NHỎ: 年→月→日→点→分, giống \"2025年3月5日下午3点\" — đọc từ năm xuống phút. Ngày trong tuần: 星期一 đến 星期日; lễ: 春节, 中秋节. Mẫu câu: Thời gian lớn → nhỏ: 年 → 月 → 日 → 点 → 分. Giải thích: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu. Ví dụ: 我学了三年中文。 (Wǒ xué le sān nián Zhōngwén.) — Tôi học tiếng Trung ba năm. ⚠️ Lỗi kinh điển: đọc thời gian sai thứ tự — phải lớn → nhỏ (3月5日 chứ không 5日3月). Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我学了三年中文。",
+     "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+     "vietnamese": "Tôi học tiếng Trung ba năm.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 静夜思 (Tĩnh Dạ Tứ — Cảm nghĩ đêm thanh tĩnh) (《静夜思》 — Lý Bạch (李白)):\n床前明月光，疑是地上霜。举头望明月，低头思故乡。\nChuáng qián míngyuè guāng, yí shì dìshàng shuāng. Jǔ tóu wàng míngyuè, dī tóu sī gùxiāng.\nÁnh trăng sáng rọi đầu giường, ngỡ là sương muối phủ mặt đất. Ngẩng đầu ngắm vầng trăng sáng, cúi đầu nhớ quê hương. Thành ngữ hôm nay — 不忮不求 (bù zhì bù qiú): (thành ngữ) không ghen tị hay tham lam Tục ngữ: 走后门 (zǒu hòumén) — Chạy chọt, dùng quan hệ riêng để đạt mục đích\nNghĩa đen: Đi cửa sau\nVí dụ: 他凭真本事考上的，绝对没有走后门。 Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "整治",
+     "pinyin": "zhěng zhì",
+     "vietnamese": "đưa vào kiểm soát",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: chỉnh trì · bộ 攵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 24 nét · thanh 3,4 · tần suất #18458"
+    },
+    {
+     "hanzi": "正版",
+     "pinyin": "zhèng bǎn",
+     "vietnamese": "chính hãng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chánh bản · bộ 止 · 13 nét · thanh 4,3 · tần suất #46413"
+    },
+    {
+     "hanzi": "正当",
+     "pinyin": "zhèng dāng",
+     "vietnamese": "kịp thời",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: chánh đương · bộ 止 · 11 nét · thanh 4,1 · tần suất #4824"
+    },
+    {
+     "hanzi": "正经",
+     "pinyin": "zhèng jīng",
+     "vietnamese": "đoan trang",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: chánh kinh · bộ 止 · bộ 纟 \"Sợi tơ / Dây dệt lụa\" — Chỉ sợi vải, sự gắn kết, dệt may, màu sắc may mặc. · 13 nét · thanh 4,1 · tần suất #8992"
+    },
+    {
+     "hanzi": "正能量",
+     "pinyin": "zhèng néng liàng",
+     "vietnamese": "năng lượng tích cực",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chánh năng lượng · bộ 止 · 27 nét · thanh 4,2,4 · tần suất #1000000"
+    },
+    {
+     "hanzi": "正气",
+     "pinyin": "zhèng qì",
+     "vietnamese": "bầu không khí lành mạnh",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chánh khí · bộ 止 · 9 nét · thanh 4,4 · tần suất #27510"
+    },
+    {
+     "hanzi": "正视",
+     "pinyin": "zhèng shì",
+     "vietnamese": "đối mặt",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: chánh thị · bộ 止 · bộ 阝 \"Đồi núi (trái) / Vùng đất (phải)\" — Đứng bên trái chỉ đồi núi/bậc thang (院, 阳, 阴); đứng bên phải chỉ địa danh/thành thị (都, 邮, 那). · 13 nét · thanh 4,4 · tần suất #13172"
+    },
+    {
+     "hanzi": "正直",
+     "pinyin": "zhèng zhí",
+     "vietnamese": "ngay thẳng",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: chánh trực · bộ 止 · bộ 目 \"Đôi mắt / Mục tiêu\" — Chỉ mắt, tầm nhìn, quan sát, giấc ngủ. · 13 nét · thanh 4,2 · tần suất #10756",
+     "example": {
+      "hanzi": "从前有个县官，名叫张乖崖，为官非常正直。",
+      "pinyin": "Cóngqián yǒu gè xiànguān, míng jiào Zhāng Guāiyá, wéi guān fēicháng zhèngzhí.",
+      "vietnamese": "Ngày xưa có một vị quan huyện, tên gọi Trương Quai Nhai, làm quan rất ngay thẳng."
+     }
+    },
+    {
+     "hanzi": "正宗",
+     "pinyin": "zhèng zōng",
+     "vietnamese": "trường phái chính thống",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chánh tông · bộ 止 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 13 nét · thanh 4,1 · tần suất #12466",
+     "example": {
+      "hanzi": "离这里不远有一家非常正宗的中国饭馆。",
+      "pinyin": "Lí zhèlǐ bù yuǎn yǒu yì jiā fēicháng zhèngzhōng de Zhōngguó fànguǎn.",
+      "vietnamese": "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị."
+     }
+    },
+    {
+     "hanzi": "证券",
+     "pinyin": "zhèng quàn",
+     "vietnamese": "chứng khoán có thể giao dịch",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chứng khoán · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 15 nét · thanh 4,4"
+    },
+    {
+     "hanzi": "证人",
+     "pinyin": "zhèng rén",
+     "vietnamese": "nhân chứng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chứng nhân · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 9 nét · thanh 4,2 · tần suất #6180"
+    },
+    {
+     "hanzi": "郑重",
+     "pinyin": "zhèng zhòng",
+     "vietnamese": "nghiêm túc",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: trịnh trọng · bộ 阝 · bộ 阝 \"Đồi núi (trái) / Vùng đất (phải)\" — Đứng bên trái chỉ đồi núi/bậc thang (院, 阳, 阴); đứng bên phải chỉ địa danh/thành thị (都, 邮, 那). · 17 nét · thanh 4,4 · tần suất #11923"
+    },
+    {
+     "hanzi": "政党",
+     "pinyin": "zhèng dǎng",
+     "vietnamese": "đảng chính trị",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chánh đảng · bộ 攵 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 19 nét · thanh 4,3 · tần suất #12675"
+    },
+    {
+     "hanzi": "政权",
+     "pinyin": "zhèng quán",
+     "vietnamese": "chế độ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chánh quyền · bộ 攵 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 15 nét · thanh 4,2 · tần suất #7321"
+    },
+    {
+     "hanzi": "之际",
+     "pinyin": "zhī jì",
+     "vietnamese": "trong lúc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chi tế · bộ 丿 · bộ 囗 \"Bao vây / Bức tường thành\" — Chỉ ranh giới, quốc gia, khu vườn, bao quanh. · 10 nét · thanh 1,4"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “正能量” theo âm Hán-Việt “chánh” rồi gắn nghĩa “năng lượng tích cực” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 正能量 (zhèng néng liàng) = năng lượng tích cực [Hán-Việt: chánh]\n• 整治 (zhěng zhì) = đưa vào kiểm soát [Hán-Việt: chỉnh]\n• 政党 (zhèng dǎng) = đảng chính trị [Hán-Việt: chánh]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 正 (chánh)",
+   "seed": {
+    "hanzi": "正",
+    "pinyin": "zhèng",
+    "meaning": "tháng đầu tiên của năm âm lịch; thẳng; nghiêm túc; đúng đắn",
+    "hanviet": "chánh",
+    "defEn": "right, proper, correct",
+    "radical": "止",
+    "strokes": 5,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "正当",
+     "pinyin": "zhèngdàng",
+     "vietnamese": "kịp thời"
+    },
+    {
+     "hanzi": "正经",
+     "pinyin": "zhèngjing",
+     "vietnamese": "đoan trang"
+    },
+    {
+     "hanzi": "正直",
+     "pinyin": "zhèngzhí",
+     "vietnamese": "ngay thẳng"
+    },
+    {
+     "hanzi": "正宗",
+     "pinyin": "zhèngzōng",
+     "vietnamese": "trường phái chính thống"
+    },
+    {
+     "hanzi": "正视",
+     "pinyin": "zhèngshì",
+     "vietnamese": "đối mặt"
+    },
+    {
+     "hanzi": "正气",
+     "pinyin": "zhèngqì",
+     "vietnamese": "bầu không khí lành mạnh"
+    },
+    {
+     "hanzi": "正版",
+     "pinyin": "zhèngbǎn",
+     "vietnamese": "chính hãng"
+    },
+    {
+     "hanzi": "正能量",
+     "pinyin": "zhèngnéngliàng",
+     "vietnamese": "năng lượng tích cực"
+    },
+    {
+     "hanzi": "正在",
+     "pinyin": "zhèngzài",
+     "vietnamese": "đang ở (thời điểm đó)"
+    },
+    {
+     "hanzi": "正是",
+     "pinyin": "zhèng shì",
+     "vietnamese": "chính xác là"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 整治 (zhěng zhì) — đưa vào kiểm soát 整 = chỉnh \"toàn bộ\" + 治 = trì \"quản lý\" Âm Hán-Việt ghép: chỉnh trì — gợi nhớ rất gần nghĩa thật. 2. 正版 (zhèng bǎn) — chính hãng 正 = chánh \"thẳng\" + 版 = bản \"một đăng ký\" Âm Hán-Việt ghép: chánh bản — gợi nhớ rất gần nghĩa thật. 3. 正当 (zhèng dāng) — kịp thời 正 = chánh \"thẳng\" + 当 = đương \"đong\" Âm Hán-Việt ghép: chánh đương — gợi nhớ rất gần nghĩa thật. 4. 正经 (zhèng jīng) — đoan trang 正 = chánh \"thẳng\" + 经 = kinh \"kinh điển\" Âm Hán-Việt ghép: chánh kinh — gợi nhớ rất gần nghĩa thật. 5. 正气 (zhèng qì) — bầu không khí lành mạnh 正 = chánh \"thẳng\" + 气 = khí \"khí\" Âm Hán-Việt ghép: chánh khí — gợi nhớ rất gần nghĩa thật. 6. 正视 (zhèng shì) — đối mặt 正 = chánh \"thẳng\" + 视 = thị \"khinh bỉ\" Âm Hán-Việt ghép: chánh thị — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 里 — Lý 量 (đo lường) · 重 (lặp lại) 2. Bộ 阝 — Đồi núi (trái) / Vùng đất (phải) 视 (khinh bỉ) · 郑 (nghiêm túc) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 2. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 3. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Ngụ ngôn: 买椟还珠 (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "楚国有个珠宝商人，他有一颗特别名贵的珍珠。",
+     "pinyin": "Chǔguó yǒu gè zhūbǎo shāngrén, tā yǒu yì kē tèbié míngguì de zhēnzhū.",
+     "vietnamese": "Ở nước Sở có một thương nhân bán đồ trang sức, chàng có một viên ngọc trai đặc biệt quý giá."
+    },
+    {
+     "hanzi": "为了把珍珠卖个好价钱，他动了不少脑筋。",
+     "pinyin": "Wèile bǎ zhēnzhū mài ge hǎo jiàqián, tā dòng le bùshǎo nǎojīn.",
+     "vietnamese": "Để bán viên ngọc trai được giá, chàng ta động não không ít."
+    },
+    {
+     "hanzi": "他用名贵的香木做了一个精美的盒子。",
+     "pinyin": "Tā yòng míngguì de xiāngmù zuò le yí gè jīngměi de hézi.",
+     "vietnamese": "Chàng ta dùng gỗ quí thơm làm một cái hộp tinh xảo."
+    },
+    {
+     "hanzi": "盒子上雕刻着漂亮的玫瑰花边，还熏了浓浓的香味。",
+     "pinyin": "Hézi shàng diāokè zhe piàoliang de méiguī huābiān, hái xūn le nóngnóng de xiāngwèi.",
+     "vietnamese": "Trên hộp chạm khắc viền hoa hồng đẹp mắt, còn hun thơm ngào ngạt."
+    },
+    {
+     "hanzi": "他把珍珠小心地放进盒子里，拿到郑国去卖。",
+     "pinyin": "Tā bǎ zhēnzhū xiǎoxīn de fàng jìn hézi lǐ, ná dào Zhèngguó qù mài.",
+     "vietnamese": "Chàng ta đặt viên ngọc trai cẩn thận vào trong hộp, đem sang nước Trịnh bán."
+    },
+    {
+     "hanzi": "郑国来了个买主，捧着盒子看了又看，爱不释手。",
+     "pinyin": "Zhèngguó lái le gè mǎizhǔ, pěng zhe hézi kàn le yòu kàn, àibùshìshǒu.",
+     "vietnamese": "Tại nước Trịnh có người đến mua, ôm cái hộp nhìn đi nhìn lại, yêu không nỡ buông tay."
+    },
+    {
+     "hanzi": "他痛痛快快地付了钱，把盒子小心地收了起来。",
+     "pinyin": "Tā tòngtòng-kuàikuài de fù le qián, bǎ hézi xiǎoxīn de shōu le qǐlái.",
+     "vietnamese": "Chàng ta vui vẻ trả đủ tiền, cất kỹ cái hộp lại."
+    },
+    {
+     "hanzi": "可是临走时，他却打开盒子，把珍珠取出来还给了商人。",
+     "pinyin": "Kěshì lín zǒu shí, tā què dǎkāi hézi, bǎ zhēnzhū qǔ chūlái huán gěi le shāngrén.",
+     "vietnamese": "Nhưng lúc ra về, chàng ta lại mở hộp ra, lấy viên ngọc trai trả lại cho thương nhân."
+    },
+    {
+     "hanzi": "原来他只喜欢那个漂亮的盒子，根本不稀罕珍珠。",
+     "pinyin": "Yuánlái tā zhǐ xǐhuān nàge piàoliang de hézi, gēnběn bù xīhan zhēnzhū.",
+     "vietnamese": "Hóa ra chàng ta chỉ thích cái hộp đẹp, còn viên ngọc trai thì chẳng màng gì cả."
+    },
+    {
+     "hanzi": "商人捧着还回来的珍珠，半天说不出话来。",
+     "pinyin": "Shāngrén pěng zhe huán huílái de zhēnzhū, bàntiān shuō bù chū huà lái.",
+     "vietnamese": "Thương nhân cầm viên ngọc trai được trả lại, nửa ngày không nói ra lời."
+    },
+    {
+     "hanzi": "他本来是卖珍珠的，没想到买主看中的却是盒子。",
+     "pinyin": "Tā běnlái shì mài zhēnzhū de, méi xiǎngdào mǎizhǔ kànzhòng de què shì hézi.",
+     "vietnamese": "Chàng vốn dĩ bán ngọc trai, ai ngờ người mua lại để mắt vào cái hộp."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "她不喜欢备份资料。",
+     "pinyin": "Tā bù xǐhuan bèifèn zīliào",
+     "vietnamese": "Chị ấy không thích sao lưu tài liệu."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "她经常开机。",
+     "pinyin": "Tā jīngcháng kāi jī",
+     "vietnamese": "Chị ấy thường bật máy."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "我经常关机。",
+     "pinyin": "Wǒ jīngcháng guān jī",
+     "vietnamese": "Tôi thường tắt máy."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "你们经常保存文件。",
+     "pinyin": "Nǐmen jīngcháng bǎocún wénjiàn",
+     "vietnamese": "Các bạn thường lưu file."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "他经常复制粘贴。",
+     "pinyin": "Tā jīngcháng fùzhì zhāntiē",
+     "vietnamese": "Anh ấy thường copy dán."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "咱们经常建文件夹。",
+     "pinyin": "Zánmen jīngcháng jiàn wénjiànjiā",
+     "vietnamese": "Chúng mình thường tạo thư mục."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"正能量\" (zhèng néng liàng)",
+     "options": [
+      "trường phái chính thống",
+      "năng lượng tích cực",
+      "ngay thẳng",
+      "đảng chính trị"
+     ],
+     "answer": 1,
+     "explain": "\"正能量\" = năng lượng tích cực. Ví dụ: năng lượng tích cực"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"正当\" (zhèng dāng)",
+     "options": [
+      "đối mặt",
+      "kịp thời",
+      "năng lượng tích cực",
+      "đảng chính trị"
+     ],
+     "answer": 1,
+     "explain": "\"正当\" = kịp thời. Ví dụ: kịp thời"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"之际\" (zhī jì)",
+     "options": [
+      "nhân chứng",
+      "trong lúc",
+      "đưa vào kiểm soát",
+      "chế độ"
+     ],
+     "answer": 1,
+     "explain": "\"之际\" = trong lúc. Ví dụ: trong lúc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"证券\"",
+     "options": [
+      "zhèng quàn",
+      "zhěng zhì",
+      "zhèng dāng",
+      "zhèng zhòng"
+     ],
+     "answer": 0,
+     "explain": "\"证券\" đọc là zhèng quàn = chứng khoán có thể giao dịch."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"正版\"",
+     "options": [
+      "zhěng zhì",
+      "zhèng zhí",
+      "zhèng dǎng",
+      "zhèng bǎn"
+     ],
+     "answer": 3,
+     "explain": "\"正版\" đọc là zhèng bǎn = chính hãng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"原来他只喜欢那个漂亮的盒子，根本不稀罕珍珠。\" nghĩa là gì?",
+     "options": [
+      "Thương nhân cầm viên ngọc trai được trả lại, nửa ngày không nói ra lời",
+      "Hóa ra chàng ta chỉ thích cái hộp đẹp, còn viên ngọc trai thì chẳng màng gì cả",
+      "Chàng ta đặt viên ngọc trai cẩn thận vào trong hộp, đem sang nước Trịnh bán",
+      "Nhưng lúc ra về, chàng ta lại mở hộp ra, lấy viên ngọc trai trả lại cho thương nhân"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Hóa ra chàng ta chỉ thích cái hộp đẹp, còn viên ngọc trai thì chẳng màng gì cả."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他本来是卖珍珠的，没想到买主看中的却是盒子。\" nghĩa là gì?",
+     "options": [
+      "Chàng ta vui vẻ trả đủ tiền, cất kỹ cái hộp lại",
+      "Chàng ta đặt viên ngọc trai cẩn thận vào trong hộp, đem sang nước Trịnh bán",
+      "Chàng vốn dĩ bán ngọc trai, ai ngờ người mua lại để mắt vào cái hộp",
+      "Ở nước Sở có một thương nhân bán đồ trang sức, chàng có một viên ngọc trai đặc biệt quý giá"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Chàng vốn dĩ bán ngọc trai, ai ngờ người mua lại để mắt vào cái hộp."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我学了三年中文。\" (ví dụ 时间表示法 — 钟点表示法) nghĩa là gì?",
+     "options": [
+      "Ở nước Sở có một thương nhân bán đồ trang sức, chàng có một viên ngọc trai đặc biệt quý giá",
+      "Chàng ta dùng gỗ quí thơm làm một cái hộp tinh xảo",
+      "Tôi học tiếng Trung ba năm",
+      "Để bán viên ngọc trai được giá, chàng ta động não không ít"
+     ],
+     "answer": 2,
+     "explain": "Đây là ví dụ của 时间表示法 — 钟点表示法: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “从前有个县官，名叫张乖崖，为官非常＿＿。” (Ngày xưa có một vị quan huyện, tên gọi Trương Quai Nhai, làm quan rất ngay thẳng.)",
+     "answer": "正直",
+     "explain": "Câu đúng: 从前有个县官，名叫张乖崖，为官非常正直。 (Cóngqián yǒu gè xiànguān, míng jiào Zhāng Guāiyá, wéi guān fēicháng zhèngzhí.) — “正直” = ngay thẳng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “离这里不远有一家非常＿＿的中国饭馆。” (Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.)",
+     "answer": "正宗",
+     "explain": "Câu đúng: 离这里不远有一家非常正宗的中国饭馆。 (Lí zhèlǐ bù yuǎn yǒu yì jiā fēicháng zhèngzhōng de Zhōngguó fànguǎn.) — “正宗” = trường phái chính thống."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: chứng khoán có thể giao dịch",
+     "answer": "证券",
+     "explain": "Đáp án: 证券 (zhèng quàn) = chứng khoán có thể giao dịch."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “正宗” (trường phái chính thống): “正宗” đọc là “＿＿”",
+     "answer": "zhèng zōng",
+     "explain": "正宗 đọc là zhèng zōng = trường phái chính thống."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"时间表示法 — 钟点表示法\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"筐\" (kuāng) và \"框\" (kuàng) chỉ khác thanh điệu. \"框\" nghĩa là gì?",
+     "options": [
+      "đối mặt",
+      "năng lượng tích cực",
+      "khung (ví dụ: khung cửa)",
+      "nghiêm túc"
+     ],
+     "answer": 2,
+     "explain": "\"筐\" = cái rổ · \"框\" = khung (ví dụ: khung cửa) — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"勿\" (wù) và \"屋\" (wū) chỉ khác thanh điệu. \"屋\" nghĩa là gì?",
+     "options": [
+      "(hình thức kết hợp) nhà",
+      "đối mặt",
+      "nhân chứng",
+      "đưa vào kiểm soát"
+     ],
+     "answer": 0,
+     "explain": "\"勿\" = đừng · \"屋\" = (hình thức kết hợp) nhà — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 招牌 / 你们已经推荐 / 菜了。",
+     "answer": "你们已经推荐招牌菜了。",
+     "explain": "Câu đúng: 你们已经推荐招牌菜了。 (Nǐmen yǐjīng tuījiàn zhāopái cài le) — Các bạn đã giới thiệu món nổi tiếng rồi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"止\" (Chỉ), tổng 5 nét, âm Hán-Việt \"chánh\", pinyin bắt đầu \"z\" — là chữ gì?",
+     "answer": "正 (zhèng) — thẳng",
+     "explain": "Bộ 止 (Chỉ) gợi nghĩa, 5 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (时间表示法 — 钟点表示法). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Dự án mini chuyên ngành — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 时间表示法 — 钟点表示法.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: Soạn tài liệu hoặc thuyết trình 5 phút"
+ ],
+ "summary": "Ngày 1045: Dự án mini chuyên ngành — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (整治 正版 正当 正经 正能量) — ngày mai: Dự án mini chuyên ngành — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

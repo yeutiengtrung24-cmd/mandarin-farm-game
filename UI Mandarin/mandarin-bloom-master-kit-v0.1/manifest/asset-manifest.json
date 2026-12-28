@@ -1,0 +1,55 @@
+{
+  "brand": "Mandarin Bloom",
+  "version": "0.1.0-foundation",
+  "tagline": "Small Steps, Big Chinese Dreams!",
+  "status": "foundation-reference-pack",
+  "notes": [
+    "Composite boards are visual references, not individually exported production assets.",
+    "Add each approved standalone asset as its own manifest record after visual QA.",
+    "Do not reference these paths from application code until the repository asset pipeline is audited."
+  ],
+  "workingPalette": {
+    "bloomCoral": "#F27D68",
+    "petalPeach": "#F7B49A",
+    "warmCream": "#FFF3E2",
+    "storybookPaper": "#F8E7D0",
+    "leafGreen": "#91B66B",
+    "skyBlue": "#8EC8E8",
+    "inkBrown": "#51372F",
+    "softGold": "#F4B84D"
+  },
+  "characters": {
+    "heroine": {
+      "id": "character.heroine",
+      "identity": "Short dark bob, friendly expressive face, dark blouse with checked collar, light wide-leg trousers.",
+      "status": "reference-defined; standalone exports pending"
+    },
+    "flowerMascot": {
+      "id": "character.flower-mascot",
+      "identity": "Cream-white flower body, green sprout/leaves, orange scarf, rosy cheeks, rounded proportions.",
+      "status": "reference-defined; standalone exports pending"
+    }
+  },
+  "referenceBoards": [
+    {"id": "board.brand-system", "path": "01-brand-core/mandarin-bloom-brand-system-board.png", "type": "composite-reference-board"},
+    {"id": "board.character-mascot-master", "path": "02-character-master/character-and-mascot-master-board.png", "type": "composite-reference-board"},
+    {"id": "board.character-poses", "path": "02-character-master/character-poses-and-expressions-board.png", "type": "composite-reference-board"},
+    {"id": "board.assets-overview", "path": "03-reference-boards/brand-assets-overview-board.png", "type": "composite-reference-board"},
+    {"id": "board.mascot-icons-scenes", "path": "03-reference-boards/mascot-icons-scenes-board.png", "type": "composite-reference-board"},
+    {"id": "board.full-ecosystem", "path": "03-reference-boards/full-brand-ecosystem-board.png", "type": "composite-reference-board"}
+  ],
+  "plannedGroups": [
+    "character.heroine.expressions",
+    "character.heroine.poses",
+    "character.flower-mascot.expressions",
+    "character.flower-mascot.poses",
+    "icons.functional",
+    "icons.illustrated",
+    "illustrations.learning-themes",
+    "backgrounds.learning-worlds",
+    "animations.character",
+    "effects.particles",
+    "badges.achievements",
+    "stickers.reactions"
+  ]
+}

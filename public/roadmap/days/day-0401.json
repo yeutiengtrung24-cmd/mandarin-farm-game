@@ -1,0 +1,1347 @@
+{
+ "meta": {
+  "day_id": 401,
+  "day_code": "0401",
+  "theme": "Email công việc chuẩn — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 8 từ mới; nắm: 随信附上",
+  "week_topic": "Email công việc chuẩn",
+  "week_global": 54,
+  "level": "HSK 3.0 · Band 6",
+  "day_type": "new",
+  "phase": 4,
+  "month": 14,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "股票",
+   "pinyin": "gǔ piào",
+   "hanViet": "cổ phiếu",
+   "vietBoi": "cu phiao",
+   "vietnamese": "giấy chứng nhận cổ phần",
+   "strokes": 19,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "股票",
+    "pinyin": "gǔ piào",
+    "vietnamese": "giấy chứng nhận cổ phần"
+   }
+  },
+  {
+   "hanzi": "股市",
+   "pinyin": "gǔ shì",
+   "hanViet": "cổ thị",
+   "vietBoi": "cu sư",
+   "vietnamese": "thị trường chứng khoán",
+   "strokes": 13,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "股市",
+    "pinyin": "gǔ shì",
+    "vietnamese": "thị trường chứng khoán"
+   }
+  },
+  {
+   "hanzi": "骨头",
+   "pinyin": "gǔ tou",
+   "hanViet": "cốt đầu",
+   "vietBoi": "cu thou",
+   "vietnamese": "xương",
+   "strokes": 14,
+   "tone": [
+    3,
+    5
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "骨头",
+    "pinyin": "gǔ tou",
+    "vietnamese": "xương"
+   }
+  },
+  {
+   "hanzi": "鼓舞",
+   "pinyin": "gǔ wǔ",
+   "hanViet": "cổ vũ",
+   "vietBoi": "cu wu",
+   "vietnamese": "tin vui phấn chấn",
+   "strokes": 27,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "动、形",
+   "band": 6,
+   "example": {
+    "hanzi": "他灵机一动，想出了一个鼓舞士气的好办法。",
+    "pinyin": "Tā língjī yí dòng, xiǎng chū le yí gè gǔwǔ shìqì de hǎo bànfǎ.",
+    "vietnamese": "Chàng ta linh cơ nhất động, nghĩ ra một cách khích lệ tinh thần binh sĩ."
+   }
+  },
+  {
+   "hanzi": "固体",
+   "pinyin": "gù tǐ",
+   "hanViet": "cố thể",
+   "vietBoi": "cu thi",
+   "vietnamese": "chất rắn",
+   "strokes": 15,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "固体",
+    "pinyin": "gù tǐ",
+    "vietnamese": "chất rắn"
+   }
+  },
+  {
+   "hanzi": "故障",
+   "pinyin": "gù zhàng",
+   "hanViet": "cố chướng",
+   "vietBoi": "cu thranc",
+   "vietnamese": "trục trặc",
+   "strokes": 22,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "故障",
+    "pinyin": "gù zhàng",
+    "vietnamese": "trục trặc"
+   }
+  },
+  {
+   "hanzi": "顾",
+   "pinyin": "Gù",
+   "hanViet": "cố",
+   "vietBoi": "cu",
+   "vietnamese": "chăm sóc",
+   "strokes": 10,
+   "tone": 4,
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "如传世的青花瓷自顾自美丽，你眼带笑意",
+    "pinyin": "Rú chuánshì de qīnghuācí zìgùzì měilì, nǐ yǎn dài xiàoyì",
+    "vietnamese": "Hệt như men gốm thanh hoa lưu truyền ngàn năm tự mình tỏa sắc, ánh mắt nàng vương nụ cười"
+   }
+  },
+  {
+   "hanzi": "顾问",
+   "pinyin": "gù wèn",
+   "hanViet": "cố vấn",
+   "vietBoi": "cu quơn",
+   "vietnamese": "cố vấn",
+   "strokes": 16,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "顾问",
+    "pinyin": "gù wèn",
+    "vietnamese": "cố vấn"
+   }
+  },
+  {
+   "hanzi": "拐",
+   "pinyin": "guǎi",
+   "hanViet": "quải",
+   "vietBoi": "cuai",
+   "vietnamese": "rẽ (một góc, v.v.)",
+   "strokes": 8,
+   "tone": 3,
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "你一直往前走，在前面的十字路口向右拐。",
+    "pinyin": "Nǐ yìzhí wǎng qián zǒu, zài qiánmian de shízìlùkǒu xiàng yòu guǎi.",
+    "vietnamese": "Cháu cứ đi thẳng về phía trước, tới ngã tư phía trước thì rẽ phải."
+   }
+  },
+  {
+   "hanzi": "关爱",
+   "pinyin": "guān ài",
+   "hanViet": "quan ái",
+   "vietBoi": "quan ai",
+   "vietnamese": "thể hiện quan tâm và chăm sóc",
+   "strokes": 16,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "关爱",
+    "pinyin": "guān ài",
+    "vietnamese": "thể hiện quan tâm và chăm sóc"
+   }
+  },
+  {
+   "hanzi": "关怀",
+   "pinyin": "guān huái",
+   "hanViet": "quan hoài",
+   "vietBoi": "quan huai",
+   "vietnamese": "chăm sóc",
+   "strokes": 13,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "关怀",
+    "pinyin": "guān huái",
+    "vietnamese": "chăm sóc"
+   }
+  },
+  {
+   "hanzi": "关联",
+   "pinyin": "guān lián",
+   "hanViet": "quan liên",
+   "vietBoi": "quan lian",
+   "vietnamese": "có liên quan",
+   "strokes": 18,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "关联",
+    "pinyin": "guān lián",
+    "vietnamese": "có liên quan"
+   }
+  },
+  {
+   "hanzi": "观光",
+   "pinyin": "guān guāng",
+   "hanViet": "quan quang",
+   "vietBoi": "quan cuanc",
+   "vietnamese": "du lịch",
+   "strokes": 12,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 6,
+   "example": {
+    "hanzi": "观光",
+    "pinyin": "guān guāng",
+    "vietnamese": "du lịch"
+   }
+  },
+  {
+   "hanzi": "官",
+   "pinyin": "Guān",
+   "hanViet": "quan",
+   "vietBoi": "quan",
+   "vietnamese": "quan chức",
+   "strokes": 8,
+   "tone": 1,
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "官",
+    "pinyin": "Guān",
+    "vietnamese": "quan chức"
+   }
+  },
+  {
+   "hanzi": "官方",
+   "pinyin": "guān fāng",
+   "hanViet": "quan phương",
+   "vietBoi": "quan fanc",
+   "vietnamese": "chính phủ",
+   "strokes": 12,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "名",
+   "band": 6,
+   "example": {
+    "hanzi": "官方",
+    "pinyin": "guān fāng",
+    "vietnamese": "chính phủ"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0401_1",
+   "title": "固定格式 — X了就X了，（没）有……",
+   "rule": "Chủ ngữ + 有 / 没有 + Tân ngữ. 有 diễn tả sở hữu hoặc tồn tại; phủ định luôn là 没有.",
+   "example": {
+    "hanzi": "我有很多朋友。",
+    "pinyin": "Wǒ yǒu hěn duō péngyou.",
+    "vietnamese": "Tôi có nhiều bạn."
+   }
+  }
+ ],
+ "focus": "Ngữ pháp phức & từ đồng nghĩa",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "随信附上"
+ ],
+ "exercises": [
+  {
+   "id": "e_0401_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “股票”: Hệt như men gốm thanh hoa lưu truyền ngàn năm tự mình tỏa sắc, ánh mắt nàng vương nụ cười ",
+     "hanzi": "如传世的青花瓷自顾自美丽，你眼带笑意你一直往前走，在前面的十字路口向右拐。他灵机一动，想出了一个鼓舞士气的好办法。",
+     "speech": "如传世的青花瓷自顾自美丽，你眼带笑意你一直往前走，在前面的十字路口向右拐。他灵机一动，想出了一个鼓舞士气的好办法。",
+     "options": [
+      "giấy chứng nhận cổ phần",
+      "thẳng thắn",
+      "thịnh vượng",
+      "xương"
+     ],
+     "answer": "giấy chứng nhận cổ phần",
+     "hint": "“股票” = giấy chứng nhận cổ phần"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “股市”: Hệt như men gốm thanh hoa lưu truyền ngàn năm tự mình tỏa sắc, ánh mắt nàng vương nụ cười ",
+     "hanzi": "如传世的青花瓷自顾自美丽，你眼带笑意你一直往前走，在前面的十字路口向右拐。他灵机一动，想出了一个鼓舞士气的好办法。",
+     "speech": "如传世的青花瓷自顾自美丽，你眼带笑意你一直往前走，在前面的十字路口向右拐。他灵机一动，想出了一个鼓舞士气的好办法。",
+     "options": [
+      "thị trường chứng khoán",
+      "thẳng thắn",
+      "thịnh vượng",
+      "xương"
+     ],
+     "answer": "thị trường chứng khoán",
+     "hint": "“股市” = thị trường chứng khoán"
+    }
+   ]
+  },
+  {
+   "id": "e_0401_2",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "拐",
+     "pinyin": "guǎi",
+     "speech": "拐",
+     "options": [
+      "rẽ (một góc, v.v.)",
+      "màu mỡ",
+      "đi theo",
+      "di tích lịch sử"
+     ],
+     "answer": "rẽ (một góc, v.v.)",
+     "hint": "拐 — guǎi — rẽ (một góc, v.v.)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "鼓舞",
+     "pinyin": "gǔ wǔ",
+     "speech": "鼓舞",
+     "options": [
+      "tin vui phấn chấn",
+      "màu mỡ",
+      "đi theo",
+      "di tích lịch sử"
+     ],
+     "answer": "tin vui phấn chấn",
+     "hint": "鼓舞 — gǔ wǔ — tin vui phấn chấn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "故障",
+     "pinyin": "gù zhàng",
+     "speech": "故障",
+     "options": [
+      "trục trặc",
+      "màu mỡ",
+      "đi theo",
+      "di tích lịch sử"
+     ],
+     "answer": "trục trặc",
+     "hint": "故障 — gù zhàng — trục trặc"
+    }
+   ]
+  },
+  {
+   "id": "e_0401_3",
+   "type": "synonym_choice",
+   "feature_id": 25,
+   "prompt": "Chọn từ đồng nghĩa.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “股票”",
+     "hanzi": "股票",
+     "pinyin": "gǔ piào",
+     "speech": "股票",
+     "options": [
+      "giấy chứng nhận cổ phần",
+      "vi phạm",
+      "chăm sóc",
+      "du lịch"
+     ],
+     "answer": "giấy chứng nhận cổ phần",
+     "hint": "股票 — gǔ piào — giấy chứng nhận cổ phần"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “官方”",
+     "hanzi": "官方",
+     "pinyin": "guān fāng",
+     "speech": "官方",
+     "options": [
+      "chính phủ",
+      "vi phạm",
+      "thể hiện quan tâm và chăm sóc",
+      "có liên quan"
+     ],
+     "answer": "chính phủ",
+     "hint": "官方 — guān fāng — chính phủ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “固体”",
+     "hanzi": "固体",
+     "pinyin": "gù tǐ",
+     "speech": "固体",
+     "options": [
+      "chất rắn",
+      "vi phạm",
+      "chăm sóc",
+      "du lịch"
+     ],
+     "answer": "chất rắn",
+     "hint": "固体 — gù tǐ — chất rắn"
+    }
+   ]
+  },
+  {
+   "id": "e_0401_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Khách quan xem gì nào? Ở đây có hàng mới về vừa tới đấy!”",
+     "hanzi": "客____看看什么？我这里有刚到的新货！",
+     "pinyin": "Kèguān kànkàn shénme? Wǒ zhèlǐ yǒu gāng dào de xīn huò!",
+     "speech": "客官看看什么？我这里有刚到的新货！",
+     "options": [
+      "官",
+      "感想",
+      "公益",
+      "福利"
+     ],
+     "answer": "官",
+     "hint": "Đáp án: 官 = quan chức"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Hệt như men gốm thanh hoa lưu truyền ngàn năm tự mình tỏa sắc, ánh mắt nàng vương nụ cười”",
+     "hanzi": "如传世的青花瓷自____自美丽，你眼带笑意",
+     "pinyin": "Rú chuánshì de qīnghuācí zìgùzì měilì, nǐ yǎn dài xiàoyì",
+     "speech": "如传世的青花瓷自顾自美丽，你眼带笑意",
+     "options": [
+      "顾",
+      "感想",
+      "公益",
+      "福利"
+     ],
+     "answer": "顾",
+     "hint": "Đáp án: 顾 = chăm sóc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Cháu cứ đi thẳng về phía trước, tới ngã tư phía trước thì rẽ phải.”",
+     "hanzi": "你一直往前走，在前面的十字路口向右____。",
+     "pinyin": "Nǐ yìzhí wǎng qián zǒu, zài qiánmian de shízìlùkǒu xiàng yòu guǎi.",
+     "speech": "你一直往前走，在前面的十字路口向右拐。",
+     "options": [
+      "拐",
+      "感想",
+      "公益",
+      "福利"
+     ],
+     "answer": "拐",
+     "hint": "Đáp án: 拐 = rẽ (một góc, v.v.)"
+    }
+   ]
+  },
+  {
+   "id": "e_0401_5",
+   "type": "sentence_order",
+   "feature_id": 25,
+   "prompt": "Sắp xếp các câu thành đoạn mạch lạc.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “官方”",
+     "hanzi": "官方",
+     "pinyin": "guān fāng",
+     "speech": "官方",
+     "options": [
+      "chính phủ",
+      "béo",
+      "cảnh",
+      "cảng"
+     ],
+     "answer": "chính phủ",
+     "hint": "官方 — guān fāng — chính phủ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “关爱”",
+     "hanzi": "关爱",
+     "pinyin": "guān ài",
+     "speech": "关爱",
+     "options": [
+      "thể hiện quan tâm và chăm sóc",
+      "béo",
+      "cảnh",
+      "cảng"
+     ],
+     "answer": "thể hiện quan tâm và chăm sóc",
+     "hint": "关爱 — guān ài — thể hiện quan tâm và chăm sóc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “观光”",
+     "hanzi": "观光",
+     "pinyin": "guān guāng",
+     "speech": "观光",
+     "options": [
+      "du lịch",
+      "béo",
+      "cảnh",
+      "cảng"
+     ],
+     "answer": "du lịch",
+     "hint": "观光 — guān guāng — du lịch"
+    }
+   ]
+  },
+  {
+   "id": "e_0401_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “顾”",
+     "hanzi": "顾",
+     "pinyin": "Gù",
+     "speech": "顾",
+     "options": [
+      "chăm sóc",
+      "phân chia công việc",
+      "người thời cổ đại",
+      "thả cho bay"
+     ],
+     "answer": "chăm sóc",
+     "hint": "顾 — Gù — chăm sóc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “骨头”",
+     "hanzi": "骨头",
+     "pinyin": "gǔ tou",
+     "speech": "骨头",
+     "options": [
+      "xương",
+      "phân hạng",
+      "lây nhiễm",
+      "phân tán"
+     ],
+     "answer": "xương",
+     "hint": "骨头 — gǔ tou — xương"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “鼓舞”",
+     "hanzi": "鼓舞",
+     "pinyin": "gǔ wǔ",
+     "speech": "鼓舞",
+     "options": [
+      "tin vui phấn chấn",
+      "phân hạng",
+      "lây nhiễm",
+      "phân tán"
+     ],
+     "answer": "tin vui phấn chấn",
+     "hint": "鼓舞 — gǔ wǔ — tin vui phấn chấn"
+    }
+   ]
+  },
+  {
+   "id": "e_0401_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "官",
+     "pinyin": "Guān",
+     "speech": "官",
+     "options": [
+      "quan chức",
+      "một vị trí",
+      "tức giận",
+      "hướng dẫn"
+     ],
+     "answer": "quan chức",
+     "hint": "官 — Guān — quan chức"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "鼓舞",
+     "pinyin": "gǔ wǔ",
+     "speech": "鼓舞",
+     "options": [
+      "tin vui phấn chấn",
+      "một vị trí",
+      "tức giận",
+      "hướng dẫn"
+     ],
+     "answer": "tin vui phấn chấn",
+     "hint": "鼓舞 — gǔ wǔ — tin vui phấn chấn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "拐",
+     "pinyin": "guǎi",
+     "speech": "拐",
+     "options": [
+      "rẽ (một góc, v.v.)",
+      "một vị trí",
+      "tức giận",
+      "hướng dẫn"
+     ],
+     "answer": "rẽ (một góc, v.v.)",
+     "hint": "拐 — guǎi — rẽ (một góc, v.v.)"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "dictation",
+  "synonym_choice",
+  "cloze",
+  "sentence_order",
+  "meaning_choice",
+  "listen_choice"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Email công việc chuẩn. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 反思(fǎn sī)、犯(fàn)、方方面面(fāng fāng miàn miàn)、方位(fāng wèi)、方言(Fāng yán)、防治(fáng zhì)、妨碍(fáng ài)、房价(fáng jià)、访谈(fǎng tán)、放大(fàng dà)、放飞(fàng fēi)、飞速(fēi sù)、肥(féi)、肥胖(féi pàng)、肥沃(féi wò)、肺(fèi)、肺炎(fèi yán)、分工(fēn gōng)、分级(fēn jí)、分期(fēn qī)、分散(fēn sàn)、氛围(fēn wéi)、粉(fěn)、愤怒(fèn nù)、丰收(fēng shōu)、风光(fēng guāng)、风力(fēng lì)、风雨(fēng yǔ)、封闭(fēng bì)、奉献(fèng xiàn)、夫人(fū ren)、服(fú)、服从(fú cóng)、服用(fú yòng)、浮(fú)、符号(fú hào)、幅度(fú dù)、福利(fú lì)、辅导(fǔ dǎo)、辅助(fǔ zhù)、负面(fù miàn)、附件(fù jiàn)、赋予(fù yǔ)、富裕(Fù yù)、覆盖(fù gài)、改编(gǎi biān)、改造(gǎi zào)、概率(gài lǜ)、干脆(gān cuì)、干旱(gān hàn)、干扰(gān rǎo)、干燥(gān zào)、肝(gān)、赶忙(gǎn máng)、感激(gǎn jī)、感染(gǎn rǎn)、感想(gǎn xiǎng)、钢笔(gāng bǐ)、岗位(gǎng wèi)、港口(gǎng kǒu)、高层(gāo céng)、高超(gāo chāo)、高等(gāo děng)、高端(gāo duān)、高尚(gāo shàng)、高手(gāo shǒu)、高新技术(gāo xīn jì shù)、高原(gāo yuán)、稿件(gǎo jiàn)、稿子(gǎo zi)、割(gē)、歌唱(gē chàng)、革命(gé mìng)、隔壁(gé bì)、个体(gè tǐ)、跟前(gēn qián)、跟随(gēn suí)、跟踪(gēn zōng)、工地(gōng dì)、工夫(gōng fū)、工序(gōng xù)、公(gōng)、公安(gōng ān)、公开(gōng kāi)、公民(gōng mín)、公认(gōng rèn)、公益(gōng yì)、公元(gōng yuán)、公正(gōng zhèng)、公众(gōng zhòng)、公主(gōng zhǔ)、功效(gōng xiào)、攻击(gōng jī)、供给(gōng jǐ)、供应(gōng yìng)、宫(Gōng)、巩固(gǒng gù)、共计(gòng jì)、沟(gōu)、构造(gòu zào)、孤独(gū dú)、姑姑(gū gu)、古典(gǔ diǎn)、古迹(gǔ jì)、古人(gǔ rén)、股票(gǔ piào)、股市(gǔ shì)、骨头(gǔ tou)、鼓舞(gǔ wǔ)、固体(gù tǐ)、故障(gù zhàng)、顾(Gù)、顾问(gù wèn)、拐(guǎi)、关爱(guān ài)、关怀(guān huái)、关联(guān lián)、观光(guān guāng)、官(Guān)、官方(guān fāng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "股票",
+   "pinyin": "gǔ piào"
+  },
+  {
+   "hanzi": "股市",
+   "pinyin": "gǔ shì"
+  },
+  {
+   "hanzi": "骨头",
+   "pinyin": "gǔ tou"
+  },
+  {
+   "hanzi": "鼓舞",
+   "pinyin": "gǔ wǔ"
+  },
+  {
+   "hanzi": "固体",
+   "pinyin": "gù tǐ"
+  },
+  {
+   "hanzi": "故障",
+   "pinyin": "gù zhàng"
+  },
+  {
+   "hanzi": "顾",
+   "pinyin": "Gù"
+  },
+  {
+   "hanzi": "顾问",
+   "pinyin": "gù wèn"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Email công việc chuẩn. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Email công việc chuẩn. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 8 từ mới; nắm: 随信附上 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 固定格式 — X了就X了，（没）有……",
+   "body": "\"固定格式 — X了就X了，（没）有……\" thuộc nhóm cấu trúc cố định (固定格式). Cấu trúc cố định là mẫu câu \"đóng khung\" — phải học nguyên cụm, không suy luận được từ quy tắc: 放着X不Y (thà…còn hơn), 不是…就是… (không phải…chính là…), 又A又B (vừa…vừa…), 一会儿…一会儿… (lúc…lúc…). Mẫu câu: Học nguyên mẫu — không suy luận được, phải nhớ cụm. Giải thích: Chủ ngữ + 有 / 没有 + Tân ngữ. 有 diễn tả sở hữu hoặc tồn tại; phủ định luôn là 没有. Ví dụ: 我有很多朋友。 (Wǒ yǒu hěn duō péngyou.) — Tôi có nhiều bạn. Theo giáo trình HSK 3.0 (固定格式): X了就X了，（没）有…… Câu mẫu chuẩn: 他已经是大人了，走了就走了，有什么好担心的？ / 东西丢了就丢了，没有什么好可惜的。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我有很多朋友。",
+     "pinyin": "Wǒ yǒu hěn duō péngyou.",
+     "vietnamese": "Tôi có nhiều bạn.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "股票",
+     "pinyin": "gǔ piào",
+     "vietnamese": "giấy chứng nhận cổ phần",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cổ phiếu · bộ ⺼ · bộ 示 \"Thần linh / Phúc lộc / Chỉ thị\" — Chỉ lễ nghi, cầu phúc, thần thánh, chúc mừng. · 19 nét · thanh 3,4 · tần suất #2731"
+    },
+    {
+     "hanzi": "股市",
+     "pinyin": "gǔ shì",
+     "vietnamese": "thị trường chứng khoán",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cổ thị · bộ ⺼ · 13 nét · thanh 3,4 · tần suất #7954"
+    },
+    {
+     "hanzi": "骨头",
+     "pinyin": "gǔ tou",
+     "vietnamese": "xương",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cốt đầu · bộ 骨 · bộ 大 \"To lớn / Vĩ đại\" — Chỉ kích thước lớn, người trưởng thành dang tay dang chân. · 14 nét · thanh 3,5 · tần suất #5565"
+    },
+    {
+     "hanzi": "鼓舞",
+     "pinyin": "gǔ wǔ",
+     "vietnamese": "tin vui phấn chấn",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cổ vũ · bộ 鼓 · 27 nét · thanh 3,3 · tần suất #6725",
+     "example": {
+      "hanzi": "他灵机一动，想出了一个鼓舞士气的好办法。",
+      "pinyin": "Tā língjī yí dòng, xiǎng chū le yí gè gǔwǔ shìqì de hǎo bànfǎ.",
+      "vietnamese": "Chàng ta linh cơ nhất động, nghĩ ra một cách khích lệ tinh thần binh sĩ."
+     }
+    },
+    {
+     "hanzi": "固体",
+     "pinyin": "gù tǐ",
+     "vietnamese": "chất rắn",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cố thể · bộ 囗 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 15 nét · thanh 4,3 · tần suất #14926"
+    },
+    {
+     "hanzi": "故障",
+     "pinyin": "gù zhàng",
+     "vietnamese": "trục trặc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cố chướng · bộ 攵 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 22 nét · thanh 4,4 · tần suất #4690"
+    },
+    {
+     "hanzi": "顾",
+     "pinyin": "Gù",
+     "vietnamese": "chăm sóc",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cố · bộ 页 · bộ 页 \"Đầu người / Trang giấy\" — Chỉ phần đầu, khuôn mặt, cổ, suy nghĩ hoặc trang sách. · 10 nét · thanh 4 · tần suất #5341",
+     "example": {
+      "hanzi": "如传世的青花瓷自顾自美丽，你眼带笑意",
+      "pinyin": "Rú chuánshì de qīnghuācí zìgùzì měilì, nǐ yǎn dài xiàoyì",
+      "vietnamese": "Hệt như men gốm thanh hoa lưu truyền ngàn năm tự mình tỏa sắc, ánh mắt nàng vương nụ cười"
+     }
+    },
+    {
+     "hanzi": "顾问",
+     "pinyin": "gù wèn",
+     "vietnamese": "cố vấn",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: cố vấn · bộ 页 · bộ 页 \"Đầu người / Trang giấy\" — Chỉ phần đầu, khuôn mặt, cổ, suy nghĩ hoặc trang sách. · 16 nét · thanh 4,4 · tần suất #3747"
+    },
+    {
+     "hanzi": "拐",
+     "pinyin": "guǎi",
+     "vietnamese": "rẽ (một góc, v.v.)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: quải · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 8 nét · thanh 3 · tần suất #7146",
+     "example": {
+      "hanzi": "你一直往前走，在前面的十字路口向右拐。",
+      "pinyin": "Nǐ yìzhí wǎng qián zǒu, zài qiánmian de shízìlùkǒu xiàng yòu guǎi.",
+      "vietnamese": "Cháu cứ đi thẳng về phía trước, tới ngã tư phía trước thì rẽ phải."
+     }
+    },
+    {
+     "hanzi": "关爱",
+     "pinyin": "guān ài",
+     "vietnamese": "thể hiện quan tâm và chăm sóc",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: quan ái · bộ 丷 · 16 nét · thanh 1,4 · tần suất #8741"
+    },
+    {
+     "hanzi": "关怀",
+     "pinyin": "guān huái",
+     "vietnamese": "chăm sóc",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: quan hoài · bộ 丷 · 13 nét · thanh 1,2 · tần suất #8489"
+    },
+    {
+     "hanzi": "关联",
+     "pinyin": "guān lián",
+     "vietnamese": "có liên quan",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: quan liên · bộ 丷 · 18 nét · thanh 1,2 · tần suất #4086"
+    },
+    {
+     "hanzi": "观光",
+     "pinyin": "guān guāng",
+     "vietnamese": "du lịch",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: quan quang · bộ 见 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 12 nét · thanh 1,1 · tần suất #9386"
+    },
+    {
+     "hanzi": "官",
+     "pinyin": "Guān",
+     "vietnamese": "quan chức",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: quan · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 8 nét · thanh 1 · tần suất #1825"
+    },
+    {
+     "hanzi": "官方",
+     "pinyin": "guān fāng",
+     "vietnamese": "chính phủ",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: quan phương · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 12 nét · thanh 1,1 · tần suất #3703"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “鼓舞” theo âm Hán-Việt “cổ” rồi gắn nghĩa “tin vui phấn chấn” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 鼓舞 (gǔ wǔ) = tin vui phấn chấn [Hán-Việt: cổ]\n• 故障 (gù zhàng) = trục trặc [Hán-Việt: cố]\n• 股票 (gǔ piào) = giấy chứng nhận cổ phần [Hán-Việt: cổ]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 关",
+   "seed": {
+    "hanzi": "关",
+    "pinyin": "guān",
+    "meaning": "họ [Guan1]; ải núi; đóng; khép",
+    "hanviet": "quan",
+    "defEn": "frontier pass; close; relation",
+    "radical": "丷",
+    "strokes": 6,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "关联",
+     "pinyin": "guānlián",
+     "vietnamese": "có liên quan"
+    },
+    {
+     "hanzi": "关怀",
+     "pinyin": "guānhuái",
+     "vietnamese": "chăm sóc"
+    },
+    {
+     "hanzi": "关爱",
+     "pinyin": "guān’ài",
+     "vietnamese": "thể hiện quan tâm và chăm sóc"
+    },
+    {
+     "hanzi": "没关系",
+     "pinyin": "méi guānxi",
+     "vietnamese": "Không sao"
+    },
+    {
+     "hanzi": "关上",
+     "pinyin": "guān shàng",
+     "vietnamese": "đóng (cửa)"
+    },
+    {
+     "hanzi": "关系",
+     "pinyin": "guānxì",
+     "vietnamese": "Mối quan hệ"
+    },
+    {
+     "hanzi": "关于",
+     "pinyin": "guānyú",
+     "vietnamese": "liên quan đến"
+    },
+    {
+     "hanzi": "有关",
+     "pinyin": "yǒuguān",
+     "vietnamese": "có liên quan đến"
+    },
+    {
+     "hanzi": "关注",
+     "pinyin": "guānzhù",
+     "vietnamese": "Theo dõi"
+    },
+    {
+     "hanzi": "关心",
+     "pinyin": "guānxīn",
+     "vietnamese": "quan tâm đến"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 股票 (gǔ piào) — giấy chứng nhận cổ phần 股 = cổ \"đùi\" + 票 = phiếu \"vé\" Âm Hán-Việt ghép: cổ phiếu — gợi nhớ rất gần nghĩa thật. 2. 股市 (gǔ shì) — thị trường chứng khoán 股 = cổ \"đùi\" + 市 = thị \"chợ\" Âm Hán-Việt ghép: cổ thị — gợi nhớ rất gần nghĩa thật. 3. 骨头 (gǔ tou) — xương 骨 = cốt \"thấu xương\" + 头 = đầu \"đầu\" Âm Hán-Việt ghép: cốt đầu — gợi nhớ rất gần nghĩa thật. 4. 鼓舞 (gǔ wǔ) — tin vui phấn chấn 鼓 = cổ \"cái trống\" + 舞 = vũ \"nhảy múa\" Âm Hán-Việt ghép: cổ vũ — gợi nhớ rất gần nghĩa thật. 5. 固体 (gù tǐ) — chất rắn 固 = cố \"cứng\" + 体 = thể \"nói chung\" Âm Hán-Việt ghép: cố thể — gợi nhớ rất gần nghĩa thật. 6. 故障 (gù zhàng) — trục trặc 故 = cố \"sự việc\" + 障 = chướng \"đảm bảo\" Âm Hán-Việt ghép: cố chướng — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 大 — To lớn / Vĩ đại 头 (đầu) · 体 (nói chung) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi dịch từng chữ (翻译腔): \"我非常喜欢这个颜色\" dịch sát sẽ gượng — tiếng Trung thành ngữ/cụm từ phải học nguyên cụm. 2. Phân biệt 面子/里子, 关系/感情: từ trừu tượng xã hội không có từ Việt tương đương — học qua ngữ cảnh câu, đừng dịch từng chữ. 3. 成语 đọc sai biến thành từ khác: \"一见钟情\" (yī jiàn zhōng qíng) — người Việt đọc \"chung tình\" sai thành \"trung tình\". Học pinyin trước khi học chữ. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Bài báo: 环境保护越来越重要 (chỉ dùng chữ đã học, đọc to theo pinyin) — kèm câu luyện tập mở rộng",
+   "sentences": [
+    {
+     "hanzi": "环境保护变得越来越重要。",
+     "pinyin": "Huánjìng bǎohù biàn de yuè lái yuè zhòngyào.",
+     "vietnamese": "Bảo vệ môi trường trở nên ngày càng quan trọng."
+    },
+    {
+     "hanzi": "政府制定了严格的环保法规。",
+     "pinyin": "Zhèngfǔ zhìdìng le yángé de huánbǎo fǎguī.",
+     "vietnamese": "Chính phủ đã ban hành các quy định bảo vệ môi trường nghiêm ngặt."
+    },
+    {
+     "hanzi": "人们开始使用可再生能源。",
+     "pinyin": "Rénmen kāishǐ shǐyòng kě zàishēng néngyuán.",
+     "vietnamese": "Mọi người bắt đầu sử dụng năng lượng tái tạo."
+    },
+    {
+     "hanzi": "绿色出行成为新时尚。",
+     "pinyin": "Lǜsè chūxíng chéngwéi xīn shíshàng.",
+     "vietnamese": "Di chuyển xanh trở thành xu hướng mới."
+    },
+    {
+     "hanzi": "他灵机一动，想出了一个鼓舞士气的好办法。",
+     "pinyin": "Tā língjī yí dòng, xiǎng chū le yí gè gǔwǔ shìqì de hǎo bànfǎ.",
+     "vietnamese": "Chàng ta linh cơ nhất động, nghĩ ra một cách khích lệ tinh thần binh sĩ.",
+     "lvl": 4,
+     "src": "fable",
+     "chars": [
+      "他",
+      "灵",
+      "机",
+      "一",
+      "动",
+      "想",
+      "出",
+      "了",
+      "一",
+      "个",
+      "鼓",
+      "舞",
+      "士",
+      "气",
+      "的",
+      "好",
+      "办",
+      "法"
+     ]
+    },
+    {
+     "hanzi": "我们昨天早起了。",
+     "pinyin": "Wǒmen zuótiān zǎoqǐ le",
+     "vietnamese": "Chúng tôi hôm qua đã dậy sớm.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "们",
+      "昨",
+      "天",
+      "早",
+      "起",
+      "了"
+     ]
+    },
+    {
+     "hanzi": "我们会起床。",
+     "pinyin": "Wǒmen huì qǐ chuáng",
+     "vietnamese": "Chúng tôi sẽ thức dậy.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "们",
+      "会",
+      "起",
+      "床"
+     ]
+    },
+    {
+     "hanzi": "他们会看病。",
+     "pinyin": "Tāmen huì kàn bìng",
+     "vietnamese": "Họ sẽ khám bệnh.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "他",
+      "们",
+      "会",
+      "看",
+      "病"
+     ]
+    },
+    {
+     "hanzi": "我们喜欢说汉语。",
+     "pinyin": "Wǒmen xǐhuan shuō hànyǔ",
+     "vietnamese": "Chúng tôi thích nói tiếng Trung.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "我",
+      "们",
+      "喜",
+      "欢",
+      "说",
+      "汉",
+      "语"
+     ]
+    },
+    {
+     "hanzi": "她哥哥很认真学习。",
+     "pinyin": "tā gē gē hěn rèn zhēn xué xí 。",
+     "vietnamese": "Anh trai của cô ấy học rất nghiêm túc.",
+     "lvl": 1,
+     "src": "tatoeba",
+     "chars": [
+      "她",
+      "哥",
+      "哥",
+      "很",
+      "认",
+      "真",
+      "学",
+      "习"
+     ]
+    },
+    {
+     "hanzi": "她很少说谢谢。",
+     "pinyin": "Tā hěn shǎo shuō xièxie",
+     "vietnamese": "Chị ấy ít khi nói cảm ơn.",
+     "lvl": 1,
+     "src": "conv",
+     "chars": [
+      "她",
+      "很",
+      "少",
+      "说",
+      "谢",
+      "谢"
+     ]
+    },
+    {
+     "hanzi": "我们先到了北京，参观了长城。",
+     "pinyin": "Wǒmen xiān dào le Běijīng, cānguān le Chángchéng.",
+     "vietnamese": "Chúng tôi đến Bắc Kinh trước, tham quan Vạn Lý Trường Thành.",
+     "lvl": 3,
+     "src": "story",
+     "chars": [
+      "我",
+      "们",
+      "先",
+      "到",
+      "了",
+      "北",
+      "京",
+      "参",
+      "观",
+      "了",
+      "长",
+      "城"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hỏi Đường & Tìm Ga Tàu",
+   "lines": [
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "您好，请问最近的地铁站在哪里？",
+     "pinyin": "Nín hǎo, qǐngwèn zuì jìn de dìtiězhàn zài nǎlǐ?",
+     "vietnamese": "Chào bác, xin hỏi ga tàu điện ngầm gần nhất ở đâu ạ?"
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "你一直往前走，在前面的十字路口向右拐。",
+     "pinyin": "Nǐ yìzhí wǎng qián zǒu, zài qiánmian de shízìlùkǒu xiàng yòu guǎi.",
+     "vietnamese": "Cháu cứ đi thẳng về phía trước, tới ngã tư phía trước thì rẽ phải."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "请问从这里走路过去大概需要多长时间？",
+     "pinyin": "Qǐngwèn cóng zhèlǐ zǒulù guòqu dàgài xūyào duō cháng shíjiān?",
+     "vietnamese": "Xin hỏi đi bộ từ đây sang đó mất khoảng bao lâu thời gian ạ?"
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "不远，大概走五分钟就能看到地铁A出口了。",
+     "pinyin": "Bù yuǎn, dàgài zǒu wǔ fēnzhōng jiù néng kàndào dìtiě A chūkǒu le.",
+     "vietnamese": "Không xa đâu, đi bộ tầm 5 phút là thấy cửa ra A của ga tàu rồi cháu nhé."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"关联\" (guān lián)",
+     "options": [
+      "có liên quan",
+      "chất rắn",
+      "xương",
+      "du lịch"
+     ],
+     "answer": 0,
+     "explain": "\"关联\" = có liên quan. Ví dụ: có liên quan"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"关怀\" (guān huái)",
+     "options": [
+      "chính phủ",
+      "chăm sóc",
+      "cố vấn",
+      "du lịch"
+     ],
+     "answer": 1,
+     "explain": "\"关怀\" = chăm sóc. Ví dụ: chăm sóc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"骨头\" (gǔ tou)",
+     "options": [
+      "chăm sóc",
+      "du lịch",
+      "xương",
+      "thị trường chứng khoán"
+     ],
+     "answer": 2,
+     "explain": "\"骨头\" = xương. Ví dụ: xương"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"故障\"",
+     "options": [
+      "gù zhàng",
+      "Gù",
+      "gǔ piào",
+      "gǔ shì"
+     ],
+     "answer": 0,
+     "explain": "\"故障\" đọc là gù zhàng = trục trặc."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"官方\"",
+     "options": [
+      "guǎi",
+      "gǔ piào",
+      "guān fāng",
+      "guān lián"
+     ],
+     "answer": 2,
+     "explain": "\"官方\" đọc là guān fāng = chính phủ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"绿色出行成为新时尚。\" nghĩa là gì?",
+     "options": [
+      "Mọi người bắt đầu sử dụng năng lượng tái tạo",
+      "Anh trai của cô ấy học rất nghiêm túc",
+      "Di chuyển xanh trở thành xu hướng mới",
+      "Chúng tôi hôm qua đã dậy sớm"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Di chuyển xanh trở thành xu hướng mới."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们喜欢说汉语。\" nghĩa là gì?",
+     "options": [
+      "Chúng tôi đến Bắc Kinh trước, tham quan Vạn Lý Trường Thành",
+      "Chị ấy ít khi nói cảm ơn",
+      "Họ sẽ khám bệnh",
+      "Chúng tôi thích nói tiếng Trung"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Chúng tôi thích nói tiếng Trung."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我有很多朋友。\" (ví dụ 固定格式 — X了就X了，（没）有……) nghĩa là gì?",
+     "options": [
+      "Chính phủ đã ban hành các quy định bảo vệ môi trường nghiêm ngặt",
+      "Tôi có nhiều bạn",
+      "Mọi người bắt đầu sử dụng năng lượng tái tạo",
+      "Bảo vệ môi trường trở nên ngày càng quan trọng"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 固定格式 — X了就X了，（没）有……: Chủ ngữ + 有 / 没有 + Tân ngữ. 有 diễn tả sở hữu hoặc tồn tại; phủ định luôn là 没有."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你一直往前走，在前面的十字路口向右＿＿。” (Cháu cứ đi thẳng về phía trước, tới ngã tư phía trước thì rẽ phải.)",
+     "answer": "拐",
+     "explain": "Câu đúng: 你一直往前走，在前面的十字路口向右拐。 (Nǐ yìzhí wǎng qián zǒu, zài qiánmian de shízìlùkǒu xiàng yòu guǎi.) — “拐” = rẽ (một góc."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “他灵机一动，想出了一个＿＿士气的好办法。” (Chàng ta linh cơ nhất động, nghĩ ra một cách khích lệ tinh thần binh sĩ.)",
+     "answer": "鼓舞",
+     "explain": "Câu đúng: 他灵机一动，想出了一个鼓舞士气的好办法。 (Tā língjī yí dòng, xiǎng chū le yí gè gǔwǔ shìqì de hǎo bànfǎ.) — “鼓舞” = tin vui phấn chấn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “如传世的青花瓷自＿＿自美丽，你眼带笑意” (Hệt như men gốm thanh hoa lưu truyền ngàn năm tự mình tỏa sắc, ánh mắt nàng vương nụ cười)",
+     "answer": "顾",
+     "explain": "Câu đúng: 如传世的青花瓷自顾自美丽，你眼带笑意 (Rú chuánshì de qīnghuācí zìgùzì měilì, nǐ yǎn dài xiàoyì) — “顾” = chăm sóc."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “观光” (du lịch): “观光” đọc là “＿＿”",
+     "answer": "guān guāng",
+     "explain": "观光 đọc là guān guāng = du lịch."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"固定格式 — X了就X了，（没）有……\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Chủ ngữ + 有 / 没有 + Tân ngữ. 有 diễn tả sở hữu hoặc tồn tại; phủ định luôn là 没有.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"举行\" (jǔxíng) và \"巨星\" (jù xīng) chỉ khác thanh điệu. \"巨星\" nghĩa là gì?",
+     "options": [
+      "(thiên văn) sao khổng lồ",
+      "chính phủ",
+      "giấy chứng nhận cổ phần",
+      "trục trặc"
+     ],
+     "answer": 0,
+     "explain": "\"举行\" = tổ chức (cuộc họp, buổi lễ, v.v.) · \"巨星\" = (thiên văn) sao khổng lồ — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"呆\" (dāi) và \"待\" (dài) chỉ khác thanh điệu. \"待\" nghĩa là gì?",
+     "options": [
+      "xương",
+      "giấy chứng nhận cổ phần",
+      "ở lại",
+      "chất rắn"
+     ],
+     "answer": 2,
+     "explain": "\"呆\" = ngốc · \"待\" = ở lại — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 吗？ / 订单 / 他们可以确认",
+     "answer": "他们可以确认订单吗？",
+     "explain": "Câu đúng: 他们可以确认订单吗？ (Tāmen kěyǐ quèrèn dìngdān ma) — Họ có thể xác nhận đơn hàng không?"
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"示\" (Thần linh / Phúc lộc / Chỉ thị), tổng 11 nét, âm Hán-Việt \"phiếu\", pinyin bắt đầu \"p\" — là chữ gì?",
+     "answer": "票 (piào) — vé",
+     "explain": "Bộ 示 (Thần linh / Phúc lộc / Chỉ thị) gợi nghĩa, 11 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (固定格式 — X了就X了，（没）有……). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Email công việc chuẩn — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 固定格式 — X了就X了，（没）有…….",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 8 từ mới; nắm: 随信附上"
+ ],
+ "summary": "Ngày 401: Email công việc chuẩn — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (股票 股市 骨头 鼓舞 固体) — ngày mai: Email công việc chuẩn — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   6
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

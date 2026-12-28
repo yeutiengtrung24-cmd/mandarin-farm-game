@@ -1,0 +1,9 @@
+:root{--mb-cream:#fff6e9;--mb-ink:#59443b;--mb-coral:#ed8d78;--mb-leaf:#8eaf7c;--mb-gold:#efc46e;--mb-line:#ead7c3;--mb-radius:20px}
+.mb-card{background:var(--mb-cream);color:var(--mb-ink);border:1px solid var(--mb-line);border-radius:var(--mb-radius);padding:1rem;box-shadow:0 8px 24px rgba(111,76,55,.08)}
+.mb-button{border:0;border-radius:999px;padding:.75rem 1.15rem;font:600 1rem/1.2 inherit;color:#fff;background:var(--mb-coral);box-shadow:0 4px 0 #ce735f;cursor:pointer;transition:transform .18s ease,filter .18s ease}
+.mb-button:hover{transform:translateY(-2px);filter:saturate(1.08)}
+.mb-button:active{transform:translateY(2px);box-shadow:0 1px 0 #ce735f}
+.mb-pill{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--mb-line);background:#fffaf3;border-radius:999px;padding:.35rem .7rem;color:var(--mb-ink)}
+.mb-progress{height:10px;background:#f1e4d6;border-radius:99px;overflow:hidden}
+.mb-progress>span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#a9c68f,#e9c36b)}
+.mb-focus:focus-visible{outline:3px solid #e9b95e;outline-offset:3px}

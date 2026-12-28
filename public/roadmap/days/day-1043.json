@@ -1,0 +1,1310 @@
+{
+ "meta": {
+  "day_id": 1043,
+  "day_code": "1043",
+  "theme": "Dự án mini chuyên ngành — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 12 từ mới; nắm: Soạn tài liệu hoặc thuyết trình 5 phút",
+  "week_topic": "Dự án mini chuyên ngành",
+  "week_global": 140,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 35,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "振兴",
+   "pinyin": "Zhèn xīng",
+   "hanViet": "chấn hưng",
+   "vietBoi": "thren xinc",
+   "vietnamese": "phục hưng",
+   "strokes": 16,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "中国实施乡村振兴战略。",
+    "pinyin": "Zhōngguó shíshī xiāngcūn zhènxīng zhànlüè.",
+    "vietnamese": "Trung Quốc thực hiện chiến lược phục hưng nông thôn."
+   }
+  },
+  {
+   "hanzi": "振作",
+   "pinyin": "zhèn zuò",
+   "hanViet": "chấn tác",
+   "vietBoi": "thren chúa",
+   "vietnamese": "phấn chấn",
+   "strokes": 17,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "形、动",
+   "band": 7,
+   "example": {
+    "hanzi": "大家振作精神，加快脚步，终于走出了这片荒地。",
+    "pinyin": "Dàjiā zhènzuò jīngshén, jiākuài jiǎobù, zhōngyú zǒu chū le zhè piàn huāngdì.",
+    "vietnamese": "Mọi người phấn chấn tinh thần, bước chân nhanh hơn, cuối cùng cũng ra khỏi vùng hoang địa này."
+   }
+  },
+  {
+   "hanzi": "震",
+   "pinyin": "zhèn",
+   "hanViet": "chấn",
+   "vietBoi": "thren",
+   "vietnamese": "rung",
+   "strokes": 15,
+   "tone": 4,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "震",
+    "pinyin": "zhèn",
+    "vietnamese": "rung"
+   }
+  },
+  {
+   "hanzi": "震荡",
+   "pinyin": "zhèn dàng",
+   "hanViet": "chấn đãng",
+   "vietBoi": "chấn đãng",
+   "vietnamese": "làm rung chuyển",
+   "strokes": 24,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "震荡",
+    "pinyin": "zhèn dàng",
+    "vietnamese": "làm rung chuyển"
+   }
+  },
+  {
+   "hanzi": "震动",
+   "pinyin": "zhèn dòng",
+   "hanViet": "chấn động",
+   "vietBoi": "thren thonc",
+   "vietnamese": "rung",
+   "strokes": 21,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "震动",
+    "pinyin": "zhèn dòng",
+    "vietnamese": "rung"
+   }
+  },
+  {
+   "hanzi": "震撼",
+   "pinyin": "zhèn hàn",
+   "hanViet": "chấn hám",
+   "vietBoi": "thren han",
+   "vietnamese": "rung động",
+   "strokes": 31,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "震撼",
+    "pinyin": "zhèn hàn",
+    "vietnamese": "rung động"
+   }
+  },
+  {
+   "hanzi": "震惊",
+   "pinyin": "zhèn jīng",
+   "hanViet": "chấn kinh",
+   "vietBoi": "thren ching",
+   "vietnamese": "sốc",
+   "strokes": 26,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "形、动",
+   "band": 7,
+   "example": {
+    "hanzi": "震惊",
+    "pinyin": "zhèn jīng",
+    "vietnamese": "sốc"
+   }
+  },
+  {
+   "hanzi": "正月",
+   "pinyin": "Zhēng yuè",
+   "hanViet": "chánh nguyệt",
+   "vietBoi": "threnc yue",
+   "vietnamese": "tháng đầu tiên của năm âm lịch",
+   "strokes": 9,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "正月",
+    "pinyin": "Zhēng yuè",
+    "vietnamese": "tháng đầu tiên của năm âm lịch"
+   }
+  },
+  {
+   "hanzi": "争辩",
+   "pinyin": "zhēng biàn",
+   "hanViet": "tranh biện",
+   "vietBoi": "tranh biện",
+   "vietnamese": "tranh cãi",
+   "strokes": 22,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "争辩",
+    "pinyin": "zhēng biàn",
+    "vietnamese": "tranh cãi"
+   }
+  },
+  {
+   "hanzi": "争端",
+   "pinyin": "zhēng duān",
+   "hanViet": "tranh đoan",
+   "vietBoi": "threnc thuan",
+   "vietnamese": "tranh chấp",
+   "strokes": 20,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "争端",
+    "pinyin": "zhēng duān",
+    "vietnamese": "tranh chấp"
+   }
+  },
+  {
+   "hanzi": "争分夺秒",
+   "pinyin": "zhēng fēn duó miǎo",
+   "hanViet": "tranh phân đoạt miểu",
+   "vietBoi": "threnc fen tua miao",
+   "vietnamese": "nghĩa đen: tranh từng phút, cướp từng giây (thành ngữ)",
+   "strokes": 25,
+   "tone": [
+    1,
+    1,
+    2,
+    3
+   ],
+   "pos": "Thành ngữ / Cụm từ cố định",
+   "band": 7,
+   "example": {
+    "hanzi": "争分夺秒",
+    "pinyin": "zhēng fēn duó miǎo",
+    "vietnamese": "nghĩa đen: tranh từng phút, cướp từng giây (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "争光",
+   "pinyin": "zhēng guāng",
+   "hanViet": "tranh quang",
+   "vietBoi": "threnc cuanc",
+   "vietnamese": "giành vinh dự",
+   "strokes": 12,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "争光",
+    "pinyin": "zhēng guāng",
+    "vietnamese": "giành vinh dự"
+   }
+  },
+  {
+   "hanzi": "争气",
+   "pinyin": "zhēng qì",
+   "hanViet": "tranh khí",
+   "vietBoi": "threnc chi",
+   "vietnamese": "làm việc chăm chỉ vì điều gì",
+   "strokes": 10,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "争气",
+    "pinyin": "zhēng qì",
+    "vietnamese": "làm việc chăm chỉ vì điều gì"
+   }
+  },
+  {
+   "hanzi": "争先恐后",
+   "pinyin": "zhēng xiān kǒng hòu",
+   "hanViet": "tranh tiên khủng hậu",
+   "vietBoi": "threnc xian khonc hâu",
+   "vietnamese": "tranh nhau làm trước và sợ bị làm sau (thành ngữ)",
+   "strokes": 28,
+   "tone": [
+    1,
+    1,
+    3,
+    4
+   ],
+   "pos": "Thành ngữ / Cụm từ cố định",
+   "band": 7,
+   "example": {
+    "hanzi": "争先恐后",
+    "pinyin": "zhēng xiān kǒng hòu",
+    "vietnamese": "tranh nhau làm trước và sợ bị làm sau (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "争相",
+   "pinyin": "zhēng xiāng",
+   "hanViet": "tranh tương",
+   "vietBoi": "tranh tương",
+   "vietnamese": "đua nhau, tranh nhau để...",
+   "strokes": 15,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "副",
+   "band": 7,
+   "example": {
+    "hanzi": "争相",
+    "pinyin": "zhēng xiāng",
+    "vietnamese": "đua nhau, tranh nhau để..."
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_1043_1",
+   "title": "时间表示法 — 钟点表示法",
+   "rule": "Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+   "example": {
+    "hanzi": "我学了三年中文。",
+    "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+    "vietnamese": "Tôi học tiếng Trung ba năm."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "Soạn tài liệu hoặc thuyết trình 5 phút"
+ ],
+ "exercises": [
+  {
+   "id": "e_1043_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “争气”: Trung Quốc thực hiện chiến lược phục hưng nông thôn. Mọi người phấn chấn tinh thần, bước c",
+     "hanzi": "中国实施乡村振兴战略。大家振作精神，加快脚步，终于走出了这片荒地。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。",
+     "speech": "中国实施乡村振兴战略。大家振作精神，加快脚步，终于走出了这片荒地。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。",
+     "options": [
+      "làm việc chăm chỉ vì điều gì",
+      "tranh nhau làm trước và sợ bị làm sau (thành ngữ)",
+      "chân lý",
+      "làm giả"
+     ],
+     "answer": "làm việc chăm chỉ vì điều gì",
+     "hint": "“争气” = làm việc chăm chỉ vì điều gì"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “震”: Trung Quốc thực hiện chiến lược phục hưng nông thôn. Mọi người phấn chấn tinh thần, bước c",
+     "hanzi": "中国实施乡村振兴战略。大家振作精神，加快脚步，终于走出了这片荒地。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。",
+     "speech": "中国实施乡村振兴战略。大家振作精神，加快脚步，终于走出了这片荒地。离这里不远有一家非常正宗的中国饭馆。明天晚上我要去电影院看新上映的电影。",
+     "options": [
+      "rung",
+      "làm giả",
+      "bố trí quân sự",
+      "chân thành"
+     ],
+     "answer": "rung",
+     "hint": "“震” = rung"
+    }
+   ]
+  },
+  {
+   "id": "e_1043_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "离这里不远有一家非常正宗的中国饭馆。",
+     "options": [
+      "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+      "chân không",
+      "gây tai nạn",
+      "gấp"
+     ],
+     "answer": "Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "明天晚上我要去电影院看新上映的电影。",
+     "options": [
+      "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+      "chân không",
+      "gây tai nạn",
+      "gấp"
+     ],
+     "answer": "Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.",
+     "hint": "明天晚上我要去电影院看新上映的电影。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "中国实施乡村振兴战略。",
+     "options": [
+      "Trung Quốc thực hiện chiến lược phục hưng nông thôn.",
+      "chân không",
+      "gây tai nạn",
+      "gấp"
+     ],
+     "answer": "Trung Quốc thực hiện chiến lược phục hưng nông thôn.",
+     "hint": "中国实施乡村振兴战略。"
+    }
+   ]
+  },
+  {
+   "id": "e_1043_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Tối mai tôi sẽ đến rạp chiếu phim xem bộ phim mới ra mắt.”",
+     "options": [
+      "明天晚上我要去电影院看新上映的电影。",
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "中国实施乡村振兴战略。",
+      "大家振作精神，加快脚步，终于走出了这片荒地。"
+     ],
+     "answer": "明天晚上我要去电影院看新上映的电影。",
+     "hint": "明天晚上我要去电影院看新上映的电影。 — Míngtiān wǎnshang wǒ yào qù diànyǐngyuàn kàn xīn shàngyìng de diànyǐng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Cách đây không xa có một nhà hàng Trung Quốc rất chuẩn vị.”",
+     "options": [
+      "离这里不远有一家非常正宗的中国饭馆。",
+      "明天晚上我要去电影院看新上映的电影。",
+      "中国实施乡村振兴战略。",
+      "大家振作精神，加快脚步，终于走出了这片荒地。"
+     ],
+     "answer": "离这里不远有一家非常正宗的中国饭馆。",
+     "hint": "离这里不远有一家非常正宗的中国饭馆。 — Lí zhèlǐ bù yuǎn yǒu yì jiā fēicháng zhèngzhōng de Zhōngguó fànguǎn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Mọi người phấn chấn tinh thần, bước chân nhanh hơn, cuối cùng cũng ra khỏi vùng hoang địa này.”",
+     "options": [
+      "大家振作精神，加快脚步，终于走出了这片荒地。",
+      "明天晚上我要去电影院看新上映的电影。",
+      "中国实施乡村振兴战略。",
+      "离这里不远有一家非常正宗的中国饭馆。"
+     ],
+     "answer": "大家振作精神，加快脚步，终于走出了这片荒地。",
+     "hint": "大家振作精神，加快脚步，终于走出了这片荒地。 — Dàjiā zhènzuò jīngshén, jiākuài jiǎobù, zhōngyú zǒu chū le zhè piàn huāngdì."
+    }
+   ]
+  },
+  {
+   "id": "e_1043_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Mọi người phấn chấn tinh thần, bước chân nhanh hơn, cuối cùng cũng ra khỏi vùng hoang địa này.”",
+     "hanzi": "大家____精神，加快脚步，终于走出了这片荒地。",
+     "pinyin": "Dàjiā zhènzuò jīngshén, jiākuài jiǎobù, zhōngyú zǒu chū le zhè piàn huāngdì.",
+     "speech": "大家振作精神，加快脚步，终于走出了这片荒地。",
+     "options": [
+      "振作",
+      "针锋相对",
+      "增产",
+      "折叠"
+     ],
+     "answer": "振作",
+     "hint": "Đáp án: 振作 = phấn chấn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Trung Quốc thực hiện chiến lược phục hưng nông thôn.”",
+     "hanzi": "中国实施乡村____战略。",
+     "pinyin": "Zhōngguó shíshī xiāngcūn zhènxīng zhànlüè.",
+     "speech": "中国实施乡村振兴战略。",
+     "options": [
+      "振兴",
+      "针锋相对",
+      "增产",
+      "折叠"
+     ],
+     "answer": "振兴",
+     "hint": "Đáp án: 振兴 = phục hưng"
+    }
+   ]
+  },
+  {
+   "id": "e_1043_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “争光”",
+     "hanzi": "争光",
+     "pinyin": "zhēng guāng",
+     "speech": "争光",
+     "options": [
+      "giành vinh dự",
+      "phát hiện",
+      "mức độ tăng (giá cả, v.v.)",
+      "mạnh mẽ"
+     ],
+     "answer": "giành vinh dự",
+     "hint": "争光 — zhēng guāng — giành vinh dự"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “震撼”",
+     "hanzi": "震撼",
+     "pinyin": "zhèn hàn",
+     "speech": "震撼",
+     "options": [
+      "rung động",
+      "phát hiện",
+      "mức độ tăng (giá cả, v.v.)",
+      "mạnh mẽ"
+     ],
+     "answer": "rung động",
+     "hint": "震撼 — zhèn hàn — rung động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “震”",
+     "hanzi": "震",
+     "pinyin": "zhèn",
+     "speech": "震",
+     "options": [
+      "rung",
+      "lều",
+      "tóm tắt",
+      "hiếm"
+     ],
+     "answer": "rung",
+     "hint": "震 — zhèn — rung"
+    }
+   ]
+  },
+  {
+   "id": "e_1043_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “正月”",
+     "hanzi": "正月",
+     "pinyin": "Zhēng yuè",
+     "speech": "正月",
+     "options": [
+      "tháng đầu tiên của năm âm lịch",
+      "phục hưng",
+      "rung",
+      "chân không"
+     ],
+     "answer": "tháng đầu tiên của năm âm lịch",
+     "hint": "正月 — Zhēng yuè — tháng đầu tiên của năm âm lịch"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “争气”",
+     "hanzi": "争气",
+     "pinyin": "zhēng qì",
+     "speech": "争气",
+     "options": [
+      "làm việc chăm chỉ vì điều gì",
+      "phục hưng",
+      "rung",
+      "chân không"
+     ],
+     "answer": "làm việc chăm chỉ vì điều gì",
+     "hint": "争气 — zhēng qì — làm việc chăm chỉ vì điều gì"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “争先恐后”",
+     "hanzi": "争先恐后",
+     "pinyin": "zhēng xiān kǒng hòu",
+     "speech": "争先恐后",
+     "options": [
+      "tranh nhau làm trước và sợ bị làm sau (thành ngữ)",
+      "phục hưng",
+      "rung",
+      "chân không"
+     ],
+     "answer": "tranh nhau làm trước và sợ bị làm sau (thành ngữ)",
+     "hint": "争先恐后 — zhēng xiān kǒng hòu — tranh nhau làm trước và sợ bị làm sau (thành ngữ)"
+    }
+   ]
+  },
+  {
+   "id": "e_1043_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "震撼",
+     "pinyin": "zhèn hàn",
+     "speech": "震撼",
+     "options": [
+      "rung động",
+      "chiếm giữ",
+      "sự hết lòng",
+      "trằn trọc trên giường"
+     ],
+     "answer": "rung động",
+     "hint": "震撼 — zhèn hàn — rung động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "振作",
+     "pinyin": "zhèn zuò",
+     "speech": "振作",
+     "options": [
+      "phấn chấn",
+      "tóm tắt",
+      "trang trí đèn lồng và băng rôn màu sắc (thành ngữ)",
+      "chặt đầu (như một hình thức tử hình)"
+     ],
+     "answer": "phấn chấn",
+     "hint": "振作 — zhèn zuò — phấn chấn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "争相",
+     "pinyin": "zhēng xiāng",
+     "speech": "争相",
+     "options": [
+      "đua nhau, tranh nhau để...",
+      "chiếm giữ",
+      "sự hết lòng",
+      "trằn trọc trên giường"
+     ],
+     "answer": "đua nhau, tranh nhau để...",
+     "hint": "争相 — zhēng xiāng — đua nhau, tranh nhau để..."
+    }
+   ]
+  },
+  {
+   "id": "e_1043_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "争辩",
+     "pinyin": "zhēng biàn",
+     "speech": "争辩",
+     "options": [
+      "tranh cãi",
+      "tranh nhau làm trước và sợ bị làm sau (thành ngữ)",
+      "hành hạ",
+      "tôn kính"
+     ],
+     "answer": "tranh cãi",
+     "hint": "争辩 — zhēng biàn — tranh cãi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "震惊",
+     "pinyin": "zhèn jīng",
+     "speech": "震惊",
+     "options": [
+      "sốc",
+      "tranh nhau làm trước và sợ bị làm sau (thành ngữ)",
+      "hành hạ",
+      "tôn kính"
+     ],
+     "answer": "sốc",
+     "hint": "震惊 — zhèn jīng — sốc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "振兴",
+     "pinyin": "Zhèn xīng",
+     "speech": "振兴",
+     "options": [
+      "phục hưng",
+      "tranh nhau làm trước và sợ bị làm sau (thành ngữ)",
+      "hành hạ",
+      "tôn kính"
+     ],
+     "answer": "phục hưng",
+     "hint": "振兴 — Zhèn xīng — phục hưng"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Dự án mini chuyên ngành. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 造假(zào jiǎ)、造价(zào jià)、造就(zào jiù)、责备(zé bèi)、责怪(zé guài)、贼(zéi)、增产(zēng chǎn)、增收(zēng shōu)、增速(zēng sù)、增添(zēng tiān)、扎根(zhā gēn)、扎实(zhā shi)、渣(zhā)、闸(zhá)、眨眼(zhǎ yǎn)、诈骗(zhà piàn)、炸弹(zhà dàn)、炸药(zhà yào)、榨(zhà)、摘要(zhāi yào)、债(zhài)、债券(zhài quàn)、债务(zhài wù)、占卜(zhān bǔ)、沾(zhān)、沾光(zhān guāng)、瞻仰(zhān yǎng)、斩(zhǎn)、斩钉截铁(zhǎn dīng jié tiě)、盏(zhǎn)、展望(zhǎn wàng)、辗转(zhǎn zhuǎn)、占领(zhàn lǐng)、占用(zhàn yòng)、战场(zhàn chǎng)、战略(zhàn lüè)、战士(zhàn shì)、战术(zhàn shù)、战役(zhàn yì)、战友(zhàn yǒu)、站立(zhàn lì)、绽放(zhàn fàng)、蘸(zhàn)、张灯结彩(zhāng dēng jié cǎi)、张贴(zhāng tiē)、张扬(Zhāng Yáng)、章程(zhāng chéng)、长相(zhǎng xiàng)、涨幅(zhǎng fú)、掌舵(zhǎng duò)、掌管(zhǎng guǎn)、帐篷(zhàng peng)、胀(zhàng)、招标(zhāo biāo)、招揽(zhāo lǎn)、招募(zhāo mù)、招牌(zhāo pai)、招商(zhāo shāng)、招数(zhāo shù)、朝气蓬勃(zhāo qì péng bó)、朝三暮四(zhāo sān mù sì)、朝夕相处(zhāo xī xiāng chǔ)、着迷(zháo mí)、沼泽(zhǎo zé)、召集(zhào jí)、兆头(zhào tou)、照办(zhào bàn)、照常(zhào cháng)、照例(zhào lì)、照料(zhào liào)、照射(zhào shè)、照样(zhào yàng)、照耀(zhào yào)、罩(zhào)、肇事(zhào shì)、折腾(zhē teng)、遮(zhē)、遮盖(zhē gài)、折叠(zhé dié)、折合(zhé hé)、折磨(zhé mó)、折射(zhé shè)、哲理(zhé lǐ)、针锋相对(zhēn fēng xiāng duì)、针灸(zhēn jiǔ)、侦查(zhēn chá)、侦探(zhēn tàn)、珍藏(zhēn cáng)、珍视(zhēn shì)、珍稀(zhēn xī)、珍重(zhēn zhòng)、真空(zhēn kōng)、真理(zhēn lǐ)、真情(zhēn qíng)、真是(zhēn shi)、真心(zhēn xīn)、真挚(zhēn zhì)、斟酌(zhēn zhuó)、诊所(zhěn suǒ)、枕(zhěn)、阵地(zhèn dì)、阵容(zhèn róng)、阵营(zhèn yíng)、振动(zhèn dòng)、振奋(zhèn fèn)、振兴(Zhèn xīng)、振作(zhèn zuò)、震(zhèn)、震荡(zhèn dàng)、震动(zhèn dòng)、震撼(zhèn hàn)、震惊(zhèn jīng)、正月(Zhēng yuè)、争辩(zhēng biàn)、争端(zhēng duān)、争分夺秒(zhēng fēn duó miǎo)、争光(zhēng guāng)、争气(zhēng qì)、争先恐后(zhēng xiān kǒng hòu)、争相(zhēng xiāng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "振兴",
+   "pinyin": "Zhèn xīng"
+  },
+  {
+   "hanzi": "振作",
+   "pinyin": "zhèn zuò"
+  },
+  {
+   "hanzi": "震",
+   "pinyin": "zhèn"
+  },
+  {
+   "hanzi": "震荡",
+   "pinyin": "zhèn dàng"
+  },
+  {
+   "hanzi": "震动",
+   "pinyin": "zhèn dòng"
+  },
+  {
+   "hanzi": "震撼",
+   "pinyin": "zhèn hàn"
+  },
+  {
+   "hanzi": "震惊",
+   "pinyin": "zhèn jīng"
+  },
+  {
+   "hanzi": "正月",
+   "pinyin": "Zhēng yuè"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Dự án mini chuyên ngành. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Dự án mini chuyên ngành. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: Soạn tài liệu hoặc thuyết trình 5 phút Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 时间表示法 — 钟点表示法",
+   "body": "\"时间表示法 — 钟点表示法\" thuộc nhóm cách diễn đạt thời gian (时间表示法). Tiếng Trung diễn đạt thời gian rất trực quan: 点 chỉ giờ, 分 chỉ phút, 半 chỉ nửa, 刻 chỉ 15 phút. Thứ tự thời gian luôn là LỚN → NHỎ: 年→月→日→点→分, giống \"2025年3月5日下午3点\" — đọc từ năm xuống phút. Ngày trong tuần: 星期一 đến 星期日; lễ: 春节, 中秋节. Mẫu câu: Thời gian lớn → nhỏ: 年 → 月 → 日 → 点 → 分. Giải thích: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu. Ví dụ: 我学了三年中文。 (Wǒ xué le sān nián Zhōngwén.) — Tôi học tiếng Trung ba năm. ⚠️ Lỗi kinh điển: đọc thời gian sai thứ tự — phải lớn → nhỏ (3月5日 chứ không 5日3月). Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我学了三年中文。",
+     "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+     "vietnamese": "Tôi học tiếng Trung ba năm.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 水调歌头 (Trích đoạn Tống Từ — Chúc đoàn viên) (《水调歌头·明月几时有》 — Tô Thức (苏轼)):\n人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。\nRén yǒu bēi huān lí hé, yuè yǒu yīn qíng yuán quē, cǐ shì gǔ nán quán. Dàn yuàn rén chángjiǔ, qiānlǐ gòng chánjuān.\nNgười có lúc buồn vui ly hợp, trăng có khi mờ tỏ tròn khuyết, chuyện ấy xưa nay khó vẹn toàn. Chỉ mong người mãi bình an trường cửu, cách ngàn dặm vẫn chung ánh trăng ngà. Thành ngữ hôm nay — 不寒而栗 (bù hán ér lì): nghĩa đen: không lạnh, nhưng run (thành ngữ) Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "振兴",
+     "pinyin": "Zhèn xīng",
+     "vietnamese": "phục hưng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: chấn hưng · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 16 nét · thanh 4,1 · tần suất #23419",
+     "example": {
+      "hanzi": "中国实施乡村振兴战略。",
+      "pinyin": "Zhōngguó shíshī xiāngcūn zhènxīng zhànlüè.",
+      "vietnamese": "Trung Quốc thực hiện chiến lược phục hưng nông thôn."
+     }
+    },
+    {
+     "hanzi": "振作",
+     "pinyin": "zhèn zuò",
+     "vietnamese": "phấn chấn",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: chấn tác · bộ 扌 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 17 nét · thanh 4,4 · tần suất #11363",
+     "example": {
+      "hanzi": "大家振作精神，加快脚步，终于走出了这片荒地。",
+      "pinyin": "Dàjiā zhènzuò jīngshén, jiākuài jiǎobù, zhōngyú zǒu chū le zhè piàn huāngdì.",
+      "vietnamese": "Mọi người phấn chấn tinh thần, bước chân nhanh hơn, cuối cùng cũng ra khỏi vùng hoang địa này."
+     }
+    },
+    {
+     "hanzi": "震",
+     "pinyin": "zhèn",
+     "vietnamese": "rung",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: chấn · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 15 nét · thanh 4 · tần suất #5448"
+    },
+    {
+     "hanzi": "震荡",
+     "pinyin": "zhèn dàng",
+     "vietnamese": "làm rung chuyển",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: chấn đãng · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 24 nét · thanh 4,4"
+    },
+    {
+     "hanzi": "震动",
+     "pinyin": "zhèn dòng",
+     "vietnamese": "rung",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: chấn động · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 21 nét · thanh 4,4 · tần suất #8530"
+    },
+    {
+     "hanzi": "震撼",
+     "pinyin": "zhèn hàn",
+     "vietnamese": "rung động",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: chấn hám · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 31 nét · thanh 4,4 · tần suất #5156"
+    },
+    {
+     "hanzi": "震惊",
+     "pinyin": "zhèn jīng",
+     "vietnamese": "sốc",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: chấn kinh · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 26 nét · thanh 4,1 · tần suất #3938"
+    },
+    {
+     "hanzi": "正月",
+     "pinyin": "Zhēng yuè",
+     "vietnamese": "tháng đầu tiên của năm âm lịch",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: chánh nguyệt · bộ 止 · bộ 月 \"Mặt trăng / Tháng / Bộ phận cơ thể (Nhục)\" — Chỉ mặt trăng ban đêm, các tháng, và các bộ phận nội tạng trên cơ thể người. · 9 nét · thanh 1,4 · tần suất #24741"
+    },
+    {
+     "hanzi": "争辩",
+     "pinyin": "zhēng biàn",
+     "vietnamese": "tranh cãi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tranh biện · bộ 亅 · 22 nét · thanh 1,4"
+    },
+    {
+     "hanzi": "争端",
+     "pinyin": "zhēng duān",
+     "vietnamese": "tranh chấp",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tranh đoan · bộ 亅 · 20 nét · thanh 1,1 · tần suất #12915"
+    },
+    {
+     "hanzi": "争分夺秒",
+     "pinyin": "zhēng fēn duó miǎo",
+     "vietnamese": "nghĩa đen: tranh từng phút, cướp từng giây (thành ngữ)",
+     "pos": "thành ngữ/cụm cố định",
+     "note": "thành ngữ/cụm cố định — Học nguyên cụm — không tách rời từng chữ. · Hán-Việt: tranh phân đoạt miểu · bộ 亅 · bộ 刀 \"Con dao / Lưỡi kiếm\" — Chỉ cắt, gọt, phân chia, hình phạt, sắc bén. · 25 nét · thanh 1,1,2,3 · tần suất #34909"
+    },
+    {
+     "hanzi": "争光",
+     "pinyin": "zhēng guāng",
+     "vietnamese": "giành vinh dự",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tranh quang · bộ 亅 · 12 nét · thanh 1,1 · tần suất #32316"
+    },
+    {
+     "hanzi": "争气",
+     "pinyin": "zhēng qì",
+     "vietnamese": "làm việc chăm chỉ vì điều gì",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tranh khí · bộ 亅 · 10 nét · thanh 1,4 · tần suất #18239"
+    },
+    {
+     "hanzi": "争先恐后",
+     "pinyin": "zhēng xiān kǒng hòu",
+     "vietnamese": "tranh nhau làm trước và sợ bị làm sau (thành ngữ)",
+     "pos": "thành ngữ/cụm cố định",
+     "note": "thành ngữ/cụm cố định — Học nguyên cụm — không tách rời từng chữ. · Hán-Việt: tranh tiên khủng hậu · bộ 亅 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 28 nét · thanh 1,1,3,4 · tần suất #27476"
+    },
+    {
+     "hanzi": "争相",
+     "pinyin": "zhēng xiāng",
+     "vietnamese": "đua nhau, tranh nhau để...",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: tranh tương · bộ 亅 · 15 nét · thanh 1,1"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “争先恐后” theo âm Hán-Việt “tranh” rồi gắn nghĩa “tranh nhau làm trước và sợ bị làm sau (thành ngữ)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 争先恐后 (zhēng xiān kǒng hòu) = tranh nhau làm trước và sợ bị làm sau (thành ngữ) [Hán-Việt: tranh]\n• 震撼 (zhèn hàn) = rung động [Hán-Việt: chấn]\n• 争分夺秒 (zhēng fēn duó miǎo) = nghĩa đen: tranh từng phút [Hán-Việt: tranh]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 争",
+   "seed": {
+    "hanzi": "争",
+    "pinyin": "zhēng",
+    "meaning": "cố gắng giành; đua tranh; tranh luận hoặc tranh cãi; thiếu hoặc không đủ (phương ngữ)",
+    "hanviet": "tranh",
+    "defEn": "dispute, fight, contend, strive",
+    "radical": "亅",
+    "strokes": 6,
+    "level": 4
+   },
+   "items": [
+    {
+     "hanzi": "争端",
+     "pinyin": "zhēngduān",
+     "vietnamese": "tranh chấp"
+    },
+    {
+     "hanzi": "争气",
+     "pinyin": "zhēngqì",
+     "vietnamese": "làm việc chăm chỉ vì điều gì"
+    },
+    {
+     "hanzi": "争先恐后",
+     "pinyin": "zhēngxiān-kǒnghòu",
+     "vietnamese": "tranh nhau làm trước và sợ bị làm sau (thành ngữ)"
+    },
+    {
+     "hanzi": "争光",
+     "pinyin": "zhēngguāng",
+     "vietnamese": "giành vinh dự"
+    },
+    {
+     "hanzi": "争分夺秒",
+     "pinyin": "zhēngfēn-duómiǎo",
+     "vietnamese": "nghĩa đen: tranh từng phút, cướp từng giây (thành ngữ)"
+    },
+    {
+     "hanzi": "争辩",
+     "pinyin": "zhēngbiàn",
+     "vietnamese": "a dispute"
+    },
+    {
+     "hanzi": "争相",
+     "pinyin": "zhēngxiāng",
+     "vietnamese": "to fall over each other in their eagerness to..."
+    },
+    {
+     "hanzi": "竞争",
+     "pinyin": "jìngzhēng",
+     "vietnamese": "cạnh tranh"
+    },
+    {
+     "hanzi": "争取",
+     "pinyin": "zhēngqǔ",
+     "vietnamese": "đấu tranh giành"
+    },
+    {
+     "hanzi": "战争",
+     "pinyin": "zhànzhēng",
+     "vietnamese": "chiến tranh"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 振兴 (Zhèn xīng) — phục hưng 振 = chấn \"rung\" + 兴 = hưng \"phục hồi\" Âm Hán-Việt ghép: chấn hưng — gợi nhớ rất gần nghĩa thật. 2. 振作 (zhèn zuò) — phấn chấn 振 = chấn \"rung\" + 作 = tác \"công nhân\" Âm Hán-Việt ghép: chấn tác — gợi nhớ rất gần nghĩa thật. 3. 震荡 (zhèn dàng) — làm rung chuyển 震 = chấn \"rung\" + 荡 = đãng \"gợn sóng\" Âm Hán-Việt ghép: chấn đãng — gợi nhớ rất gần nghĩa thật. 4. 震动 (zhèn dòng) — rung 震 = chấn \"rung\" + 动 = động \"di chuyển\" Âm Hán-Việt ghép: chấn động — gợi nhớ rất gần nghĩa thật. 5. 震撼 (zhèn hàn) — rung động 震 = chấn \"rung\" + 撼 = hám \"rung động\" Âm Hán-Việt ghép: chấn hám — gợi nhớ rất gần nghĩa thật. 6. 震惊 (zhèn jīng) — sốc 震 = chấn \"rung\" + 惊 = kinh \"giật mình\" Âm Hán-Việt ghép: chấn kinh — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 雨 — Mưa / Thời tiết 震 · 撼 (rung động) 2. Bộ 儿 — Nhi 光 (ánh sáng) · 先 (trước) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. 2. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 3. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Bài tập & kiểm tra (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "你经常查分数。",
+     "pinyin": "Nǐ jīngcháng chá fēnshù",
+     "vietnamese": "Bạn thường xem điểm."
+    },
+    {
+     "hanzi": "他们经常订正错题。",
+     "pinyin": "Tāmen jīngcháng dìngzhèng cuòtí",
+     "vietnamese": "Họ thường sửa bài sai."
+    },
+    {
+     "hanzi": "他们很少做作业。",
+     "pinyin": "Tāmen hěn shǎo zuò zuòyè",
+     "vietnamese": "Họ ít khi làm bài tập."
+    },
+    {
+     "hanzi": "她很少复习功课。",
+     "pinyin": "Tā hěn shǎo fùxí gōngkè",
+     "vietnamese": "Chị ấy ít khi ôn bài."
+    },
+    {
+     "hanzi": "我很少预习课文。",
+     "pinyin": "Wǒ hěn shǎo yùxí kèwén",
+     "vietnamese": "Tôi ít khi đọc trước bài."
+    },
+    {
+     "hanzi": "你们很少参加考试。",
+     "pinyin": "Nǐmen hěn shǎo cānjiā kǎoshì",
+     "vietnamese": "Các bạn ít khi tham gia kỳ thi."
+    },
+    {
+     "hanzi": "他很少考得不错。",
+     "pinyin": "Tā hěn shǎo kǎo de búcuò",
+     "vietnamese": "Anh ấy ít khi thi khá tốt."
+    },
+    {
+     "hanzi": "咱们很少没考好。",
+     "pinyin": "Zánmen hěn shǎo méi kǎo hǎo",
+     "vietnamese": "Chúng mình ít khi thi không tốt."
+    },
+    {
+     "hanzi": "我们很少查分数。",
+     "pinyin": "Wǒmen hěn shǎo chá fēnshù",
+     "vietnamese": "Chúng tôi ít khi xem điểm."
+    },
+    {
+     "hanzi": "你很少订正错题。",
+     "pinyin": "Nǐ hěn shǎo dìngzhèng cuòtí",
+     "vietnamese": "Bạn ít khi sửa bài sai."
+    },
+    {
+     "hanzi": "你正在做作业。",
+     "pinyin": "Nǐ zhèngzài zuò zuòyè",
+     "vietnamese": "Bạn đang làm bài tập."
+    },
+    {
+     "hanzi": "他们正在复习功课。",
+     "pinyin": "Tāmen zhèngzài fùxí gōngkè",
+     "vietnamese": "Họ đang ôn bài."
+    },
+    {
+     "hanzi": "她正在预习课文。",
+     "pinyin": "Tā zhèngzài yùxí kèwén",
+     "vietnamese": "Chị ấy đang đọc trước bài."
+    },
+    {
+     "hanzi": "我正在参加考试。",
+     "pinyin": "Wǒ zhèngzài cānjiā kǎoshì",
+     "vietnamese": "Tôi đang tham gia kỳ thi."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "他才从图书馆回来。",
+     "pinyin": "tā cái cóng tú shū guǎn huí lái 。",
+     "vietnamese": "Anh ấy vừa mới ở thư viện về."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "他曾在河内工作过。",
+     "pinyin": "tā céng zài hé nèi gōng zuò guò 。",
+     "vietnamese": "Anh ấy từng làm việc ở Hà Nội."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "呻吟未止忘良医。",
+     "pinyin": "shēn yín wèi zhǐ wàng liáng yī 。",
+     "vietnamese": "Chưa khỏi rên đã quên thầy."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "没一个人来过。",
+     "pinyin": "méi yí gè rén lái guò 。",
+     "vietnamese": "Chẳng ai đến cả."
+    },
+    {
+     "speaker": "Nga",
+     "side": "a",
+     "hanzi": "越南八月革命是一次民族解放革命。",
+     "pinyin": "yuè nán bā yuè gé mìng shì yī cì mín zú jiě fàng gé mìng 。",
+     "vietnamese": "Cách mạng tháng tám Việt Nam là một cuộc cách mạng giải phóng dân tộc."
+    },
+    {
+     "speaker": "Phong",
+     "side": "b",
+     "hanzi": "我们努力向你们学习。",
+     "pinyin": "wǒ men nǔ lì xiàng nǐ men xué xí 。",
+     "vietnamese": "Chúng tôi cố gắng học tập các đồng chí."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"争相\" (zhēng xiāng)",
+     "options": [
+      "tranh chấp",
+      "giành vinh dự",
+      "đua nhau",
+      "phục hưng"
+     ],
+     "answer": 2,
+     "explain": "\"争相\" = đua nhau. Ví dụ: đua nhau, tranh nhau để..."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"争先恐后\" (zhēng xiān kǒng hòu)",
+     "options": [
+      "tranh nhau làm trước và sợ bị làm sau (thành ngữ)",
+      "sốc",
+      "rung"
+     ],
+     "answer": 0,
+     "explain": "\"争先恐后\" = tranh nhau làm trước và sợ bị làm sau (thành ngữ). Ví dụ: tranh nhau làm trước và sợ bị làm sau (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"震\" (zhèn)",
+     "options": [
+      "đua nhau",
+      "rung",
+      "tháng đầu tiên của năm âm lịch",
+      "tranh cãi"
+     ],
+     "answer": 1,
+     "explain": "\"震\" = rung. Ví dụ: rung"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"振兴\"",
+     "options": [
+      "zhēng fēn duó miǎo",
+      "zhēng biàn",
+      "zhēng xiāng",
+      "Zhèn xīng"
+     ],
+     "answer": 3,
+     "explain": "\"振兴\" đọc là Zhèn xīng = phục hưng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"震\"",
+     "options": [
+      "zhēng qì",
+      "zhèn hàn",
+      "zhèn dòng",
+      "zhèn"
+     ],
+     "answer": 3,
+     "explain": "\"震\" đọc là zhèn = rung."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们正在复习功课。\" nghĩa là gì?",
+     "options": [
+      "Tôi đang tham gia kỳ thi",
+      "Bạn thường xem điểm",
+      "Họ đang ôn bài",
+      "Bạn đang làm bài tập"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Họ đang ôn bài."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"咱们很少没考好。\" nghĩa là gì?",
+     "options": [
+      "Chị ấy đang đọc trước bài",
+      "Chúng mình ít khi thi không tốt",
+      "Bạn đang làm bài tập",
+      "Chị ấy ít khi ôn bài"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Chúng mình ít khi thi không tốt."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我学了三年中文。\" (ví dụ 时间表示法 — 钟点表示法) nghĩa là gì?",
+     "options": [
+      "Họ thường sửa bài sai",
+      "Họ ít khi làm bài tập",
+      "Tôi học tiếng Trung ba năm",
+      "Bạn thường xem điểm"
+     ],
+     "answer": 2,
+     "explain": "Đây là ví dụ của 时间表示法 — 钟点表示法: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “大家＿＿精神，加快脚步，终于走出了这片荒地。” (Mọi người phấn chấn tinh thần, bước chân nhanh hơn, cuối cùng cũng ra khỏi vùng hoang địa này.)",
+     "answer": "振作",
+     "explain": "Câu đúng: 大家振作精神，加快脚步，终于走出了这片荒地。 (Dàjiā zhènzuò jīngshén, jiākuài jiǎobù, zhōngyú zǒu chū le zhè piàn huāngdì.) — “振作” = phấn chấn."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “中国实施乡村＿＿战略。” (Trung Quốc thực hiện chiến lược phục hưng nông thôn.)",
+     "answer": "振兴",
+     "explain": "Câu đúng: 中国实施乡村振兴战略。 (Zhōngguó shíshī xiāngcūn zhènxīng zhànlüè.) — “振兴” = phục hưng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: rung",
+     "answer": "震",
+     "explain": "Đáp án: 震 (zhèn) = rung."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “争先恐后” (tranh nhau làm trước và sợ bị làm sau (thành ngữ)): “争先恐后” đọc là “＿＿”",
+     "answer": "zhēng xiān kǒng hòu",
+     "explain": "争先恐后 đọc là zhēng xiān kǒng hòu = tranh nhau làm trước và sợ bị làm sau (thành ngữ)."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"时间表示法 — 钟点表示法\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"绕\" (rào) và \"饶\" (ráo) chỉ khác thanh điệu. \"饶\" nghĩa là gì?",
+     "options": [
+      "phục hưng",
+      "nghĩa đen: tranh từng phút",
+      "tháng đầu tiên của năm âm lịch",
+      "họ [Rao2]"
+     ],
+     "answer": 3,
+     "explain": "\"绕\" = quấn · \"饶\" = họ [Rao2] — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"又\" (yòu) và \"优\" (yōu) chỉ khác thanh điệu. \"优\" nghĩa là gì?",
+     "options": [
+      "xuất sắc",
+      "tranh cãi",
+      "rung",
+      "giành vinh dự"
+     ],
+     "answer": 0,
+     "explain": "\"又\" = (một lần) nữa · \"优\" = xuất sắc — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 大家＿＿精神，加快脚步，终于走出了这片荒地。",
+     "options": [
+      "争相",
+      "争端",
+      "振作",
+      "争辩"
+     ],
+     "answer": 2,
+     "explain": "Câu đúng: 大家振作精神，加快脚步，终于走出了这片荒地。 (Dàjiā zhènzuò jīngshén, jiākuài jiǎobù, zhōngyú zǒu chū le zhè piàn huāngdì.) — Mọi người phấn chấn tinh thần, bước chân nhanh hơn, cuối cùng cũng ra khỏi vùng hoang địa này. · \"振作\" = phấn chấn."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 他美美地吃了一顿兔子肉，心想这 / 真是 / 好事。",
+     "answer": "他美美地吃了一顿兔子肉，心想这真是好事。",
+     "explain": "Câu đúng: 他美美地吃了一顿兔子肉，心想这真是好事。 (Tā měiměi de chī le yí dùn tùzǐ ròu, xīnxiǎng zhè zhēn shì hǎoshì.) — Chàng ta ăn một bữa thịt thỏ thật đã, nghĩ thầm đúng là việc tốt."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (时间表示法 — 钟点表示法). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Dự án mini chuyên ngành — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 时间表示法 — 钟点表示法.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: Soạn tài liệu hoặc thuyết trình 5 phút"
+ ],
+ "summary": "Ngày 1043: Dự án mini chuyên ngành — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (振兴 振作 震 震荡 震动) — ngày mai: Dự án mini chuyên ngành — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

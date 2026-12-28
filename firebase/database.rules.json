@@ -1,0 +1,13 @@
+{
+  "rules": {
+    "farms": {
+      "$fid": {
+        ".read": true,
+        ".write": false,
+        "ev": { ".read": true, ".write": false },
+        "soc": { ".read": true, ".write": false },
+        "presence": { ".read": true, ".write": false }
+      }
+    }
+  }
+}

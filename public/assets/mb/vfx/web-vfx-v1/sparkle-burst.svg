@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Sparkle burst">
+<title>Sparkle burst</title>
+<defs>
+  <path id="spark" d="M0 -18 C2.4 -6 6 -2.4 18 0 C6 2.4 2.4 6 0 18 C-2.4 6 -6 2.4 -18 0 C-6 -2.4 -2.4 -6 0 -18Z"/>
+</defs>
+<g transform="translate(120 120)">
+  <g transform="translate(0 0)"><g><animateTransform attributeName="transform" type="scale" values="0.25;1.25;0.25" keyTimes="0;0.5;1" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1" dur="1.8s" repeatCount="indefinite"/><use href="#spark" fill="#F2C35D"/></g></g>
+  <g transform="translate(-62 -52)"><g><animateTransform attributeName="transform" type="scale" values="0.2;1.05;0.2" keyTimes="0;0.5;1" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1" dur="1.8s" begin="0.25s" repeatCount="indefinite"/><use href="#spark" fill="#F17863" transform="scale(0.62)"/></g></g>
+  <g transform="translate(68 -44)"><g><animateTransform attributeName="transform" type="scale" values="0.2;1.1;0.2" keyTimes="0;0.5;1" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1" dur="1.8s" begin="0.5s" repeatCount="indefinite"/><use href="#spark" fill="#8EAD72" transform="scale(0.7)"/></g></g>
+  <g transform="translate(-72 38)"><g><animateTransform attributeName="transform" type="scale" values="0.2;1.0;0.2" keyTimes="0;0.5;1" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1" dur="1.8s" begin="0.8s" repeatCount="indefinite"/><use href="#spark" fill="#A9D4EF" transform="scale(0.6)"/></g></g>
+  <g transform="translate(64 46)"><g><animateTransform attributeName="transform" type="scale" values="0.2;1.05;0.2" keyTimes="0;0.5;1" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1" dur="1.8s" begin="1.05s" repeatCount="indefinite"/><use href="#spark" fill="#7C6CF0" transform="scale(0.58)"/></g></g>
+  <g transform="translate(0 -84)"><g><animateTransform attributeName="transform" type="scale" values="0.15;0.9;0.15" keyTimes="0;0.5;1" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1" dur="1.8s" begin="0.4s" repeatCount="indefinite"/><use href="#spark" fill="#FFD98A" transform="scale(0.52)"/></g></g>
+  <g transform="translate(2 86)"><g><animateTransform attributeName="transform" type="scale" values="0.2;1.0;0.2" keyTimes="0;0.5;1" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1" dur="1.8s" begin="0.9s" repeatCount="indefinite"/><use href="#spark" fill="#F2C35D" transform="scale(0.55)"/></g></g>
+  <circle cx="0" cy="0" r="22" fill="#FFF4E4" opacity="0.55"><animate attributeName="r" values="14;30;14" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0.15;0.5" dur="1.8s" repeatCount="indefinite"/></circle>
+</g>
+</svg>

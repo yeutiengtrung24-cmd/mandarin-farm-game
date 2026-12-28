@@ -1,0 +1,8 @@
+
+/* ---- chat nhanh c?m t? ti?ng Trung (co-op) ---- */
+.chat-quick { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 6px; }
+.chat-quick-btn {
+  border: 1.5px solid #d9c6a5; background: #FFF3DF; color: #43302B;
+  border-radius: 999px; padding: 3px 9px; font: inherit; font-size: 12px; font-weight: 800; cursor: pointer;
+}
+.chat-quick-btn:hover { border-color: #FF7A1A; background: #FFEFD2; }

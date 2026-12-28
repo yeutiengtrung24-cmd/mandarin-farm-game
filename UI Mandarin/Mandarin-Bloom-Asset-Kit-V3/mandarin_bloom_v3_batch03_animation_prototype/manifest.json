@@ -1,0 +1,38 @@
+{
+  "kit": "Mandarin Bloom Asset Kit V3",
+  "batch": "03_animation_library",
+  "completed_sequences": 1,
+  "planned_sequences": 10,
+  "assets": [
+    {
+      "path": "study/m_cloud_study_read_book_16f.gif",
+      "type": "animated_gif",
+      "frames": 16
+    },
+    {
+      "path": "study/m_cloud_study_read_book_sprite_sheet.png",
+      "type": "sprite_sheet",
+      "grid": "4x4"
+    },
+    {
+      "path": "study/m_cloud_study_read_book.json",
+      "type": "animation_metadata"
+    }
+  ],
+  "pending_actions": [
+    "idle",
+    "wave",
+    "jump",
+    "think",
+    "correct",
+    "wrong",
+    "level_up",
+    "sleep",
+    "run"
+  ],
+  "limitations": [
+    "This batch is a prototype, not complete: 9 action sequences remain.",
+    "Source sprite sheet background is rendered, not verified true alpha.",
+    "Frame silhouette and continuity need QA before production approval."
+  ]
+}

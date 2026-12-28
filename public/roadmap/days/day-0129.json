@@ -1,0 +1,1301 @@
+{
+ "meta": {
+  "day_id": 129,
+  "day_code": "0129",
+  "theme": "Cơ thể & đi khám — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 6 từ mới, 1 bộ thủ; nắm: 头疼 / 发烧 / 药",
+  "week_topic": "Cơ thể & đi khám",
+  "week_global": 18,
+  "level": "HSK 3.0 · Band 4",
+  "day_type": "new",
+  "phase": 2,
+  "month": 5,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "光",
+   "pinyin": "guāng",
+   "hanViet": "quang",
+   "vietBoi": "cuanc",
+   "vietnamese": "ánh sáng",
+   "strokes": 6,
+   "tone": 1,
+   "pos": "名、形、动、副",
+   "band": 4,
+   "example": {
+    "hanzi": "光",
+    "pinyin": "guāng",
+    "vietnamese": "ánh sáng"
+   }
+  },
+  {
+   "hanzi": "广播",
+   "pinyin": "guǎng bō",
+   "hanViet": "nghiễm bá",
+   "vietBoi": "cuanc pho",
+   "vietnamese": "phát sóng",
+   "strokes": 18,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "动、名",
+   "band": 4,
+   "example": {
+    "hanzi": "我想听广播。",
+    "pinyin": "Wǒ xiǎng tīng guǎngbō",
+    "vietnamese": "Tôi muốn nghe phát thanh."
+   }
+  },
+  {
+   "hanzi": "逛",
+   "pinyin": "guàng",
+   "hanViet": "cuống",
+   "vietBoi": "cuanc",
+   "vietnamese": "đi dạo",
+   "strokes": 10,
+   "tone": 4,
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "逛",
+    "pinyin": "guàng",
+    "vietnamese": "đi dạo"
+   }
+  },
+  {
+   "hanzi": "规定",
+   "pinyin": "guī dìng",
+   "hanViet": "quy định",
+   "vietBoi": "cui thinc",
+   "vietnamese": "quy định",
+   "strokes": 16,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动、名",
+   "band": 4,
+   "example": {
+    "hanzi": "规定",
+    "pinyin": "guī dìng",
+    "vietnamese": "quy định"
+   }
+  },
+  {
+   "hanzi": "国籍",
+   "pinyin": "guó jí",
+   "hanViet": "quốc tịch",
+   "vietBoi": "quỏ chi",
+   "vietnamese": "quốc tịch",
+   "strokes": 28,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "国籍",
+    "pinyin": "guó jí",
+    "vietnamese": "quốc tịch"
+   }
+  },
+  {
+   "hanzi": "国际",
+   "pinyin": "guó jì",
+   "hanViet": "quốc tế",
+   "vietBoi": "quỏ chi",
+   "vietnamese": "quốc tế",
+   "strokes": 15,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "形、名",
+   "band": 4,
+   "example": {
+    "hanzi": "中国电影受到国际关注。",
+    "pinyin": "Zhōngguó diànyǐng shòudào guójì guānzhù.",
+    "vietnamese": "Phim Trung Quốc thu hút sự quan tâm quốc tế."
+   }
+  },
+  {
+   "hanzi": "果汁",
+   "pinyin": "guǒ zhī",
+   "hanViet": "quả trấp",
+   "vietBoi": "quỏ trư",
+   "vietnamese": "Nước ép hoa quả",
+   "strokes": 13,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "我想喝果汁。",
+    "pinyin": "Wǒ xiǎng hē guǒzhī",
+    "vietnamese": "Tôi muốn uống nước trái cây."
+   }
+  },
+  {
+   "hanzi": "过程",
+   "pinyin": "guò chéng",
+   "hanViet": "quá trình",
+   "vietBoi": "quỏ trấng",
+   "vietnamese": "quá trình sự kiện",
+   "strokes": 18,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "过程",
+    "pinyin": "guò chéng",
+    "vietnamese": "quá trình sự kiện"
+   }
+  },
+  {
+   "hanzi": "海洋",
+   "pinyin": "hǎi yáng",
+   "hanViet": "hải dương",
+   "vietBoi": "hải yanc",
+   "vietnamese": "đại dương",
+   "strokes": 19,
+   "tone": [
+    3,
+    2
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "海洋",
+    "pinyin": "hǎi yáng",
+    "vietnamese": "đại dương"
+   }
+  },
+  {
+   "hanzi": "害羞",
+   "pinyin": "hài xiū",
+   "hanViet": "hại tu",
+   "vietBoi": "hài xiu",
+   "vietnamese": "Ngại ngùng",
+   "strokes": 20,
+   "tone": [
+    4,
+    1
+   ],
+   "pos": "形",
+   "band": 4,
+   "example": {
+    "hanzi": "害羞",
+    "pinyin": "hài xiū",
+    "vietnamese": "Ngại ngùng"
+   }
+  },
+  {
+   "hanzi": "寒假",
+   "pinyin": "hán jià",
+   "hanViet": "hàn giả",
+   "vietBoi": "han che",
+   "vietnamese": "kỳ nghỉ đông",
+   "strokes": 23,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "寒假",
+    "pinyin": "hán jià",
+    "vietnamese": "kỳ nghỉ đông"
+   }
+  },
+  {
+   "hanzi": "寒冷",
+   "pinyin": "hán lěng",
+   "hanViet": "hàn lãnh",
+   "vietBoi": "han lenc",
+   "vietnamese": "lạnh (khí hậu)",
+   "strokes": 19,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "形",
+   "band": 4,
+   "example": {
+    "hanzi": "寒冷",
+    "pinyin": "hán lěng",
+    "vietnamese": "lạnh (khí hậu)"
+   }
+  },
+  {
+   "hanzi": "喊",
+   "pinyin": "hǎn",
+   "hanViet": "hảm",
+   "vietBoi": "han",
+   "vietnamese": "la hét",
+   "strokes": 12,
+   "tone": 3,
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "喊",
+    "pinyin": "hǎn",
+    "vietnamese": "la hét"
+   }
+  },
+  {
+   "hanzi": "汗",
+   "pinyin": "hán",
+   "hanViet": "hãn",
+   "vietBoi": "han",
+   "vietnamese": "mồ hôi",
+   "strokes": 6,
+   "tone": 2,
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "你会出汗。",
+    "pinyin": "Nǐ huì chū hàn",
+    "vietnamese": "Bạn sẽ ra mồ hôi."
+   }
+  },
+  {
+   "hanzi": "航班",
+   "pinyin": "háng bān",
+   "hanViet": "hàng ban",
+   "vietBoi": "hanc phan",
+   "vietnamese": "chuyến bay (theo lịch trình)",
+   "strokes": 20,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "航班",
+    "pinyin": "háng bān",
+    "vietnamese": "chuyến bay (theo lịch trình)"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0129_1",
+   "title": "连词 — 并2、而1、与2",
+   "rule": "A + 而 + B + 则 + C. Cấu trúc đối chiếu hai vế, phổ biến trong văn nghị luận.",
+   "example": {
+    "hanzi": "他爱好音乐，而我则喜欢读书。",
+    "pinyin": "Tā àihào yīnyuè, ér wǒ zé xǐhuan dúshū.",
+    "vietnamese": "Anh ấy thích âm nhạc, còn tôi thích đọc sách."
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "头疼 / 发烧 / 药"
+ ],
+ "exercises": [
+  {
+   "id": "e_0129_1",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “过程”",
+     "hanzi": "过程",
+     "pinyin": "guò chéng",
+     "speech": "过程",
+     "options": [
+      "quá trình sự kiện",
+      "lo lắng",
+      "nhiệt độ cao",
+      "phong cảnh"
+     ],
+     "answer": "quá trình sự kiện",
+     "hint": "过程 — guò chéng — quá trình sự kiện"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “国际”",
+     "hanzi": "国际",
+     "pinyin": "guó jì",
+     "speech": "国际",
+     "options": [
+      "quốc tế",
+      "lo lắng",
+      "nhiệt độ cao",
+      "phong cảnh"
+     ],
+     "answer": "quốc tế",
+     "hint": "国际 — guó jì — quốc tế"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “汗”",
+     "hanzi": "汗",
+     "pinyin": "hán",
+     "speech": "汗",
+     "options": [
+      "mồ hôi",
+      "lo lắng",
+      "nhiệt độ cao",
+      "phong cảnh"
+     ],
+     "answer": "mồ hôi",
+     "hint": "汗 — hán — mồ hôi"
+    }
+   ]
+  },
+  {
+   "id": "e_0129_2",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "光",
+     "pinyin": "guāng",
+     "speech": "光",
+     "options": [
+      "ánh sáng",
+      "ước tính",
+      "người phụ trách",
+      "quốc tịch"
+     ],
+     "answer": "ánh sáng",
+     "hint": "光 — guāng — ánh sáng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "航班",
+     "pinyin": "háng bān",
+     "speech": "航班",
+     "options": [
+      "chuyến bay (theo lịch trình)",
+      "ước tính",
+      "người phụ trách",
+      "quy định"
+     ],
+     "answer": "chuyến bay (theo lịch trình)",
+     "hint": "航班 — háng bān — chuyến bay (theo lịch trình)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "规定",
+     "pinyin": "guī dìng",
+     "speech": "规定",
+     "options": [
+      "quy định",
+      "ước tính",
+      "người phụ trách",
+      "quốc tịch"
+     ],
+     "answer": "quy định",
+     "hint": "规定 — guī dìng — quy định"
+    }
+   ]
+  },
+  {
+   "id": "e_0129_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “害羞”",
+     "hanzi": "害羞",
+     "pinyin": "hài xiū",
+     "speech": "害羞",
+     "options": [
+      "Ngại ngùng",
+      "nhanh chóng",
+      "người kia",
+      "đi dạo"
+     ],
+     "answer": "Ngại ngùng",
+     "hint": "害羞 — hài xiū — Ngại ngùng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “规定”",
+     "hanzi": "规定",
+     "pinyin": "guī dìng",
+     "speech": "规定",
+     "options": [
+      "quy định",
+      "nhanh chóng",
+      "người kia",
+      "đi dạo"
+     ],
+     "answer": "quy định",
+     "hint": "规定 — guī dìng — quy định"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “喊”",
+     "hanzi": "喊",
+     "pinyin": "hǎn",
+     "speech": "喊",
+     "options": [
+      "la hét",
+      "nhanh chóng",
+      "người kia",
+      "đi dạo"
+     ],
+     "answer": "la hét",
+     "hint": "喊 — hǎn — la hét"
+    }
+   ]
+  },
+  {
+   "id": "e_0129_4",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ dạo chợ đêm.”",
+     "hanzi": "我会____夜市。",
+     "pinyin": "Wǒ huì guàng yèshì",
+     "speech": "我会逛夜市。",
+     "options": [
+      "逛",
+      "动作",
+      "队长",
+      "购物"
+     ],
+     "answer": "逛",
+     "hint": "Đáp án: 逛 = đi dạo"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ánh nước mắt của em dịu dàng mà mang theo thương tổn”",
+     "hanzi": "你的泪____柔弱中带伤",
+     "pinyin": "Nǐ de lèiguāng róuruò zhōng dài shāng",
+     "speech": "你的泪光柔弱中带伤",
+     "options": [
+      "光",
+      "动作",
+      "队长",
+      "购物"
+     ],
+     "answer": "光",
+     "hint": "Đáp án: 光 = ánh sáng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ ra mồ hôi.”",
+     "hanzi": "你会出____。",
+     "pinyin": "Nǐ huì chū hàn",
+     "speech": "你会出汗。",
+     "options": [
+      "汗",
+      "动作",
+      "队长",
+      "购物"
+     ],
+     "answer": "汗",
+     "hint": "Đáp án: 汗 = mồ hôi"
+    }
+   ]
+  },
+  {
+   "id": "e_0129_5",
+   "type": "shadowing",
+   "feature_id": 25,
+   "prompt": "Nhại theo audio, bắt chước ngữ điệu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “果汁”",
+     "hanzi": "果汁",
+     "pinyin": "guǒ zhī",
+     "speech": "果汁",
+     "options": [
+      "Nước ép hoa quả",
+      "cảm thấy bực bội",
+      "ánh sáng",
+      "kỳ thi tuyển sinh đại học (đặc biệt là viết tắt của 普通高等學校招生全國統一考試|普通高等学校招生全国统一考试)"
+     ],
+     "answer": "Nước ép hoa quả",
+     "hint": "果汁 — guǒ zhī — Nước ép hoa quả"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “喊”",
+     "hanzi": "喊",
+     "pinyin": "hǎn",
+     "speech": "喊",
+     "options": [
+      "la hét",
+      "cảm thấy bực bội",
+      "ánh sáng",
+      "kỳ thi tuyển sinh đại học (đặc biệt là viết tắt của 普通高等學校招生全國統一考試|普通高等学校招生全国统一考试)"
+     ],
+     "answer": "la hét",
+     "hint": "喊 — hǎn — la hét"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “光”",
+     "hanzi": "光",
+     "pinyin": "guāng",
+     "speech": "光",
+     "options": [
+      "ánh sáng",
+      "cảm thấy bực bội",
+      "phát sóng",
+      "kỳ thi tuyển sinh đại học (đặc biệt là viết tắt của 普通高等學校招生全國統一考試|普通高等学校招生全国统一考试)"
+     ],
+     "answer": "ánh sáng",
+     "hint": "光 — guāng — ánh sáng"
+    }
+   ]
+  },
+  {
+   "id": "e_0129_6",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "寒假",
+     "pinyin": "hán jià",
+     "speech": "寒假",
+     "options": [
+      "kỳ nghỉ đông",
+      "chăm sóc",
+      "ban hành (mệnh lệnh, sắc lệnh, v.v.)",
+      "Cảm tạ"
+     ],
+     "answer": "kỳ nghỉ đông",
+     "hint": "寒假 — hán jià — kỳ nghỉ đông"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "广播",
+     "pinyin": "guǎng bō",
+     "speech": "广播",
+     "options": [
+      "phát sóng",
+      "chăm sóc",
+      "ban hành (mệnh lệnh, sắc lệnh, v.v.)",
+      "Cảm tạ"
+     ],
+     "answer": "phát sóng",
+     "hint": "广播 — guǎng bō — phát sóng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "光",
+     "pinyin": "guāng",
+     "speech": "光",
+     "options": [
+      "ánh sáng",
+      "chăm sóc",
+      "ban hành (mệnh lệnh, sắc lệnh, v.v.)",
+      "Cảm tạ"
+     ],
+     "answer": "ánh sáng",
+     "hint": "光 — guāng — ánh sáng"
+    }
+   ]
+  },
+  {
+   "id": "e_0129_7",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chàng gào cứu mạng, quay lưng chạy thục mạng, đến giày còn tuột mất một chiếc.”",
+     "hanzi": "他大____救命，转身就跑，连鞋子都跑掉了一只。",
+     "pinyin": "Tā dàhǎn jiùmìng, zhuǎnshēn jiù pǎo, lián xiézi dōu pǎodiào le yì zhī.",
+     "speech": "他大喊救命，转身就跑，连鞋子都跑掉了一只。",
+     "options": [
+      "喊",
+      "而",
+      "歌声",
+      "光"
+     ],
+     "answer": "喊",
+     "hint": "Đáp án: 喊 = la hét"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn sẽ ra mồ hôi.”",
+     "hanzi": "你会出____。",
+     "pinyin": "Nǐ huì chū hàn",
+     "speech": "你会出汗。",
+     "options": [
+      "汗",
+      "而",
+      "歌声",
+      "光"
+     ],
+     "answer": "汗",
+     "hint": "Đáp án: 汗 = mồ hôi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ánh nước mắt của em dịu dàng mà mang theo thương tổn”",
+     "hanzi": "你的泪____柔弱中带伤",
+     "pinyin": "Nǐ de lèiguāng róuruò zhōng dài shāng",
+     "speech": "你的泪光柔弱中带伤",
+     "options": [
+      "光",
+      "而",
+      "歌声",
+      "广播"
+     ],
+     "answer": "光",
+     "hint": "Đáp án: 光 = ánh sáng"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "meaning_choice",
+  "listen_choice",
+  "sentence_builder",
+  "fill_blank",
+  "shadowing",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Cơ thể & đi khám. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 动作(dòng zuò)、读者(dú zhě)、堵车(dǔ chē)、肚子(dù zi)、度假(dù jià)、短信(duǎn xìn)、队(duì)、队员(duì yuán)、队长(duì zhǎng)、对方(duì fāng)、对面(duì miàn)、对于(duì yú)、顿(dùn)、多数(duō shù)、多样(duō yàng)、儿童(ér tóng)、而(ér)、发出(fā chū)、发送(fā sòng)、法(fǎ)、法律(fǎ lǜ)、翻译(fān yì)、烦(fán)、烦恼(fán nǎo)、反对(fǎn duì)、方面(fāng miàn)、方式(fāng shì)、房东(fáng dōng)、房租(fáng zū)、放弃(fàng qì)、放松(fàng sōng)、费(Fèi)、费用(fèi yòng)、分数(fēn shù)、分为(fēn wéi)、份(fèn)、丰富(fēng fù)、风景(fēng jǐng)、否则(fǒu zé)、符合(fú hé)、幅(fú)、父母(fù mǔ)、父女(fù nǚ)、父亲(fù qīn)、父子(fù zǐ)、付(Fù)、负责(fù zé)、负责人(fù zé rén)、复印(fù yìn)、复杂(fù zá)、改(gǎi)、改变(gǎi biàn)、干杯(gān bēi)、赶(gǎn)、赶紧(gǎn jǐn)、赶快(gǎn kuài)、赶上(gǎn shàng)、敢(gǎn)、感(gǎn)、感动(gǎn dòng)、感觉(gǎn jué)、感情(gǎn qíng)、感人(gǎn rén)、感受(gǎn shòu)、感谢(gǎn xiè)、干活儿(gàn huó r)、钢琴(gāng qín)、高价(gāo jià)、高考(gāo kǎo)、高速(gāo sù)、高温(gāo wēn)、高于(gāo yú)、胳膊(gē bo)、歌声(gē shēng)、歌手(gē shǒu)、各(gè)、各地(gè dì)、各个(gè gè)、各位(gè wèi)、各种(gè zhǒng)、更加(gèng jiā)、工厂(gōng chǎng)、工人(gōng rén)、工资(gōng zī)、公共(gōng gòng)、公里(gōng lǐ)、公路(gōng lù)、功夫(gōng fu)、功课(gōng kè)、共(gòng)、共同(gòng tóng)、购买(gòu mǎi)、购物(gòu wù)、够(gòu)、估计(gū jì)、姑娘(gū niang)、鼓励(gǔ lì)、故意(gù yì)、顾客(gù kè)、挂(guà)、关键(guān jiàn)、观看(guān kàn)、观众(guān zhòng)、管(guǎn)、管理(guǎn lǐ)、光(guāng)、广播(guǎng bō)、逛(guàng)、规定(guī dìng)、国籍(guó jí)、国际(guó jì)、果汁(guǒ zhī)、过程(guò chéng)、海洋(hǎi yáng)、害羞(hài xiū)、寒假(hán jià)、寒冷(hán lěng)、喊(hǎn)、汗(hán)、航班(háng bān). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "光",
+   "pinyin": "guāng"
+  },
+  {
+   "hanzi": "广播",
+   "pinyin": "guǎng bō"
+  },
+  {
+   "hanzi": "逛",
+   "pinyin": "guàng"
+  },
+  {
+   "hanzi": "规定",
+   "pinyin": "guī dìng"
+  },
+  {
+   "hanzi": "国籍",
+   "pinyin": "guó jí"
+  },
+  {
+   "hanzi": "国际",
+   "pinyin": "guó jì"
+  },
+  {
+   "hanzi": "果汁",
+   "pinyin": "guǒ zhī"
+  },
+  {
+   "hanzi": "过程",
+   "pinyin": "guò chéng"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Cơ thể & đi khám. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Cơ thể & đi khám. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 1 bộ thủ; nắm: 头疼 / 发烧 / 药 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 连词 — 并2、而1、与2",
+   "body": "\"连词 — 并2、而1、与2\" thuộc nhóm liên từ (连词). Liên từ nối hai thành phần ngang hàng hoặc hai mệnh đề: 和 (và), 但是 (nhưng), 因为…所以… (vì…nên…), 如果…就… (nếu…thì…), 虽然…但是… (tuy…nhưng…). Đặt sai vị trí liên từ là lỗi phổ biến nhất của người mới — liên từ luôn đứng GIỮA hai thành phần nó nối. Mẫu câu: Thành phần A + Liên từ + Thành phần B → liên từ luôn đứng GIỮA hai vế nó nối. Giải thích: A + 而 + B + 则 + C. Cấu trúc đối chiếu hai vế, phổ biến trong văn nghị luận. Ví dụ: 他爱好音乐，而我则喜欢读书。 (Tā àihào yīnyuè, ér wǒ zé xǐhuan dúshū.) — Anh ấy thích âm nhạc, còn tôi thích đọc sách. Theo giáo trình HSK 3.0 (连词 — 连接词或词组): 并2、而1、与2 Câu mẫu chuẩn: 学校同意并支持学生们的想法。 / 公司讨论并通过了这项计划。 / 这里的人民热情而友好。 ⚠️ Lỗi kinh điển: đặt liên từ sai chỗ hoặc dùng sai cặp — 因为 phải đi với 所以, 如果 phải đi với 就/也. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "他爱好音乐，而我则喜欢读书。",
+     "pinyin": "Tā àihào yīnyuè, ér wǒ zé xǐhuan dúshū.",
+     "vietnamese": "Anh ấy thích âm nhạc, còn tôi thích đọc sách.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "光",
+     "pinyin": "guāng",
+     "vietnamese": "ánh sáng",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: quang · bộ 儿 · 6 nét · thanh 1 · tần suất #800"
+    },
+    {
+     "hanzi": "广播",
+     "pinyin": "guǎng bō",
+     "vietnamese": "phát sóng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: nghiễm bá · bộ 广 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 18 nét · thanh 3,1 · tần suất #3320",
+     "example": {
+      "hanzi": "我想听广播。",
+      "pinyin": "Wǒ xiǎng tīng guǎngbō",
+      "vietnamese": "Tôi muốn nghe phát thanh."
+     }
+    },
+    {
+     "hanzi": "逛",
+     "pinyin": "guàng",
+     "vietnamese": "đi dạo",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cuống · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 10 nét · thanh 4 · tần suất #4709"
+    },
+    {
+     "hanzi": "规定",
+     "pinyin": "guī dìng",
+     "vietnamese": "quy định",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: quy định · bộ 见 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 16 nét · thanh 1,4 · tần suất #1151"
+    },
+    {
+     "hanzi": "国籍",
+     "pinyin": "guó jí",
+     "vietnamese": "quốc tịch",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: quốc tịch · bộ 囗 · bộ 囗 \"Bao vây / Bức tường thành\" — Chỉ ranh giới, quốc gia, khu vườn, bao quanh. · 28 nét · thanh 2,2 · tần suất #15414"
+    },
+    {
+     "hanzi": "国际",
+     "pinyin": "guó jì",
+     "vietnamese": "quốc tế",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: quốc tế · bộ 囗 · bộ 囗 \"Bao vây / Bức tường thành\" — Chỉ ranh giới, quốc gia, khu vườn, bao quanh. · 15 nét · thanh 2,4 · tần suất #1262",
+     "example": {
+      "hanzi": "中国电影受到国际关注。",
+      "pinyin": "Zhōngguó diànyǐng shòudào guójì guānzhù.",
+      "vietnamese": "Phim Trung Quốc thu hút sự quan tâm quốc tế."
+     }
+    },
+    {
+     "hanzi": "果汁",
+     "pinyin": "guǒ zhī",
+     "vietnamese": "Nước ép hoa quả",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: quả trấp · bộ 木 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 13 nét · thanh 3,1 · tần suất #7765",
+     "example": {
+      "hanzi": "我想喝果汁。",
+      "pinyin": "Wǒ xiǎng hē guǒzhī",
+      "vietnamese": "Tôi muốn uống nước trái cây."
+     }
+    },
+    {
+     "hanzi": "过程",
+     "pinyin": "guò chéng",
+     "vietnamese": "quá trình sự kiện",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: quá trình · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 18 nét · thanh 4,2 · tần suất #1002"
+    },
+    {
+     "hanzi": "海洋",
+     "pinyin": "hǎi yáng",
+     "vietnamese": "đại dương",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hải dương · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 19 nét · thanh 3,2 · tần suất #4121"
+    },
+    {
+     "hanzi": "害羞",
+     "pinyin": "hài xiū",
+     "vietnamese": "Ngại ngùng",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: hại tu · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 20 nét · thanh 4,1 · tần suất #6831"
+    },
+    {
+     "hanzi": "寒假",
+     "pinyin": "hán jià",
+     "vietnamese": "kỳ nghỉ đông",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hàn giả · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 23 nét · thanh 2,4 · tần suất #21410"
+    },
+    {
+     "hanzi": "寒冷",
+     "pinyin": "hán lěng",
+     "vietnamese": "lạnh (khí hậu)",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: hàn lãnh · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 19 nét · thanh 2,3 · tần suất #6730"
+    },
+    {
+     "hanzi": "喊",
+     "pinyin": "hǎn",
+     "vietnamese": "la hét",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: hảm · bộ 口 · bộ 口 \"Miệng / Khẩu\" — Chỉ lời nói, ăn uống, âm thanh phát ra từ miệng. · 12 nét · thanh 3 · tần suất #2060"
+    },
+    {
+     "hanzi": "汗",
+     "pinyin": "hán",
+     "vietnamese": "mồ hôi",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hãn · bộ 氵 · bộ 氵 \"Nước / Chất lỏng (bên trái)\" — Chỉ sông hồ, biển, tắm rửa, chất lỏng, nước mắt. · 6 nét · thanh 2 · tần suất #4310",
+     "example": {
+      "hanzi": "你会出汗。",
+      "pinyin": "Nǐ huì chū hàn",
+      "vietnamese": "Bạn sẽ ra mồ hôi."
+     }
+    },
+    {
+     "hanzi": "航班",
+     "pinyin": "háng bān",
+     "vietnamese": "chuyến bay (theo lịch trình)",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: hàng ban · bộ 舟 · bộ 王 \"Vua chúa / Đá ngọc quý\" — Chỉ ngọc quý, trang sức, sự hoàn mỹ (gốc từ chữ 玉 bỏ chấm). · 20 nét · thanh 2,1 · tần suất #3730"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “国籍” theo âm Hán-Việt “quốc” rồi gắn nghĩa “quốc tịch” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 国籍 (guó jí) = quốc tịch [Hán-Việt: quốc]\n• 寒假 (hán jià) = kỳ nghỉ đông [Hán-Việt: hàn]\n• 害羞 (hài xiū) = Ngại ngùng [Hán-Việt: hại]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 广 — Mái nhà rộng / Tòa nhà Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. Mẹo nhớ: 广 mái hiên rộng che chở bên trên. 2. Bộ 扌 — Bàn tay (bên trái) Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. Mẹo nhớ: 扌 bàn tay đang đưa ra cầm nắm. 3. Bộ 辶 — Bước đi / Di chuyển trên đường Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. Mẹo nhớ: 辶 người sải bước chân dạo bước trên con đường dài. 4. Bộ 宀 — Mái nhà che chở Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. Mẹo nhớ: 宀 mái nhà chữ A úp xuống. 5. Bộ 囗 — Bao vây / Bức tường thành Chỉ ranh giới, quốc gia, khu vườn, bao quanh. Mẹo nhớ: 囗 khung vuông khép kín bao bọc bên ngoài (viết theo quy tắc: vào trước đóng sau). Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 国 (quốc)",
+   "seed": {
+    "hanzi": "国",
+    "pinyin": "guó",
+    "meaning": "họ [Guo2]; quốc gia; dân tộc; nhà nước",
+    "hanviet": "quốc",
+    "defEn": "nation, country, nation-state",
+    "radical": "囗",
+    "strokes": 8,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "国际",
+     "pinyin": "guójì",
+     "vietnamese": "quốc tế"
+    },
+    {
+     "hanzi": "国籍",
+     "pinyin": "guójí",
+     "vietnamese": "quốc tịch"
+    },
+    {
+     "hanzi": "中国",
+     "pinyin": "Zhōngguó",
+     "vietnamese": "Trung Quốc"
+    },
+    {
+     "hanzi": "国外",
+     "pinyin": "guó wài",
+     "vietnamese": "ở nước ngoài"
+    },
+    {
+     "hanzi": "全国",
+     "pinyin": "quán guó",
+     "vietnamese": "cả nước"
+    },
+    {
+     "hanzi": "外国",
+     "pinyin": "wàiguó",
+     "vietnamese": "(quốc gia) nước ngoài"
+    },
+    {
+     "hanzi": "出国",
+     "pinyin": "chūguó",
+     "vietnamese": "ra nước ngoài"
+    },
+    {
+     "hanzi": "回国",
+     "pinyin": "huí guó",
+     "vietnamese": "trở về nước"
+    },
+    {
+     "hanzi": "国家",
+     "pinyin": "guójiā",
+     "vietnamese": "quốc gia"
+    },
+    {
+     "hanzi": "爱国",
+     "pinyin": "ài guó",
+     "vietnamese": "yêu nước"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 广播 (guǎng bō) — phát sóng 广 = nghiễm \"rộng\" + 播 = bá \"gieo\" Âm Hán-Việt ghép: nghiễm bá — gợi nhớ rất gần nghĩa thật. 2. 规定 (guī dìng) — quy định 规 = quy \"quy tắc ứng xử\" + 定 = định \"cố định\" Âm Hán-Việt ghép: quy định — gợi nhớ rất gần nghĩa thật. 3. 国籍 (guó jí) — quốc tịch 国 = quốc \"quốc gia\" + 籍 = tịch \"quốc tịch\" Âm Hán-Việt ghép: quốc tịch — gợi nhớ rất gần nghĩa thật. 4. 国际 (guó jì) — quốc tế 国 = quốc \"quốc gia\" + 际 = tế \"quốc tế\" Âm Hán-Việt ghép: quốc tế — gợi nhớ rất gần nghĩa thật. 5. 果汁 (guǒ zhī) — Nước ép hoa quả 果 = quả \"kết quả\" + 汁 = trấp \"nước ép\" Âm Hán-Việt ghép: quả trấp — gợi nhớ rất gần nghĩa thật. 6. 过程 (guò chéng) — quá trình sự kiện 过 = quá \"băng qua\" + 程 = trình \"mức độ\" Âm Hán-Việt ghép: quá trình — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. 带/戴: 带 = mang theo (带书), 戴 = đeo (戴眼镜, 戴帽子). Phân biệt bằng nghĩa vật đi kèm. 2. 得/的/地 trong câu phức: \"他跑得很快\" (得+bổ ngữ mức độ) — lỗi kinh điển của người Việt vì không có cấu trúc này. 3. 还是/或者: câu hỏi chọn 1 dùng 还是 (你喝茶还是咖啡?), câu trần thuật dùng 或者 (茶或者咖啡都行). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại. 1. Bộ 宀 — Mái nhà che chở 定 (cố định) · 害 (gây hại cho) · 羞 (Ngại ngùng) · 寒 (lạnh) 2. Bộ 氵 — Nước / Chất lỏng (bên trái) 汁 (nước ép) · 海 (đại dương) · 洋 (đại dương) · 汗 (mồ hôi) 3. Bộ 囗 — Bao vây / Bức tường thành 国 (quốc gia) · 籍 (quốc tịch) · 际 (quốc tế) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Ăn vặt & đồ ngọt (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "我们经常喝果汁。",
+     "pinyin": "Wǒmen jīngcháng hē guǒzhī",
+     "vietnamese": "Chúng tôi thường uống nước trái cây."
+    },
+    {
+     "hanzi": "你很少买蛋糕。",
+     "pinyin": "Nǐ hěn shǎo mǎi dàngāo",
+     "vietnamese": "Bạn ít khi mua bánh ngọt."
+    },
+    {
+     "hanzi": "我很少尝月饼。",
+     "pinyin": "Wǒ hěn shǎo cháng yuèbǐng",
+     "vietnamese": "Tôi ít khi nếm bánh trung thu."
+    },
+    {
+     "hanzi": "你们很少吃水果。",
+     "pinyin": "Nǐmen hěn shǎo chī shuǐguǒ",
+     "vietnamese": "Các bạn ít khi ăn trái cây."
+    },
+    {
+     "hanzi": "咱们很少喝果汁。",
+     "pinyin": "Zánmen hěn shǎo hē guǒzhī",
+     "vietnamese": "Chúng mình ít khi uống nước trái cây."
+    },
+    {
+     "hanzi": "我们正在买蛋糕。",
+     "pinyin": "Wǒmen zhèngzài mǎi dàngāo",
+     "vietnamese": "Chúng tôi đang mua bánh ngọt."
+    },
+    {
+     "hanzi": "她正在尝月饼。",
+     "pinyin": "Tā zhèngzài cháng yuèbǐng",
+     "vietnamese": "Chị ấy đang nếm bánh trung thu."
+    },
+    {
+     "hanzi": "我正在吃水果。",
+     "pinyin": "Wǒ zhèngzài chī shuǐguǒ",
+     "vietnamese": "Tôi đang ăn trái cây."
+    },
+    {
+     "hanzi": "他正在喝果汁。",
+     "pinyin": "Tā zhèngzài hē guǒzhī",
+     "vietnamese": "Anh ấy đang uống nước trái cây."
+    },
+    {
+     "hanzi": "咱们已经买蛋糕了。",
+     "pinyin": "Zánmen yǐjīng mǎi dàngāo le",
+     "vietnamese": "Chúng mình đã mua bánh ngọt rồi."
+    },
+    {
+     "hanzi": "他们已经尝月饼了。",
+     "pinyin": "Tāmen yǐjīng cháng yuèbǐng le",
+     "vietnamese": "Họ đã nếm bánh trung thu rồi."
+    },
+    {
+     "hanzi": "她已经吃水果了。",
+     "pinyin": "Tā yǐjīng chī shuǐguǒ le",
+     "vietnamese": "Chị ấy đã ăn trái cây rồi."
+    },
+    {
+     "hanzi": "你们已经喝果汁了。",
+     "pinyin": "Nǐmen yǐjīng hē guǒzhī le",
+     "vietnamese": "Các bạn đã uống nước trái cây rồi."
+    },
+    {
+     "hanzi": "他昨天买蛋糕了。",
+     "pinyin": "Tā zuótiān mǎi dàngāo le",
+     "vietnamese": "Anh ấy hôm qua đã mua bánh ngọt."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "你们能达成共识。",
+     "pinyin": "Nǐmen néng dáchéng gòngshí",
+     "vietnamese": "Các bạn có thể đạt đồng thuận."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "你们可以发表意见吗？",
+     "pinyin": "Nǐmen kěyǐ fābiǎo yìjiàn ma",
+     "vietnamese": "Các bạn có thể nêu ý kiến không?"
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "他一直同意看法。",
+     "pinyin": "Tā yìzhí tóngyì kànfǎ",
+     "vietnamese": "Anh ấy luôn đồng ý quan điểm."
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "咱们一直反对意见。",
+     "pinyin": "Zánmen yìzhí fǎnduì yìjiàn",
+     "vietnamese": "Chúng mình luôn phản đối ý kiến."
+    },
+    {
+     "speaker": "Mai",
+     "side": "a",
+     "hanzi": "我可以达成共识吗？",
+     "pinyin": "Wǒ kěyǐ dáchéng gòngshí ma",
+     "vietnamese": "Tôi có thể đạt đồng thuận không?"
+    },
+    {
+     "speaker": "Nam",
+     "side": "b",
+     "hanzi": "我喜欢发表意见。",
+     "pinyin": "Wǒ xǐhuan fābiǎo yìjiàn",
+     "vietnamese": "Tôi thích nêu ý kiến."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"航班\" (háng bān)",
+     "options": [
+      "đi dạo",
+      "đại dương",
+      "chuyến bay (theo lịch trình)",
+      "phát sóng"
+     ],
+     "answer": 2,
+     "explain": "\"航班\" = chuyến bay (theo lịch trình). Ví dụ: chuyến bay (theo lịch trình)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"汗\" (hán)",
+     "options": [
+      "quốc tịch",
+      "Ngại ngùng",
+      "mồ hôi",
+      "lạnh (khí hậu)"
+     ],
+     "answer": 2,
+     "explain": "\"汗\" = mồ hôi. Ví dụ: Bạn sẽ ra mồ hôi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"国际\" (guó jì)",
+     "options": [
+      "la hét",
+      "quốc tế",
+      "ánh sáng",
+      "phát sóng"
+     ],
+     "answer": 1,
+     "explain": "\"国际\" = quốc tế. Ví dụ: Phim Trung Quốc thu hút sự quan tâm quốc tế."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"航班\"",
+     "options": [
+      "háng bān",
+      "guó jì",
+      "guò chéng",
+      "hán"
+     ],
+     "answer": 0,
+     "explain": "\"航班\" đọc là háng bān = chuyến bay (theo lịch trình)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"害羞\"",
+     "options": [
+      "hán jià",
+      "hài xiū",
+      "hán lěng",
+      "guī dìng"
+     ],
+     "answer": 1,
+     "explain": "\"害羞\" đọc là hài xiū = Ngại ngùng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们已经尝月饼了。\" nghĩa là gì?",
+     "options": [
+      "Tôi ít khi nếm bánh trung thu",
+      "Các bạn đã uống nước trái cây rồi",
+      "Họ đã nếm bánh trung thu rồi",
+      "Tôi đang ăn trái cây"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Họ đã nếm bánh trung thu rồi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们正在买蛋糕。\" nghĩa là gì?",
+     "options": [
+      "Chúng mình đã mua bánh ngọt rồi",
+      "Chúng mình ít khi uống nước trái cây",
+      "Họ đã nếm bánh trung thu rồi",
+      "Chúng tôi đang mua bánh ngọt"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Chúng tôi đang mua bánh ngọt."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他爱好音乐，而我则喜欢读书。\" (ví dụ 连词 — 并2、而1、与2) nghĩa là gì?",
+     "options": [
+      "Chúng tôi thường uống nước trái cây",
+      "Anh ấy thích âm nhạc, còn tôi thích đọc sách",
+      "Tôi ít khi nếm bánh trung thu",
+      "Bạn ít khi mua bánh ngọt"
+     ],
+     "answer": 1,
+     "explain": "Đây là ví dụ của 连词 — 并2、而1、与2: A + 而 + B + 则 + C. Cấu trúc đối chiếu hai vế, phổ biến trong văn nghị luận."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我想喝＿＿。” (Tôi muốn uống nước trái cây.)",
+     "answer": "果汁",
+     "explain": "Câu đúng: 我想喝果汁。 (Wǒ xiǎng hē guǒzhī) — “果汁” = Nước ép hoa quả."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你会出＿＿。” (Bạn sẽ ra mồ hôi.)",
+     "answer": "汗",
+     "explain": "Câu đúng: 你会出汗。 (Nǐ huì chū hàn) — “汗” = mồ hôi."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “中国电影受到＿＿关注。” (Phim Trung Quốc thu hút sự quan tâm quốc tế.)",
+     "answer": "国际",
+     "explain": "Câu đúng: 中国电影受到国际关注。 (Zhōngguó diànyǐng shòudào guójì guānzhù.) — “国际” = quốc tế."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “过程” (quá trình sự kiện): “过程” đọc là “＿＿”",
+     "answer": "guò chéng",
+     "explain": "过程 đọc là guò chéng = quá trình sự kiện."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"连词 — 并2、而1、与2\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: A + 而 + B + 则 + C. Cấu trúc đối chiếu hai vế, phổ biến trong văn nghị luận.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"小\" (xiǎo) và \"笑\" (xiào) chỉ khác thanh điệu. \"笑\" nghĩa là gì?",
+     "options": [
+      "Cười",
+      "quốc tế",
+      "mồ hôi",
+      "Ngại ngùng"
+     ],
+     "answer": 0,
+     "explain": "\"小\" = Nhỏ · \"笑\" = Cười — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"近\" (jìn) và \"斤\" (jīn) chỉ khác thanh điệu. \"斤\" nghĩa là gì?",
+     "options": [
+      "đại dương",
+      "cân",
+      "phát sóng",
+      "kỳ nghỉ đông"
+     ],
+     "answer": 1,
+     "explain": "\"近\" = gần · \"斤\" = cân — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 我们想喝＿＿。",
+     "options": [
+      "过程",
+      "果汁",
+      "国际",
+      "航班"
+     ],
+     "answer": 1,
+     "explain": "Câu đúng: 我们想喝果汁。 (Wǒmen xiǎng hē guǒzhī) — Chúng tôi muốn uống nước trái cây. · \"果汁\" = Nước ép hoa quả."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 赶快 / 否则 / 错过 / 公共",
+     "answer": "赶快点，否则要错过公共汽车了。",
+     "explain": "Câu đúng: 赶快点，否则要错过公共汽车了。 (gǎn kuài diǎn ， fǒu zé yào cuò guò gōng gòng qì chē le 。) — Nhanh lên không bạn lỡ xe buýt."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (连词 — 并2、而1、与2). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Cơ thể & đi khám — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 连词 — 并2、而1、与2.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 1 bộ thủ; nắm: 头疼 / 发烧 / 药"
+ ],
+ "summary": "Ngày 129: Cơ thể & đi khám — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (光 广播 逛 规定 国籍) — ngày mai: Cơ thể & đi khám — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   4
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

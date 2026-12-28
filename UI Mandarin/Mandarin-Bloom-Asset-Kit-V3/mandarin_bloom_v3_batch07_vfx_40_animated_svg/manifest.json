@@ -1,0 +1,377 @@
+{
+  "kit": "Mandarin Bloom Asset Kit V3",
+  "batch": "07_vfx_library",
+  "count": 40,
+  "format": "SVG with CSS animation",
+  "background": "transparent vector canvas",
+  "assets": [
+    {
+      "id": "petal_fall",
+      "file": "petal_fall.svg",
+      "category": "particles",
+      "motion": "fall",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "leaf_fall",
+      "file": "leaf_fall.svg",
+      "category": "particles",
+      "motion": "fall",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "snow_fall",
+      "file": "snow_fall.svg",
+      "category": "particles",
+      "motion": "fall",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "firefly_glow",
+      "file": "firefly_glow.svg",
+      "category": "ambient",
+      "motion": "pulse",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "star_twinkle",
+      "file": "star_twinkle.svg",
+      "category": "ambient",
+      "motion": "twinkle",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "heart_float",
+      "file": "heart_float.svg",
+      "category": "ambient",
+      "motion": "float",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "bubble_float",
+      "file": "bubble_float.svg",
+      "category": "ambient",
+      "motion": "float",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "cloud_puff",
+      "file": "cloud_puff.svg",
+      "category": "ambient",
+      "motion": "puff",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "success_burst",
+      "file": "success_burst.svg",
+      "category": "feedback",
+      "motion": "burst",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "error_burst",
+      "file": "error_burst.svg",
+      "category": "feedback",
+      "motion": "shake",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "correct_check",
+      "file": "correct_check.svg",
+      "category": "feedback",
+      "motion": "pop",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "wrong_cross",
+      "file": "wrong_cross.svg",
+      "category": "feedback",
+      "motion": "shake",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "xp_sparkle",
+      "file": "xp_sparkle.svg",
+      "category": "reward",
+      "motion": "burst",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "coin_shower",
+      "file": "coin_shower.svg",
+      "category": "reward",
+      "motion": "fall",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "gift_reveal",
+      "file": "gift_reveal.svg",
+      "category": "reward",
+      "motion": "pop",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "level_up_rays",
+      "file": "level_up_rays.svg",
+      "category": "reward",
+      "motion": "burst",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "confetti_party",
+      "file": "confetti_party.svg",
+      "category": "reward",
+      "motion": "fall",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "badge_shine",
+      "file": "badge_shine.svg",
+      "category": "reward",
+      "motion": "shine",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "firework_gold",
+      "file": "firework_gold.svg",
+      "category": "festival",
+      "motion": "firework",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "firework_pink",
+      "file": "firework_pink.svg",
+      "category": "festival",
+      "motion": "firework",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "firework_blue",
+      "file": "firework_blue.svg",
+      "category": "festival",
+      "motion": "firework",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "lantern_glow",
+      "file": "lantern_glow.svg",
+      "category": "festival",
+      "motion": "pulse",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "petal_swirl",
+      "file": "petal_swirl.svg",
+      "category": "transition",
+      "motion": "swirl",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "cloud_wipe",
+      "file": "cloud_wipe.svg",
+      "category": "transition",
+      "motion": "wipe",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "sparkle_wipe",
+      "file": "sparkle_wipe.svg",
+      "category": "transition",
+      "motion": "wipe",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "page_turn_glint",
+      "file": "page_turn_glint.svg",
+      "category": "transition",
+      "motion": "glint",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "loading_orbit",
+      "file": "loading_orbit.svg",
+      "category": "ui",
+      "motion": "orbit",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "button_press_ripple",
+      "file": "button_press_ripple.svg",
+      "category": "ui",
+      "motion": "ripple",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "notification_ping",
+      "file": "notification_ping.svg",
+      "category": "ui",
+      "motion": "ping",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "focus_ring",
+      "file": "focus_ring.svg",
+      "category": "ui",
+      "motion": "pulse",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "streak_flame",
+      "file": "streak_flame.svg",
+      "category": "gamification",
+      "motion": "flicker",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "energy_aura",
+      "file": "energy_aura.svg",
+      "category": "gamification",
+      "motion": "pulse",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "shield_activate",
+      "file": "shield_activate.svg",
+      "category": "gamification",
+      "motion": "pop",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "trophy_glitter",
+      "file": "trophy_glitter.svg",
+      "category": "gamification",
+      "motion": "twinkle",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "rain_splash",
+      "file": "rain_splash.svg",
+      "category": "weather",
+      "motion": "fall",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "wind_swirl",
+      "file": "wind_swirl.svg",
+      "category": "weather",
+      "motion": "swirl",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "sun_glow",
+      "file": "sun_glow.svg",
+      "category": "weather",
+      "motion": "pulse",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "magic_wand_trail",
+      "file": "magic_wand_trail.svg",
+      "category": "magic",
+      "motion": "trail",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "portal_open",
+      "file": "portal_open.svg",
+      "category": "magic",
+      "motion": "portal",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    },
+    {
+      "id": "dream_dust",
+      "file": "dream_dust.svg",
+      "category": "magic",
+      "motion": "float",
+      "format": "animated_svg",
+      "loop": true,
+      "status": "vector_prototype"
+    }
+  ],
+  "qa": {
+    "file_count": 40,
+    "animated_markup_present": true,
+    "browser_runtime_tested": false,
+    "lottie_or_gif_export": false,
+    "production_ready": false
+  },
+  "integration_note": "SVGs can be embedded inline or loaded as image assets where CSS animation is supported. For controlled playback, convert selected effects to Lottie or sprite sequences in the frontend pipeline."
+}

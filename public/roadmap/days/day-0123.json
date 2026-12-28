@@ -1,0 +1,1298 @@
+{
+ "meta": {
+  "day_id": 123,
+  "day_code": "0123",
+  "theme": "Thời tiết & bốn mùa — Ngữ pháp trọng tâm 2 & nghe–nói",
+  "target_goals": "Thuộc 6 từ mới, 1 bộ thủ; nắm: 冷 – 热",
+  "week_topic": "Thời tiết & bốn mùa",
+  "week_global": 17,
+  "level": "HSK 3.0 · Band 4",
+  "day_type": "new",
+  "phase": 2,
+  "month": 5,
+  "week": 1,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "付",
+   "pinyin": "Fù",
+   "hanViet": "phó",
+   "vietBoi": "fu",
+   "vietnamese": "trả",
+   "strokes": 5,
+   "tone": 4,
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "我想付钱。",
+    "pinyin": "Wǒ xiǎng fù qián",
+    "vietnamese": "Tôi muốn trả tiền."
+   }
+  },
+  {
+   "hanzi": "负责",
+   "pinyin": "fù zé",
+   "hanViet": "phụ trách",
+   "vietBoi": "fu xhe",
+   "vietnamese": "chịu trách nhiệm về",
+   "strokes": 14,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动、形",
+   "band": 4,
+   "example": {
+    "hanzi": "他不仅工作认真负责，而且对待同事也非常热情。",
+    "pinyin": "Tā bùjǐn gōngzuò rènzhēn fùzé, érqiě duìdài tóngshì yě fēicháng rèqíng.",
+    "vietnamese": "Anh ấy không chỉ làm việc nghiêm túc trách nhiệm, mà đối đãi với đồng nghiệp cũng rất nhiệt tình."
+   }
+  },
+  {
+   "hanzi": "负责人",
+   "pinyin": "fù zé rén",
+   "hanViet": "phụ trách nhân",
+   "vietBoi": "fu xhe ren",
+   "vietnamese": "người phụ trách",
+   "strokes": 16,
+   "tone": [
+    4,
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 4,
+   "example": {
+    "hanzi": "负责人",
+    "pinyin": "fù zé rén",
+    "vietnamese": "người phụ trách"
+   }
+  },
+  {
+   "hanzi": "复印",
+   "pinyin": "fù yìn",
+   "hanViet": "phục ấn",
+   "vietBoi": "phu in",
+   "vietnamese": "Photocopy",
+   "strokes": 14,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "我想复印文件。",
+    "pinyin": "Wǒ xiǎng fùyìn wénjiàn",
+    "vietnamese": "Tôi muốn photocopy tài liệu."
+   }
+  },
+  {
+   "hanzi": "复杂",
+   "pinyin": "fù zá",
+   "hanViet": "phục tạp",
+   "vietBoi": "fu xha",
+   "vietnamese": "phức tạp",
+   "strokes": 15,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "形",
+   "band": 4,
+   "example": {
+    "hanzi": "复杂",
+    "pinyin": "fù zá",
+    "vietnamese": "phức tạp"
+   }
+  },
+  {
+   "hanzi": "改",
+   "pinyin": "gǎi",
+   "hanViet": "cải",
+   "vietBoi": "cai",
+   "vietnamese": "thay đổi",
+   "strokes": 7,
+   "tone": 3,
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "你会改时间。",
+    "pinyin": "Nǐ huì gǎi shíjiān",
+    "vietnamese": "Bạn sẽ đổi thời gian."
+   }
+  },
+  {
+   "hanzi": "改变",
+   "pinyin": "gǎi biàn",
+   "hanViet": "cải biến",
+   "vietBoi": "cai phian",
+   "vietnamese": "thay đổi",
+   "strokes": 15,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "改变",
+    "pinyin": "gǎi biàn",
+    "vietnamese": "thay đổi"
+   }
+  },
+  {
+   "hanzi": "干杯",
+   "pinyin": "gān bēi",
+   "hanViet": "can bôi",
+   "vietBoi": "can bây",
+   "vietnamese": "nâng ly chúc mừng",
+   "strokes": 11,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "我想干杯。",
+    "pinyin": "Wǒ xiǎng gānbēi",
+    "vietnamese": "Tôi muốn cạn ly."
+   }
+  },
+  {
+   "hanzi": "赶",
+   "pinyin": "gǎn",
+   "hanViet": "cản",
+   "vietBoi": "can",
+   "vietnamese": "đuổi kịp",
+   "strokes": 10,
+   "tone": 3,
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "咱们想赶时间。",
+    "pinyin": "Zánmen xiǎng gǎn shíjiān",
+    "vietnamese": "Chúng mình muốn vội thời gian."
+   }
+  },
+  {
+   "hanzi": "赶紧",
+   "pinyin": "gǎn jǐn",
+   "hanViet": "cản khẩn",
+   "vietBoi": "can chin",
+   "vietnamese": "vội vàng",
+   "strokes": 20,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "副",
+   "band": 4,
+   "example": {
+    "hanzi": "赶紧",
+    "pinyin": "gǎn jǐn",
+    "vietnamese": "vội vàng"
+   }
+  },
+  {
+   "hanzi": "赶快",
+   "pinyin": "gǎn kuài",
+   "hanViet": "cản khoái",
+   "vietBoi": "can khuai",
+   "vietnamese": "nhanh chóng",
+   "strokes": 17,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "副",
+   "band": 4,
+   "example": {
+    "hanzi": "赶快",
+    "pinyin": "gǎn kuài",
+    "vietnamese": "nhanh chóng"
+   }
+  },
+  {
+   "hanzi": "赶上",
+   "pinyin": "gǎn shàng",
+   "hanViet": "cản thượng",
+   "vietBoi": "can sượng",
+   "vietnamese": "theo kịp",
+   "strokes": 13,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "赶上",
+    "pinyin": "gǎn shàng",
+    "vietnamese": "theo kịp"
+   }
+  },
+  {
+   "hanzi": "敢",
+   "pinyin": "gǎn",
+   "hanViet": "cảm",
+   "vietBoi": "can",
+   "vietnamese": "dám",
+   "strokes": 11,
+   "tone": 3,
+   "pos": "动",
+   "band": 4,
+   "example": {
+    "hanzi": "让我不断想，不敢再忘记你",
+    "pinyin": "Ràng wǒ búduàn xiǎng, bù gǎn zài wàngjì nǐ",
+    "vietnamese": "Khiến anh không ngừng suy nghĩ, chẳng dám lãng quên hình bóng em"
+   }
+  },
+  {
+   "hanzi": "感",
+   "pinyin": "gǎn",
+   "hanViet": "cảm",
+   "vietBoi": "can",
+   "vietnamese": "cảm thấy",
+   "strokes": 13,
+   "tone": 3,
+   "pos": "后缀",
+   "band": 4,
+   "example": {
+    "hanzi": "感",
+    "pinyin": "gǎn",
+    "vietnamese": "cảm thấy"
+   }
+  },
+  {
+   "hanzi": "感动",
+   "pinyin": "gǎn dòng",
+   "hanViet": "cảm động",
+   "vietBoi": "can thonc",
+   "vietnamese": "làm cảm động",
+   "strokes": 19,
+   "tone": [
+    3,
+    4
+   ],
+   "pos": "形、动",
+   "band": 4,
+   "example": {
+    "hanzi": "感动",
+    "pinyin": "gǎn dòng",
+    "vietnamese": "làm cảm động"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0123_1",
+   "title": "介词 — 将、由2、叫、让",
+   "rule": "Chủ ngữ + 让/使/令 + Người + Động từ / Tính từ. Diễn tả việc làm ai đó thay đổi trạng thái hoặc hành động.",
+   "example": {
+    "hanzi": "这件事让我很开心。",
+    "pinyin": "Zhè jiàn shì ràng wǒ hěn kāixīn.",
+    "vietnamese": "Việc này khiến tôi rất vui."
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "冷 – 热"
+ ],
+ "exercises": [
+  {
+   "id": "e_0123_1",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “赶上”",
+     "hanzi": "赶上",
+     "pinyin": "gǎn shàng",
+     "speech": "赶上",
+     "options": [
+      "theo kịp",
+      "đóng dấu",
+      "chi phí",
+      "ban hành (mệnh lệnh, sắc lệnh, v.v.)"
+     ],
+     "answer": "theo kịp",
+     "hint": "赶上 — gǎn shàng — theo kịp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “感动”",
+     "hanzi": "感动",
+     "pinyin": "gǎn dòng",
+     "speech": "感动",
+     "options": [
+      "làm cảm động",
+      "đóng dấu",
+      "chi phí",
+      "ban hành (mệnh lệnh, sắc lệnh, v.v.)"
+     ],
+     "answer": "làm cảm động",
+     "hint": "感动 — gǎn dòng — làm cảm động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “赶紧”",
+     "hanzi": "赶紧",
+     "pinyin": "gǎn jǐn",
+     "speech": "赶紧",
+     "options": [
+      "vội vàng",
+      "đóng dấu",
+      "chi phí",
+      "ban hành (mệnh lệnh, sắc lệnh, v.v.)"
+     ],
+     "answer": "vội vàng",
+     "hint": "赶紧 — gǎn jǐn — vội vàng"
+    }
+   ]
+  },
+  {
+   "id": "e_0123_2",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "感动",
+     "pinyin": "gǎn dòng",
+     "speech": "感动",
+     "options": [
+      "làm cảm động",
+      "và",
+      "phù hợp với",
+      "đuổi kịp"
+     ],
+     "answer": "làm cảm động",
+     "hint": "感动 — gǎn dòng — làm cảm động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "赶上",
+     "pinyin": "gǎn shàng",
+     "speech": "赶上",
+     "options": [
+      "theo kịp",
+      "và",
+      "phù hợp với",
+      "đuổi kịp"
+     ],
+     "answer": "theo kịp",
+     "hint": "赶上 — gǎn shàng — theo kịp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "复印",
+     "pinyin": "fù yìn",
+     "speech": "复印",
+     "options": [
+      "Photocopy",
+      "và",
+      "phù hợp với",
+      "vội vàng"
+     ],
+     "answer": "Photocopy",
+     "hint": "复印 — fù yìn — Photocopy"
+    }
+   ]
+  },
+  {
+   "id": "e_0123_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “敢”",
+     "hanzi": "敢",
+     "pinyin": "gǎn",
+     "speech": "敢",
+     "options": [
+      "dám",
+      "chia thành (các phần)",
+      "trả lời",
+      "cuộc thi lớn"
+     ],
+     "answer": "dám",
+     "hint": "敢 — gǎn — dám"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “付”",
+     "hanzi": "付",
+     "pinyin": "Fù",
+     "speech": "付",
+     "options": [
+      "trả",
+      "chia thành (các phần)",
+      "trả lời",
+      "cuộc thi lớn"
+     ],
+     "answer": "trả",
+     "hint": "付 — Fù — trả"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “改变”",
+     "hanzi": "改变",
+     "pinyin": "gǎi biàn",
+     "speech": "改变",
+     "options": [
+      "thay đổi",
+      "bỏ lỡ (tàu, cơ hội, v.v.)",
+      "Tiêm thuốc",
+      "trả lời"
+     ],
+     "answer": "thay đổi",
+     "hint": "改变 — gǎi biàn — thay đổi"
+    }
+   ]
+  },
+  {
+   "id": "e_0123_4",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Khiến anh không ngừng suy nghĩ, chẳng dám lãng quên hình bóng em”",
+     "hanzi": "让我不断想，不____再忘记你",
+     "pinyin": "Ràng wǒ búduàn xiǎng, bù gǎn zài wàngjì nǐ",
+     "speech": "让我不断想，不敢再忘记你",
+     "options": [
+      "敢",
+      "电视剧",
+      "打招呼",
+      "付"
+     ],
+     "answer": "敢",
+     "hint": "Đáp án: 敢 = dám"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Mối tình yêu này, mãi không đổi thay”",
+     "hanzi": "这份爱，永不____",
+     "pinyin": "Zhè fèn ài, yǒng bù gǎibiàn",
+     "speech": "这份爱，永不改变",
+     "options": [
+      "改变",
+      "电视剧",
+      "打招呼",
+      "付"
+     ],
+     "answer": "改变",
+     "hint": "Đáp án: 改变 = thay đổi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi đốt hương đã xúc động ai”",
+     "hanzi": "我焚香____了谁",
+     "pinyin": "Wǒ fénxiāng gǎndòng le shuí",
+     "speech": "我焚香感动了谁",
+     "options": [
+      "感动",
+      "电视剧",
+      "打招呼",
+      "付"
+     ],
+     "answer": "感动",
+     "hint": "Đáp án: 感动 = làm cảm động"
+    }
+   ]
+  },
+  {
+   "id": "e_0123_5",
+   "type": "shadowing",
+   "feature_id": 25,
+   "prompt": "Nhại theo audio, bắt chước ngữ điệu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “付”",
+     "hanzi": "付",
+     "pinyin": "Fù",
+     "speech": "付",
+     "options": [
+      "trả",
+      "câu trả lời",
+      "Kẹt xe",
+      "sai lầm"
+     ],
+     "answer": "trả",
+     "hint": "付 — Fù — trả"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “改变”",
+     "hanzi": "改变",
+     "pinyin": "gǎi biàn",
+     "speech": "改变",
+     "options": [
+      "thay đổi",
+      "vị trí bên dưới cái gì",
+      "đi nghỉ mát",
+      "cha và mẹ"
+     ],
+     "answer": "thay đổi",
+     "hint": "改变 — gǎi biàn — thay đổi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “干杯”",
+     "hanzi": "干杯",
+     "pinyin": "gān bēi",
+     "speech": "干杯",
+     "options": [
+      "nâng ly chúc mừng",
+      "câu trả lời",
+      "Kẹt xe",
+      "sai lầm"
+     ],
+     "answer": "nâng ly chúc mừng",
+     "hint": "干杯 — gān bēi — nâng ly chúc mừng"
+    }
+   ]
+  },
+  {
+   "id": "e_0123_6",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "感",
+     "pinyin": "gǎn",
+     "speech": "感",
+     "options": [
+      "cảm thấy",
+      "điểm danh",
+      "cố định",
+      "phim truyền hình"
+     ],
+     "answer": "cảm thấy",
+     "hint": "感 — gǎn — cảm thấy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "干杯",
+     "pinyin": "gān bēi",
+     "speech": "干杯",
+     "options": [
+      "nâng ly chúc mừng",
+      "điểm danh",
+      "cố định",
+      "phim truyền hình"
+     ],
+     "answer": "nâng ly chúc mừng",
+     "hint": "干杯 — gān bēi — nâng ly chúc mừng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "赶",
+     "pinyin": "gǎn",
+     "speech": "赶",
+     "options": [
+      "đuổi kịp",
+      "điểm danh",
+      "cố định",
+      "phim truyền hình"
+     ],
+     "answer": "đuổi kịp",
+     "hint": "赶 — gǎn — đuổi kịp"
+    }
+   ]
+  },
+  {
+   "id": "e_0123_7",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Khiến anh không ngừng suy nghĩ, chẳng dám lãng quên hình bóng em”",
+     "hanzi": "让我不断想，不____再忘记你",
+     "pinyin": "Ràng wǒ búduàn xiǎng, bù gǎn zài wàngjì nǐ",
+     "speech": "让我不断想，不敢再忘记你",
+     "options": [
+      "敢",
+      "大厅",
+      "度假",
+      "点头"
+     ],
+     "answer": "敢",
+     "hint": "Đáp án: 敢 = dám"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn trả tiền.”",
+     "hanzi": "我想____钱。",
+     "pinyin": "Wǒ xiǎng fù qián",
+     "speech": "我想付钱。",
+     "options": [
+      "付",
+      "大厅",
+      "度假",
+      "点头"
+     ],
+     "answer": "付",
+     "hint": "Đáp án: 付 = trả"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Mối tình yêu này, mãi không đổi thay”",
+     "hanzi": "这份爱，永不____",
+     "pinyin": "Zhè fèn ài, yǒng bù gǎibiàn",
+     "speech": "这份爱，永不改变",
+     "options": [
+      "改变",
+      "大厅",
+      "度假",
+      "点头"
+     ],
+     "answer": "改变",
+     "hint": "Đáp án: 改变 = thay đổi"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "meaning_choice",
+  "listen_choice",
+  "sentence_builder",
+  "fill_blank",
+  "shadowing",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Thời tiết & bốn mùa. Vai trò ngày: Ngữ pháp trọng tâm 2 & nghe–nói. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 粗心(cū xīn)、村(cūn)、存(cún)、错过(cuò guò)、错误(cuò wù)、答应(dā ying)、达到(dá dào)、答(dā)、答案(dá àn)、打败(dǎ bài)、打工(dǎ gōng)、打扰(dǎ rǎo)、打印(dǎ yìn)、打印机(dǎ yìn jī)、打招呼(dǎ zhāo hu)、打折(dǎ zhé)、打针(dǎ zhēn)、大巴(dà bā)、大大(dà dà)、大量(dà liàng)、大赛(dà sài)、大厅(dà tīng)、大约(dà yuē)、大自然(dà zì rán)、待(dāi)、大夫(dà fū)、袋子(dài zi)、戴(Dài)、单位(dān wèi)、当(dāng)、当时(dāng shí)、刀(Dāo)、导游(dǎo yóu)、到底(dào dǐ)、到来(dào lái)、倒(dǎo)、道(dào)、道路(dào lù)、道歉(dào qiàn)、得意(dé yì)、登机(dēng jī)、等到(děng dào)、低(dī)、低价(dī jià)、低温(dī wēn)、低于(dī yú)、底(de)、底下(dǐ xia)、地球(dì qiú)、地址(dì zhǐ)、点名(diǎn míng)、点头(diǎn tóu)、电动车(diàndòngchē)、电视剧(diàn shì jù)、调查(diào chá)、掉(diào)、订(dìng)、定(dìng)、东部(dōng bù)、动车(dòng chē)、动作(dòng zuò)、读者(dú zhě)、堵车(dǔ chē)、肚子(dù zi)、度假(dù jià)、短信(duǎn xìn)、队(duì)、队员(duì yuán)、队长(duì zhǎng)、对方(duì fāng)、对面(duì miàn)、对于(duì yú)、顿(dùn)、多数(duō shù)、多样(duō yàng)、儿童(ér tóng)、而(ér)、发出(fā chū)、发送(fā sòng)、法(fǎ)、法律(fǎ lǜ)、翻译(fān yì)、烦(fán)、烦恼(fán nǎo)、反对(fǎn duì)、方面(fāng miàn)、方式(fāng shì)、房东(fáng dōng)、房租(fáng zū)、放弃(fàng qì)、放松(fàng sōng)、费(Fèi)、费用(fèi yòng)、分数(fēn shù)、分为(fēn wéi)、份(fèn)、丰富(fēng fù)、风景(fēng jǐng)、否则(fǒu zé)、符合(fú hé)、幅(fú)、父母(fù mǔ)、父女(fù nǚ)、父亲(fù qīn)、父子(fù zǐ)、付(Fù)、负责(fù zé)、负责人(fù zé rén)、复印(fù yìn)、复杂(fù zá)、改(gǎi)、改变(gǎi biàn)、干杯(gān bēi)、赶(gǎn)、赶紧(gǎn jǐn)、赶快(gǎn kuài)、赶上(gǎn shàng)、敢(gǎn)、感(gǎn)、感动(gǎn dòng). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "付",
+   "pinyin": "Fù"
+  },
+  {
+   "hanzi": "负责",
+   "pinyin": "fù zé"
+  },
+  {
+   "hanzi": "负责人",
+   "pinyin": "fù zé rén"
+  },
+  {
+   "hanzi": "复印",
+   "pinyin": "fù yìn"
+  },
+  {
+   "hanzi": "复杂",
+   "pinyin": "fù zá"
+  },
+  {
+   "hanzi": "改",
+   "pinyin": "gǎi"
+  },
+  {
+   "hanzi": "改变",
+   "pinyin": "gǎi biàn"
+  },
+  {
+   "hanzi": "干杯",
+   "pinyin": "gān bēi"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Thời tiết & bốn mùa. Vai trò ngày: Ngữ pháp trọng tâm 2 & nghe–nói. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Thời tiết & bốn mùa. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 6 từ mới, 1 bộ thủ; nắm: 冷 – 热 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 介词 — 将、由2、叫、让",
+   "body": "\"介词 — 将、由2、叫、让\" thuộc nhóm giới từ (介词). Giới từ luôn đi kèm danh từ tạo thành cụm giới từ, đứng trước động từ: 在学校学习 (học ở trường), 给我 (cho tôi), 从北京来 (từ Bắc Kinh đến). Tiếng Trung có ít giới từ hơn tiếng Việt nhưng mỗi giới từ có phạm vi dùng rất chặt — 在 chỉ nơi chốn tồn tại, 到 chỉ đích đến, 给 chỉ đối tượng nhận, 被/把 chỉ bị động và xử lý tân ngữ. Mẫu câu: Giới từ + Danh từ + Động từ → \"[giới từ] + [danh từ] + [động từ]\" (ví dụ: 在学校学习 = học ở trường). Giải thích: Chủ ngữ + 让/使/令 + Người + Động từ / Tính từ. Diễn tả việc làm ai đó thay đổi trạng thái hoặc hành động. Ví dụ: 这件事让我很开心。 (Zhè jiàn shì ràng wǒ hěn kāixīn.) — Việc này khiến tôi rất vui. Theo giáo trình HSK 3.0 (介词 — 引出施事、受事): 将、由2、叫、让 Câu mẫu chuẩn: 离开教室时，请将垃圾带走，并将门窗关好。 / 根据规定，禁止将食物带入图书馆。 / 这些商品的质量问题应该由工厂负责。 ⚠️ Lỗi kinh điển: dịch giới từ Việt sang Hán từng chữ (\"ở trường\" → 在学校学习 chứ không \"学校在学习\"). Giới từ luôn đứng TRƯỚC danh từ. Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "这件事让我很开心。",
+     "pinyin": "Zhè jiàn shì ràng wǒ hěn kāixīn.",
+     "vietnamese": "Việc này khiến tôi rất vui.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "付",
+     "pinyin": "Fù",
+     "vietnamese": "trả",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phó · bộ 亻 · bộ 亻 \"Con người (biến thể bên trái)\" — Chỉ người, hành động của con người, đại từ nhân xưng. · 5 nét · thanh 4 · tần suất #1840",
+     "example": {
+      "hanzi": "我想付钱。",
+      "pinyin": "Wǒ xiǎng fù qián",
+      "vietnamese": "Tôi muốn trả tiền."
+     }
+    },
+    {
+     "hanzi": "负责",
+     "pinyin": "fù zé",
+     "vietnamese": "chịu trách nhiệm về",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phụ trách · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 14 nét · thanh 4,2 · tần suất #876",
+     "example": {
+      "hanzi": "他不仅工作认真负责，而且对待同事也非常热情。",
+      "pinyin": "Tā bùjǐn gōngzuò rènzhēn fùzé, érqiě duìdài tóngshì yě fēicháng rèqíng.",
+      "vietnamese": "Anh ấy không chỉ làm việc nghiêm túc trách nhiệm, mà đối đãi với đồng nghiệp cũng rất nhiệt tình."
+     }
+    },
+    {
+     "hanzi": "负责人",
+     "pinyin": "fù zé rén",
+     "vietnamese": "người phụ trách",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: phụ trách nhân · bộ 贝 · bộ 贝 \"Vỏ sò / Tiền bạc thời cổ\" — Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). · 16 nét · thanh 4,2,2 · tần suất #2871"
+    },
+    {
+     "hanzi": "复印",
+     "pinyin": "fù yìn",
+     "vietnamese": "Photocopy",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: phục ấn · bộ 夊 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 14 nét · thanh 4,4 · tần suất #14608",
+     "example": {
+      "hanzi": "我想复印文件。",
+      "pinyin": "Wǒ xiǎng fùyìn wénjiàn",
+      "vietnamese": "Tôi muốn photocopy tài liệu."
+     }
+    },
+    {
+     "hanzi": "复杂",
+     "pinyin": "fù zá",
+     "vietnamese": "phức tạp",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: phục tạp · bộ 夊 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 15 nét · thanh 4,2 · tần suất #1657"
+    },
+    {
+     "hanzi": "改",
+     "pinyin": "gǎi",
+     "vietnamese": "thay đổi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cải · bộ 攵 · 7 nét · thanh 3 · tần suất #1070",
+     "example": {
+      "hanzi": "你会改时间。",
+      "pinyin": "Nǐ huì gǎi shíjiān",
+      "vietnamese": "Bạn sẽ đổi thời gian."
+     }
+    },
+    {
+     "hanzi": "改变",
+     "pinyin": "gǎi biàn",
+     "vietnamese": "thay đổi",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cải biến · bộ 攵 · 15 nét · thanh 3,4 · tần suất #551"
+    },
+    {
+     "hanzi": "干杯",
+     "pinyin": "gān bēi",
+     "vietnamese": "nâng ly chúc mừng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: can bôi · bộ 十 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 11 nét · thanh 1,1 · tần suất #14023",
+     "example": {
+      "hanzi": "我想干杯。",
+      "pinyin": "Wǒ xiǎng gānbēi",
+      "vietnamese": "Tôi muốn cạn ly."
+     }
+    },
+    {
+     "hanzi": "赶",
+     "pinyin": "gǎn",
+     "vietnamese": "đuổi kịp",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cản · bộ 走 · 10 nét · thanh 3 · tần suất #2113",
+     "example": {
+      "hanzi": "咱们想赶时间。",
+      "pinyin": "Zánmen xiǎng gǎn shíjiān",
+      "vietnamese": "Chúng mình muốn vội thời gian."
+     }
+    },
+    {
+     "hanzi": "赶紧",
+     "pinyin": "gǎn jǐn",
+     "vietnamese": "vội vàng",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: cản khẩn · bộ 走 · 20 nét · thanh 3,3 · tần suất #1994"
+    },
+    {
+     "hanzi": "赶快",
+     "pinyin": "gǎn kuài",
+     "vietnamese": "nhanh chóng",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: cản khoái · bộ 走 · bộ 忄 \"Tâm trạng / Cảm xúc (bên trái)\" — Chỉ cảm xúc, tâm lý, tính tình, thói quen. · 17 nét · thanh 3,4 · tần suất #2729"
+    },
+    {
+     "hanzi": "赶上",
+     "pinyin": "gǎn shàng",
+     "vietnamese": "theo kịp",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cản thượng · bộ 走 · 13 nét · thanh 3,4 · tần suất #5046"
+    },
+    {
+     "hanzi": "敢",
+     "pinyin": "gǎn",
+     "vietnamese": "dám",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: cảm · bộ 攵 · 11 nét · thanh 3 · tần suất #902",
+     "example": {
+      "hanzi": "让我不断想，不敢再忘记你",
+      "pinyin": "Ràng wǒ búduàn xiǎng, bù gǎn zài wàngjì nǐ",
+      "vietnamese": "Khiến anh không ngừng suy nghĩ, chẳng dám lãng quên hình bóng em"
+     }
+    },
+    {
+     "hanzi": "感",
+     "pinyin": "gǎn",
+     "vietnamese": "cảm thấy",
+     "note": "Hán-Việt: cảm · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 13 nét · thanh 3 · tần suất #939"
+    },
+    {
+     "hanzi": "感动",
+     "pinyin": "gǎn dòng",
+     "vietnamese": "làm cảm động",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: cảm động · bộ 心 · bộ 心 \"Trái tim / Tâm trí (biến thể 忄)\" — Chỉ cảm xúc, suy nghĩ, tình cảm, trạng thái tâm lý. · 19 nét · thanh 3,4 · tần suất #2676"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “赶紧” theo âm Hán-Việt “cản” rồi gắn nghĩa “vội vàng” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 赶紧 (gǎn jǐn) = vội vàng [Hán-Việt: cản]\n• 负责人 (fù zé rén) = người phụ trách [Hán-Việt: phụ]\n• 感动 (gǎn dòng) = làm cảm động [Hán-Việt: cảm]"
+  },
+  {
+   "kind": "theory",
+   "title": "Bộ thủ trong từ mới — \"chủ đề\" giúp đoán nghĩa",
+   "body": "1. Bộ 亻 — Con người (biến thể bên trái) Chỉ người, hành động của con người, đại từ nhân xưng. Mẹo nhớ: 亻 người đứng thẳng lưng bên trái chữ. 2. Bộ 贝 — Vỏ sò / Tiền bạc thời cổ Chỉ tiền tài, mua bán, giá trị, thưởng phạt (vì cổ đại dùng vỏ sò làm tiền). Mẹo nhớ: 贝 vỏ sò biển quý giá thời xưa. 3. Bộ 人 — Người Chỉ con người, phẩm chất, hành vi xã hội (biến thể 亻). Mẹo nhớ: 人 hình dáng một người đang sải bước đi bằng hai chân. 4. Bộ 扌 — Bàn tay (bên trái) Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. Mẹo nhớ: 扌 bàn tay đang đưa ra cầm nắm. 5. Bộ 木 — Cây cối / Gỗ Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. Mẹo nhớ: 木 hình cây xanh có thân thẳng, cành lá tỏa ra và rễ cắm sâu. Cách dùng: khi gặp chữ lạ, tìm bộ thủ trước — bộ thường gợi ý nghĩa (口 = miệng → 吃/喝/问 liên quan ăn nói), phần còn lại thường gợi âm. Hôm nay các từ mới chứa những bộ trên; gặp lại bộ này ở ngày khác sẽ nhận ra ngay."
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 赶 (cản)",
+   "seed": {
+    "hanzi": "赶",
+    "pinyin": "gǎn",
+    "meaning": "đuổi kịp; bắt kịp; vội; gấp",
+    "hanviet": "cản",
+    "defEn": "pursue, follow; expel, drive away",
+    "radical": "走",
+    "strokes": 10,
+    "level": 4
+   },
+   "items": [
+    {
+     "hanzi": "赶紧",
+     "pinyin": "gǎnjǐn",
+     "vietnamese": "vội vàng"
+    },
+    {
+     "hanzi": "赶快",
+     "pinyin": "gǎnkuài",
+     "vietnamese": "nhanh chóng"
+    },
+    {
+     "hanzi": "赶上",
+     "pinyin": "gǎnshàng",
+     "vietnamese": "theo kịp"
+    },
+    {
+     "hanzi": "赶到",
+     "pinyin": "gǎn dào",
+     "vietnamese": "vội đến (một nơi)"
+    },
+    {
+     "hanzi": "赶不上",
+     "pinyin": "gǎn bù shàng",
+     "vietnamese": "không theo kịp"
+    },
+    {
+     "hanzi": "赶忙",
+     "pinyin": "gǎnmáng",
+     "vietnamese": "vội vàng"
+    },
+    {
+     "hanzi": "赶往",
+     "pinyin": "gǎn wǎng",
+     "vietnamese": "vội vã đi đến (một nơi nào đó)"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 负责 (fù zé) — chịu trách nhiệm về 负 = phụ \"mang\" + 责 = trách \"phụ trách\" Âm Hán-Việt ghép: phụ trách — gợi nhớ rất gần nghĩa thật. 2. 复印 (fù yìn) — Photocopy 复 = phục \"đi rồi quay lại\" + 印 = ấn \"in\" Âm Hán-Việt ghép: phục ấn — gợi nhớ rất gần nghĩa thật. 3. 复杂 (fù zá) — phức tạp 复 = phục \"đi rồi quay lại\" + 杂 = tạp \"hỗn hợp\" Âm Hán-Việt ghép: phục tạp — gợi nhớ rất gần nghĩa thật. 4. 改变 (gǎi biàn) — thay đổi 改 = cải \"thay đổi\" + 变 = biến \"thay đổi\" Âm Hán-Việt ghép: cải biến — gợi nhớ rất gần nghĩa thật. 5. 干杯 (gān bēi) — nâng ly chúc mừng 干 = can \"khô\" + 杯 = bôi \"cái cúp\" Âm Hán-Việt ghép: can bôi — gợi nhớ rất gần nghĩa thật. 6. 赶紧 (gǎn jǐn) — vội vàng 赶 = cản \"đuổi kịp\" + 紧 = khẩn \"chặt\" Âm Hán-Việt ghép: cản khẩn — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 贝 — Vỏ sò / Tiền bạc thời cổ 负 · 责 (phụ trách) 2. Bộ 木 — Cây cối / Gỗ 杂 (hỗn hợp) · 杯 (cái cúp) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 带/戴: 带 = mang theo (带书), 戴 = đeo (戴眼镜, 戴帽子). Phân biệt bằng nghĩa vật đi kèm. 2. 得/的/地 trong câu phức: \"他跑得很快\" (得+bổ ngữ mức độ) — lỗi kinh điển của người Việt vì không có cấu trúc này. 3. 还是/或者: câu hỏi chọn 1 dùng 还是 (你喝茶还是咖啡?), câu trần thuật dùng 或者 (茶或者咖啡都行). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Uống rượu & tiệc (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "咱们现在想干杯。",
+     "pinyin": "Zánmen xiànzài xiǎng gānbēi",
+     "vietnamese": "Chúng mình bây giờ muốn cạn ly."
+    },
+    {
+     "hanzi": "我们现在想不喝酒。",
+     "pinyin": "Wǒmen xiànzài xiǎng bù hē jiǔ",
+     "vietnamese": "Chúng tôi bây giờ muốn không uống rượu."
+    },
+    {
+     "hanzi": "他们现在想喝红酒。",
+     "pinyin": "Tāmen xiànzài xiǎng hē hóngjiǔ",
+     "vietnamese": "Họ bây giờ muốn uống rượu vang."
+    },
+    {
+     "hanzi": "我现在想买单请客。",
+     "pinyin": "Wǒ xiànzài xiǎng mǎi dān qǐngkè",
+     "vietnamese": "Tôi bây giờ muốn trả tiền mời khách."
+    },
+    {
+     "hanzi": "我打算喝酒。",
+     "pinyin": "Wǒ dǎsuàn hē jiǔ",
+     "vietnamese": "Tôi định uống rượu."
+    },
+    {
+     "hanzi": "他打算干杯。",
+     "pinyin": "Tā dǎsuàn gānbēi",
+     "vietnamese": "Anh ấy định cạn ly."
+    },
+    {
+     "hanzi": "咱们打算不喝酒。",
+     "pinyin": "Zánmen dǎsuàn bù hē jiǔ",
+     "vietnamese": "Chúng mình định không uống rượu."
+    },
+    {
+     "hanzi": "你打算喝红酒。",
+     "pinyin": "Nǐ dǎsuàn hē hóngjiǔ",
+     "vietnamese": "Bạn định uống rượu vang."
+    },
+    {
+     "hanzi": "她打算买单请客。",
+     "pinyin": "Tā dǎsuàn mǎi dān qǐngkè",
+     "vietnamese": "Chị ấy định trả tiền mời khách."
+    },
+    {
+     "hanzi": "她会喝酒。",
+     "pinyin": "Tā huì hē jiǔ",
+     "vietnamese": "Chị ấy sẽ uống rượu."
+    },
+    {
+     "hanzi": "你们会干杯。",
+     "pinyin": "Nǐmen huì gānbēi",
+     "vietnamese": "Các bạn sẽ cạn ly."
+    },
+    {
+     "hanzi": "他会不喝酒。",
+     "pinyin": "Tā huì bù hē jiǔ",
+     "vietnamese": "Anh ấy sẽ không uống rượu."
+    },
+    {
+     "hanzi": "我们会喝红酒。",
+     "pinyin": "Wǒmen huì hē hóngjiǔ",
+     "vietnamese": "Chúng tôi sẽ uống rượu vang."
+    },
+    {
+     "hanzi": "他们会买单请客。",
+     "pinyin": "Tāmen huì mǎi dān qǐngkè",
+     "vietnamese": "Họ sẽ trả tiền mời khách."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "咱们很少笑着面对。",
+     "pinyin": "Zánmen hěn shǎo xiào zhe miànduì",
+     "vietnamese": "Chúng mình ít khi cười đối mặt."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他们这周觉得满足。",
+     "pinyin": "Tāmen zhè zhōu juéde mǎnzú",
+     "vietnamese": "Họ tuần này cảm thấy hài lòng."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你们这周保持热情。",
+     "pinyin": "Nǐmen zhè zhōu bǎochí rèqíng",
+     "vietnamese": "Các bạn tuần này giữ đam mê."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他正在笑着面对。",
+     "pinyin": "Tā zhèngzài xiào zhe miànduì",
+     "vietnamese": "Anh ấy đang cười đối mặt."
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你以后觉得满足。",
+     "pinyin": "Nǐ yǐhòu juéde mǎnzú",
+     "vietnamese": "Bạn về sau cảm thấy hài lòng."
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "我以后保持热情。",
+     "pinyin": "Wǒ yǐhòu bǎochí rèqíng",
+     "vietnamese": "Tôi về sau giữ đam mê."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"负责人\" (fù zé rén)",
+     "options": [
+      "phức tạp",
+      "đuổi kịp",
+      "người phụ trách",
+      "theo kịp"
+     ],
+     "answer": 2,
+     "explain": "\"负责人\" = người phụ trách. Ví dụ: người phụ trách"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"赶上\" (gǎn shàng)",
+     "options": [
+      "theo kịp",
+      "đuổi kịp",
+      "người phụ trách",
+      "thay đổi"
+     ],
+     "answer": 0,
+     "explain": "\"赶上\" = theo kịp. Ví dụ: theo kịp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"复印\" (fù yìn)",
+     "options": [
+      "làm cảm động",
+      "đuổi kịp",
+      "dám",
+      "Photocopy"
+     ],
+     "answer": 3,
+     "explain": "\"复印\" = Photocopy. Ví dụ: Tôi muốn photocopy tài liệu."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"赶紧\"",
+     "options": [
+      "gǎn jǐn",
+      "fù zé",
+      "gǎn",
+      "gǎi biàn"
+     ],
+     "answer": 0,
+     "explain": "\"赶紧\" đọc là gǎn jǐn = vội vàng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"改\"",
+     "options": [
+      "gǎn dòng",
+      "gǎn",
+      "gǎi",
+      "gǎn kuài"
+     ],
+     "answer": 2,
+     "explain": "\"改\" đọc là gǎi = thay đổi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你们会干杯。\" nghĩa là gì?",
+     "options": [
+      "Chúng tôi bây giờ muốn không uống rượu",
+      "Họ sẽ trả tiền mời khách",
+      "Các bạn sẽ cạn ly",
+      "Tôi định uống rượu"
+     ],
+     "answer": 2,
+     "explain": "Dịch: Các bạn sẽ cạn ly."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们会喝红酒。\" nghĩa là gì?",
+     "options": [
+      "Họ sẽ trả tiền mời khách",
+      "Chúng mình bây giờ muốn cạn ly",
+      "Anh ấy định cạn ly",
+      "Chúng tôi sẽ uống rượu vang"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Chúng tôi sẽ uống rượu vang."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"这件事让我很开心。\" (ví dụ 介词 — 将、由2、叫、让) nghĩa là gì?",
+     "options": [
+      "Việc này khiến tôi rất vui",
+      "Chúng tôi bây giờ muốn không uống rượu",
+      "Họ bây giờ muốn uống rượu vang",
+      "Chúng mình bây giờ muốn cạn ly"
+     ],
+     "answer": 0,
+     "explain": "Đây là ví dụ của 介词 — 将、由2、叫、让: Chủ ngữ + 让/使/令 + Người + Động từ / Tính từ. Diễn tả việc làm ai đó thay đổi trạng thái hoặc hành động."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我想＿＿文件。” (Tôi muốn photocopy tài liệu.)",
+     "answer": "复印",
+     "explain": "Câu đúng: 我想复印文件。 (Wǒ xiǎng fùyìn wénjiàn) — “复印” = Photocopy."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你会＿＿时间。” (Bạn sẽ đổi thời gian.)",
+     "answer": "改",
+     "explain": "Câu đúng: 你会改时间。 (Nǐ huì gǎi shíjiān) — “改” = thay đổi."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “咱们想＿＿时间。” (Chúng mình muốn vội thời gian.)",
+     "answer": "赶",
+     "explain": "Câu đúng: 咱们想赶时间。 (Zánmen xiǎng gǎn shíjiān) — “赶” = đuổi kịp."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “负责” (chịu trách nhiệm về): “负责” đọc là “＿＿”",
+     "answer": "fù zé",
+     "explain": "负责 đọc là fù zé = chịu trách nhiệm về."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"介词 — 将、由2、叫、让\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Chủ ngữ + 让/使/令 + Người + Động từ / Tính từ. Diễn tả việc làm ai đó thay đổi trạng thái hoặc hành động.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"饱\" (bǎo) và \"抱\" (bào) chỉ khác thanh điệu. \"抱\" nghĩa là gì?",
+     "options": [
+      "thay đổi",
+      "người phụ trách",
+      "đuổi kịp",
+      "ôm"
+     ],
+     "answer": 3,
+     "explain": "\"饱\" = ăn no · \"抱\" = ôm — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"街\" (jiē) và \"节\" (jié) chỉ khác thanh điệu. \"节\" nghĩa là gì?",
+     "options": [
+      "người phụ trách",
+      "nhanh chóng",
+      "xem 節骨眼|节骨眼[jie1 gu5 yan3]",
+      "thay đổi"
+     ],
+     "answer": 2,
+     "explain": "\"街\" = đường phố · \"节\" = xem 節骨眼|节骨眼[jie1 gu5 yan3] — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 谁＿＿这个部门？",
+     "options": [
+      "赶上",
+      "复印",
+      "负责",
+      "赶快"
+     ],
+     "answer": 2,
+     "explain": "Câu đúng: 谁负责这个部门？ (shuí fù zé zhè ge bù mén ？) — Ai phụ trách khâu này? · \"负责\" = chịu trách nhiệm về."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 孩子了。 / 表扬 / 咱们昨天",
+     "answer": "咱们昨天表扬孩子了。",
+     "explain": "Câu đúng: 咱们昨天表扬孩子了。 (Zánmen zuótiān biǎoyáng háizi le) — Chúng mình hôm qua đã khen con."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (介词 — 将、由2、叫、让). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Thời tiết & bốn mùa — Đọc / viết ứng dụng — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 介词 — 将、由2、叫、让.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 6 từ mới, 1 bộ thủ; nắm: 冷 – 热"
+ ],
+ "summary": "Ngày 123: Thời tiết & bốn mùa — Ngữ pháp trọng tâm 2 & nghe–nói. 15 từ mới + 1 ngữ pháp (付 负责 负责人 复印 复杂) — ngày mai: Thời tiết & bốn mùa — Đọc / viết ứng dụng; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   4
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

@@ -1,0 +1,1266 @@
+{
+ "meta": {
+  "day_id": 1029,
+  "day_code": "1029",
+  "theme": "Văn bản chuyên ngành — Ngữ pháp trọng tâm 1",
+  "target_goals": "Thuộc 12 từ mới; nắm: Đọc tài liệu thật",
+  "week_topic": "Văn bản chuyên ngành",
+  "week_global": 138,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "new",
+  "phase": 6,
+  "month": 35,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 10,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "运转",
+   "pinyin": "yùn zhuǎn",
+   "hanViet": "vận chuyển",
+   "vietBoi": "yun thruan",
+   "vietnamese": "hoạt động",
+   "strokes": 15,
+   "tone": [
+    4,
+    3
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "运转",
+    "pinyin": "yùn zhuǎn",
+    "vietnamese": "hoạt động"
+   }
+  },
+  {
+   "hanzi": "运作",
+   "pinyin": "yùn zuò",
+   "hanViet": "vận tác",
+   "vietBoi": "yun chúa",
+   "vietnamese": "vận hành",
+   "strokes": 14,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "运作",
+    "pinyin": "yùn zuò",
+    "vietnamese": "vận hành"
+   }
+  },
+  {
+   "hanzi": "酝酿",
+   "pinyin": "yùn niàng",
+   "hanViet": "uấn nhưỡng",
+   "vietBoi": "yun nianc",
+   "vietnamese": "suy nghĩ kỹ (vấn đề)",
+   "strokes": 25,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "酝酿",
+    "pinyin": "yùn niàng",
+    "vietnamese": "suy nghĩ kỹ (vấn đề)"
+   }
+  },
+  {
+   "hanzi": "韵味",
+   "pinyin": "yùn wèi",
+   "hanViet": "vận vị",
+   "vietBoi": "yun wei",
+   "vietnamese": "vẻ hấp dẫn ngầm trong vần điệu hoặc âm thanh",
+   "strokes": 21,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "韵味",
+    "pinyin": "yùn wèi",
+    "vietnamese": "vẻ hấp dẫn ngầm trong vần điệu hoặc âm thanh"
+   }
+  },
+  {
+   "hanzi": "蕴藏",
+   "pinyin": "yùn cáng",
+   "hanViet": "uẩn tàng",
+   "vietBoi": "yun xanc",
+   "vietnamese": "chứa đựng",
+   "strokes": 32,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "蕴藏",
+    "pinyin": "yùn cáng",
+    "vietnamese": "chứa đựng"
+   }
+  },
+  {
+   "hanzi": "蕴含",
+   "pinyin": "yùn hán",
+   "hanViet": "uẩn hàm",
+   "vietBoi": "uẩn hàm",
+   "vietnamese": "chứa đựng",
+   "strokes": 22,
+   "tone": [
+    4,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "蕴含",
+    "pinyin": "yùn hán",
+    "vietnamese": "chứa đựng"
+   }
+  },
+  {
+   "hanzi": "熨",
+   "pinyin": "yù",
+   "hanViet": "uất",
+   "vietBoi": "yu",
+   "vietnamese": "hòa giải",
+   "strokes": 15,
+   "tone": 4,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "你想熨衣服。",
+    "pinyin": "Nǐ xiǎng yùn yīfu",
+    "vietnamese": "Bạn muốn ủi quần áo."
+   }
+  },
+  {
+   "hanzi": "杂技",
+   "pinyin": "zá jì",
+   "hanViet": "tạp kĩ",
+   "vietBoi": "xha chi",
+   "vietnamese": "xiếc",
+   "strokes": 13,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 7,
+   "example": {
+    "hanzi": "杂技",
+    "pinyin": "zá jì",
+    "vietnamese": "xiếc"
+   }
+  },
+  {
+   "hanzi": "杂交",
+   "pinyin": "zá jiāo",
+   "hanViet": "tạp giao",
+   "vietBoi": "xha xhiao",
+   "vietnamese": "lai tạo",
+   "strokes": 12,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "杂交",
+    "pinyin": "zá jiāo",
+    "vietnamese": "lai tạo"
+   }
+  },
+  {
+   "hanzi": "杂乱无章",
+   "pinyin": "zá luàn wú zhāng",
+   "hanViet": "tạp loạn vô chương",
+   "vietBoi": "xha luan wu thranc",
+   "vietnamese": "lộn xộn không có trật tự (thành ngữ)",
+   "strokes": 28,
+   "tone": [
+    2,
+    4,
+    2,
+    1
+   ],
+   "pos": "Thành ngữ / Cụm từ cố định",
+   "band": 7,
+   "example": {
+    "hanzi": "杂乱无章",
+    "pinyin": "zá luàn wú zhāng",
+    "vietnamese": "lộn xộn không có trật tự (thành ngữ)"
+   }
+  },
+  {
+   "hanzi": "栽",
+   "pinyin": "zāi",
+   "hanViet": "tài",
+   "vietBoi": "chai",
+   "vietnamese": "trồng",
+   "strokes": 10,
+   "tone": 1,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "栽",
+    "pinyin": "zāi",
+    "vietnamese": "trồng"
+   }
+  },
+  {
+   "hanzi": "栽培",
+   "pinyin": "zāi péi",
+   "hanViet": "tài bồi",
+   "vietBoi": "chai phei",
+   "vietnamese": "trồng",
+   "strokes": 21,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "栽培",
+    "pinyin": "zāi péi",
+    "vietnamese": "trồng"
+   }
+  },
+  {
+   "hanzi": "栽赃",
+   "pinyin": "zāi zāng",
+   "hanViet": "tài tang",
+   "vietBoi": "tài tang",
+   "vietnamese": "gài bẫy ai đó (bằng cách gài đồ)",
+   "strokes": 20,
+   "tone": [
+    1,
+    1
+   ],
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "栽赃",
+    "pinyin": "zāi zāng",
+    "vietnamese": "gài bẫy ai đó (bằng cách gài đồ)"
+   }
+  },
+  {
+   "hanzi": "宰",
+   "pinyin": "zǎi",
+   "hanViet": "tể",
+   "vietBoi": "chai",
+   "vietnamese": "mổ",
+   "strokes": 10,
+   "tone": 3,
+   "pos": "动",
+   "band": 7,
+   "example": {
+    "hanzi": "宰",
+    "pinyin": "zǎi",
+    "vietnamese": "mổ"
+   }
+  },
+  {
+   "hanzi": "再度",
+   "pinyin": "zài dù",
+   "hanViet": "tái độ",
+   "vietBoi": "chai thu",
+   "vietnamese": "một lần nữa",
+   "strokes": 15,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "副",
+   "band": 7,
+   "example": {
+    "hanzi": "再度",
+    "pinyin": "zài dù",
+    "vietnamese": "một lần nữa"
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_1029_1",
+   "title": "时间表示法 — 钟点表示法",
+   "rule": "Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+   "example": {
+    "hanzi": "我学了三年中文。",
+    "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+    "vietnamese": "Tôi học tiếng Trung ba năm."
+   }
+  }
+ ],
+ "focus": "Đọc sâu & nghe tin tức/podcast thực tế",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [
+  "Đọc tài liệu thật"
+ ],
+ "exercises": [
+  {
+   "id": "e_1029_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “蕴藏”: Họ ít khi ủi quần áo. Bạn hôm qua đã ủi quần áo. Họ bây giờ muốn ủi quần áo. Họ có thể ủi ",
+     "hanzi": "他们很少熨衣服。你昨天熨衣服了。他们现在想熨衣服。他们可以熨衣服吗？",
+     "speech": "他们很少熨衣服。你昨天熨衣服了。他们现在想熨衣服。他们可以熨衣服吗？",
+     "options": [
+      "chứa đựng",
+      "tranh sơn dầu",
+      "mang thai",
+      "hình thành theo tập quán (thành ngữ)"
+     ],
+     "answer": "chứa đựng",
+     "hint": "“蕴藏” = chứa đựng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “韵味”: Họ ít khi ủi quần áo. Bạn hôm qua đã ủi quần áo. Họ bây giờ muốn ủi quần áo. Họ có thể ủi ",
+     "hanzi": "他们很少熨衣服。你昨天熨衣服了。他们现在想熨衣服。他们可以熨衣服吗？",
+     "speech": "他们很少熨衣服。你昨天熨衣服了。他们现在想熨衣服。他们可以熨衣服吗？",
+     "options": [
+      "vẻ hấp dẫn ngầm trong vần điệu hoặc âm thanh",
+      "chính hãng",
+      "mổ",
+      "ngọc"
+     ],
+     "answer": "vẻ hấp dẫn ngầm trong vần điệu hoặc âm thanh",
+     "hint": "“韵味” = vẻ hấp dẫn ngầm trong vần điệu hoặc âm thanh"
+    }
+   ]
+  },
+  {
+   "id": "e_1029_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他们可以熨衣服吗？",
+     "options": [
+      "Họ có thể ủi quần áo không?",
+      "thực hiện phép tính",
+      "nguồn gốc",
+      "thức ăn nhiều dầu mỡ"
+     ],
+     "answer": "Họ có thể ủi quần áo không?",
+     "hint": "他们可以熨衣服吗？"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你昨天熨衣服了。",
+     "options": [
+      "Bạn hôm qua đã ủi quần áo.",
+      "thực hiện phép tính",
+      "nguồn gốc",
+      "thức ăn nhiều dầu mỡ"
+     ],
+     "answer": "Bạn hôm qua đã ủi quần áo.",
+     "hint": "你昨天熨衣服了。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他们很少熨衣服。",
+     "options": [
+      "Họ ít khi ủi quần áo.",
+      "thực hiện phép tính",
+      "nguồn gốc",
+      "thức ăn nhiều dầu mỡ"
+     ],
+     "answer": "Họ ít khi ủi quần áo.",
+     "hint": "他们很少熨衣服。"
+    }
+   ]
+  },
+  {
+   "id": "e_1029_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Họ có thể ủi quần áo không?”",
+     "options": [
+      "他们可以熨衣服吗？",
+      "他们很少熨衣服。",
+      "他们现在想熨衣服。",
+      "你昨天熨衣服了。"
+     ],
+     "answer": "他们可以熨衣服吗？",
+     "hint": "他们可以熨衣服吗？ — Tāmen kěyǐ yùn yīfu ma"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Họ bây giờ muốn ủi quần áo.”",
+     "options": [
+      "他们现在想熨衣服。",
+      "他们很少熨衣服。",
+      "他们可以熨衣服吗？",
+      "你昨天熨衣服了。"
+     ],
+     "answer": "他们现在想熨衣服。",
+     "hint": "他们现在想熨衣服。 — Tāmen xiànzài xiǎng yùn yīfu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Bạn hôm qua đã ủi quần áo.”",
+     "options": [
+      "你昨天熨衣服了。",
+      "他们很少熨衣服。",
+      "他们可以熨衣服吗？",
+      "他们现在想熨衣服。"
+     ],
+     "answer": "你昨天熨衣服了。",
+     "hint": "你昨天熨衣服了。 — Nǐ zuótiān yùn yīfu le"
+    }
+   ]
+  },
+  {
+   "id": "e_1029_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Bạn muốn ủi quần áo.”",
+     "hanzi": "你想____衣服。",
+     "pinyin": "Nǐ xiǎng yùn yīfu",
+     "speech": "你想熨衣服。",
+     "options": [
+      "熨",
+      "曰",
+      "元首",
+      "诱饵"
+     ],
+     "answer": "熨",
+     "hint": "Đáp án: 熨 = hòa giải"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Men bóng nhuộm màu tranh cung nữ, nét phong vị được giấu kín riêng”",
+     "hanzi": "釉色渲染仕女图____被私藏",
+     "pinyin": "Yòusè xuànrǎn shìnǚtú yùnwèi bèi sīcáng",
+     "speech": "釉色渲染仕女图韵味被私藏",
+     "options": [
+      "韵味",
+      "曰",
+      "元首",
+      "诱饵"
+     ],
+     "answer": "韵味",
+     "hint": "Đáp án: 韵味 = vẻ hấp dẫn ngầm trong vần điệu hoặc âm thanh"
+    }
+   ]
+  },
+  {
+   "id": "e_1029_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “蕴含”",
+     "hanzi": "蕴含",
+     "pinyin": "yùn hán",
+     "speech": "蕴含",
+     "options": [
+      "chứa đựng",
+      "hình thành theo tập quán (thành ngữ)",
+      "một lần nữa",
+      "ngớ ngẩn"
+     ],
+     "answer": "chứa đựng",
+     "hint": "蕴含 — yùn hán — chứa đựng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “杂乱无章”",
+     "hanzi": "杂乱无章",
+     "pinyin": "zá luàn wú zhāng",
+     "speech": "杂乱无章",
+     "options": [
+      "lộn xộn không có trật tự (thành ngữ)",
+      "số phận hoặc cơ hội đưa người ta đến với nhau",
+      "nổi bật giữa đám đông (thành ngữ)",
+      "buộc tội sai"
+     ],
+     "answer": "lộn xộn không có trật tự (thành ngữ)",
+     "hint": "杂乱无章 — zá luàn wú zhāng — lộn xộn không có trật tự (thành ngữ)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “熨”",
+     "hanzi": "熨",
+     "pinyin": "yù",
+     "speech": "熨",
+     "options": [
+      "hòa giải",
+      "số phận hoặc cơ hội đưa người ta đến với nhau",
+      "nổi bật giữa đám đông (thành ngữ)",
+      "buộc tội sai"
+     ],
+     "answer": "hòa giải",
+     "hint": "熨 — yù — hòa giải"
+    }
+   ]
+  },
+  {
+   "id": "e_1029_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “宰”",
+     "hanzi": "宰",
+     "pinyin": "zǎi",
+     "speech": "宰",
+     "options": [
+      "mổ",
+      "nhân vật cấp cao",
+      "diễu hành",
+      "mồi"
+     ],
+     "answer": "mổ",
+     "hint": "宰 — zǎi — mổ"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “蕴含”",
+     "hanzi": "蕴含",
+     "pinyin": "yùn hán",
+     "speech": "蕴含",
+     "options": [
+      "chứa đựng",
+      "mổ",
+      "có ý định",
+      "học giả"
+     ],
+     "answer": "chứa đựng",
+     "hint": "蕴含 — yùn hán — chứa đựng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “杂技”",
+     "hanzi": "杂技",
+     "pinyin": "zá jì",
+     "speech": "杂技",
+     "options": [
+      "xiếc",
+      "nhân vật cấp cao",
+      "diễu hành",
+      "mồi"
+     ],
+     "answer": "xiếc",
+     "hint": "杂技 — zá jì — xiếc"
+    }
+   ]
+  },
+  {
+   "id": "e_1029_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "栽",
+     "pinyin": "zāi",
+     "speech": "栽",
+     "options": [
+      "trồng",
+      "hấp dẫn",
+      "nguồn gốc",
+      "ban nhạc"
+     ],
+     "answer": "trồng",
+     "hint": "栽 — zāi — trồng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "运转",
+     "pinyin": "yùn zhuǎn",
+     "speech": "运转",
+     "options": [
+      "hoạt động",
+      "bản nhạc",
+      "truyện ngụ ngôn",
+      "thân thiện"
+     ],
+     "answer": "hoạt động",
+     "hint": "运转 — yùn zhuǎn — hoạt động"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "酝酿",
+     "pinyin": "yùn niàng",
+     "speech": "酝酿",
+     "options": [
+      "suy nghĩ kỹ (vấn đề)",
+      "bản nhạc",
+      "truyện ngụ ngôn",
+      "thân thiện"
+     ],
+     "answer": "suy nghĩ kỹ (vấn đề)",
+     "hint": "酝酿 — yùn niàng — suy nghĩ kỹ (vấn đề)"
+    }
+   ]
+  },
+  {
+   "id": "e_1029_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "蕴藏",
+     "pinyin": "yùn cáng",
+     "speech": "蕴藏",
+     "options": [
+      "chứa đựng",
+      "dư luận",
+      "ban nhạc",
+      "dự đoán"
+     ],
+     "answer": "chứa đựng",
+     "hint": "蕴藏 — yùn cáng — chứa đựng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "杂技",
+     "pinyin": "zá jì",
+     "speech": "杂技",
+     "options": [
+      "xiếc",
+      "liệu có hay không (ở cuối một câu)",
+      "càng lúc càng nghiêm trọng",
+      "nguyên thủ quốc gia"
+     ],
+     "answer": "xiếc",
+     "hint": "杂技 — zá jì — xiếc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "宰",
+     "pinyin": "zǎi",
+     "speech": "宰",
+     "options": [
+      "mổ",
+      "liệu có hay không (ở cuối một câu)",
+      "càng lúc càng nghiêm trọng",
+      "nguyên thủ quốc gia"
+     ],
+     "answer": "mổ",
+     "hint": "宰 — zǎi — mổ"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Văn bản chuyên ngành. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 忧虑(yōu lǜ)、忧郁(yōu yù)、悠闲(yōu xián)、尤为(yóu wéi)、由衷(yóu zhōng)、邮编(yóu biān)、邮政(yóu zhèng)、犹豫不决(yóu yù bù jué)、油画(yóu huà)、油腻(yóu nì)、油漆(yóu qī)、游船(yóu chuán)、游行(yóu xíng)、友人(yǒu rén)、友善(yǒu shàn)、有待(yǒu dài)、有的放矢(yǒu dì fàng shǐ)、有声有色(yǒu shēng yǒu sè)、有条不紊(yǒu tiáo bù wěn)、有望(yǒu wàng)、有幸(yǒu xìng)、有意(yǒu yì)、有朝一日(yǒu zhāo yī rì)、幼稚(yòu zhì)、诱饵(yòu ěr)、诱发(yòu fā)、诱惑(yòu huò)、诱人(yòu rén)、淤泥(yūn í)、余(Yú)、余地(yú dì)、渔船(yú chuán)、渔民(yú mín)、逾期(yú qī)、愉悦(yú yuè)、愚蠢(yú chǔn)、愚公移山(yú gōng yí shān)、愚昧(yú mèi)、舆论(yú lùn)、与否(yǔ fǒu)、与日俱增(yǔ rì jù zēng)、与时俱进(yǔ shí jù jìn)、与众不同(yǔ zhòng bù tóng)、予以(yǔ yǐ)、宇宙(yǔ zhòu)、玉(yù)、郁闷(yù mèn)、预备(yù bèi)、预感(yù gǎn)、预见(yù jiàn)、预警(yù jǐng)、预赛(yù sài)、预示(yù shì)、预售(yù shòu)、预算(yù suàn)、预先(yù xiān)、预言(yù yán)、预兆(yù zhào)、遇难(yù nàn)、遇险(yù xiǎn)、寓言(yù yán)、寓意(yù yì)、愈(yù)、愈合(yù hé)、愈加(yù jiā)、愈演愈烈(yù yǎn yù liè)、冤(yuān)、冤枉(yuān wang)、渊源(yuān yuán)、元老(yuán lǎo)、元首(yuán shǒu)、园区(yuán qū)、原创(yuán chuàng)、原型(yuán xíng)、原汁原味(yuán zhī yuán wèi)、原装(yuán zhuāng)、援助(yuán zhù)、缘分(yuán fèn)、缘故(yuán gù)、源泉(yuán quán)、源头(yuán tóu)、源源不断(yuán yuán bù duàn)、远见(yuǎn jiàn)、远近闻名(yuǎn jìn wén míng)、怨(yuàn)、怨恨(yuàn hèn)、怨气(yuàn qì)、怨言(yuàn yán)、院士(yuàn shì)、曰(yuē)、约定俗成(yuē dìng sú chéng)、乐队(yuè duì)、乐谱(yuè pǔ)、岳父(yuè fù)、岳母(yuè mǔ)、阅览(yuè lǎn)、阅历(yuè lì)、悦耳(yuè ěr)、越发(yuè fā)、越过(yuè guò)、陨石(yǔn shí)、孕妇(yùn fù)、孕育(yùn yù)、运河(yùn hé)、运算(yùn suàn)、运转(yùn zhuǎn)、运作(yùn zuò)、酝酿(yùn niàng)、韵味(yùn wèi)、蕴藏(yùn cáng)、蕴含(yùn hán)、熨(yù)、杂技(zá jì)、杂交(zá jiāo)、杂乱无章(zá luàn wú zhāng)、栽(zāi)、栽培(zāi péi)、栽赃(zāi zāng)、宰(zǎi)、再度(zài dù). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "运转",
+   "pinyin": "yùn zhuǎn"
+  },
+  {
+   "hanzi": "运作",
+   "pinyin": "yùn zuò"
+  },
+  {
+   "hanzi": "酝酿",
+   "pinyin": "yùn niàng"
+  },
+  {
+   "hanzi": "韵味",
+   "pinyin": "yùn wèi"
+  },
+  {
+   "hanzi": "蕴藏",
+   "pinyin": "yùn cáng"
+  },
+  {
+   "hanzi": "蕴含",
+   "pinyin": "yùn hán"
+  },
+  {
+   "hanzi": "熨",
+   "pinyin": "yù"
+  },
+  {
+   "hanzi": "杂技",
+   "pinyin": "zá jì"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Văn bản chuyên ngành. Vai trò ngày: Ngữ pháp trọng tâm 1. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Văn bản chuyên ngành. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 12 từ mới; nắm: Đọc tài liệu thật Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 时间表示法 — 钟点表示法",
+   "body": "\"时间表示法 — 钟点表示法\" thuộc nhóm cách diễn đạt thời gian (时间表示法). Tiếng Trung diễn đạt thời gian rất trực quan: 点 chỉ giờ, 分 chỉ phút, 半 chỉ nửa, 刻 chỉ 15 phút. Thứ tự thời gian luôn là LỚN → NHỎ: 年→月→日→点→分, giống \"2025年3月5日下午3点\" — đọc từ năm xuống phút. Ngày trong tuần: 星期一 đến 星期日; lễ: 春节, 中秋节. Mẫu câu: Thời gian lớn → nhỏ: 年 → 月 → 日 → 点 → 分. Giải thích: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu. Ví dụ: 我学了三年中文。 (Wǒ xué le sān nián Zhōngwén.) — Tôi học tiếng Trung ba năm. ⚠️ Lỗi kinh điển: đọc thời gian sai thứ tự — phải lớn → nhỏ (3月5日 chứ không 5日3月). Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "我学了三年中文。",
+     "pinyin": "Wǒ xué le sān nián Zhōngwén.",
+     "vietnamese": "Tôi học tiếng Trung ba năm.",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "3. Văn phong học thuật — đọc hiểu văn bản trang trọng",
+   "body": "Band 7–9 tương đương HSK 7–9: văn bản là bài báo, luận văn, công văn — không còn hội thoại đời thường. Ba kỹ năng then chốt: 1. Liên từ học thuật: 因此 (vì vậy), 然而 (tuy nhiên), 此外 (ngoài ra), 与此同时 (đồng thời), 换言之 (nói cách khác). Gạch chân chúng trước — chúng vạch sẵn mạch lập luận.\n2. Cấu trúc luận: 提出问题 → 分析论证 → 得出结论. Đọc câu mở + câu kết trước, phần giữa thường là ví dụ dẫn chứng.\n3. Thành ngữ bốn chữ (成语): học kèm nghĩa bóng + 1 ví dụ, đừng học riêng lẻ. Văn bản cổ điển tham khảo — 静夜思 (Tĩnh Dạ Tứ — Cảm nghĩ đêm thanh tĩnh) (《静夜思》 — Lý Bạch (李白)):\n床前明月光，疑是地上霜。举头望明月，低头思故乡。\nChuáng qián míngyuè guāng, yí shì dìshàng shuāng. Jǔ tóu wàng míngyuè, dī tóu sī gùxiāng.\nÁnh trăng sáng rọi đầu giường, ngỡ là sương muối phủ mặt đất. Ngẩng đầu ngắm vầng trăng sáng, cúi đầu nhớ quê hương. Thành ngữ hôm nay — 不可思议 (bù kě sī yì): không thể tưởng tượng được (thành ngữ); không thể hình dung Tục ngữ: 竹篮打水——一场空 (Zhúlán dǎ shuǐ — yì chǎng kōng) — Dã tràng xe cát, bỏ công vô ích không thu được gì\nNghĩa đen: Dùng giỏ tre múc nước — công cốc\nVí dụ: 不打好基础就急着考高级，结果往往是竹篮打水——一场空。 Mẹo: đọc lướt câu đầu mỗi đoạn, rồi đọc kỹ đoạn chứa 数据/结果/因此."
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "运转",
+     "pinyin": "yùn zhuǎn",
+     "vietnamese": "hoạt động",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: vận chuyển · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 15 nét · thanh 4,3 · tần suất #6506"
+    },
+    {
+     "hanzi": "运作",
+     "pinyin": "yùn zuò",
+     "vietnamese": "vận hành",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: vận tác · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 14 nét · thanh 4,4 · tần suất #3448"
+    },
+    {
+     "hanzi": "酝酿",
+     "pinyin": "yùn niàng",
+     "vietnamese": "suy nghĩ kỹ (vấn đề)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: uấn nhưỡng · bộ 酉 · 25 nét · thanh 4,4 · tần suất #11059"
+    },
+    {
+     "hanzi": "韵味",
+     "pinyin": "yùn wèi",
+     "vietnamese": "vẻ hấp dẫn ngầm trong vần điệu hoặc âm thanh",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: vận vị · bộ 音 · bộ 风 \"Gió / Phong thái\" — Chỉ gió thổi, phong cách, phong cảnh. · 21 nét · thanh 4,4 · tần suất #20325"
+    },
+    {
+     "hanzi": "蕴藏",
+     "pinyin": "yùn cáng",
+     "vietnamese": "chứa đựng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: uẩn tàng · bộ 艹 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 32 nét · thanh 4,2 · tần suất #20995"
+    },
+    {
+     "hanzi": "蕴含",
+     "pinyin": "yùn hán",
+     "vietnamese": "chứa đựng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: uẩn hàm · bộ 广 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 22 nét · thanh 4,2"
+    },
+    {
+     "hanzi": "熨",
+     "pinyin": "yù",
+     "vietnamese": "hòa giải",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: uất · bộ 火 · bộ 火 \"Lửa / Nhiệt (biến thể 灬 bốn chấm hỏa)\" — Chỉ sức nóng, nấu nướng, lửa cháy, nhiệt độ cao. · 15 nét · thanh 4 · tần suất #20839",
+     "example": {
+      "hanzi": "你想熨衣服。",
+      "pinyin": "Nǐ xiǎng yùn yīfu",
+      "vietnamese": "Bạn muốn ủi quần áo."
+     }
+    },
+    {
+     "hanzi": "杂技",
+     "pinyin": "zá jì",
+     "vietnamese": "xiếc",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tạp kĩ · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 13 nét · thanh 2,4 · tần suất #15170"
+    },
+    {
+     "hanzi": "杂交",
+     "pinyin": "zá jiāo",
+     "vietnamese": "lai tạo",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tạp giao · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 12 nét · thanh 2,1 · tần suất #14159"
+    },
+    {
+     "hanzi": "杂乱无章",
+     "pinyin": "zá luàn wú zhāng",
+     "vietnamese": "lộn xộn không có trật tự (thành ngữ)",
+     "pos": "thành ngữ/cụm cố định",
+     "note": "thành ngữ/cụm cố định — Học nguyên cụm — không tách rời từng chữ. · Hán-Việt: tạp loạn vô chương · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 28 nét · thanh 2,4,2,1 · tần suất #34808"
+    },
+    {
+     "hanzi": "栽",
+     "pinyin": "zāi",
+     "vietnamese": "trồng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tài · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 10 nét · thanh 1 · tần suất #8512"
+    },
+    {
+     "hanzi": "栽培",
+     "pinyin": "zāi péi",
+     "vietnamese": "trồng",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tài bồi · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 21 nét · thanh 1,2 · tần suất #15725"
+    },
+    {
+     "hanzi": "栽赃",
+     "pinyin": "zāi zāng",
+     "vietnamese": "gài bẫy ai đó (bằng cách gài đồ)",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tài tang · bộ 木 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 20 nét · thanh 1,1"
+    },
+    {
+     "hanzi": "宰",
+     "pinyin": "zǎi",
+     "vietnamese": "mổ",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tể · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 10 nét · thanh 3 · tần suất #5527"
+    },
+    {
+     "hanzi": "再度",
+     "pinyin": "zài dù",
+     "vietnamese": "một lần nữa",
+     "pos": "phó từ",
+     "note": "phó từ — Đứng trước động từ/tính từ nó bổ nghĩa — rất/đều/đã/chỉ… · Hán-Việt: tái độ · bộ 冂 · bộ 广 \"Mái nhà rộng / Tòa nhà\" — Chỉ không gian rộng lớn, cửa hàng, kho bãi, tòa nhà. · 15 nét · thanh 4,4 · tần suất #5508"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “杂乱无章” theo âm Hán-Việt “tạp” rồi gắn nghĩa “lộn xộn không có trật tự (thành ngữ)” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 杂乱无章 (zá luàn wú zhāng) = lộn xộn không có trật tự (thành ngữ) [Hán-Việt: tạp]\n• 蕴藏 (yùn cáng) = chứa đựng [Hán-Việt: uẩn]\n• 酝酿 (yùn niàng) = suy nghĩ kỹ (vấn đề) [Hán-Việt: uấn]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 杂 (tạp)",
+   "seed": {
+    "hanzi": "杂",
+    "pinyin": "zá",
+    "meaning": "biến thể của 雜|杂[za2]; hỗn hợp; đa dạng; nhiều loại",
+    "hanviet": "tạp",
+    "defEn": "mixed, blended; mix, mingle",
+    "radical": "木",
+    "strokes": 6,
+    "level": 4
+   },
+   "items": [
+    {
+     "hanzi": "杂交",
+     "pinyin": "zájiāo",
+     "vietnamese": "lai tạo"
+    },
+    {
+     "hanzi": "杂技",
+     "pinyin": "zájì",
+     "vietnamese": "xiếc"
+    },
+    {
+     "hanzi": "杂乱无章",
+     "pinyin": "záluàn-wúzhāng",
+     "vietnamese": "lộn xộn không có trật tự (thành ngữ)"
+    },
+    {
+     "hanzi": "杂志",
+     "pinyin": "zázhì",
+     "vietnamese": "tạp chí"
+    },
+    {
+     "hanzi": "复杂",
+     "pinyin": "fùzá",
+     "vietnamese": "phức tạp"
+    },
+    {
+     "hanzi": "嘈杂",
+     "pinyin": "cáozá",
+     "vietnamese": "ồn ào"
+    },
+    {
+     "hanzi": "夹杂",
+     "pinyin": "jiāzá",
+     "vietnamese": "trộn lẫn (các chất khác biệt)"
+    },
+    {
+     "hanzi": "错综复杂",
+     "pinyin": "cuòzōng-fùzá",
+     "vietnamese": "rắc rối và phức tạp (thành ngữ)"
+    },
+    {
+     "hanzi": "繁杂",
+     "pinyin": "fánzá",
+     "vietnamese": "many; diverse"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 运转 (yùn zhuǎn) — hoạt động 运 = vận \"di chuyển\" + 转 = chuyển \"xoay\" Âm Hán-Việt ghép: vận chuyển — gợi nhớ rất gần nghĩa thật. 2. 运作 (yùn zuò) — vận hành 运 = vận \"di chuyển\" + 作 = tác \"công nhân\" Âm Hán-Việt ghép: vận tác — gợi nhớ rất gần nghĩa thật. 3. 酝酿 (yùn niàng) — suy nghĩ kỹ (vấn đề) 酝 = uấn \"lên men\" + 酿 = nhưỡng \"\" Âm Hán-Việt ghép: uấn nhưỡng — gợi nhớ rất gần nghĩa thật. 4. 韵味 (yùn wèi) — vẻ hấp dẫn ngầm trong vần điệu hoặc âm thanh 韵 = vận \"sức hút gợi ý\" + 味 = vị \"vị\" Âm Hán-Việt ghép: vận vị — gợi nhớ rất gần nghĩa thật. 5. 蕴藏 (yùn cáng) — chứa đựng 蕴 = uẩn \"chi tiết cụ thể\" + 藏 = tàng \"Tây Tạng\" Âm Hán-Việt ghép: uẩn tàng — gợi nhớ rất gần nghĩa thật. 6. 蕴含 (yùn hán) — chứa đựng 蕴 = uẩn \"chi tiết cụ thể\" + 含 = hàm \"ngậm trong miệng\" Âm Hán-Việt ghép: uẩn hàm — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 酉 — Dậu 酝 (lên men) · 酿 () 2. Bộ 广 — Mái nhà rộng / Tòa nhà 蕴 (chi tiết cụ thể) · 度 (Độ (nhiệt độ)) 3. Bộ 木 — Cây cối / Gỗ 杂 (hỗn hợp) · 栽 (trồng) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. 2. Thành ngữ điển tích: band cao yêu cầu hiểu điển tích chứ không chỉ nghĩa bóng — đọc phần story trong IdiomsLab. 3. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Truyện: Truyện Band 1 — chủ đề Ăn vặt & đồ ngọt (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "我们喜欢吃水果。",
+     "pinyin": "Wǒmen xǐhuan chī shuǐguǒ",
+     "vietnamese": "Chúng tôi thích ăn trái cây."
+    },
+    {
+     "hanzi": "不客气。",
+     "pinyin": "Bú kèqi.",
+     "vietnamese": "Không có gì."
+    },
+    {
+     "hanzi": "他们正在吃晚饭。",
+     "pinyin": "Tāmen zhèngzài chī wǎnfàn",
+     "vietnamese": "Họ đang ăn tối."
+    },
+    {
+     "hanzi": "不客气。",
+     "pinyin": "Bú kèqi.",
+     "vietnamese": "Không có gì."
+    },
+    {
+     "hanzi": "我们正在订房间。",
+     "pinyin": "Wǒmen zhèngzài dìng fángjiān",
+     "vietnamese": "Chúng tôi đang đặt phòng."
+    },
+    {
+     "hanzi": "我们正在挑水果。",
+     "pinyin": "Wǒmen zhèngzài tiāo shuǐguǒ",
+     "vietnamese": "Chúng tôi đang chọn trái cây."
+    },
+    {
+     "hanzi": "你们喜欢熨衣服。",
+     "pinyin": "Nǐmen xǐhuan yùn yīfu",
+     "vietnamese": "Các bạn thích ủi quần áo."
+    },
+    {
+     "hanzi": "他们正在买衣服。",
+     "pinyin": "Tāmen zhèngzài mǎi yīfu",
+     "vietnamese": "Họ đang mua quần áo."
+    },
+    {
+     "hanzi": "没关系。",
+     "pinyin": "Méi guānxi.",
+     "vietnamese": "Không sao."
+    },
+    {
+     "hanzi": "不客气。",
+     "pinyin": "Bú kèqi.",
+     "vietnamese": "Không có gì."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "他不喜欢买单请客。",
+     "pinyin": "Tā bù xǐhuan mǎi dān qǐngkè",
+     "vietnamese": "Anh ấy không thích trả tiền mời khách."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "他经常喝酒。",
+     "pinyin": "Tā jīngcháng hē jiǔ",
+     "vietnamese": "Anh ấy thường uống rượu."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "咱们经常敬酒。",
+     "pinyin": "Zánmen jīngcháng jìng jiǔ",
+     "vietnamese": "Chúng mình thường chúc rượu."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "我们经常干杯。",
+     "pinyin": "Wǒmen jīngcháng gānbēi",
+     "vietnamese": "Chúng tôi thường cạn ly."
+    },
+    {
+     "speaker": "Hạnh",
+     "side": "a",
+     "hanzi": "你经常不喝酒。",
+     "pinyin": "Nǐ jīngcháng bù hē jiǔ",
+     "vietnamese": "Bạn thường không uống rượu."
+    },
+    {
+     "speaker": "Long",
+     "side": "b",
+     "hanzi": "她经常喝红酒。",
+     "pinyin": "Tā jīngcháng hē hóngjiǔ",
+     "vietnamese": "Chị ấy thường uống rượu vang."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"蕴含\" (yùn hán)",
+     "options": [
+      "trồng",
+      "gài bẫy ai đó (bằng cách gài đồ)",
+      "chứa đựng",
+      "mổ"
+     ],
+     "answer": 2,
+     "explain": "\"蕴含\" = chứa đựng. Ví dụ: chứa đựng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"杂技\" (zá jì)",
+     "options": [
+      "xiếc",
+      "chứa đựng",
+      "mổ",
+      "trồng"
+     ],
+     "answer": 0,
+     "explain": "\"杂技\" = xiếc. Ví dụ: xiếc"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"熨\" (yù)",
+     "options": [
+      "hòa giải",
+      "hoạt động",
+      "trồng",
+      "suy nghĩ kỹ (vấn đề)"
+     ],
+     "answer": 0,
+     "explain": "\"熨\" = hòa giải. Ví dụ: Bạn muốn ủi quần áo."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"杂交\"",
+     "options": [
+      "yùn cáng",
+      "zāi zāng",
+      "yùn zhuǎn",
+      "zá jiāo"
+     ],
+     "answer": 3,
+     "explain": "\"杂交\" đọc là zá jiāo = lai tạo."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"栽培\"",
+     "options": [
+      "zāi zāng",
+      "zāi péi",
+      "zá luàn wú zhāng",
+      "yùn hán"
+     ],
+     "answer": 1,
+     "explain": "\"栽培\" đọc là zāi péi = trồng."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"他们正在吃晚饭。\" nghĩa là gì?",
+     "options": [
+      "Chúng tôi đang chọn trái cây",
+      "Họ đang ăn tối",
+      "Không có gì"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Họ đang ăn tối."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我们喜欢吃水果。\" nghĩa là gì?",
+     "options": [
+      "Họ đang ăn tối",
+      "Chúng tôi thích ăn trái cây",
+      "Chúng tôi đang chọn trái cây",
+      "Không sao"
+     ],
+     "answer": 1,
+     "explain": "Dịch: Chúng tôi thích ăn trái cây."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"我学了三年中文。\" (ví dụ 时间表示法 — 钟点表示法) nghĩa là gì?",
+     "options": [
+      "Tôi học tiếng Trung ba năm",
+      "Không có gì",
+      "Chúng tôi thích ăn trái cây",
+      "Họ đang ăn tối"
+     ],
+     "answer": 0,
+     "explain": "Đây là ví dụ của 时间表示法 — 钟点表示法: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “你想＿＿衣服。” (Bạn muốn ủi quần áo.)",
+     "answer": "熨",
+     "explain": "Câu đúng: 你想熨衣服。 (Nǐ xiǎng yùn yīfu) — “熨” = hòa giải."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: trồng",
+     "answer": "栽培",
+     "explain": "Đáp án: 栽培 (zāi péi) = trồng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: suy nghĩ kỹ (vấn đề)",
+     "answer": "酝酿",
+     "explain": "Đáp án: 酝酿 (yùn niàng) = suy nghĩ kỹ (vấn đề)."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “栽赃” (gài bẫy ai đó (bằng cách gài đồ)): “栽赃” đọc là “＿＿”",
+     "answer": "zāi zāng",
+     "explain": "栽赃 đọc là zāi zāng = gài bẫy ai đó (bằng cách gài đồ)."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"时间表示法 — 钟点表示法\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Động từ + Thời lượng (三小时 / 两个月). Cho biết hành động kéo dài bao lâu.",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"相连\" (xiānglián) và \"项链\" (xiàngliàn) chỉ khác thanh điệu. \"项链\" nghĩa là gì?",
+     "options": [
+      "dây chuyền",
+      "hoạt động",
+      "vận hành",
+      "xiếc"
+     ],
+     "answer": 0,
+     "explain": "\"相连\" = liên kết · \"项链\" = dây chuyền — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"富\" (fù) và \"服\" (fú) chỉ khác thanh điệu. \"服\" nghĩa là gì?",
+     "options": [
+      "chứa đựng",
+      "quần áo",
+      "lai tạo",
+      "trồng"
+     ],
+     "answer": 1,
+     "explain": "\"富\" = họ [Fu4] · \"服\" = quần áo — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 古时候有个音乐家，琴弹得非常好， / 。 / 远近闻名",
+     "answer": "古时候有个音乐家，琴弹得非常好，远近闻名。",
+     "explain": "Câu đúng: 古时候有个音乐家，琴弹得非常好，远近闻名。 (Gǔshíhou yǒu gè yīnyuèjiā, qín tán de fēicháng hǎo, yuǎnjìn wénmíng.) — Ngày xưa có một nghệ sĩ nhạc sĩ, đàn rất giỏi, nổi tiếng khắp nơi."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"木\" (Cây cối / Gỗ), tổng 10 nét, âm Hán-Việt \"tài\", pinyin bắt đầu \"z\" — là chữ gì?",
+     "answer": "栽 (zāi) — trồng",
+     "explain": "Bộ 木 (Cây cối / Gỗ) gợi nghĩa, 10 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (时间表示法 — 钟点表示法). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Văn bản chuyên ngành — Ngữ pháp trọng tâm 2 & nghe–nói — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 时间表示法 — 钟点表示法.",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 12 từ mới; nắm: Đọc tài liệu thật"
+ ],
+ "summary": "Ngày 1029: Văn bản chuyên ngành — Ngữ pháp trọng tâm 1. 15 từ mới + 1 ngữ pháp (运转 运作 酝酿 韵味 蕴藏) — ngày mai: Văn bản chuyên ngành — Ngữ pháp trọng tâm 2 & nghe–nói; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   7
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

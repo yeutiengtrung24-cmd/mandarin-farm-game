@@ -1,0 +1,876 @@
+{
+ "meta": {
+  "day_id": 793,
+  "day_code": "0793",
+  "theme": "Tổng ôn tuần 106: Đàm phán giá & điều kiện",
+  "target_goals": "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần",
+  "week_topic": "Đàm phán giá & điều kiện",
+  "week_global": 106,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "review",
+  "phase": 6,
+  "month": 27,
+  "week": 2,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tuần (recap), không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 0,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0793_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “马桶”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "bô",
+      "chôn giấu",
+      "rời rạc và chắp vá",
+      "cay và tê"
+     ],
+     "answer": "bô",
+     "hint": "“马桶” = bô"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “脉搏”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "mạch (cả y học và nghĩa bóng)",
+      "trọng lượng",
+      "rời rạc và chắp vá",
+      "cay và tê"
+     ],
+     "answer": "mạch (cả y học và nghĩa bóng)",
+     "hint": "“脉搏” = mạch (cả y học và nghĩa bóng)"
+    }
+   ]
+  },
+  {
+   "id": "e_0793_2",
+   "type": "news_listen",
+   "feature_id": 25,
+   "prompt": "Nghe tin ngắn và chọn ý đúng.",
+   "items": [
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "我早上八点去上班。",
+     "options": [
+      "Buổi sáng tôi đi làm lúc 8 giờ.",
+      "phàn nàn",
+      "tê liệt",
+      "chôn giấu"
+     ],
+     "answer": "Buổi sáng tôi đi làm lúc 8 giờ.",
+     "hint": "我早上八点去上班。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "他是我的好朋友，也是我的同学。",
+     "options": [
+      "Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.",
+      "phàn nàn",
+      "tê liệt",
+      "chôn giấu"
+     ],
+     "answer": "Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.",
+     "hint": "他是我的好朋友，也是我的同学。"
+    },
+    {
+     "kind": "listen_choice",
+     "prompt": "Nghe đoạn đọc và chọn nghĩa đúng",
+     "speech": "你的汉语老师非常漂亮。",
+     "options": [
+      "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.",
+      "phàn nàn",
+      "tê liệt",
+      "chôn giấu"
+     ],
+     "answer": "Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp.",
+     "hint": "你的汉语老师非常漂亮。"
+    }
+   ]
+  },
+  {
+   "id": "e_0793_3",
+   "type": "translate",
+   "feature_id": 101,
+   "prompt": "Dịch câu sang tiếng Trung.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Anh ấy là bạn tốt của tôi, cũng là bạn học cùng lớp.”",
+     "options": [
+      "他是我的好朋友，也是我的同学。",
+      "我早上八点去上班。",
+      "你的汉语老师非常漂亮。",
+      "请给我一杯热水，谢谢！"
+     ],
+     "answer": "他是我的好朋友，也是我的同学。",
+     "hint": "他是我的好朋友，也是我的同学。 — Tā shì wǒ de hǎo péngyou, yě shì wǒ de tóngxué."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Buổi sáng tôi đi làm lúc 8 giờ.”",
+     "options": [
+      "我早上八点去上班。",
+      "他是我的好朋友，也是我的同学。",
+      "你的汉语老师非常漂亮。",
+      "请给我一杯热水，谢谢！"
+     ],
+     "answer": "我早上八点去上班。",
+     "hint": "我早上八点去上班。 — Wǒ zǎoshang bā diǎn qù shàngbān."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Dịch sang tiếng Trung: “Làm ơn cho tôi một ly nước ấm, cảm ơn!”",
+     "options": [
+      "请给我一杯热水，谢谢！",
+      "我早上八点去上班。",
+      "你的汉语老师非常漂亮。",
+      "他是我的好朋友，也是我的同学。"
+     ],
+     "answer": "请给我一杯热水，谢谢！",
+     "hint": "请给我一杯热水，谢谢！ — Qǐng gěi wǒ yì bēi rèshuǐ, xièxie!"
+    }
+   ]
+  },
+  {
+   "id": "e_0793_4",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Hoa rơi hữu ý, nước chảy vô tình”",
+     "hanzi": "落花有意，____无情",
+     "pinyin": "Luòhuā yǒuyì, liúshuǐ wúqíng",
+     "speech": "落花有意，流水无情",
+     "options": [
+      "流水",
+      "埋伏",
+      "盲目",
+      "留神"
+     ],
+     "answer": "流水",
+     "hint": "Đáp án: 流水 = nước chảy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đọc sách không chỉ giúp mở mang tầm mắt, mà còn giúp chúng ta thấu cảm những cảnh giới nhân sinh khác nhau.”",
+     "hanzi": "阅读不仅能开阔眼界，更能让我们____不同的人生境界。",
+     "pinyin": "Yuèdú bùjǐn néng kāikuò yǎnjiè, gèng néng ràng wǒmen lǐnglüè bùtóng de rénshēng jìngjiè.",
+     "speech": "阅读不仅能开阔眼界，更能让我们领略不同的人生境界。",
+     "options": [
+      "领略",
+      "埋伏",
+      "盲目",
+      "留心"
+     ],
+     "answer": "领略",
+     "hint": "Đáp án: 领略 = thưởng thức"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ngày xưa có người muốn ngồi xe đến nước Sở ở phương nam, đường xa vạn dặm.”",
+     "hanzi": "从前有个人要坐车到南边的楚国去，____很远。",
+     "pinyin": "Cóngqián yǒu gè rén yào zuòchē dào nánbiān de Chǔguó qù, lùtú hěn yuǎn.",
+     "speech": "从前有个人要坐车到南边的楚国去，路途很远。",
+     "options": [
+      "路途",
+      "埋伏",
+      "盲目",
+      "留神"
+     ],
+     "answer": "路途",
+     "hint": "Đáp án: 路途 = lối đi"
+    }
+   ]
+  },
+  {
+   "id": "e_0793_5",
+   "type": "register_choice",
+   "feature_id": 25,
+   "prompt": "Chọn cách diễn đạt phù hợp văn cảnh.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “卵”",
+     "hanzi": "卵",
+     "pinyin": "luǎn",
+     "speech": "卵",
+     "options": [
+      "trứng",
+      "lãnh thổ",
+      "đoạn đường",
+      "chú ý"
+     ],
+     "answer": "trứng",
+     "hint": "卵 — luǎn — trứng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “龙头”",
+     "hanzi": "龙头",
+     "pinyin": "lóng tóu",
+     "speech": "龙头",
+     "options": [
+      "vòi nước",
+      "lãnh thổ",
+      "con đường",
+      "chú ý"
+     ],
+     "answer": "vòi nước",
+     "hint": "龙头 — lóng tóu — vòi nước"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “灵通”",
+     "hanzi": "灵通",
+     "pinyin": "líng tōng",
+     "speech": "灵通",
+     "options": [
+      "nhanh và nhiều (tin tức)",
+      "hiểu",
+      "con đường",
+      "trôi chảy (về lời nói, viết lách)"
+     ],
+     "answer": "nhanh và nhiều (tin tức)",
+     "hint": "灵通 — líng tōng — nhanh và nhiều (tin tức)"
+    }
+   ]
+  },
+  {
+   "id": "e_0793_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “绿地”",
+     "hanzi": "绿地",
+     "pinyin": "lǜ dì",
+     "speech": "绿地",
+     "options": [
+      "khu vực xanh (ví dụ: công viên đô thị hoặc vườn)",
+      "đột nhiên nảy ra ý tưởng sáng suốt (thành ngữ)",
+      "mở rộng",
+      "bị xói mòn"
+     ],
+     "answer": "khu vực xanh (ví dụ: công viên đô thị hoặc vườn)",
+     "hint": "绿地 — lǜ dì — khu vực xanh (ví dụ: công viên đô thị hoặc vườn)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “露面”",
+     "hanzi": "露面",
+     "pinyin": "lòu miàn",
+     "speech": "露面",
+     "options": [
+      "xuất đầu lộ diện",
+      "đột nhiên nảy ra ý tưởng sáng suốt (thành ngữ)",
+      "mở rộng",
+      "bị xói mòn"
+     ],
+     "answer": "xuất đầu lộ diện",
+     "hint": "露面 — lòu miàn — xuất đầu lộ diện"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “流逝”",
+     "hanzi": "流逝",
+     "pinyin": "liú shì",
+     "speech": "流逝",
+     "options": [
+      "(thời gian) trôi qua",
+      "đột nhiên nảy ra ý tưởng sáng suốt (thành ngữ)",
+      "mở rộng",
+      "bị xói mòn"
+     ],
+     "answer": "(thời gian) trôi qua",
+     "hint": "流逝 — liú shì — (thời gian) trôi qua"
+    }
+   ]
+  },
+  {
+   "id": "e_0793_7",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "路途",
+     "pinyin": "lù tú",
+     "speech": "路途",
+     "options": [
+      "lối đi",
+      "thưởng thức",
+      "dẫn dắt một nhóm",
+      "(adj.) sinh đôi"
+     ],
+     "answer": "lối đi",
+     "hint": "路途 — lù tú — lối đi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "埋没",
+     "pinyin": "mái mò",
+     "speech": "埋没",
+     "options": [
+      "nhấn chìm",
+      "thưởng thức",
+      "dẫn dắt một nhóm",
+      "ốc đảo"
+     ],
+     "answer": "nhấn chìm",
+     "hint": "埋没 — mái mò — nhấn chìm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "卤味",
+     "pinyin": "lǔ wèi",
+     "speech": "卤味",
+     "options": [
+      "món ăn được chế biến bằng cách kho trong nước tương và gia vị",
+      "thưởng thức",
+      "dẫn dắt một nhóm",
+      "(adj.) sinh đôi"
+     ],
+     "answer": "món ăn được chế biến bằng cách kho trong nước tương và gia vị",
+     "hint": "卤味 — lǔ wèi — món ăn được chế biến bằng cách kho trong nước tương và gia vị"
+    }
+   ]
+  },
+  {
+   "id": "e_0793_8",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "流向",
+     "pinyin": "liú xiàng",
+     "speech": "流向",
+     "options": [
+      "hướng của dòng chảy",
+      "chôn cất",
+      "bô",
+      "hiểu"
+     ],
+     "answer": "hướng của dòng chảy",
+     "hint": "流向 — liú xiàng — hướng của dòng chảy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "轮胎",
+     "pinyin": "lún tāi",
+     "speech": "轮胎",
+     "options": [
+      "lốp xe",
+      "chôn cất",
+      "bô",
+      "hiểu"
+     ],
+     "answer": "lốp xe",
+     "hint": "轮胎 — lún tāi — lốp xe"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "埋怨",
+     "pinyin": "mán yuàn",
+     "speech": "埋怨",
+     "options": [
+      "phàn nàn",
+      "nhấn chìm",
+      "mã lực",
+      "hiểu"
+     ],
+     "answer": "phàn nàn",
+     "hint": "埋怨 — mán yuàn — phàn nàn"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "news_listen",
+  "translate",
+  "cloze",
+  "register_choice",
+  "meaning_choice",
+  "listen_choice",
+  "dictation"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Đàm phán giá & điều kiện. CHỈ dùng các từ trong danh sách được phép: 临近(lín jìn)、吝啬(lìn sè)、灵(líng)、灵感(líng gǎn)、灵魂(líng hún)、灵机一动(líng jī yī dòng)、灵敏(líng mǐn)、灵巧(líng qiǎo)、灵通(líng tōng)、聆听(líng tīng)、零件(líng jiàn)、零售(líng shòu)、零碎(líng suì)、零星(líng xīng)、领队(lǐng duì)、领会(lǐng huì)、领军(lǐng jūn)、领略(lǐng lüè)、领事(lǐng shì)、领事馆(lǐng shì guǎn)、领土(lǐng tǔ)、领悟(lǐng wù)、领袖(lǐng xiù)、领养(lǐng yǎng)、留恋(liú liàn)、留念(liú niàn)、留神(liú shén)、留心(liú xīn)、留意(liú yì)、流畅(liú chàng)、流浪(liú làng)、流露(liú lù)、流氓(liú máng)、流派(liú pài)、流失(liú shī)、流逝(liú shì)、流水(liú shuǐ)、流淌(liú tǎng)、流向(liú xiàng)、流血(liú xuè)、流域(liú yù)、流转(liú zhuǎn)、柳树(liǔ shù)、遛(liù)、龙头(lóng tóu)、聋(lóng)、笼子(lóng zi)、隆重(lóng zhòng)、垄断(lǒng duàn)、笼统(lǒng tǒng)、笼罩(lǒng zhào)、搂(lōu)、露面(lòu miàn)、炉子(lú zi)、卤味(lǔ wèi)、陆军(lù jūn)、鹿(lù)、路段(lù duàn)、路径(lù jìng)、路途(lù tú)、路子(lù zi)、露天(lù tiān)、露营(lù yíng)、屡(lǚ)、屡次(lǚ cì)、屡屡(lǚ lǚ)、缕(lǚ)、绿地(lǜ dì)、绿洲(lǜ zhōu)、孪生(luán shēng)、卵(luǎn)、乱七八糟(luàn qī bā zāo)、掠夺(lüè duó)、略(lüè)、略微(lüè wēi)、抡(lūn)、伦理(lún lǐ)、轮换(lún huàn)、轮廓(lún kuò)、轮胎(lún tāi)、论述(lùn shù)、论证(lùn zhèng)、萝卜(luó bo)、螺丝(luó sī)、裸(luǒ)、裸露(luǒ lù)、裸体(luǒ tǐ)、络绎不绝(luò yì bù jué)、落差(luò chā)、落成(luò chéng)、落户(luò hù)、落实(luò shí)、麻(má)、麻痹(má bì)、麻将(má jiàng)、麻辣(má là)、麻木(má mù)、麻醉(má zuì)、马后炮(mǎ hòu pào)、马力(mǎ lì)、马桶(mǎ tǒng)、码(mǎ)、埋藏(mái cáng)、埋伏(mái fú)、埋没(mái mò)、埋葬(mái zàng)、脉搏(mài bó)、脉络(mài luò)、埋怨(mán yuàn)、瞒(mán)、满怀(mǎn huái)、蔓延(màn yán)、漫(màn)、漫游(màn yóu)、慢性(màn xìng)、忙活(máng huo)、忙乱(máng luàn)、盲目(máng mù)、茫茫(máng máng)、茫然(máng rán). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "临近",
+   "pinyin": "lín jìn"
+  },
+  {
+   "hanzi": "吝啬",
+   "pinyin": "lìn sè"
+  },
+  {
+   "hanzi": "灵",
+   "pinyin": "líng"
+  },
+  {
+   "hanzi": "灵感",
+   "pinyin": "líng gǎn"
+  },
+  {
+   "hanzi": "灵魂",
+   "pinyin": "líng hún"
+  },
+  {
+   "hanzi": "灵机一动",
+   "pinyin": "líng jī yī dòng"
+  },
+  {
+   "hanzi": "灵敏",
+   "pinyin": "líng mǐn"
+  },
+  {
+   "hanzi": "灵巧",
+   "pinyin": "líng qiǎo"
+  }
+ ],
+ "prompt_brief": "Đóng vai ôn tập nhanh toàn bộ chủ đề tuần: Đàm phán giá & điều kiện.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Ngày ôn tập — chiến lược ghi nhớ",
+   "body": "Hôm nay không học từ mới — ôn lại 72 từ của 5 ngày trước (ngày 788, 789, 790, 791, 792). Cách ôn hiệu quả nhất (spaced repetition — khoa học ghi nhớ):\n1. Đọc to từ + pinyin, che nghĩa tự đoán — sai không sao, đó là cách não ghi nhớ.\n2. Sai từ nào → đọc to 5 lần + viết lại chữ Hán 3 lần.\n3. Làm bài tập trộn cuối bài — mục tiêu ≥ 80% đúng. Ôn tập hôm nay quan trọng hơn học ngày mai: quên 70% sau 1 ngày là bình thường, ôn đúng lúc sẽ nhớ lâu. Ôn đều đặn mỗi ngày quan trọng hơn ôn dồn một lần."
+  },
+  {
+   "kind": "words",
+   "title": "Từ cần ôn hôm nay (mẫu 20 từ)",
+   "items": [
+    {
+     "hanzi": "盲目",
+     "pinyin": "máng mù",
+     "vietnamese": "mù quáng",
+     "note": "Hán-Việt: manh mục"
+    },
+    {
+     "hanzi": "屡次",
+     "pinyin": "lǚ cì",
+     "vietnamese": "lặp đi lặp lại",
+     "note": "Hán-Việt: lũ thứ"
+    },
+    {
+     "hanzi": "鹿",
+     "pinyin": "lù",
+     "vietnamese": "hươu",
+     "note": "Hán-Việt: lộc"
+    },
+    {
+     "hanzi": "路子",
+     "pinyin": "lù zi",
+     "vietnamese": "phương pháp",
+     "note": "Hán-Việt: lộ tử"
+    },
+    {
+     "hanzi": "绿洲",
+     "pinyin": "lǜ zhōu",
+     "vietnamese": "ốc đảo",
+     "note": "Hán-Việt: lục châu"
+    },
+    {
+     "hanzi": "蔓延",
+     "pinyin": "màn yán",
+     "vietnamese": "mở rộng",
+     "note": "Hán-Việt: mạn duyên"
+    },
+    {
+     "hanzi": "萝卜",
+     "pinyin": "luó bo",
+     "vietnamese": "củ cải",
+     "note": "Hán-Việt: la bốc"
+    },
+    {
+     "hanzi": "络绎不绝",
+     "pinyin": "luò yì bù jué",
+     "vietnamese": "không ngớt",
+     "note": "Hán-Việt: lạc dịch bất tuyệt"
+    },
+    {
+     "hanzi": "抡",
+     "pinyin": "lūn",
+     "vietnamese": "vung (cánh tay",
+     "note": "Hán-Việt: luân"
+    },
+    {
+     "hanzi": "路途",
+     "pinyin": "lù tú",
+     "vietnamese": "lối đi",
+     "note": "Hán-Việt: lộ đồ",
+     "example": {
+      "hanzi": "从前有个人要坐车到南边的楚国去，路途很远。",
+      "pinyin": "Cóngqián yǒu gè rén yào zuòchē dào nánbiān de Chǔguó qù, lùtú hěn yuǎn.",
+      "vietnamese": "Ngày xưa có người muốn ngồi xe đến nước Sở ở phương nam, đường xa vạn dặm."
+     }
+    },
+    {
+     "hanzi": "漫游",
+     "pinyin": "màn yóu",
+     "vietnamese": "du lịch vòng quanh",
+     "note": "Hán-Việt: mạn du"
+    },
+    {
+     "hanzi": "埋葬",
+     "pinyin": "mái zàng",
+     "vietnamese": "chôn cất",
+     "note": "Hán-Việt: mai táng"
+    },
+    {
+     "hanzi": "略微",
+     "pinyin": "lüè wēi",
+     "vietnamese": "một chút",
+     "note": "Hán-Việt: lược vi"
+    },
+    {
+     "hanzi": "裸体",
+     "pinyin": "luǒ tǐ",
+     "vietnamese": "khỏa thân",
+     "note": "Hán-Việt: lỏa thể"
+    },
+    {
+     "hanzi": "马后炮",
+     "pinyin": "mǎ hòu pào",
+     "vietnamese": "nghĩa đen: nổ súng sau khi ngựa đã đi",
+     "note": "Hán-Việt: mã hậu pháo"
+    },
+    {
+     "hanzi": "漫",
+     "pinyin": "màn",
+     "vietnamese": "tự do",
+     "note": "Hán-Việt: mạn"
+    },
+    {
+     "hanzi": "麻将",
+     "pinyin": "má jiàng",
+     "vietnamese": "mạt chược",
+     "note": "Hán-Việt: ma tương"
+    },
+    {
+     "hanzi": "路径",
+     "pinyin": "lù jìng",
+     "vietnamese": "con đường",
+     "note": "Hán-Việt: lộ kính"
+    },
+    {
+     "hanzi": "埋没",
+     "pinyin": "mái mò",
+     "vietnamese": "nhấn chìm",
+     "note": "Hán-Việt: mai một"
+    },
+    {
+     "hanzi": "缕",
+     "pinyin": "lǚ",
+     "vietnamese": "sợi",
+     "note": "Hán-Việt: lũ",
+     "example": {
+      "hanzi": "你的美一缕飘散，去到我去不了的地方",
+      "pinyin": "Nǐ de měi yì lǚ piāosàn, qù dào wǒ qù bù liǎo de dìfang",
+      "vietnamese": "Nhan sắc nàng như làn gió thoảng, bay đến nơi ta chẳng thể nào với tới"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “络绎不绝” theo âm Hán-Việt “lạc” rồi gắn nghĩa “không ngớt” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 络绎不绝 (luò yì bù jué) = không ngớt [Hán-Việt: lạc]\n• 漫游 (màn yóu) = du lịch vòng quanh [Hán-Việt: mạn]\n• 略微 (lüè wēi) = một chút [Hán-Việt: lược]"
+  },
+  {
+   "kind": "theory",
+   "title": "Ôn lại ngữ pháp các ngày trước",
+   "body": "1. 结构类型 — 兼语短语\n2. 固定格式 — 还是……吧\n3. 固定格式 — 要/快要/就要……了 Với mỗi điểm, tự đặt 1 câu dùng từ đã ôn — viết ra giấy. Nếu quên điểm nào, quay lại bài giảng ngày đó xem lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Đọc lại: Chủ đề: Cảm xúc tích cực",
+   "sentences": [
+    {
+     "hanzi": "我以前满怀希望。",
+     "pinyin": "Wǒ yǐqián mánhuái xīwàng",
+     "vietnamese": "Tôi trước đây đầy hy vọng."
+    },
+    {
+     "hanzi": "你们以前觉得满足。",
+     "pinyin": "Nǐmen yǐqián juéde mǎnzú",
+     "vietnamese": "Các bạn trước đây cảm thấy hài lòng."
+    },
+    {
+     "hanzi": "他以前享受当下。",
+     "pinyin": "Tā yǐqián xiǎngshòu dāngxià",
+     "vietnamese": "Anh ấy trước đây tận hưởng hiện tại."
+    },
+    {
+     "hanzi": "咱们不喜欢感恩生活。",
+     "pinyin": "Zánmen bù xǐhuan gǎn'ēn shēnghuó",
+     "vietnamese": "Chúng mình không thích biết ơn cuộc sống."
+    },
+    {
+     "hanzi": "我们以前保持热情。",
+     "pinyin": "Wǒmen yǐqián bǎochí rèqíng",
+     "vietnamese": "Chúng tôi trước đây giữ đam mê."
+    },
+    {
+     "hanzi": "你不喜欢笑着面对。",
+     "pinyin": "Nǐ bù xǐhuan xiào zhe miànduì",
+     "vietnamese": "Bạn không thích cười đối mặt."
+    },
+    {
+     "hanzi": "你感到开心吗？",
+     "pinyin": "Nǐ gǎndào kāixīn ma",
+     "vietnamese": "Bạn cảm thấy vui không?"
+    },
+    {
+     "hanzi": "他们充满信心吗？",
+     "pinyin": "Tāmen chōngmǎn xìnxīn ma",
+     "vietnamese": "Họ đầy tự tin không?"
+    },
+    {
+     "hanzi": "她满怀希望吗？",
+     "pinyin": "Tā mánhuái xīwàng ma",
+     "vietnamese": "Chị ấy đầy hy vọng không?"
+    },
+    {
+     "hanzi": "我觉得满足吗？",
+     "pinyin": "Wǒ juéde mǎnzú ma",
+     "vietnamese": "Tôi cảm thấy hài lòng không?"
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại ôn: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "他不喜欢早睡早起。",
+     "pinyin": "Tā bù xǐhuan zǎo shuì zǎo qǐ",
+     "vietnamese": "Anh ấy không thích ngủ sớm dậy sớm."
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "咱们不喜欢午休。",
+     "pinyin": "Zánmen bù xǐhuan wǔxiū",
+     "vietnamese": "Chúng mình không thích ngủ trưa."
+    },
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "我们不喜欢做梦。",
+     "pinyin": "Wǒmen bù xǐhuan zuò mèng",
+     "vietnamese": "Chúng tôi không thích mơ."
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "你不喜欢熬夜。",
+     "pinyin": "Nǐ bù xǐhuan áoyè",
+     "vietnamese": "Bạn không thích thức khuya."
+    },
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "她不喜欢放松休息。",
+     "pinyin": "Tā bù xǐhuan fàngsōng xiūxi",
+     "vietnamese": "Chị ấy không thích thư giãn nghỉ ngơi."
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "她经常睡觉。",
+     "pinyin": "Tā jīngcháng shuìjiào",
+     "vietnamese": "Chị ấy thường ngủ."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 垄断 (lǒng duàn) — độc quyền 垄 = lũng \"\" + 断 = đoạn \"làm gãy\" Âm Hán-Việt ghép: lũng đoạn — gợi nhớ rất gần nghĩa thật. 2. 笼统 (lǒng tǒng) — chung chung 笼 = lung \"đèn lồng\" + 统 = thống \"truyền thống\" Âm Hán-Việt ghép: lung thống — gợi nhớ rất gần nghĩa thật. 3. 笼罩 (lǒng zhào) — bao trùm 笼 = lung \"đèn lồng\" + 罩 = tráo \"che\" Âm Hán-Việt ghép: lung tráo — gợi nhớ rất gần nghĩa thật. 4. 露面 (lòu miàn) — xuất đầu lộ diện 露 = lộ \"thể hiện\" + 面 = diện \"mặt\" Âm Hán-Việt ghép: lộ diện — gợi nhớ rất gần nghĩa thật. 5. 炉子 (lú zi) — bếp 炉 = lô \"bếp\" + 子 = tử \"con trai\" Âm Hán-Việt ghép: lô tử — gợi nhớ rất gần nghĩa thật. 6. 卤味 (lǔ wèi) — món ăn được chế biến bằng cách kho trong nước tương và gia vị 卤 = lỗ \"\" + 味 = vị \"vị\" Âm Hán-Việt ghép: lỗ vị — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 扌 — Bàn tay (bên trái) 搂 (kéo về phía mình) · 掠 (cướp bóc) · 抡 (quăng (tiền)) · 换 (trao đổi) 2. Bộ 大 — To lớn / Vĩ đại 陆 (lục địa) · 天 (ngày) · 夺 (chiếm) · 体 (nói chung) 3. Bộ 纟 — Sợi tơ / Dây dệt lụa 营 (điều hành) · 缕 (sợi) · 绿 (màu xanh lá) · 绎 (liên tục) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). 2. 翻译腔: văn bản học thuật Trung không dịch từng chữ — \"具有重要意义\" = \"có ý nghĩa quan trọng\" chứ không phải \"có tính trọng yếu\". 3. 口语 vs 书面语 trong phát biểu: bài phát biểu dùng 半文半白 (nửa văn nửa nói) — luyện nghe tốc độ nhanh với nội dung trừu tượng. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập ôn tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"埋葬\"?",
+     "options": [
+      "vội vàng và rối rắm",
+      "mạt chược",
+      "chôn cất",
+      "nhấn chìm"
+     ],
+     "answer": 2,
+     "explain": "Đáp án: chôn cất."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"埋没\"?",
+     "options": [
+      "nhấn chìm",
+      "độc quyền",
+      "trần truồng",
+      "tràn ngập trong lòng"
+     ],
+     "answer": 0,
+     "explain": "Đáp án: nhấn chìm."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"麻将\"?",
+     "options": [
+      "cay và tê",
+      "mạt chược",
+      "ổn định",
+      "luân lý"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: mạt chược."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: nghĩa của \"络绎不绝\"?",
+     "options": [
+      "ốc đảo",
+      "không ngớt",
+      "mức chênh lệch độ cao",
+      "mạch (cả y học và nghĩa bóng)"
+     ],
+     "answer": 1,
+     "explain": "Đáp án: không ngớt."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"漫游\"?",
+     "options": [
+      "mǎ",
+      "luàn qī bā zāo",
+      "máng huo",
+      "màn yóu"
+     ],
+     "answer": 3,
+     "explain": "漫游 = màn yóu."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"略微\"?",
+     "options": [
+      "luǒ",
+      "mài luò",
+      "mǎ tǒng",
+      "lüè wēi"
+     ],
+     "answer": 3,
+     "explain": "略微 = lüè wēi."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ôn: pinyin của \"绿洲\"?",
+     "options": [
+      "lǒng duàn",
+      "lǜ zhōu",
+      "mái mò",
+      "mǎ hòu pào"
+     ],
+     "answer": 1,
+     "explain": "绿洲 = lǜ zhōu."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"氵\" (Nước / Chất lỏng (bên trái)), tổng 14 nét, âm Hán-Việt \"mạn\", pinyin bắt đầu \"m\" — là chữ gì?",
+     "answer": "漫 (màn) — tự do",
+     "explain": "Bộ 氵 (Nước / Chất lỏng (bên trái)) gợi nghĩa, 14 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: mạt chược",
+     "answer": "麻将",
+     "explain": "Đáp án: 麻将 (má jiàng) = mạt chược."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 从前有个人要坐车到南边的楚国去， / 路途 / 很远。",
+     "answer": "从前有个人要坐车到南边的楚国去，路途很远。",
+     "explain": "Câu đúng: 从前有个人要坐车到南边的楚国去，路途很远。 (Cóngqián yǒu gè rén yào zuòchē dào nánbiān de Chǔguó qù, lùtú hěn yuǎn.) — Ngày xưa có người muốn ngồi xe đến nước Sở ở phương nam, đường xa vạn dặm."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra tổng: đọc to 10 từ bất kỳ trong bài ôn, không nhìn nghĩa. Từ nào bí → đánh dấu ôn lại ngày mai.",
+     "answer": "Mục tiêu nhớ ≥ 80%.",
+     "explain": "Spaced repetition: ôn đúng lúc = nhớ lâu."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Ôn xong 20 từ từ ngày 788, 789, 790, 791, 792. Nếu đúng ≥ 80% bài tập → nền tảng vững, tiếp tục ngày mai. Nếu < 60% → quay lại phần từ mới yếu nhất."
+  }
+ ],
+ "objectives": [
+  "Ôn và ghi nhớ ≥ 80% từ của ngày 788, 789, 790, 791, 792.",
+  "Làm quen lại các điểm ngữ pháp đã học.",
+  "Nhớ ≥ 80% từ/cấu trúc của 5 ngày học mới; đạt ≥ 70% mini-game kiểm tra tuần"
+ ],
+ "summary": "Ngày ôn 793: ôn 5 ngày trước, 20 từ mẫu. 3 điểm ngữ pháp cần nhớ lại.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   6,
+   "7-9"
+  ],
+  "note": "Ưu tiên từ theo chủ đề tuần; thiếu thì lấy phần chưa học của cấp trước"
+ }
+}

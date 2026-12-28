@@ -1,0 +1,1344 @@
+{
+ "meta": {
+  "day_id": 325,
+  "day_code": "0325",
+  "theme": "Môi trường & sức khỏe — Đọc / viết ứng dụng",
+  "target_goals": "Thuộc 7 từ mới, 1 bộ thủ; nắm: 锻炼 / 空气",
+  "week_topic": "Môi trường & sức khỏe",
+  "week_global": 44,
+  "level": "HSK 3.0 · Band 5",
+  "day_type": "new",
+  "phase": 3,
+  "month": 11,
+  "week": 4,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 15,
+  "items_count": 15,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [
+  {
+   "hanzi": "需求",
+   "pinyin": "xū qiú",
+   "hanViet": "nhu cầu",
+   "vietBoi": "xu xhiu",
+   "vietnamese": "yêu cầu",
+   "strokes": 21,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "养老服务需求不断增加。",
+    "pinyin": "Yǎnglǎo fúwù xūqiú búduàn zēngjiā.",
+    "vietnamese": "Nhu cầu dịch vụ chăm sóc người cao tuổi không ngừng tăng."
+   }
+  },
+  {
+   "hanzi": "宣布",
+   "pinyin": "xuān bù",
+   "hanViet": "tuyên bố",
+   "vietBoi": "xuan bú",
+   "vietnamese": "tuyên bố",
+   "strokes": 14,
+   "tone": [
+    1,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "宣布",
+    "pinyin": "xuān bù",
+    "vietnamese": "tuyên bố"
+   }
+  },
+  {
+   "hanzi": "宣传",
+   "pinyin": "xuān chuán",
+   "hanViet": "tuyên truyện",
+   "vietBoi": "xuan xhuan",
+   "vietnamese": "truyền bá",
+   "strokes": 15,
+   "tone": [
+    1,
+    2
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "咱们想做宣传。",
+    "pinyin": "Zánmen xiǎng zuò xuānchuán",
+    "vietnamese": "Chúng mình muốn quảng bá."
+   }
+  },
+  {
+   "hanzi": "选手",
+   "pinyin": "xuǎn shǒu",
+   "hanViet": "tuyển thủ",
+   "vietBoi": "xuan sou",
+   "vietnamese": "vận động viên",
+   "strokes": 13,
+   "tone": [
+    3,
+    3
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "选手",
+    "pinyin": "xuǎn shǒu",
+    "vietnamese": "vận động viên"
+   }
+  },
+  {
+   "hanzi": "学分",
+   "pinyin": "xué fēn",
+   "hanViet": "học phân",
+   "vietBoi": "xuế fen",
+   "vietnamese": "tín chỉ khóa học",
+   "strokes": 12,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "学分",
+    "pinyin": "xué fēn",
+    "vietnamese": "tín chỉ khóa học"
+   }
+  },
+  {
+   "hanzi": "学科",
+   "pinyin": "xué kē",
+   "hanViet": "học khoa",
+   "vietBoi": "xuế khựa",
+   "vietnamese": "môn học",
+   "strokes": 17,
+   "tone": [
+    2,
+    1
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "学科",
+    "pinyin": "xué kē",
+    "vietnamese": "môn học"
+   }
+  },
+  {
+   "hanzi": "学历",
+   "pinyin": "xué lì",
+   "hanViet": "học lịch",
+   "vietBoi": "xuế li",
+   "vietnamese": "nền tảng giáo dục",
+   "strokes": 12,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "学历",
+    "pinyin": "xué lì",
+    "vietnamese": "nền tảng giáo dục"
+   }
+  },
+  {
+   "hanzi": "学年",
+   "pinyin": "xué nián",
+   "hanViet": "học niên",
+   "vietBoi": "xuế nian",
+   "vietnamese": "năm học",
+   "strokes": 14,
+   "tone": [
+    2,
+    2
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "学年",
+    "pinyin": "xué nián",
+    "vietnamese": "năm học"
+   }
+  },
+  {
+   "hanzi": "学术",
+   "pinyin": "xué shù",
+   "hanViet": "học thuật",
+   "vietBoi": "xuế su",
+   "vietnamese": "học thuật",
+   "strokes": 13,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "学术",
+    "pinyin": "xué shù",
+    "vietnamese": "học thuật"
+   }
+  },
+  {
+   "hanzi": "学者",
+   "pinyin": "xué zhě",
+   "hanViet": "học giả",
+   "vietBoi": "xuế thre",
+   "vietnamese": "học giả",
+   "strokes": 16,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "对初学者而言，掌握发音至关重要。",
+    "pinyin": "Duì chūxuézhě ér yán, zhǎngwò fāyīn zhìguān zhòngyào.",
+    "vietnamese": "Đối với người mới học mà nói, nắm vững phát âm vô cùng quan trọng."
+   }
+  },
+  {
+   "hanzi": "雪糕",
+   "pinyin": "xuě gāo",
+   "hanViet": "tuyết cao",
+   "vietBoi": "tuyết cao",
+   "vietnamese": "kem que; kem cây",
+   "strokes": 27,
+   "tone": [
+    3,
+    1
+   ],
+   "pos": "名",
+   "band": 5,
+   "example": {
+    "hanzi": "雪糕",
+    "pinyin": "xuě gāo",
+    "vietnamese": "kem que; kem cây"
+   }
+  },
+  {
+   "hanzi": "寻找",
+   "pinyin": "xún zhǎo",
+   "hanViet": "tầm hoa",
+   "vietBoi": "xun thrao",
+   "vietnamese": "tìm kiếm",
+   "strokes": 13,
+   "tone": [
+    2,
+    3
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "寻找",
+    "pinyin": "xún zhǎo",
+    "vietnamese": "tìm kiếm"
+   }
+  },
+  {
+   "hanzi": "询问",
+   "pinyin": "xún wèn",
+   "hanViet": "tuân vấn",
+   "vietBoi": "xun quơn",
+   "vietnamese": "hỏi thông tin",
+   "strokes": 14,
+   "tone": [
+    2,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "询问",
+    "pinyin": "xún wèn",
+    "vietnamese": "hỏi thông tin"
+   }
+  },
+  {
+   "hanzi": "训练",
+   "pinyin": "xùn liàn",
+   "hanViet": "huấn luyện",
+   "vietBoi": "xun lian",
+   "vietnamese": "huấn luyện",
+   "strokes": 13,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "动",
+   "band": 5,
+   "example": {
+    "hanzi": "我会制定训练计划。",
+    "pinyin": "Wǒ huì zhìdìng xùnliàn jìhuà",
+    "vietnamese": "Tôi sẽ lập kế hoạch tập."
+   }
+  },
+  {
+   "hanzi": "迅速",
+   "pinyin": "xùn sù",
+   "hanViet": "tấn tốc",
+   "vietBoi": "xun su",
+   "vietnamese": "nhanh chóng",
+   "strokes": 16,
+   "tone": [
+    4,
+    4
+   ],
+   "pos": "形",
+   "band": 5,
+   "example": {
+    "hanzi": "中国电影产业发展迅速。",
+    "pinyin": "Zhōngguó diànyǐng chǎnyè fāzhǎn xùnsù.",
+    "vietnamese": "Ngành công nghiệp điện ảnh Trung Quốc phát triển nhanh chóng."
+   }
+  }
+ ],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [
+  {
+   "id": "g_0325_1",
+   "title": "复句 — ……，否则……",
+   "rule": "Điểm ngữ pháp HSK 3.0 Band 4 (复句): ……，否则…….",
+   "example": {
+    "hanzi": "你下了飞机记得给妈妈打个电话，否则她会一直担心你。",
+    "pinyin": "ni xia le fei ji ji de ji ma ma da ge dian hua fou ze ta hui yi zhi dan xin ni",
+    "vietnamese": ""
+   }
+  }
+ ],
+ "focus": "Từ vựng & ngữ pháp mới",
+ "vocab_quota": 15,
+ "idiom_quota": 0,
+ "radical_quota": 1,
+ "grammar_points": [
+  "锻炼 / 空气"
+ ],
+ "exercises": [
+  {
+   "id": "e_0325_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “学年”: Chúng mình định quảng bá. Chúng mình thích quảng bá. Chúng mình thường quảng bá. Chúng tôi",
+     "hanzi": "咱们打算做宣传。咱们喜欢做宣传。咱们经常做宣传。我们很少做宣传。",
+     "speech": "咱们打算做宣传。咱们喜欢做宣传。咱们经常做宣传。我们很少做宣传。",
+     "options": [
+      "năm học",
+      "hiệu suất",
+      "hành trình",
+      "hành động"
+     ],
+     "answer": "năm học",
+     "hint": "“学年” = năm học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “宣布”: Chúng mình định quảng bá. Chúng mình thích quảng bá. Chúng mình thường quảng bá. Chúng tôi",
+     "hanzi": "咱们打算做宣传。咱们喜欢做宣传。咱们经常做宣传。我们很少做宣传。",
+     "speech": "咱们打算做宣传。咱们喜欢做宣传。咱们经常做宣传。我们很少做宣传。",
+     "options": [
+      "tuyên bố",
+      "hiệu suất",
+      "hành trình",
+      "hành động"
+     ],
+     "answer": "tuyên bố",
+     "hint": "“宣布” = tuyên bố"
+    }
+   ]
+  },
+  {
+   "id": "e_0325_2",
+   "type": "fill_blank",
+   "feature_id": 37,
+   "prompt": "Điền từ thích hợp vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn toạc họ tuyên bố với em là mình không nỡ chia xa”",
+     "hanzi": "我想大声____对你依依不舍",
+     "pinyin": "Wǒ xiǎng dàshēng xuānbù duì nǐ yīyī bùshě",
+     "speech": "我想大声宣布对你依依不舍",
+     "options": [
+      "宣布",
+      "信任",
+      "西餐",
+      "性质"
+     ],
+     "answer": "宣布",
+     "hint": "Đáp án: 宣布 = tuyên bố"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ngành công nghiệp điện ảnh Trung Quốc phát triển nhanh chóng.”",
+     "hanzi": "中国电影产业发展____。",
+     "pinyin": "Zhōngguó diànyǐng chǎnyè fāzhǎn xùnsù.",
+     "speech": "中国电影产业发展迅速。",
+     "options": [
+      "迅速",
+      "信任",
+      "西餐",
+      "性质"
+     ],
+     "answer": "迅速",
+     "hint": "Đáp án: 迅速 = nhanh chóng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi sẽ lập kế hoạch tập.”",
+     "hanzi": "我会制定____计划。",
+     "pinyin": "Wǒ huì zhìdìng xùnliàn jìhuà",
+     "speech": "我会制定训练计划。",
+     "options": [
+      "训练",
+      "信任",
+      "西餐",
+      "性质"
+     ],
+     "answer": "训练",
+     "hint": "Đáp án: 训练 = huấn luyện"
+    }
+   ]
+  },
+  {
+   "id": "e_0325_3",
+   "type": "sentence_builder",
+   "feature_id": 37,
+   "prompt": "Sắp xếp từ thành câu đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “学科”",
+     "hanzi": "学科",
+     "pinyin": "xué kē",
+     "speech": "学科",
+     "options": [
+      "môn học",
+      "tín chỉ khóa học",
+      "nhiều màu sắc",
+      "một vở kịch"
+     ],
+     "answer": "môn học",
+     "hint": "学科 — xué kē — môn học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “学术”",
+     "hanzi": "学术",
+     "pinyin": "xué shù",
+     "speech": "学术",
+     "options": [
+      "học thuật",
+      "tín chỉ khóa học",
+      "nhiều màu sắc",
+      "một vở kịch"
+     ],
+     "answer": "học thuật",
+     "hint": "学术 — xué shù — học thuật"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “宣传”",
+     "hanzi": "宣传",
+     "pinyin": "xuān chuán",
+     "speech": "宣传",
+     "options": [
+      "truyền bá",
+      "môn học",
+      "nhiều màu sắc",
+      "một vở kịch"
+     ],
+     "answer": "truyền bá",
+     "hint": "宣传 — xuān chuán — truyền bá"
+    }
+   ]
+  },
+  {
+   "id": "e_0325_4",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "寻找",
+     "pinyin": "xún zhǎo",
+     "speech": "寻找",
+     "options": [
+      "tìm kiếm",
+      "lên",
+      "chú rể",
+      "đóng kín"
+     ],
+     "answer": "tìm kiếm",
+     "hint": "寻找 — xún zhǎo — tìm kiếm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "雪糕",
+     "pinyin": "xuě gāo",
+     "speech": "雪糕",
+     "options": [
+      "kem que; kem cây",
+      "lên",
+      "chú rể",
+      "đóng kín"
+     ],
+     "answer": "kem que; kem cây",
+     "hint": "雪糕 — xuě gāo — kem que; kem cây"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "需求",
+     "pinyin": "xū qiú",
+     "speech": "需求",
+     "options": [
+      "yêu cầu",
+      "phòng ngủ",
+      "liên quan",
+      "nhớ"
+     ],
+     "answer": "yêu cầu",
+     "hint": "需求 — xū qiú — yêu cầu"
+    }
+   ]
+  },
+  {
+   "id": "e_0325_5",
+   "type": "roleplay_prep",
+   "feature_id": 25,
+   "prompt": "Chuẩn bị hội thoại theo tình huống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “雪糕”",
+     "hanzi": "雪糕",
+     "pinyin": "xuě gāo",
+     "speech": "雪糕",
+     "options": [
+      "kem que; kem cây",
+      "hệ thống",
+      "Món ăn kiểu Tây",
+      "bắt tay"
+     ],
+     "answer": "kem que; kem cây",
+     "hint": "雪糕 — xuě gāo — kem que; kem cây"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “训练”",
+     "hanzi": "训练",
+     "pinyin": "xùn liàn",
+     "speech": "训练",
+     "options": [
+      "huấn luyện",
+      "hệ thống",
+      "Món ăn kiểu Tây",
+      "bắt tay"
+     ],
+     "answer": "huấn luyện",
+     "hint": "训练 — xùn liàn — huấn luyện"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “宣传”",
+     "hanzi": "宣传",
+     "pinyin": "xuān chuán",
+     "speech": "宣传",
+     "options": [
+      "truyền bá",
+      "hệ thống",
+      "Món ăn kiểu Tây",
+      "bắt tay"
+     ],
+     "answer": "truyền bá",
+     "hint": "宣传 — xuān chuán — truyền bá"
+    }
+   ]
+  },
+  {
+   "id": "e_0325_6",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “训练”",
+     "hanzi": "训练",
+     "pinyin": "xùn liàn",
+     "speech": "训练",
+     "options": [
+      "huấn luyện",
+      "năm học",
+      "hiện đại hóa",
+      "album ảnh"
+     ],
+     "answer": "huấn luyện",
+     "hint": "训练 — xùn liàn — huấn luyện"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “寻找”",
+     "hanzi": "寻找",
+     "pinyin": "xún zhǎo",
+     "speech": "寻找",
+     "options": [
+      "tìm kiếm",
+      "năm học",
+      "hiện đại hóa",
+      "album ảnh"
+     ],
+     "answer": "tìm kiếm",
+     "hint": "寻找 — xún zhǎo — tìm kiếm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “宣传”",
+     "hanzi": "宣传",
+     "pinyin": "xuān chuán",
+     "speech": "宣传",
+     "options": [
+      "truyền bá",
+      "học thuật",
+      "hiện đại hóa",
+      "album ảnh"
+     ],
+     "answer": "truyền bá",
+     "hint": "宣传 — xuān chuán — truyền bá"
+    }
+   ]
+  },
+  {
+   "id": "e_0325_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "需求",
+     "pinyin": "xū qiú",
+     "speech": "需求",
+     "options": [
+      "yêu cầu",
+      "không hợp lệ",
+      "năm học",
+      "giá cả (hàng hóa)"
+     ],
+     "answer": "yêu cầu",
+     "hint": "需求 — xū qiú — yêu cầu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "迅速",
+     "pinyin": "xùn sù",
+     "speech": "迅速",
+     "options": [
+      "nhanh chóng",
+      "hình dạng",
+      "vật lý",
+      "không hợp lệ"
+     ],
+     "answer": "nhanh chóng",
+     "hint": "迅速 — xùn sù — nhanh chóng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "雪糕",
+     "pinyin": "xuě gāo",
+     "speech": "雪糕",
+     "options": [
+      "kem que; kem cây",
+      "hình dạng",
+      "vật lý",
+      "không hợp lệ"
+     ],
+     "answer": "kem que; kem cây",
+     "hint": "雪糕 — xuě gāo — kem que; kem cây"
+    }
+   ]
+  },
+  {
+   "id": "e_0325_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Đối với người mới học mà nói, nắm vững phát âm vô cùng quan trọng.”",
+     "hanzi": "对初____而言，掌握发音至关重要。",
+     "pinyin": "Duì chūxuézhě ér yán, zhǎngwò fāyīn zhìguān zhòngyào.",
+     "speech": "对初学者而言，掌握发音至关重要。",
+     "options": [
+      "学者",
+      "无限",
+      "新娘",
+      "戏剧"
+     ],
+     "answer": "学者",
+     "hint": "Đáp án: 学者 = học giả"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Tôi muốn toạc họ tuyên bố với em là mình không nỡ chia xa”",
+     "hanzi": "我想大声____对你依依不舍",
+     "pinyin": "Wǒ xiǎng dàshēng xuānbù duì nǐ yīyī bùshě",
+     "speech": "我想大声宣布对你依依不舍",
+     "options": [
+      "宣布",
+      "无限",
+      "新娘",
+      "戏剧"
+     ],
+     "answer": "宣布",
+     "hint": "Đáp án: 宣布 = tuyên bố"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ngành công nghiệp điện ảnh Trung Quốc phát triển nhanh chóng.”",
+     "hanzi": "中国电影产业发展____。",
+     "pinyin": "Zhōngguó diànyǐng chǎnyè fāzhǎn xùnsù.",
+     "speech": "中国电影产业发展迅速。",
+     "options": [
+      "迅速",
+      "无限",
+      "新娘",
+      "戏剧"
+     ],
+     "answer": "迅速",
+     "hint": "Đáp án: 迅速 = nhanh chóng"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "fill_blank",
+  "sentence_builder",
+  "listen_choice",
+  "roleplay_prep",
+  "meaning_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Chủ đề tuần: Môi trường & sức khỏe. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay. CHỈ dùng các từ trong danh sách được phép: 胃(wèi)、温暖(wēn nuǎn)、文学(wén xué)、稳定(wěn dìng)、问卷(wèn juàn)、卧室(wò shì)、握(wò)、握手(wò shǒu)、无关(wú guān)、无奈(wú nài)、无数(wú shù)、无限(wú xiàn)、无效(wú xiào)、五颜六色(wǔ yán liù sè)、武术(wǔ shù)、舞蹈(wǔ dǎo)、舞台(wǔ tái)、物价(wù jià)、物理(wù lǐ)、物品(wù pǐn)、物业(wù yè)、物质(wù zhì)、雾(wù)、西餐(xī cān)、西装(xī zhuāng)、吸管(xī guǎn)、吸收(xī shōu)、戏(xì)、戏剧(xì jù)、系统(xì tǒng)、细节(xì jié)、下载(xià zǎi)、先后(xiān hòu)、先进(xiān jìn)、闲(xián)、显得(xiǎn de)、显然(xiǎn rán)、显示(xiǎn shì)、县(xiàn)、现场(xiàn chǎng)、现代(Xiàn dài)、现代化(xiàn dài huà)、现实(xiàn shí)、现象(xiàn xiàng)、现状(xiàn zhuàng)、限制(xiàn zhì)、线路(xiàn lù)、乡(xiāng)、乡村(xiāng cūn)、相处(xiāng chǔ)、相当(xiāng dāng)、相对(xiāng duì)、相关(xiāng guān)、相似(xiāng sì)、享受(xiǎng shòu)、响声(xiǎng shēng)、想念(xiǎng niàn)、想象(xiǎng xiàng)、向上(xiàng shàng)、项目(xiàng mù)、相册(xiàng cè)、象征(xiàng zhēng)、橡皮(xiàng pí)、消费(xiāo fèi)、消费者(xiāo fèi zhě)、消化(xiāo huà)、消极(xiāo jí)、消失(xiāo shī)、销量(xiāo liàng)、销售(xiāo shòu)、小姐(xiǎo jie)、小型(xiǎo xíng)、小于(xiǎo yú)、效率(xiào lǜ)、协议(xié yì)、斜(xié)、写作(xiě zuò)、心理(xīn lǐ)、心态(xīn tài)、新郎(xīn láng)、新娘(xīn niáng)、新人(xīn rén)、新型(xīn xíng)、信封(xìn fēng)、信任(xìn rèn)、信用(xìn yòng)、行程(xíng chéng)、行动(xíng dòng)、行人(xíng rén)、行驶(xíng shǐ)、行为(xíng wéi)、行走(xíng zǒu)、形成(xíng chéng)、形容(xíng róng)、形式(xíng shì)、形势(xíng shì)、形象(xíng xiàng)、形状(xíng zhuàng)、幸运(xìng yùn)、性质(xìng zhì)、休闲(xiū xián)、修改(xiū gǎi)、修建(xiū jiàn)、虚心(xū xīn)、需(xū)、需求(xū qiú)、宣布(xuān bù)、宣传(xuān chuán)、选手(xuǎn shǒu)、学分(xué fēn)、学科(xué kē)、学历(xué lì)、学年(xué nián)、学术(xué shù)、学者(xué zhě)、雪糕(xuě gāo)、寻找(xún zhǎo)、询问(xún wèn)、训练(xùn liàn)、迅速(xùn sù). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "需求",
+   "pinyin": "xū qiú"
+  },
+  {
+   "hanzi": "宣布",
+   "pinyin": "xuān bù"
+  },
+  {
+   "hanzi": "宣传",
+   "pinyin": "xuān chuán"
+  },
+  {
+   "hanzi": "选手",
+   "pinyin": "xuǎn shǒu"
+  },
+  {
+   "hanzi": "学分",
+   "pinyin": "xué fēn"
+  },
+  {
+   "hanzi": "学科",
+   "pinyin": "xué kē"
+  },
+  {
+   "hanzi": "学历",
+   "pinyin": "xué lì"
+  },
+  {
+   "hanzi": "学年",
+   "pinyin": "xué nián"
+  }
+ ],
+ "prompt_brief": "Chủ đề tuần: Môi trường & sức khỏe. Vai trò ngày: Đọc / viết ứng dụng. Chỉ dùng từ/cấu trúc đã học đến hôm nay.",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Bức tranh bài học hôm nay",
+   "body": "Chủ đề tuần: Môi trường & sức khỏe. Hôm nay bạn sẽ học 15 từ mới và 1 điểm ngữ pháp. Mục tiêu: Thuộc 7 từ mới, 1 bộ thủ; nắm: 锻炼 / 空气 Cách học hiệu quả (tự học từ số 0):\n1. Đọc toàn bộ phần lý thuyết trước — hiểu \"tại sao\" trước khi học \"cái gì\".\n2. Bảng từ mới: đọc to pinyin → che nghĩa tự đoán → mới xem nghĩa. Sai nhiều lần không sao, đó là cách não ghi nhớ.\n3. Làm bài tập cuối bài — sai thì đọc lại phần giải thích.\n4. Nghe lại toàn bộ câu ví dụ — phát âm đúng sớm tiết kiệm hàng trăm giờ sửa sai sau này.\n5. Ôn lại vào ngày mai — quên 70% sau 1 ngày là bình thường."
+  },
+  {
+   "kind": "theory",
+   "title": "2. Ngữ pháp: 复句 — ……，否则……",
+   "body": "\"复句 — ……，否则……\" thuộc nhóm điểm ngữ pháp (复句). Điểm ngữ pháp này cần học kèm ví dụ và luyện tập — hãy đọc kỹ phần giải thích và tự đặt thêm câu với từ mới hôm nay. Cấu trúc cần nhớ: ……，否则……. Giải thích: Điểm ngữ pháp HSK 3.0 Band 4 (复句): ……，否则……. Ví dụ: 你下了飞机记得给妈妈打个电话，否则她会一直担心你。 (ni xia le fei ji ji de ji ma ma da ge dian hua fou ze ta hui yi zhi dan xin ni) — hãy tự đoán nghĩa rồi đối chiếu. Theo giáo trình HSK 3.0 (复句 — 假设复句): ……，否则…… Câu mẫu chuẩn: 你下了飞机记得给妈妈打个电话，否则她会一直担心你。 / 课后一定要经常复习，否则很快就会忘记。 Mẹo học: đọc to ví dụ 3 lần, sau đó che pinyin và tự đọc lại từ chữ Hán — nếu đọc được nghĩa là bạn đã ghi nhớ âm tiết. Khi gặp mẫu câu tương tự trong bài đọc, hãy đánh dấu lại để ôn.",
+   "examples": [
+    {
+     "hanzi": "你下了飞机记得给妈妈打个电话，否则她会一直担心你。",
+     "pinyin": "ni xia le fei ji ji de ji ma ma da ge dian hua fou ze ta hui yi zhi dan xin ni",
+     "vietnamese": "",
+     "note": "ví dụ của điểm ngữ pháp"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "title": "Từ mới hôm nay — đọc to pinyin trước khi xem nghĩa",
+   "items": [
+    {
+     "hanzi": "需求",
+     "pinyin": "xū qiú",
+     "vietnamese": "yêu cầu",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: nhu cầu · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 21 nét · thanh 1,2 · tần suất #3122",
+     "example": {
+      "hanzi": "养老服务需求不断增加。",
+      "pinyin": "Yǎnglǎo fúwù xūqiú búduàn zēngjiā.",
+      "vietnamese": "Nhu cầu dịch vụ chăm sóc người cao tuổi không ngừng tăng."
+     }
+    },
+    {
+     "hanzi": "宣布",
+     "pinyin": "xuān bù",
+     "vietnamese": "tuyên bố",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tuyên bố · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 14 nét · thanh 1,4 · tần suất #1467"
+    },
+    {
+     "hanzi": "宣传",
+     "pinyin": "xuān chuán",
+     "vietnamese": "truyền bá",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tuyên truyện · bộ 宀 · bộ 宀 \"Mái nhà che chở\" — Chỉ mái nhà, phòng ốc, bảo vệ, sự ổn định. · 15 nét · thanh 1,2 · tần suất #2072",
+     "example": {
+      "hanzi": "咱们想做宣传。",
+      "pinyin": "Zánmen xiǎng zuò xuānchuán",
+      "vietnamese": "Chúng mình muốn quảng bá."
+     }
+    },
+    {
+     "hanzi": "选手",
+     "pinyin": "xuǎn shǒu",
+     "vietnamese": "vận động viên",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tuyển thủ · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 13 nét · thanh 3,3 · tần suất #1025"
+    },
+    {
+     "hanzi": "学分",
+     "pinyin": "xué fēn",
+     "vietnamese": "tín chỉ khóa học",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: học phân · bộ 子 · bộ 子 \"Con cái / Hạt giống\" — Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. · 12 nét · thanh 2,1 · tần suất #15668"
+    },
+    {
+     "hanzi": "学科",
+     "pinyin": "xué kē",
+     "vietnamese": "môn học",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: học khoa · bộ 子 · bộ 子 \"Con cái / Hạt giống\" — Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. · 17 nét · thanh 2,1 · tần suất #11598"
+    },
+    {
+     "hanzi": "学历",
+     "pinyin": "xué lì",
+     "vietnamese": "nền tảng giáo dục",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: học lịch · bộ 子 · bộ 子 \"Con cái / Hạt giống\" — Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. · 12 nét · thanh 2,4 · tần suất #9089"
+    },
+    {
+     "hanzi": "学年",
+     "pinyin": "xué nián",
+     "vietnamese": "năm học",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: học niên · bộ 子 · bộ 子 \"Con cái / Hạt giống\" — Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. · 14 nét · thanh 2,2 · tần suất #19939"
+    },
+    {
+     "hanzi": "学术",
+     "pinyin": "xué shù",
+     "vietnamese": "học thuật",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: học thuật · bộ 子 · bộ 子 \"Con cái / Hạt giống\" — Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. · 13 nét · thanh 2,4 · tần suất #6632"
+    },
+    {
+     "hanzi": "学者",
+     "pinyin": "xué zhě",
+     "vietnamese": "học giả",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: học giả · bộ 子 · bộ 子 \"Con cái / Hạt giống\" — Chỉ con trẻ, việc học tập rèn luyện, thế hệ sau. · 16 nét · thanh 2,3 · tần suất #5241",
+     "example": {
+      "hanzi": "对初学者而言，掌握发音至关重要。",
+      "pinyin": "Duì chūxuézhě ér yán, zhǎngwò fāyīn zhìguān zhòngyào.",
+      "vietnamese": "Đối với người mới học mà nói, nắm vững phát âm vô cùng quan trọng."
+     }
+    },
+    {
+     "hanzi": "雪糕",
+     "pinyin": "xuě gāo",
+     "vietnamese": "kem que; kem cây",
+     "pos": "danh từ",
+     "note": "danh từ — Làm chủ ngữ/tân ngữ. Số nhiều qua số từ + lượng từ, không đổi hình. · Hán-Việt: tuyết cao · bộ 雨 · bộ 雨 \"Mưa / Thời tiết\" — Chỉ hiện tượng thời tiết: mưa, tuyết, sấm, mây, sương. · 27 nét · thanh 3,1"
+    },
+    {
+     "hanzi": "寻找",
+     "pinyin": "xún zhǎo",
+     "vietnamese": "tìm kiếm",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tầm hoa · bộ 彐 · bộ 扌 \"Bàn tay (bên trái)\" — Chỉ động tác dùng tay: đẩy, kéo, cầm, viết, vỗ. · 13 nét · thanh 2,3 · tần suất #1444"
+    },
+    {
+     "hanzi": "询问",
+     "pinyin": "xún wèn",
+     "vietnamese": "hỏi thông tin",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: tuân vấn · bộ 讠 · bộ 木 \"Cây cối / Gỗ\" — Chỉ cây rừng, đồ đạc bàn ghế làm bằng gỗ, thực vật. · 14 nét · thanh 2,4 · tần suất #3515"
+    },
+    {
+     "hanzi": "训练",
+     "pinyin": "xùn liàn",
+     "vietnamese": "huấn luyện",
+     "pos": "động từ",
+     "note": "động từ — Đứng sau chủ ngữ, trước tân ngữ. Không chia theo ngôi — muốn chỉ thời gian dùng 了/过/着 hoặc phó từ. · Hán-Việt: huấn luyện · bộ 讠 · bộ 讠 \"Lời nói / Ngôn ngữ\" — Chỉ phát ngôn, đàm thoại, xin phép, ngoại ngữ. · 13 nét · thanh 4,4 · tần suất #985",
+     "example": {
+      "hanzi": "我会制定训练计划。",
+      "pinyin": "Wǒ huì zhìdìng xùnliàn jìhuà",
+      "vietnamese": "Tôi sẽ lập kế hoạch tập."
+     }
+    },
+    {
+     "hanzi": "迅速",
+     "pinyin": "xùn sù",
+     "vietnamese": "nhanh chóng",
+     "pos": "tính từ",
+     "note": "tính từ — Vừa là tính từ vừa là động từ. Trước danh từ cần 的; làm vị ngữ thường thêm 很. · Hán-Việt: tấn tốc · bộ 辶 · bộ 辶 \"Bước đi / Di chuyển trên đường\" — Chỉ việc đi lại, qua lại, khoảng cách xa gần, tốc độ. · 16 nét · thanh 4,4 · tần suất #2524",
+     "example": {
+      "hanzi": "中国电影产业发展迅速。",
+      "pinyin": "Zhōngguó diànyǐng chǎnyè fāzhǎn xùnsù.",
+      "vietnamese": "Ngành công nghiệp điện ảnh Trung Quốc phát triển nhanh chóng."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “雪糕” theo âm Hán-Việt “tuyết” rồi gắn nghĩa “kem que” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 雪糕 (xuě gāo) = kem que [Hán-Việt: tuyết]\n• 需求 (xū qiú) = yêu cầu [Hán-Việt: nhu]\n• 学科 (xué kē) = môn học [Hán-Việt: học]"
+  },
+  {
+   "kind": "wordtree",
+   "title": "Sơ đồ nhánh — họ từ của chữ 学 (học)",
+   "seed": {
+    "hanzi": "学",
+    "pinyin": "xué",
+    "meaning": "học; học tập; bắt chước; khoa học",
+    "hanviet": "học",
+    "defEn": "learning, knowledge; school",
+    "radical": "子",
+    "strokes": 8,
+    "level": 1
+   },
+   "items": [
+    {
+     "hanzi": "学者",
+     "pinyin": "xuézhě",
+     "vietnamese": "học giả"
+    },
+    {
+     "hanzi": "学术",
+     "pinyin": "xuéshù",
+     "vietnamese": "học thuật"
+    },
+    {
+     "hanzi": "学历",
+     "pinyin": "xuélì",
+     "vietnamese": "nền tảng giáo dục"
+    },
+    {
+     "hanzi": "学科",
+     "pinyin": "xuékē",
+     "vietnamese": "môn học"
+    },
+    {
+     "hanzi": "学分",
+     "pinyin": "xuéfēn",
+     "vietnamese": "tín chỉ khóa học"
+    },
+    {
+     "hanzi": "学年",
+     "pinyin": "xuénián",
+     "vietnamese": "năm học"
+    },
+    {
+     "hanzi": "学校",
+     "pinyin": "xuéxiào",
+     "vietnamese": "Trường học"
+    },
+    {
+     "hanzi": "学生",
+     "pinyin": "xuéshēng",
+     "vietnamese": "Học sinh"
+    },
+    {
+     "hanzi": "学习",
+     "pinyin": "xuéxí",
+     "vietnamese": "Học tập"
+    },
+    {
+     "hanzi": "大学",
+     "pinyin": "dàxué",
+     "vietnamese": "Đại học, một trong Tứ thư 四書|四书[Si4 shu1] của Nho giáo"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 需求 (xū qiú) — yêu cầu 需 = nhu \"yêu cầu\" + 求 = cầu \"tìm kiếm\" Âm Hán-Việt ghép: nhu cầu — gợi nhớ rất gần nghĩa thật. 2. 宣布 (xuān bù) — tuyên bố 宣 = tuyên \"\" + 布 = bố \"thông báo\" Âm Hán-Việt ghép: tuyên bố — gợi nhớ rất gần nghĩa thật. 3. 宣传 (xuān chuán) — truyền bá 宣 = tuyên \"\" + 传 = truyện \"truyền đạt\" Âm Hán-Việt ghép: tuyên truyện — gợi nhớ rất gần nghĩa thật. 4. 选手 (xuǎn shǒu) — vận động viên 选 = tuyển \"chọn\" + 手 = thủ \"tay\" Âm Hán-Việt ghép: tuyển thủ — gợi nhớ rất gần nghĩa thật. 5. 学分 (xué fēn) — tín chỉ khóa học 学 = học \"học\" + 分 = phân \"chia\" Âm Hán-Việt ghép: học phân — gợi nhớ rất gần nghĩa thật. 6. 学科 (xué kē) — môn học 学 = học \"học\" + 科 = khoa \"ngành học\" Âm Hán-Việt ghép: học khoa — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 雨 — Mưa / Thời tiết 需 (yêu cầu) · 雪 (Tuyết) 2. Bộ 辶 — Bước đi / Di chuyển trên đường 选 (chọn) · 迅 (nhanh chóng) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. 被 động văn viết: 被 chỉ dùng khi thật sự bị động tiêu cực — đừng dịch mọi câu \"bị\" sang 被. 2. 一...就...: cấu trúc \"vừa...đã...\" — \"我一到家就睡觉\". Người Việt hay tách thành 2 câu riêng làm mất quan hệ thời gian. 3. Vần -iong/-uang/-uai: \"jiǒng\" (hướng) vs \"jiàng\" (tướng) — âm cuối -ng vs -ng khác khẩu hình. Tập đọc to cả 2. Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "reading",
+   "title": "Bài đọc — Chủ đề: Khởi nghiệp & kinh doanh (chỉ dùng chữ đã học, đọc to theo pinyin)",
+   "sentences": [
+    {
+     "hanzi": "她能控制成本。",
+     "pinyin": "Tā néng kòngzhì chéngběn",
+     "vietnamese": "Chị ấy có thể kiểm soát chi phí."
+    },
+    {
+     "hanzi": "我能开发客户。",
+     "pinyin": "Wǒ néng kāifā kèhù",
+     "vietnamese": "Tôi có thể phát triển khách hàng."
+    },
+    {
+     "hanzi": "你们能做宣传。",
+     "pinyin": "Nǐmen néng zuò xuānchuán",
+     "vietnamese": "Các bạn có thể quảng bá."
+    },
+    {
+     "hanzi": "他能扩大规模。",
+     "pinyin": "Tā néng kuòdà guīmó",
+     "vietnamese": "Anh ấy có thể mở rộng quy mô."
+    },
+    {
+     "hanzi": "他可以创业吗？",
+     "pinyin": "Tā kěyǐ chuàngyè ma",
+     "vietnamese": "Anh ấy có thể khởi nghiệp không?"
+    },
+    {
+     "hanzi": "咱们可以找合伙人吗？",
+     "pinyin": "Zánmen kěyǐ zhǎo héhuǒrén ma",
+     "vietnamese": "Chúng mình có thể tìm đối tác không?"
+    },
+    {
+     "hanzi": "我们可以写商业计划吗？",
+     "pinyin": "Wǒmen kěyǐ xiě shāngyè jìhuà ma",
+     "vietnamese": "Chúng tôi có thể viết kế hoạch kinh doanh không?"
+    },
+    {
+     "hanzi": "你可以找投资吗？",
+     "pinyin": "Nǐ kěyǐ zhǎo tóuzī ma",
+     "vietnamese": "Bạn có thể tìm đầu tư không?"
+    },
+    {
+     "hanzi": "他们可以控制成本吗？",
+     "pinyin": "Tāmen kěyǐ kòngzhì chéngběn ma",
+     "vietnamese": "Họ có thể kiểm soát chi phí không?"
+    },
+    {
+     "hanzi": "她可以开发客户吗？",
+     "pinyin": "Tā kěyǐ kāifā kèhù ma",
+     "vietnamese": "Chị ấy có thể phát triển khách hàng không?"
+    },
+    {
+     "hanzi": "我可以做宣传吗？",
+     "pinyin": "Wǒ kěyǐ zuò xuānchuán ma",
+     "vietnamese": "Tôi có thể quảng bá không?"
+    },
+    {
+     "hanzi": "你们可以扩大规模吗？",
+     "pinyin": "Nǐmen kěyǐ kuòdà guīmó ma",
+     "vietnamese": "Các bạn có thể mở rộng quy mô không?"
+    },
+    {
+     "hanzi": "你们喜欢创业。",
+     "pinyin": "Nǐmen xǐhuan chuàngyè",
+     "vietnamese": "Các bạn thích khởi nghiệp."
+    },
+    {
+     "hanzi": "他喜欢找合伙人。",
+     "pinyin": "Tā xǐhuan zhǎo héhuǒrén",
+     "vietnamese": "Anh ấy thích tìm đối tác."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "你们会开玩笑。",
+     "pinyin": "Nǐmen huì kāi wánxiào",
+     "vietnamese": "Các bạn sẽ đùa vui."
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "你们能打招呼。",
+     "pinyin": "Nǐmen néng dǎ zhāohu",
+     "vietnamese": "Các bạn có thể chào hỏi."
+    },
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "他能问候朋友。",
+     "pinyin": "Tā néng wènhòu péngyou",
+     "vietnamese": "Anh ấy có thể hỏi thăm bạn."
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "咱们能介绍自己。",
+     "pinyin": "Zánmen néng jièshào zìjǐ",
+     "vietnamese": "Chúng mình có thể giới thiệu bản thân."
+    },
+    {
+     "speaker": "Chi",
+     "side": "a",
+     "hanzi": "我们能说再见。",
+     "pinyin": "Wǒmen néng shuō zàijiàn",
+     "vietnamese": "Chúng tôi có thể nói tạm biệt."
+    },
+    {
+     "speaker": "Dũng",
+     "side": "b",
+     "hanzi": "你能道谢。",
+     "pinyin": "Nǐ néng dào xiè",
+     "vietnamese": "Bạn có thể cảm ơn."
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập — tự kiểm tra cuối bài",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"选手\" (xuǎn shǒu)",
+     "options": [
+      "vận động viên",
+      "năm học",
+      "hỏi thông tin",
+      "nhanh chóng"
+     ],
+     "answer": 0,
+     "explain": "\"选手\" = vận động viên. Ví dụ: vận động viên"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"宣传\" (xuān chuán)",
+     "options": [
+      "môn học",
+      "truyền bá",
+      "tìm kiếm",
+      "năm học"
+     ],
+     "answer": 1,
+     "explain": "\"宣传\" = truyền bá. Ví dụ: Chúng mình muốn quảng bá."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của \"学分\" (xué fēn)",
+     "options": [
+      "kem que",
+      "tín chỉ khóa học",
+      "yêu cầu",
+      "học giả"
+     ],
+     "answer": 1,
+     "explain": "\"学分\" = tín chỉ khóa học. Ví dụ: tín chỉ khóa học"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"宣传\"",
+     "options": [
+      "xū qiú",
+      "xuān chuán",
+      "xué nián",
+      "xún zhǎo"
+     ],
+     "answer": 1,
+     "explain": "\"宣传\" đọc là xuān chuán = truyền bá."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn pinyin đúng của \"学历\"",
+     "options": [
+      "xué kē",
+      "xún zhǎo",
+      "xuǎn shǒu",
+      "xué lì"
+     ],
+     "answer": 3,
+     "explain": "\"学历\" đọc là xué lì = nền tảng giáo dục."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"她可以开发客户吗？\" nghĩa là gì?",
+     "options": [
+      "Anh ấy có thể mở rộng quy mô",
+      "Tôi có thể quảng bá không?",
+      "Chúng tôi có thể viết kế hoạch kinh doanh không?",
+      "Chị ấy có thể phát triển khách hàng không?"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Chị ấy có thể phát triển khách hàng không?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Câu \"你们喜欢创业。\" nghĩa là gì?",
+     "options": [
+      "Chúng tôi có thể viết kế hoạch kinh doanh không?",
+      "Các bạn có thể mở rộng quy mô không?",
+      "Anh ấy có thể khởi nghiệp không?",
+      "Các bạn thích khởi nghiệp"
+     ],
+     "answer": 3,
+     "explain": "Dịch: Các bạn thích khởi nghiệp."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “我会制定＿＿计划。” (Tôi sẽ lập kế hoạch tập.)",
+     "answer": "训练",
+     "explain": "Câu đúng: 我会制定训练计划。 (Wǒ huì zhìdìng xùnliàn jìhuà) — “训练” = huấn luyện."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “中国电影产业发展＿＿。” (Ngành công nghiệp điện ảnh Trung Quốc phát triển nhanh chóng.)",
+     "answer": "迅速",
+     "explain": "Câu đúng: 中国电影产业发展迅速。 (Zhōngguó diànyǐng chǎnyè fāzhǎn xùnsù.) — “迅速” = nhanh chóng."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ còn thiếu: “咱们想做＿＿。” (Chúng mình muốn quảng bá.)",
+     "answer": "宣传",
+     "explain": "Câu đúng: 咱们想做宣传。 (Zánmen xiǎng zuò xuānchuán) — “宣传” = truyền bá."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền pinyin của “雪糕”: “雪糕” đọc là “＿＿”",
+     "answer": "xuě gāo",
+     "explain": "雪糕 đọc là xuě gāo = kem que."
+    },
+    {
+     "kind": "self",
+     "prompt": "Tự kiểm tra từ vựng: đọc to 6 từ mới hôm nay (che nghĩa), sau đó viết lại nghĩa từ nhớ. Từ nào chưa nhớ thì đánh dấu ôn lại.",
+     "answer": "Tự đánh giá: nhớ ≥ 80% là đạt. Từ sai ghi vào sổ ôn tập.",
+     "explain": "Nghe lại audio từng từ trong phần Từ mới nếu cần."
+    },
+    {
+     "kind": "self",
+     "prompt": "Giải thích bằng lời mình quy tắc \"复句 — ……，否则……\" trong 2 câu, rồi đặt 1 câu mới dùng cấu trúc đó.",
+     "answer": "Gợi ý: Điểm ngữ pháp HSK 3.0 Band 4 (复句): ……，否则…….",
+     "explain": "Viết tay ra giấy để ghi nhớ lâu hơn gõ."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"敲\" (qiāo) và \"巧\" (qiǎo) chỉ khác thanh điệu. \"巧\" nghĩa là gì?",
+     "options": [
+      "nhanh chóng",
+      "năm học",
+      "môn học",
+      "một cách tình cờ"
+     ],
+     "answer": 3,
+     "explain": "\"敲\" = đánh · \"巧\" = một cách tình cờ — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Cặp âm gần giống: \"认为\" (rènwéi) và \"人为\" (rénwéi) chỉ khác thanh điệu. \"人为\" nghĩa là gì?",
+     "options": [
+      "tìm kiếm",
+      "năm học",
+      "nhân tạo",
+      "truyền bá"
+     ],
+     "answer": 2,
+     "explain": "\"认为\" = tin · \"人为\" = nhân tạo — nhớ cả nghĩa lẫn thanh."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ thích hợp vào chỗ trống: 养老服务＿＿不断增加。",
+     "options": [
+      "需求",
+      "宣传",
+      "学分",
+      "学科"
+     ],
+     "answer": 0,
+     "explain": "Câu đúng: 养老服务需求不断增加。 (Yǎnglǎo fúwù xūqiú búduàn zēngjiā.) — Nhu cầu dịch vụ chăm sóc người cao tuổi không ngừng tăng. · \"需求\" = yêu cầu."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 心。 / 相关 / 你们不喜欢互",
+     "answer": "你们不喜欢互相关心。",
+     "explain": "Câu đúng: 你们不喜欢互相关心。 (Nǐmen bù xǐhuan hùxiāng guānxīn) — Các bạn không thích quan tâm lẫn nhau."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"子\" (Con cái / Hạt giống), tổng 8 nét, âm Hán-Việt \"học\", pinyin bắt đầu \"x\" — là chữ gì?",
+     "answer": "学 (xué) — học",
+     "explain": "Bộ 子 (Con cái / Hạt giống) gợi nghĩa, 8 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết ngày học",
+   "body": "Hôm nay hoàn thành: 15 từ mới, 1 điểm ngữ pháp (复句 — ……，否则……). Việc cần làm trước khi sang ngày mai (5–10 phút):\n- Ôn lại 15 từ bằng flashcard (bấm loa nghe, che nghĩa đoán).\n- Đọc to mỗi câu ví dụ ít nhất 2 lần — chú ý thanh điệu.\n- Làm lại bài tập nếu sai > 30%.\n- Ghi lại 3 từ khó nhất vào sổ ôn tập. Ngày mai: Môi trường & sức khỏe — Tình huống tổng hợp — đừng bỏ ngày mai, spaced repetition cần đều đặn."
+  }
+ ],
+ "objectives": [
+  "Học thuộc 15 từ mới kèm pinyin, nghĩa, loại từ và câu ví dụ.",
+  "Hiểu và áp dụng được 复句 — ……，否则…….",
+  "Làm bài tập tự kiểm tra với ≥ 70% đúng.",
+  "Thuộc 7 từ mới, 1 bộ thủ; nắm: 锻炼 / 空气"
+ ],
+ "summary": "Ngày 325: Môi trường & sức khỏe — Đọc / viết ứng dụng. 15 từ mới + 1 ngữ pháp (需求 宣布 宣传 选手 学分) — ngày mai: Môi trường & sức khỏe — Tình huống tổng hợp; ôn đều đặn là chìa khóa ghi nhớ lâu.",
+ "vocab_source": {
+  "dataset": "lesson-data/hsk30/词汇.csv (HSK 考试大纲 2025-11)",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Từ vựng theo band HSK 3.0 chính thức, phân bổ tuần tự theo tần suất đại cương"
+ }
+}

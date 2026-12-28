@@ -1,0 +1,843 @@
+{
+ "meta": {
+  "day_id": 569,
+  "day_code": "0569",
+  "theme": "Tổng ôn tháng 19: Báo chí nhẹ I — Đời sống xã hội",
+  "target_goals": "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+  "week_topic": "Tổng ôn tháng",
+  "week_global": null,
+  "level": "HSK 3.0 · Band 7–9",
+  "day_type": "month_review",
+  "phase": 5,
+  "month": 19,
+  "week": 5,
+  "total_minutes": 60,
+  "detail_level": "full"
+ },
+ "srs_review": {
+  "duration_min": 10,
+  "items_count": 30,
+  "focus": "Ôn SRS",
+  "items": [],
+  "feature_ids": [
+   86
+  ]
+ },
+ "vocab": [],
+ "pinyin_focus": null,
+ "strokes": [],
+ "radicals": [],
+ "grammar": [],
+ "focus": "Tổng hợp tháng, không từ mới",
+ "vocab_quota": 0,
+ "idiom_quota": 1,
+ "radical_quota": 0,
+ "grammar_points": [],
+ "exercises": [
+  {
+   "id": "e_0569_1",
+   "type": "reading_mc",
+   "feature_id": 25,
+   "prompt": "Đọc đoạn ngắn và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “残忍”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "tàn nhẫn",
+      "lo lắng về",
+      "hành động trái với ý muốn",
+      "không tiếc"
+     ],
+     "answer": "tàn nhẫn",
+     "hint": "“残忍” = tàn nhẫn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Đọc đoạn văn rồi chọn nghĩa đúng của “不堪”: Cô giáo dạy tiếng Trung của bạn vô cùng xinh đẹp. Buổi sáng tôi đi làm lúc 8 giờ. Anh ấy l",
+     "hanzi": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "speech": "你的汉语老师非常漂亮。我早上八点去上班。他是我的好朋友，也是我的同学。请给我一杯热水，谢谢！",
+     "options": [
+      "không thể chịu nổi",
+      "ồn ào",
+      "không mệt mỏi",
+      "hư hỏng nặng"
+     ],
+     "answer": "không thể chịu nổi",
+     "hint": "“不堪” = không thể chịu nổi"
+    }
+   ]
+  },
+  {
+   "id": "e_0569_2",
+   "type": "chengyu_fill",
+   "feature_id": 25,
+   "prompt": "Điền thành ngữ vào câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “菜肴”",
+     "hanzi": "菜肴",
+     "pinyin": "cài yáo",
+     "speech": "菜肴",
+     "options": [
+      "món rau và thịt; món ăn",
+      "không kém hơn",
+      "bản thảo (pháp luật, đề xuất,...)",
+      "che giấu"
+     ],
+     "answer": "món rau và thịt; món ăn",
+     "hint": "菜肴 — cài yáo — món rau và thịt; món ăn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不当”",
+     "hanzi": "不当",
+     "pinyin": "bú dàng",
+     "speech": "不当",
+     "options": [
+      "không phù hợp; không thích hợp; không đúng đắn",
+      "không cần nói cũng hiểu",
+      "bản thảo (pháp luật, đề xuất,...)",
+      "che giấu"
+     ],
+     "answer": "không phù hợp; không thích hợp; không đúng đắn",
+     "hint": "不当 — bú dàng — không phù hợp; không thích hợp; không đúng đắn"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “参谋”",
+     "hanzi": "参谋",
+     "pinyin": "cān móu",
+     "speech": "参谋",
+     "options": [
+      "sĩ quan tham mưu",
+      "không kém hơn",
+      "bản thảo (pháp luật, đề xuất,...)",
+      "che giấu"
+     ],
+     "answer": "sĩ quan tham mưu",
+     "hint": "参谋 — cān móu — sĩ quan tham mưu"
+    }
+   ]
+  },
+  {
+   "id": "e_0569_3",
+   "type": "word_analysis",
+   "feature_id": 25,
+   "prompt": "Phân tích cấu tạo từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “苍蝇”",
+     "hanzi": "苍蝇",
+     "pinyin": "cāng ying",
+     "speech": "苍蝇",
+     "options": [
+      "con ruồi",
+      "ngang sức",
+      "hái",
+      "nghĩa đen: tôi không dám (nhận vinh dự)"
+     ],
+     "answer": "con ruồi",
+     "hint": "苍蝇 — cāng ying — con ruồi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不解”",
+     "hanzi": "不解",
+     "pinyin": "bù jiě",
+     "speech": "不解",
+     "options": [
+      "không hiểu",
+      "không hợp lý",
+      "khai thác mỏ",
+      "nghĩa đen: tôi không dám (nhận vinh dự)"
+     ],
+     "answer": "không hiểu",
+     "hint": "不解 — bù jiě — không hiểu"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不亚于”",
+     "hanzi": "不亚于",
+     "pinyin": "bù yà yú",
+     "speech": "不亚于",
+     "options": [
+      "không kém hơn",
+      "ngang sức",
+      "khai thác mỏ",
+      "nghĩa đen: tôi không dám (nhận vinh dự)"
+     ],
+     "answer": "không kém hơn",
+     "hint": "不亚于 — bù yà yú — không kém hơn"
+    }
+   ]
+  },
+  {
+   "id": "e_0569_4",
+   "type": "error_correction",
+   "feature_id": 25,
+   "prompt": "Tìm và sửa lỗi sai trong câu.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “残缺”",
+     "hanzi": "残缺",
+     "pinyin": "cán quē",
+     "speech": "残缺",
+     "options": [
+      "hư hỏng nặng",
+      "không có hại",
+      "cắt ra (như cắt áo)",
+      "đo lường và tính toán"
+     ],
+     "answer": "hư hỏng nặng",
+     "hint": "残缺 — cán quē — hư hỏng nặng"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不平”",
+     "hanzi": "不平",
+     "pinyin": "bù píng",
+     "speech": "不平",
+     "options": [
+      "không đồng đều",
+      "không có hại",
+      "phán quyết",
+      "đo lường và tính toán"
+     ],
+     "answer": "không đồng đều",
+     "hint": "不平 — bù píng — không đồng đều"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “草坪”",
+     "hanzi": "草坪",
+     "pinyin": "cǎo píng",
+     "speech": "草坪",
+     "options": [
+      "bãi cỏ",
+      "không có hại",
+      "cắt ra (như cắt áo)",
+      "đo lường và tính toán"
+     ],
+     "answer": "bãi cỏ",
+     "hint": "草坪 — cǎo píng — bãi cỏ"
+    }
+   ]
+  },
+  {
+   "id": "e_0569_5",
+   "type": "meaning_choice",
+   "feature_id": 25,
+   "prompt": "Chọn nghĩa đúng của từ.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “插嘴”",
+     "hanzi": "插嘴",
+     "pinyin": "chā zuǐ",
+     "speech": "插嘴",
+     "options": [
+      "ngắt lời (người khác đang nói)",
+      "con ruồi",
+      "đột ngột",
+      "tài chính và kinh tế"
+     ],
+     "answer": "ngắt lời (người khác đang nói)",
+     "hint": "插嘴 — chā zuǐ — ngắt lời (người khác đang nói)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “苍蝇”",
+     "hanzi": "苍蝇",
+     "pinyin": "cāng ying",
+     "speech": "苍蝇",
+     "options": [
+      "con ruồi",
+      "thay đổi lớn",
+      "đột ngột",
+      "tài chính và kinh tế"
+     ],
+     "answer": "con ruồi",
+     "hint": "苍蝇 — cāng ying — con ruồi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Chọn nghĩa đúng của “不容”",
+     "hanzi": "不容",
+     "pinyin": "bù róng",
+     "speech": "不容",
+     "options": [
+      "không được",
+      "thay đổi lớn",
+      "nhợt nhạt",
+      "nguồn lực tài chính"
+     ],
+     "answer": "không được",
+     "hint": "不容 — bù róng — không được"
+    }
+   ]
+  },
+  {
+   "id": "e_0569_6",
+   "type": "listen_choice",
+   "feature_id": 25,
+   "prompt": "Nghe và chọn đáp án đúng.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "残",
+     "pinyin": "cán",
+     "speech": "残",
+     "options": [
+      "phá hủy",
+      "bất cẩn",
+      "nghĩa đen: chẳng phải vui sao? (trích Khổng Tử)",
+      "không hợp lý"
+     ],
+     "answer": "phá hủy",
+     "hint": "残 — cán — phá hủy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "差额",
+     "pinyin": "chā é",
+     "speech": "差额",
+     "options": [
+      "số dư (tài chính)",
+      "bất cẩn",
+      "nghĩa đen: chẳng phải vui sao? (trích Khổng Tử)",
+      "không hợp lý"
+     ],
+     "answer": "số dư (tài chính)",
+     "hint": "差额 — chā é — số dư (tài chính)"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "裁",
+     "pinyin": "cái",
+     "speech": "裁",
+     "options": [
+      "cắt ra (như cắt áo)",
+      "bất cẩn",
+      "nghĩa đen: chẳng phải vui sao? (trích Khổng Tử)",
+      "không hợp lý"
+     ],
+     "answer": "cắt ra (như cắt áo)",
+     "hint": "裁 — cái — cắt ra (như cắt áo)"
+    }
+   ]
+  },
+  {
+   "id": "e_0569_7",
+   "type": "dictation",
+   "feature_id": 32,
+   "prompt": "Nghe và chép lại.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "藏身",
+     "pinyin": "cáng shēn",
+     "speech": "藏身",
+     "options": [
+      "ẩn nấp",
+      "bộ thủ của một chữ Hán",
+      "không đồng đều",
+      "nghĩa đen: tôi không dám (nhận vinh dự)"
+     ],
+     "answer": "ẩn nấp",
+     "hint": "藏身 — cáng shēn — ẩn nấp"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "差错",
+     "pinyin": "chā cuò",
+     "speech": "差错",
+     "options": [
+      "lỗi",
+      "bộ thủ của một chữ Hán",
+      "không đồng đều",
+      "nghĩa đen: tôi không dám (nhận vinh dự)"
+     ],
+     "answer": "lỗi",
+     "hint": "差错 — chā cuò — lỗi"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghe từ và chọn nghĩa đúng",
+     "hanzi": "不妨",
+     "pinyin": "bù fáng",
+     "speech": "不妨",
+     "options": [
+      "không có hại",
+      "bố trí",
+      "không được",
+      "không đạt"
+     ],
+     "answer": "không có hại",
+     "hint": "不妨 — bù fáng — không có hại"
+    }
+   ]
+  },
+  {
+   "id": "e_0569_8",
+   "type": "cloze",
+   "feature_id": 37,
+   "prompt": "Điền từ còn thiếu vào chỗ trống.",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Ánh trăng trắng nhạt khúc khuỷu níu giữ những chuyện cũ”",
+     "hanzi": "____白的月弯弯勾住过往",
+     "pinyin": "Cǎnbái de yuè wānwān gōu zhù guòwǎng",
+     "speech": "惨白的月弯弯勾住过往",
+     "options": [
+      "惨",
+      "参谋",
+      "残缺",
+      "蹭"
+     ],
+     "answer": "惨",
+     "hint": "Đáp án: 惨 = thảm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Dĩ nhiên, muốn làm thông dịch giỏi không hề dễ.”",
+     "hanzi": "当然，想做好翻译并____易。",
+     "pinyin": "Dāngrán, xiǎng zuò hǎo fānyì bìng bù róngyì.",
+     "speech": "当然，想做好翻译并不容易。",
+     "options": [
+      "不容",
+      "参照",
+      "残忍",
+      "蹭"
+     ],
+     "answer": "不容",
+     "hint": "Đáp án: 不容 = không được"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Điền từ còn thiếu: “Chính phủ áp dụng các biện pháp ứng phó với biến động dân số.”",
+     "hanzi": "政府____取措施应对人口变化。",
+     "pinyin": "Zhèngfǔ cǎiqǔ cuòshī yìngduì rénkǒu biànhuà.",
+     "speech": "政府采取措施应对人口变化。",
+     "options": [
+      "采",
+      "参照",
+      "残忍",
+      "蹭"
+     ],
+     "answer": "采",
+     "hint": "Đáp án: 采 = hái"
+    }
+   ]
+  }
+ ],
+ "exercise_plan": [
+  "reading_mc",
+  "chengyu_fill",
+  "word_analysis",
+  "error_correction",
+  "meaning_choice",
+  "listen_choice",
+  "dictation",
+  "cloze"
+ ],
+ "dialogue_ai_prompt": "Bạn là gia sư tiếng Trung thân thiện cho người Việt. Ôn tổng hợp tháng 19: Đọc bản tin ngắn 300–400 chữ; viết email trang trọng CHỈ dùng các từ trong danh sách được phép: 捕获(bǔ huò)、捕食(bǔ shí)、捕捉(bǔ zhuō)、哺乳(bǔ rǔ)、哺育(bǔ yù)、不耻下问(bù chǐ xià wèn)、不辞而别(bù cí ér bié)、不当(bú dàng)、不得而知(bù dé ér zhī)、不得已(bù dé yǐ)、不定(bù dìng)、不动产(bú dòng chǎn)、不乏(bù fá)、不法(bù fǎ)、不妨(bù fáng)、不服(bù fú)、不敢当(bù gǎn dāng)、不及(bù jí)、不假思索(bù jiǎ sī suǒ)、不见得(bù jiàn de)、不解(bù jiě)、不经意(bù jīng yì)、不景气(bù jǐng qì)、不堪(bù kān)、不可思议(bù kě sī yì)、不愧(bù kuì)、不力(bú lì)、不了了之(bù liǎo liǎo zhī)、不免(bù miǎn)、不妙(bú miào)、不平(bù píng)、不容(bù róng)、不慎(bù shèn)、不算(bù suàn)、不惜(bù xī)、不下(bú xià)、不相上下(bù xiāng shàng xià)、不像话(bù xiàng huà)、不肖(bú xiào)、不屑(bù xiè)、不懈(bù xiè)、不亚于(bù yà yú)、不言而喻(bù yán ér yù)、不以为然(bù yǐ wéi rán)、不亦乐乎(bù yì lè hū)、不翼而飞(bù yì ér fēi)、不由得(bù yóu de)、不由自主(bù yóu zì zhǔ)、不予(bùyǔ)、不约而同(bù yuē ér tóng)、不正之风(bù zhèng zhī fēng)、不知不觉(bù zhī bù jué)、不准(bù zhǔn)、布局(bù jú)、步伐(bù fá)、步入(bù rù)、部件(bù jiàn)、部首(bù shǒu)、部署(bù shǔ)、猜想(cāi xiǎng)、才干(cái gàn)、财经(cái jīng)、财力(cái lì)、财政(cái zhèng)、裁(cái)、裁定(cái dìng)、裁缝(cái féng)、裁决(cái jué)、裁员(cái yuán)、采(cǎi)、采矿(cǎi kuàng)、采摘(cǎi zhāi)、菜肴(cài yáo)、参见(cān jiàn)、参谋(cān móu)、参照(cān zhào)、残(cán)、残酷(cán kù)、残留(cán liú)、残缺(cán quē)、残忍(cán rěn)、惭愧(cán kuì)、惨(cǎn)、惨白(cǎn bái)、惨痛(cǎn tòng)、惨重(cǎn zhòng)、灿烂(càn làn)、仓促(cāng cù)、苍白(cāng bái)、苍蝇(cāng ying)、沧桑(cāng sāng)、藏匿(cáng nì)、藏品(cáng pǐn)、藏身(cáng shēn)、操控(cāo kòng)、操劳(cāo láo)、操练(cāo liàn)、操心(cāo xīn)、操纵(cāo zòng)、嘈杂(cáo zá)、草案(cǎo àn)、草丛(cǎo cóng)、草坪(cǎo píng)、草率(cǎo shuài)、草药(cǎo yào)、侧面(cè miàn)、侧重(cè zhòng)、测定(cè dìng)、测算(cè suàn)、测验(cè yàn)、层出不穷(céng chū bù qióng)、蹭(cèng)、差错(chā cuò)、差额(chā é)、插曲(chā qǔ)、插手(chā shǒu)、插图(chā tú)、插嘴(chā zuǐ)、查处(chá chǔ)、查获(chá huò). Không giới thiệu từ mới. Yêu cầu người học nói 3–5 câu ngắn (tối đa 12 chữ/câu), mỗi lần một câu. Nhận xét NGẮN bằng tiếng Việt: ưu tiên sửa thanh điệu trước, rồi ngữ pháp. Kết thúc bằng một câu khích lệ.",
+ "speaking_targets": [
+  {
+   "hanzi": "捕获",
+   "pinyin": "bǔ huò"
+  },
+  {
+   "hanzi": "捕食",
+   "pinyin": "bǔ shí"
+  },
+  {
+   "hanzi": "捕捉",
+   "pinyin": "bǔ zhuō"
+  },
+  {
+   "hanzi": "哺乳",
+   "pinyin": "bǔ rǔ"
+  },
+  {
+   "hanzi": "哺育",
+   "pinyin": "bǔ yù"
+  },
+  {
+   "hanzi": "不耻下问",
+   "pinyin": "bù chǐ xià wèn"
+  },
+  {
+   "hanzi": "不辞而别",
+   "pinyin": "bù cí ér bié"
+  },
+  {
+   "hanzi": "不当",
+   "pinyin": "bú dàng"
+  }
+ ],
+ "prompt_brief": "Ôn tổng hợp tháng 19: Đọc bản tin ngắn 300–400 chữ; viết email trang trọng",
+ "deep_sections": [
+  {
+   "kind": "theory",
+   "title": "1. Mục tiêu ngày hôm nay",
+   "body": "Tổng ôn tháng 19: Báo chí nhẹ I — Đời sống xã hội Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight Đây là ngày đặc biệt trong lộ trình — tập trung vào mục tiêu, kết hợp ôn tập từ vựng, không cần học từ mới."
+  },
+  {
+   "kind": "words",
+   "title": "Từ vựng ôn tập (từ vựng tháng 19)",
+   "items": [
+    {
+     "hanzi": "惨白",
+     "pinyin": "cǎn bái",
+     "vietnamese": "tái nhợt như chết"
+    },
+    {
+     "hanzi": "操心",
+     "pinyin": "cāo xīn",
+     "vietnamese": "lo lắng về"
+    },
+    {
+     "hanzi": "碧绿",
+     "pinyin": "bì lǜ",
+     "vietnamese": "xanh thẫm"
+    },
+    {
+     "hanzi": "草药",
+     "pinyin": "cǎo yào",
+     "vietnamese": "thuốc thảo dược"
+    },
+    {
+     "hanzi": "编造",
+     "pinyin": "biān zào",
+     "vietnamese": "biên soạn"
+    },
+    {
+     "hanzi": "捕捉",
+     "pinyin": "bǔ zhuō",
+     "vietnamese": "bắt"
+    },
+    {
+     "hanzi": "操劳",
+     "pinyin": "cāo láo",
+     "vietnamese": "làm việc chăm chỉ"
+    },
+    {
+     "hanzi": "采摘",
+     "pinyin": "cǎi zhāi",
+     "vietnamese": "hái"
+    },
+    {
+     "hanzi": "抱负",
+     "pinyin": "bào fù",
+     "vietnamese": "hoài bão"
+    },
+    {
+     "hanzi": "步入",
+     "pinyin": "bù rù",
+     "vietnamese": "bước vào"
+    },
+    {
+     "hanzi": "残留",
+     "pinyin": "cán liú",
+     "vietnamese": "còn lại"
+    },
+    {
+     "hanzi": "补助",
+     "pinyin": "bǔ zhù",
+     "vietnamese": "trợ cấp"
+    },
+    {
+     "hanzi": "辩",
+     "pinyin": "biàn",
+     "vietnamese": "tranh luận"
+    },
+    {
+     "hanzi": "操练",
+     "pinyin": "cāo liàn",
+     "vietnamese": "rèn luyện"
+    },
+    {
+     "hanzi": "编排",
+     "pinyin": "biān pái",
+     "vietnamese": "sắp xếp"
+    },
+    {
+     "hanzi": "不得而知",
+     "pinyin": "bù dé ér zhī",
+     "vietnamese": "không biết"
+    },
+    {
+     "hanzi": "不服",
+     "pinyin": "bù fú",
+     "vietnamese": "không chấp nhận điều gì"
+    },
+    {
+     "hanzi": "别说",
+     "pinyin": "bié shuō",
+     "vietnamese": "chứ đừng nói đến"
+    },
+    {
+     "hanzi": "测验",
+     "pinyin": "cè yàn",
+     "vietnamese": "bài kiểm tra"
+    },
+    {
+     "hanzi": "伯父",
+     "pinyin": "bó fù",
+     "vietnamese": "anh của cha"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Mẹo nhớ hôm nay",
+   "body": "Mẹo: đọc “不得而知” theo âm Hán-Việt “bất” rồi gắn nghĩa “không biết” — ghim nhanh hơn học rời. Viết tay 3 lần/ngày trong 3 ngày.\nTừ nặng ký nhất hôm nay (nhiều nét/chữ — ưu tiên ôn):\n• 不得而知 (bù dé ér zhī) = không biết [Hán-Việt: bất]\n• 碧绿 (bì lǜ) = xanh thẫm [Hán-Việt: bích]\n• 操练 (cāo liàn) = rèn luyện [Hán-Việt: thao]"
+  },
+  {
+   "kind": "reading",
+   "title": "Câu luyện tập",
+   "sentences": [
+    {
+     "hanzi": "他现在想点菜。",
+     "pinyin": "Tā xiànzài xiǎng diǎn cài",
+     "vietnamese": "Anh ấy bây giờ muốn gọi món."
+    },
+    {
+     "hanzi": "咱们现在想推荐招牌菜。",
+     "pinyin": "Zánmen xiànzài xiǎng tuījiàn zhāopái cài",
+     "vietnamese": "Chúng mình bây giờ muốn giới thiệu món nổi tiếng."
+    },
+    {
+     "hanzi": "我们现在想不要辣。",
+     "pinyin": "Wǒmen xiànzài xiǎng bú yào là",
+     "vietnamese": "Chúng tôi bây giờ muốn không cay."
+    },
+    {
+     "hanzi": "你现在想少放盐。",
+     "pinyin": "Nǐ xiànzài xiǎng shǎo fàng yán",
+     "vietnamese": "Bạn bây giờ muốn ít muối."
+    },
+    {
+     "hanzi": "他们现在想加水。",
+     "pinyin": "Tāmen xiànzài xiǎng jiā shuǐ",
+     "vietnamese": "Họ bây giờ muốn thêm nước."
+    },
+    {
+     "hanzi": "她现在想买单。",
+     "pinyin": "Tā xiànzài xiǎng mǎi dān",
+     "vietnamese": "Chị ấy bây giờ muốn thanh toán."
+    },
+    {
+     "hanzi": "她打算订座位。",
+     "pinyin": "Tā dǎsuàn dìng zuòwèi",
+     "vietnamese": "Chị ấy định đặt bàn."
+    },
+    {
+     "hanzi": "我打算看菜单。",
+     "pinyin": "Wǒ dǎsuàn kàn càidān",
+     "vietnamese": "Tôi định xem thực đơn."
+    },
+    {
+     "hanzi": "你们打算点菜。",
+     "pinyin": "Nǐmen dǎsuàn diǎn cài",
+     "vietnamese": "Các bạn định gọi món."
+    },
+    {
+     "hanzi": "他打算推荐招牌菜。",
+     "pinyin": "Tā dǎsuàn tuījiàn zhāopái cài",
+     "vietnamese": "Anh ấy định giới thiệu món nổi tiếng."
+    }
+   ]
+  },
+  {
+   "kind": "dialogue",
+   "title": "Hội thoại: Hội thoại ngắn — câu đã học",
+   "lines": [
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "咱们可以失眠吗？",
+     "pinyin": "Zánmen kěyǐ shīmián ma",
+     "vietnamese": "Chúng mình có thể mất ngủ không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "我们可以早睡早起吗？",
+     "pinyin": "Wǒmen kěyǐ zǎo shuì zǎo qǐ ma",
+     "vietnamese": "Chúng tôi có thể ngủ sớm dậy sớm không?"
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "你可以午休吗？",
+     "pinyin": "Nǐ kěyǐ wǔxiū ma",
+     "vietnamese": "Bạn có thể ngủ trưa không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "他们可以做梦吗？",
+     "pinyin": "Tāmen kěyǐ zuò mèng ma",
+     "vietnamese": "Họ có thể mơ không?"
+    },
+    {
+     "speaker": "An",
+     "side": "a",
+     "hanzi": "她可以熬夜吗？",
+     "pinyin": "Tā kěyǐ áoyè ma",
+     "vietnamese": "Chị ấy có thể thức khuya không?"
+    },
+    {
+     "speaker": "Bình",
+     "side": "b",
+     "hanzi": "你们可以放松休息吗？",
+     "pinyin": "Nǐmen kěyǐ fàngsōng xiūxi ma",
+     "vietnamese": "Các bạn có thể thư giãn nghỉ ngơi không?"
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Giải phẫu từ ghép — nhớ nghĩa qua gốc chữ",
+   "body": "1. 惨白 (cǎn bái) — tái nhợt như chết 惨 = thảm \"thảm\" + 白 = bạch \"trắng\" Âm Hán-Việt ghép: thảm bạch — gợi nhớ rất gần nghĩa thật. 2. 操心 (cāo xīn) — lo lắng về 操 = thao \"sân chơi\" + 心 = tâm \"tim\" Âm Hán-Việt ghép: thao tâm — gợi nhớ rất gần nghĩa thật. 3. 碧绿 (bì lǜ) — xanh thẫm 碧 = bích \"xanh thẫm\" + 绿 = lục \"màu xanh lá\" Âm Hán-Việt ghép: bích lục — gợi nhớ rất gần nghĩa thật. 4. 草药 (cǎo yào) — thuốc thảo dược 草 = thảo \"cỏ\" + 药 = dược \"Thuốc\" Âm Hán-Việt ghép: thảo dược — gợi nhớ rất gần nghĩa thật. 5. 编造 (biān zào) — biên soạn 编 = biên \"dệt\" + 造 = tạo \"làm\" Âm Hán-Việt ghép: biên tạo — gợi nhớ rất gần nghĩa thật. 6. 操劳 (cāo láo) — làm việc chăm chỉ 操 = thao \"sân chơi\" + 劳 = lao \"lao động\" Âm Hán-Việt ghép: thao lao — gợi nhớ rất gần nghĩa thật. Nghĩa từng chữ trong ngoặc là gợi ý nhanh (nghĩa chính của chữ đơn) — nghĩa từ ghép là nghĩa chuẩn trong ngoặc kép đầu dòng. Cách dùng: đoán nghĩa từng chữ trước rồi ghép lại — đúng ~70% trường hợp. Sai thì tra lại, nhưng não đã ghi hình dáng chữ."
+  },
+  {
+   "kind": "theory",
+   "title": "Phân tích chữ — bộ thủ · từ ghép · chữ cùng họ · lỗi hay mắc",
+   "body": "1. Bộ 扌 — Bàn tay (bên trái) 操 (sân chơi) · 捕 (bắt) · 捉 (nắm) · 劳 (lao động) 2. Bộ 纟 — Sợi tơ / Dây dệt lụa 绿 (màu xanh lá) · 编 (dệt) · 练 (luyện tập) 3. Bộ 艹 — Cỏ cây / Thảo mộc 草 (cỏ) · 药 (Thuốc) Nhóm trên là các chữ mới hôm nay chia sẻ cùng bộ thủ. Bộ thủ mang nghĩa chung — nhớ bộ = nhớ chủ đề của cả nhóm chữ. Ngày khác gặp chữ lạ cùng bộ này, bạn sẽ đoán được nghĩa ngay. 1. Lỗi \"中文思维\": đừng nghĩ theo cấu trúc câu Việt — câu Trung ưu tiên chủ đề lên đầu (这件事，我认为很重要), người Việt hay viết SVO cứng nhắc. 2. Hán tự phồn thể: band 7–9 vẫn gặp phồn thể trong văn bản Đài Loan/HK — nhận diện nhanh chữ phồn thể phổ biến (學→学, 國→国, 體→体). 3. Thuật ngữ học thuật: 论文, 摘要, 论证, 数据 — học kèm ngữ cảnh ngành học của bạn (kinh tế, kỹ thuật, y khoa đều có thuật ngữ riêng). Đây là các lỗi đặc trưng của người Việt (khác hẳn lỗi của người Nhật/Hàn/Âu). Mỗi ngày 3 lỗi — ôn lại lỗi của các ngày trước trong đầu, khi nói chú ý không lặp lại."
+  },
+  {
+   "kind": "practice",
+   "title": "Bài tập",
+   "items": [
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"惨白\"?",
+     "options": [
+      "bắt",
+      "anh của cha",
+      "tái nhợt như chết",
+      "rèn luyện"
+     ],
+     "answer": 2,
+     "explain": "tái nhợt như chết"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"操心\"?",
+     "options": [
+      "làm việc chăm chỉ",
+      "anh của cha",
+      "không biết",
+      "lo lắng về"
+     ],
+     "answer": 3,
+     "explain": "lo lắng về"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"碧绿\"?",
+     "options": [
+      "xanh thẫm",
+      "hoài bão",
+      "bước vào",
+      "bắt"
+     ],
+     "answer": 0,
+     "explain": "xanh thẫm"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nghĩa của \"草药\"?",
+     "options": [
+      "thuốc thảo dược",
+      "chứ đừng nói đến",
+      "còn lại",
+      "trợ cấp"
+     ],
+     "answer": 0,
+     "explain": "thuốc thảo dược"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"编造\"?",
+     "options": [
+      "cāo xīn",
+      "bǔ zhuō",
+      "biàn",
+      "biān zào"
+     ],
+     "answer": 3,
+     "explain": "编造 = biān zào."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Pinyin của \"捕捉\"?",
+     "options": [
+      "bì lǜ",
+      "biān pái",
+      "cán liú",
+      "bǔ zhuō"
+     ],
+     "answer": 3,
+     "explain": "捕捉 = bǔ zhuō."
+    },
+    {
+     "kind": "self",
+     "prompt": "Đố vui: chữ có bộ \"彳\" (Bước đi / Đường phố), tổng 11 nét, âm Hán-Việt \"đắc\", pinyin bắt đầu \"d\" — là chữ gì?",
+     "answer": "得 (dé) — được",
+     "explain": "Bộ 彳 (Bước đi / Đường phố) gợi nghĩa, 11 nét giúp nhớ hình dáng. Chữ này xuất hiện trong từ vựng hôm nay."
+    },
+    {
+     "kind": "fill",
+     "prompt": "Điền từ tiếng Trung còn thiếu: “＿＿” — nghĩa: xanh thẫm",
+     "answer": "碧绿",
+     "explain": "Đáp án: 碧绿 (bì lǜ) = xanh thẫm."
+    },
+    {
+     "kind": "order",
+     "prompt": "Sắp xếp các từ thành câu đúng: 不服 / 气地说：那咱们就比一比，看看谁先到终点。 / 乌龟",
+     "answer": "乌龟不服气地说：那咱们就比一比，看看谁先到终点。",
+     "explain": "Câu đúng: 乌龟不服气地说：那咱们就比一比，看看谁先到终点。 (Wūguī bù fúqì de shuō: Nà zánmen jiù bǐ yi bǐ, kànkàn shéi xiān dào zhōngdiǎn.) — Rùa không phục khí nói: Vậy mình cứ thi thử xem, xem ai về đích trước."
+    },
+    {
+     "kind": "self",
+     "prompt": "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+     "answer": "Tự đánh giá theo mục tiêu.",
+     "explain": "Ngày đặc biệt — hoàn thành nhiệm vụ chính."
+    }
+   ]
+  },
+  {
+   "kind": "theory",
+   "title": "Tổng kết",
+   "body": "Hoàn thành ngày đặc biệt — tiếp tục lộ trình."
+  }
+ ],
+ "objectives": [
+  "Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight",
+  "Hoàn thành hoạt động chính của ngày.",
+  "Ôn 20 từ vựng từ vựng tháng 19."
+ ],
+ "summary": "month_review ngày 569: Ôn toàn bộ từ yếu của tháng bằng SRS; làm lại câu sai từ 4 tuần; chuẩn bị Boss Fight — kèm ôn 20 từ.",
+ "vocab_source": {
+  "dataset": "src/data/chineseData.ts",
+  "hsk_levels": [
+   5
+  ],
+  "note": "Chỉ ôn, không từ mới"
+ }
+}
