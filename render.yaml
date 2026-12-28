@@ -3,6 +3,7 @@ services:
     name: mandarin-bloom
     runtime: node
     plan: starter
+    startCommand: npm start
     healthCheckPath: /api/status
     envVars:
       - key: NODE_VERSION
